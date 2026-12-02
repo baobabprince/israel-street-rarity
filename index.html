@@ -123,6 +123,18 @@ code{background:#090e17;padding:.1rem .35rem;border-radius:4px;font-size:.84rem;
 .legend-row{display:flex;flex-wrap:wrap;gap:.9rem;font-size:.82rem;color:var(--muted);margin-bottom:.35rem}
 .legend-dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-left:.32rem;vertical-align:middle}
 .insight{background:var(--surface2);border-radius:10px;padding:.75rem .95rem;border-right:3px solid var(--accent);margin:.35rem 0 .7rem;font-size:.88rem;color:#cbd5e1}
+
+/* Beta diversity section */
+.split-bar{display:flex;height:12px;border-radius:999px;overflow:hidden;background:var(--bg);border:1px solid var(--border)}
+.split-bar i{display:block;height:100%}
+.split-bar .sim{background:var(--mixed)}
+.split-bar .sne{background:var(--accent)}
+.twin-chip{display:inline-block;margin:.14rem .16rem;padding:.12rem .45rem;border-radius:6px;background:rgba(59,130,246,.16);color:#93c5fd;font-size:.76rem;font-weight:600;border:0;font-family:inherit;cursor:pointer;transition:filter .12s,box-shadow .12s}
+.twin-chip.far{background:rgba(239,68,68,.15);color:#fca5a5}
+button.twin-chip:hover{filter:brightness(1.25);box-shadow:0 0 0 1px currentColor}
+.twin-chip .v{font-weight:400;opacity:.78}
+.twin-chip[title]{cursor:pointer}
+h4.beta-sub{font-size:.86rem;color:#cbd5e1;margin:.6rem 0 .3rem}
 .badge{display:inline-block;padding:.14rem .52rem;border-radius:999px;font-size:.73rem;font-weight:600;white-space:nowrap}
 .badge.arab{background:rgba(16,185,129,.2);color:#34d399}
 .badge.jew{background:rgba(129,140,248,.22);color:#a5b4fc}
@@ -368,6 +380,7 @@ footer{text-align:center;color:var(--muted);font-size:.82rem;margin-top:1.5rem}
       <a href="#sec-map">מפה וחיפוש</a>
       <a href="#sec-rank">דירוג</a>
       <a href="#sec-sectors">מגזרים ופיזור</a>
+      <a href="#sec-beta">שונות ביטא</a>
       <a href="#sec-table">טבלה</a>
       <a href="#sec-shared">הנפוצים ביותר</a>
       <a href="#sec-examples">דוגמאות</a>
@@ -394,6 +407,7 @@ footer{text-align:center;color:var(--muted);font-size:.82rem;margin-top:1.5rem}
     <a href="#sec-map">מפה וחיפוש</a>
     <a href="#sec-rank">דירוג</a>
     <a href="#sec-sectors">מגזרים ופיזור</a>
+    <a href="#sec-beta">שונות ביטא</a>
     <a href="#sec-table">טבלה</a>
     <a href="#sec-shared">הנפוצים ביותר</a>
     <a href="#sec-examples">דוגמאות</a>
@@ -482,6 +496,16 @@ const SECTOR_RGBA = {
   'יהודי': 'rgba(129,140,248,.82)',
   'מעורב': 'rgba(245,158,11,.88)',
   'אחר':   'rgba(148,163,184,.75)'
+};
+const DISTRICT_RGBA = {
+  '':                    'rgba(148,163,184,.7)',
+  'הצפון':               'rgba(163,230,53,.8)',
+  'המרכז':               'rgba(56,189,248,.8)',
+  'הדרום':               'rgba(251,146,60,.8)',
+  'אזור יהודה ושומרון': 'rgba(148,163,184,.85)',
+  'חיפה':                'rgba(192,132,252,.8)',
+  'ירושלים':             'rgba(244,114,182,.8)',
+  'תל אביב':             'rgba(250,204,21,.85)'
 };
 
 function esc(s){
@@ -574,6 +598,8 @@ let selectedMapCity=null;
 let modalCity=null;
 let mapObj=null, mapLayer=null;
 let charts={};
+let BETA=null;                 // beta_dashboard.json (fail-soft: section degrades gracefully)
+let mdsPreset='all', mdsColorMode='sector', pairsMode='closest';
 let sortCol='rarity_mean_log', sortDir=-1;
 
 function meanKey(){return metric==='sqrt'?'rarity_mean_sqrt':metric==='idf'?'rarity_mean_norm_idf':'rarity_mean_log'}
@@ -633,7 +659,8 @@ function openCityModal(d){
     <div class="modal-block">
       <h4>הרחובות המשותפים ביותר ב־${esc(d.name)}</h4>
       <div>${commonChips}</div>
-    </div>`;
+    </div>
+    ${betaProfileHtml(d)}`;
 
   document.getElementById('city-modal').classList.add('open');
 }
@@ -1365,6 +1392,14 @@ function initStreetSearch(){
     if(document.getElementById('city-modal').classList.contains('open')) closeCityModal();
     selectStreetByName(t.dataset.street,{scroll:true});
   });
+  // Beta-diversity twin chips (tables + modal profile) open the settlement modal
+  document.addEventListener('click',e=>{
+    const b=e.target.closest('[data-open-city]');
+    if(!b) return;
+    e.preventDefault();
+    const rec=DATA.find(d=>String(d.code)===String(b.dataset.openCity));
+    if(rec) openCityModal(rec);
+  });
   // Deep links: #street=<name> (street result) and #city=<name> (settlement result)
   applyDeepLink();
   window.addEventListener('hashchange', applyDeepLink);
@@ -1651,18 +1686,253 @@ function setMetric(m){
   renderExamples();
 }
 
+/* ==================== BETA DIVERSITY (beta_dashboard.json) ==================== */
+function betaIndex(code){
+  if(!BETA) return -1;
+  if(!BETA._codeIdx) BETA._codeIdx=new Map(BETA.places.map((p,k)=>[p.code,k]));
+  const v=BETA._codeIdx.get(code);
+  return v==null?-1:v;
+}
+// Distinctiveness rank among >=10-street localities (built once, cached)
+function betaRank10(pi){
+  if(!BETA._rank10){
+    const big=BETA.places.map((p,k)=>k).filter(k=>BETA.places[k].streets>=10);
+    big.sort((a,b)=>(BETA.profiles[b].jm10||0)-(BETA.profiles[a].jm10||0));
+    BETA._rank10=new Map(big.map((r,k)=>[r,k+1]));
+    BETA._n10=big.length;
+  }
+  return BETA._rank10.get(pi);
+}
+function betaPresetObj(){
+  return (BETA.mds.presets.find(p=>p.id===mdsPreset)||BETA.mds.presets[0]);
+}
+function betaColorFor(key){
+  return mdsColorMode==='sector'
+    ? (SECTOR_RGBA[key]||SECTOR_RGBA['אחר'])
+    : (DISTRICT_RGBA[key]||DISTRICT_RGBA['']);
+}
+function rebuildMds(){
+  if(!BETA||!document.getElementById('cMds')) return;
+  const ps=betaPresetObj();
+  const groups=new Map();
+  ps.idx.forEach((pi,k)=>{
+    const p=BETA.places[pi];
+    const key=mdsColorMode==='sector'?(p.sector||'לא בדירוג'):(p.district||'לא ידוע');
+    if(!groups.has(key)) groups.set(key,[]);
+    groups.get(key).push({x:ps.xy[k][0], y:ps.xy[k][1], i:pi});
+  });
+  const datasets=[...groups.entries()].map(([key,pts])=>({
+    label:key, data:pts, backgroundColor:betaColorFor(key),
+    pointRadius:ctx=>{const p=BETA.places[ctx.raw.i]; return Math.max(3,Math.min(12,2+Math.log2(p.streets+1)*1.4))},
+    pointHoverRadius:ctx=>{const p=BETA.places[ctx.raw.i]; return Math.min(15,Math.max(6,4+Math.log2(p.streets+1)*1.4))}
+  }));
+  if(charts.mds) charts.mds.destroy();
+  charts.mds=new Chart(document.getElementById('cMds'),{
+    type:'scatter',
+    data:{datasets},
+    options:{
+      responsive:true, maintainAspectRatio:false,
+      onClick:(_,els)=>{
+        if(!els||!els.length) return;
+        const pt=charts.mds.data.datasets[els[0].datasetIndex].data[els[0].index];
+        if(!pt) return;
+        const p=BETA.places[pt.i];
+        if(p.ranked){
+          const rec=DATA.find(d=>d.code===p.code);
+          if(rec) openCityModal(rec);
+        }
+      },
+      onHover:(e,els)=>{
+        if(!e.native||!e.native.target) return;
+        let ptr=false;
+        if(els&&els.length){
+          const pt=charts.mds.data.datasets[els[0].datasetIndex].data[els[0].index];
+          ptr=!!(pt&&BETA.places[pt.i].ranked);
+        }
+        e.native.target.style.cursor=ptr?'pointer':'default';
+      },
+      plugins:{
+        legend:{labels:{color:'#e8eef6',boxWidth:10}},
+        tooltip:{callbacks:{
+          title:()=>'',
+          label:ctx=>{
+            const p=BETA.places[ctx.raw.i];
+            const prf=BETA.profiles[ctx.raw.i];
+            const sec=p.sector?` · מגזר ${p.sector}`:'';
+            return `${p.name} (${p.kind}) · ${p.district||'—'}${sec}${p.ranked?' · בדירוג':''} · ${fmt(p.streets)} רחובות · ממוצע מרחק ${prf.jm10!=null?prf.jm10.toFixed(3):'—'}`;
+          }
+        }}
+      },
+      scales:{
+        x:{ticks:{display:false},grid:{color:'#243247'},title:{display:true,text:'PCoA 1',color:'#8fa1bc'}},
+        y:{ticks:{display:false},grid:{color:'#243247'},title:{display:true,text:'PCoA 2',color:'#8fa1bc'}}
+      }
+    }
+  });
+  const hint = mdsPreset==='all'
+    ? 'היישובים הקטנים (1–4 רחובות) נוטים לשוליים כי כמעט אין להם שמות משותפים — סינון ל־25+ רחובות נותן מבט נקי יותר.'
+    : (mdsPreset==='ranked'||mdsPreset==='s25')
+      ? 'בקבוצה זו נפרשת בבירור קבוצה ערבית נפרדת مقابل הענן היהודי — דמיון רב בתוך מגזר וריחוק בין מגזרים.'
+      : '';
+  document.getElementById('mds-insight').textContent =
+    `${fmt(ps.n)} יישובים · שני הצירים מסבירים ${(ps.explained*100).toFixed(1)}% מהשונות במרחב הג'אקאר.${hint?' '+hint:''}`;
+}
+function renderBetaCards(){
+  if(!BETA) return;
+  const s=BETA.summary;
+  const c0=s.closest[0];
+  const nA=BETA.places[c0[0]].name, nB=BETA.places[c0[1]].name;
+  document.getElementById('beta-cards').innerHTML=`
+    <div class="card"><div class="num">${fmt(s.n_places)}</div><div class="label">יישובים במאגר · ${fmt(s.n_ge10)} עם 10+ רחובות</div></div>
+    <div class="card"><div class="num">${(s.means.jaccard_all_pairs*100).toFixed(1)}%</div><div class="label">ממוצע מרחק ג'אקאר בין זוגות יישובים</div></div>
+    <div class="card"><div class="num">${(s.turnover_vs_nestedness.turnover_share_of_total_beta*100).toFixed(1)}%</div><div class="label">מהשונות היא תחלופה ולא קינון</div></div>
+    <div class="card"><div class="num">${c0[2].toFixed(2)}</div><div class="label">הזוג הדומה ביותר (10+): ${esc(nA)} ~ ${esc(nB)}</div></div>`;
+}
+function renderPairsTable(){
+  if(!BETA) return;
+  const rows=pairsMode==='closest'?BETA.summary.closest:BETA.summary.farthest;
+  const chip=p=>p.ranked
+    ? `<button type="button" class="twin-chip" data-open-city="${p.code}" title="פתיחת פרופיל היישוב">${esc(p.name)}</button>`
+    : `<span class="twin-chip" style="cursor:default" title="לא בדירוג">${esc(p.name)}</span>`;
+  document.getElementById('pairs-tb').innerHTML=rows.map((r,k)=>{
+    const A=BETA.places[r[0]], B=BETA.places[r[1]];
+    return `<tr><td>${k+1}</td><td>${chip(A)}</td><td>${chip(B)}</td><td>${r[2].toFixed(3)}</td><td>${r[3].toFixed(3)}</td><td class="muted">${A.streets}/${B.streets}</td></tr>`;
+  }).join('');
+}
+function renderDistinctiveTable(){
+  if(!BETA) return;
+  document.getElementById('distinctive-tb').innerHTML=BETA.summary.distinctive.map((r,k)=>{
+    const p=BETA.places[r[0]];
+    const tw=BETA.profiles[r[0]].tw[0];
+    const twin=tw?`${esc(BETA.places[tw[0]].name)} <span class="v">(${tw[1].toFixed(2)})</span>`:'—';
+    const nm=p.ranked
+      ? `<button type="button" class="twin-chip" data-open-city="${p.code}" title="פתיחת פרופיל היישוב">${esc(p.name)}</button>`
+      : `<span class="twin-chip" style="cursor:default">${esc(p.name)}</span>`;
+    return `<tr><td>${k+1}</td><td>${nm}</td><td>${p.streets}</td><td>${r[1].toFixed(3)}</td><td>${twin}</td></tr>`;
+  }).join('');
+}
+function renderTvnBlock(){
+  if(!BETA) return;
+  const t=BETA.summary.turnover_vs_nestedness;
+  const sim=t.mean_beta_sim, sne=t.mean_beta_sne, tot=(sim+sne)||1;
+  const sp=sim/tot*100, np=sne/tot*100;
+  document.getElementById('tvn-block').innerHTML=`
+    <div class="split-bar" title="תחלופה מול קינון">
+      <i class="sim" style="width:${sp.toFixed(1)}%"></i>
+      <i class="sne" style="width:${np.toFixed(1)}%"></i>
+    </div>
+    <p class="muted" style="margin-top:.5rem">
+      <strong style="color:var(--mixed)">■ תחלופה (β_sim) ${sp.toFixed(1)}%</strong> ·
+      <strong style="color:var(--accent)">■ קינון (β_sne) ${np.toFixed(1)}%</strong> —
+      בממוצע β_sim ${sim.toFixed(3)} מול β_sne ${sne.toFixed(3)} (זוגות יישובים עם 10+ רחובות).
+      ב־${t.pct_pairs_turnover_dominant.toFixed(0)}% מהזוגות התחלופה גדולה מהקינון: יישובים לא רק מוסיפים או מוציאים שמות — הם מחליפים אותם לחלוטין.
+    </p>`;
+}
+function rebuildSectorPairs(){
+  if(!BETA||!document.getElementById('cSectorPairs')) return;
+  const entries=Object.entries(BETA.summary.sector_pair_means);
+  const labels=entries.map(([k])=>k.replace('–',' × '));
+  const vals=entries.map(([,r])=>(1-r.jaccard)*100);
+  const colors=entries.map(([k])=>{
+    const a=k.split('–')[0];
+    return SECTOR_RGBA[a]||SECTOR_RGBA['אחר'];
+  });
+  if(charts.sectorPairs) charts.sectorPairs.destroy();
+  charts.sectorPairs=new Chart(document.getElementById('cSectorPairs'),{
+    type:'bar',
+    data:{labels,datasets:[{label:'ממוצע % שמות משותפים',data:vals,backgroundColor:colors,borderRadius:5}]},
+    options:{
+      indexAxis:'y', responsive:true, maintainAspectRatio:false,
+      plugins:{
+        legend:{display:false},
+        tooltip:{callbacks:{
+          label:ctx=>{
+            const r=entries[ctx.dataIndex][1];
+            return ` ג'אקאר ${r.jaccard.toFixed(4)} · קוסין-IDF ${r.cosine_idf.toFixed(4)} · ${fmt(r.n_pairs)} זוגות`;
+          }
+        }}
+      },
+      scales:{
+        x:{ticks:{color:'#8fa1bc',callback:v=>v+'%'},grid:{color:'#243247'},title:{display:true,text:'ממוצע שמות משותפים',color:'#8fa1bc'}},
+        y:{ticks:{color:'#e8eef6',font:{size:11}},grid:{display:false}}
+      }
+    }
+  });
+  const sorted=[...entries].sort((a,b)=>(1-b[1].jaccard)-(1-a[1].jaccard));
+  const hi=sorted[0], lo=sorted[sorted.length-1];
+  document.getElementById('sector-pairs-insight').textContent=
+    `הכי הרבה שמות משותפים: ${hi[0].replace('–',' × ')} (${((1-hi[1].jaccard)*100).toFixed(1)}%) · הכי פחות: ${lo[0].replace('–',' × ')} (${((1-lo[1].jaccard)*100).toFixed(1)}%).`;
+}
+function renderBeta(){
+  if(!BETA){
+    const ins=document.getElementById('mds-insight');
+    if(ins) ins.textContent='הקובץ beta_dashboard.json לא נטען — הריצו את ה-Action לעדכון הנתונים.';
+    return;
+  }
+  renderBetaCards();
+  renderPairsTable();
+  renderDistinctiveTable();
+  renderTvnBlock();
+  rebuildSectorPairs();
+  rebuildMds();
+}
+// City-profile block appended to the settlement modal (option 3)
+function betaProfileHtml(d){
+  if(!BETA) return '';
+  const pi=betaIndex(d.code);
+  if(pi<0) return '';
+  const pr=BETA.profiles[pi];
+  if(!pr) return '';
+  const rank=betaRank10(pi);
+  const chip=(t,cls)=>{
+    const p=BETA.places[t[0]];
+    const inner=`${esc(p.name)} <span class="v">${t[1].toFixed(2)}</span>`;
+    return p.ranked
+      ? `<button type="button" class="twin-chip ${cls}" data-open-city="${p.code}" title="${fmt(p.streets)} רחובות · פתיחת פרופיל">${inner}</button>`
+      : `<span class="twin-chip ${cls}" title="${fmt(p.streets)} רחובות · לא בדירוג">${inner}</span>`;
+  };
+  const tot=(pr.tm+pr.nm)||1;
+  const sp=pr.tm/tot*100, np=pr.nm/tot*100;
+  const twinList=pr.tw.length?pr.tw.map(t=>chip(t,'')).join(''):'<span class="muted">אין יישובים קרובים</span>';
+  const cosList=pr.twc.length?pr.twc.map(t=>chip(t,'')).join(''):'';
+  const farList=pr.far.length?pr.far.map(t=>chip(t,'far')).join(''):'';
+  const jm10v=pr.jm10!=null?pr.jm10.toFixed(3):'—';
+  return `
+    <div class="modal-block">
+      <h4>שונות ביטא (${fmt(BETA.n_places)} יישובים)</h4>
+      <div class="modal-stats">
+        <div class="modal-stat"><div class="v">${jm10v}</div><div class="k">ממוצע מרחק ג'אקאר (מיישובים 10+)</div></div>
+        <div class="modal-stat"><div class="v">${rank?`#${rank} / ${BETA._n10}`:'—'}</div><div class="k">מדורג ייחודיות (ג'אקאר)</div></div>
+        <div class="modal-stat"><div class="v">${pr.cm.toFixed(3)}</div><div class="k">מרחק קוסין-IDF ממוצע</div></div>
+      </div>
+      <div class="split-bar" title="תחלופה מול קינון">
+        <i class="sim" style="width:${sp.toFixed(1)}%"></i>
+        <i class="sne" style="width:${np.toFixed(1)}%"></i>
+      </div>
+      <div class="muted" style="margin-top:.35rem">תחלופה ${sp.toFixed(1)}% · קינון ${np.toFixed(1)}% (ממוצע β_sim ${pr.tm.toFixed(3)} / β_sne ${pr.nm.toFixed(3)} מול כל היישובים)</div>
+      <h4 class="beta-sub">תאומות לפי ג'אקאר (יישובים 10+ רחובות)</h4>
+      <div>${twinList}</div>
+      <h4 class="beta-sub">קרובות לפי קוסין-IDF</h4>
+      <div>${cosList}</div>
+      <h4 class="beta-sub">השונות ביותר ממנה</h4>
+      <div>${farList}</div>
+    </div>`;
+}
+
 async function main(){
   const app=document.getElementById('app');
   try{
-    const [rd,re,rm]=await Promise.all([
+    const [rd,re,rm,rb]=await Promise.all([
       fetch('data.min.json?t='+Date.now()).then(r=>r.ok?r:fetch('data.json?t='+Date.now())),
       fetch('examples.json?t='+Date.now()),
-      fetch('meta.json?t='+Date.now())
+      fetch('meta.json?t='+Date.now()),
+      fetch('beta_dashboard.json?t='+Date.now())
     ]);
     if(!rd.ok) throw new Error('data');
     DATA=await rd.json();
     if(re.ok) EXAMPLES=await re.json();
     if(rm.ok) META=await rm.json();
+    if(rb.ok) BETA=await rb.json();
   }catch(e){
     app.innerHTML='<p class="error">שגיאה בטעינת נתונים. הריצו את ה-Action לעדכון.</p>';
     return;
@@ -1789,6 +2059,63 @@ async function main(){
       <div class="chart-wrap med"><canvas id="cScatter"></canvas></div>
     </section>
   </div>
+
+  <section id="sec-beta">
+    <h2>
+      <span>שונות ביטא בין יישובים</span>
+      <span style="display:flex;flex-wrap:wrap;gap:.45rem">
+        <span class="seg-btns" id="mds-preset-toggle" role="group" aria-label="קבוצת יישובים בתרשים MDS">
+          <button type="button" data-preset="all" class="active">כל 817</button>
+          <button type="button" data-preset="s5">5+ רחובות</button>
+          <button type="button" data-preset="s10">10+ רחובות</button>
+          <button type="button" data-preset="s25">25+ רחובות</button>
+          <button type="button" data-preset="ranked">193 בדירוג</button>
+        </span>
+        <span class="seg-btns" id="mds-color-toggle" role="group" aria-label="צביעה לפי">
+          <button type="button" data-color="sector" class="active">מגזר</button>
+          <button type="button" data-color="district">מחוז</button>
+        </span>
+      </span>
+    </h2>
+    <p class="muted">MDS (PCoA) של מרחקי ג'אקאר — כל נקודה היא יישוב, ויישובים עם שמות רחובות דומים מתקרבים זה לזה. לחצו על נקודה לצפייה בפרופיל היישוב.</p>
+    <div class="cards" id="beta-cards"></div>
+    <div class="chart-wrap tall"><canvas id="cMds"></canvas></div>
+    <div class="insight" id="mds-insight"></div>
+
+    <div class="grid-2" style="margin-top:.9rem">
+      <div>
+        <h3>הזוגות הדומים והשונים ביותר <span class="muted">(10+ רחובות בשני הצדדים)</span></h3>
+        <div class="seg-btns" id="pairs-toggle">
+          <button type="button" data-pairs="closest" class="active">הדומים ביותר</button>
+          <button type="button" data-pairs="farthest">השונים ביותר</button>
+        </div>
+        <div class="table-wrap" style="margin-top:.55rem"><table id="pairs-table">
+          <thead><tr><th>#</th><th>יישוב א</th><th>יישוב ב</th><th>ג'אקאר</th><th>קוסין-IDF</th><th>רחובות</th></tr></thead>
+          <tbody id="pairs-tb"></tbody>
+        </table></div>
+        <p class="muted" style="margin-top:.4rem">קירבה לפי מרחק ג'אקאר; קוסין-IDF משקלל שמות נדירים יותר. לחיצה על שם פותחת את פרופיל היישוב.</p>
+      </div>
+      <div>
+        <h3>ממוצע שמות משותפים לפי זוג מגזרים <span class="muted">(193 בדירוג)</span></h3>
+        <div class="chart-wrap med"><canvas id="cSectorPairs"></canvas></div>
+        <div class="insight" id="sector-pairs-insight"></div>
+      </div>
+    </div>
+
+    <div class="grid-2" style="margin-top:.2rem">
+      <div>
+        <h3>תחלופה מול קינון (בלגה 2010)</h3>
+        <div id="tvn-block"></div>
+      </div>
+      <div>
+        <h3>היישובים השונים ביותר <span class="muted">(ממוצע מרחק מיישובים עם 10+ רחובות)</span></h3>
+        <div class="table-wrap"><table id="distinctive-table">
+          <thead><tr><th>#</th><th>יישוב</th><th>רחובות</th><th>ממוצע מרחק</th><th>תאומה קרובה</th></tr></thead>
+          <tbody id="distinctive-tb"></tbody>
+        </table></div>
+      </div>
+    </div>
+  </section>
 
   <section id="sec-table">
     <h2>טבלת כל היישובים</h2>
@@ -1925,6 +2252,29 @@ async function main(){
     };
   });
 
+  // Beta diversity controls
+  document.querySelectorAll('#mds-preset-toggle button').forEach(btn=>{
+    btn.onclick=()=>{
+      mdsPreset=btn.dataset.preset;
+      document.querySelectorAll('#mds-preset-toggle button').forEach(b=>b.classList.toggle('active',b===btn));
+      rebuildMds();
+    };
+  });
+  document.querySelectorAll('#mds-color-toggle button').forEach(btn=>{
+    btn.onclick=()=>{
+      mdsColorMode=btn.dataset.color;
+      document.querySelectorAll('#mds-color-toggle button').forEach(b=>b.classList.toggle('active',b===btn));
+      rebuildMds();
+    };
+  });
+  document.querySelectorAll('#pairs-toggle button').forEach(btn=>{
+    btn.onclick=()=>{
+      pairsMode=btn.dataset.pairs;
+      document.querySelectorAll('#pairs-toggle button').forEach(b=>b.classList.toggle('active',b===btn));
+      renderPairsTable();
+    };
+  });
+
   document.getElementById('shuffle-ex').onclick=()=>{
     PICKED=pickExamples(EXAMPLES);
     renderExamples();
@@ -1978,6 +2328,7 @@ async function main(){
   updateMap();
   renderTable();
   renderExamples();
+  renderBeta();
   initStreetSearch();
 }
 main();
