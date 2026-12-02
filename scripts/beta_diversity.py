@@ -284,6 +284,227 @@ def build_summary(
 
 
 # --------------------------------------------------------------------------- #
+# PCoA / MDS + dashboard payload for the web UI
+# --------------------------------------------------------------------------- #
+def pcoa(D: np.ndarray) -> tuple[np.ndarray, float]:
+    """Classical multidimensional scaling (PCoA) on a symmetric distance matrix.
+
+    Returns (coords, explained) where coords is n x 2 (top-2 positive
+    eigenvalues of the double-centered Gram matrix) and explained is the
+    share of positive eigenvalue mass carried by those two axes.
+    """
+    D = np.asarray(D, dtype=np.float64)
+    n = D.shape[0]
+    B = -0.5 * (D ** 2 - (D ** 2).mean(axis=0, keepdims=True)
+                - (D ** 2).mean(axis=1, keepdims=True) + (D ** 2).mean())
+    evals, evecs = np.linalg.eigh(B)
+    order = np.argsort(evals)[::-1]
+    evals, evecs = evals[order], evecs[:, order]
+    pos = evals > 1e-10
+    total = float(evals[pos].sum())
+    k = min(2, int(pos.sum()))
+    coords = evecs[:, :k] * np.sqrt(np.maximum(evals[:k], 0.0))
+    if coords.shape[1] < 2:
+        coords = np.pad(coords, ((0, 0), (0, 2 - coords.shape[1])))
+    explained = float(evals[:k][evals[:k] > 0].sum() / total) if total > 0 else 0.0
+    return coords, explained
+
+
+# MDS presets: (id, label, predicate over street counts)
+_MDS_PRESETS = (
+    ("all", "all", lambda c: np.ones_like(c, dtype=bool)),
+    ("s5", "5+", lambda c: c >= 5),
+    ("s10", "10+", lambda c: c >= 10),
+    ("s25", "25+", lambda c: c >= 25),
+    ("ranked", "ranked", lambda c: c >= 0),  # replaced below by ranked flag
+)
+
+
+def build_dashboard(root: Path, out_path: Path) -> dict:
+    """Compact all-localities payload for the dashboard (MDS, profiles, tables)."""
+    idx = load_json(root / "streets.json")
+    codes, names, districts, X, weights = build_presence(idx, "all")
+    n = len(names)
+    loc = idx["loc"]
+    kinds = [loc[i][4] for i in range(n)]
+    ranked_flags = [bool(loc[i][6]) for i in range(n)]
+    street_counts = (X > 0).sum(axis=1).astype(int)
+
+    sectors_by_code: dict[int, str] = {}
+    data_path = root / "data.json"
+    if data_path.exists():
+        for rec in load_json(data_path):
+            sectors_by_code[int(rec["code"])] = str(rec.get("sector") or "")
+    sectors = [sectors_by_code.get(c) or None for c in codes]
+
+    print(f"Dashboard: computing matrices over {n} localities ...")
+    mats = compute_matrices(X, weights)
+    jm, cm = mats["jaccard"], mats["cosine_idf"]
+    tm, nm = mats["turnover"], mats["nestedness"]
+
+    places = [
+        {"code": int(c), "name": names[i], "district": districts[i],
+         "kind": kinds[i], "streets": int(street_counts[i]),
+         "ranked": ranked_flags[i], "sector": sectors[i]}
+        for i, c in enumerate(codes)
+    ]
+
+    # ---- MDS presets (PCoA on the Jaccard submatrix of each subset) ----
+    ranked_mask = np.array(ranked_flags, dtype=bool)
+    presets = []
+    for pid, label, pred in _MDS_PRESETS:
+        if pid == "ranked":
+            sel = np.where(ranked_mask)[0]
+        else:
+            sel = np.where(pred(street_counts))[0]
+        if len(sel) < 3:
+            continue
+        coords, explained = pcoa(jm[np.ix_(sel, sel)])
+        presets.append({
+            "id": pid, "label": label, "n": int(len(sel)),
+            "explained": round(explained, 4),
+            "idx": sel.tolist(),
+            "xy": [[round(float(x), 3), round(float(y), 3)] for x, y in coords],
+        })
+
+    # ---- per-place profile (means over ALL other localities) ----
+    big = street_counts >= 10
+    jm_c = jm.copy()
+    np.fill_diagonal(jm_c, np.nan)
+    cm_c = cm.copy()
+    np.fill_diagonal(cm_c, np.nan)
+    tm_c = tm.copy()
+    np.fill_diagonal(tm_c, np.nan)
+    nm_c = nm.copy()
+    np.fill_diagonal(nm_c, np.nan)
+    jm_mean = np.nanmean(jm_c, axis=1)
+    cm_mean = np.nanmean(cm_c, axis=1)
+    tm_mean = np.nanmean(tm_c, axis=1)
+    nm_mean = np.nanmean(nm_c, axis=1)
+
+    # twins / farthest restricted to >=10-street peers, self excluded
+    twin_idx = np.where(big)[0]
+    # mean Jaccard distance vs >=10-street peers (distinctiveness, floor-aware)
+    jm10 = np.full(n, np.nan)
+    for i in range(n):
+        peers = twin_idx[twin_idx != i]
+        if len(peers):
+            jm10[i] = float(jm[i, peers].mean())
+    profiles = []
+    for i in range(n):
+        peers = twin_idx[twin_idx != i]
+        if len(peers):
+            jrow, crow = jm[i, peers], cm[i, peers]
+            jorder = np.argsort(jrow, kind="stable")
+            corder = np.argsort(crow, kind="stable")
+            tw = [[int(peers[t]), round(float(jrow[t]), 4)] for t in jorder[:5]]
+            twc = [[int(peers[t]), round(float(crow[t]), 4)] for t in corder[:5]]
+            far = [[int(peers[t]), round(float(jrow[t]), 4)]
+                   for t in jorder[::-1][:3]]
+        else:
+            tw, twc, far = [], [], []
+        profiles.append({
+            "jm": round(float(jm_mean[i]), 4),
+            "jm10": round(float(jm10[i]), 4) if np.isfinite(jm10[i]) else None,
+            "cm": round(float(cm_mean[i]), 4),
+            "tm": round(float(tm_mean[i]), 4),
+            "nm": round(float(nm_mean[i]), 4),
+            "tw": tw, "twc": twc, "far": far,
+        })
+
+    # ---- presentation tables (>=10-street floor on BOTH sides) ----
+    floor = big[:, None] & big[None, :]
+    np.fill_diagonal(floor, False)
+    iu = np.where(np.triu(floor, k=1))
+    jvals = jm[iu]
+    order_asc = np.argsort(jvals, kind="stable")
+
+    def _pairs(k: int, rev: bool) -> list:
+        take = order_asc[::-1][:k] if rev else order_asc[:k]
+        return [[int(iu[0][t]), int(iu[1][t]), round(float(jvals[t]), 4),
+                 round(float(cm[iu[0][t], iu[1][t]]), 4)] for t in take]
+
+    closest = _pairs(15, rev=False)
+    farthest = _pairs(15, rev=True)
+
+    # distinctive = highest mean Jaccard distance vs >=10-street peers
+    big_positions = np.where(big)[0]
+    dist_order = big_positions[np.argsort(-np.nan_to_num(jm10[big_positions],
+                                                         nan=-1.0))]
+    distinctive = [[int(i), round(float(jm10[i]), 4)] for i in dist_order[:15]]
+
+    # sector-pair means (ranked localities only — sector is a ranked attribute)
+    iu_r = np.triu_indices(n, k=1)
+    both_r = ranked_mask[iu_r[0]] & ranked_mask[iu_r[1]]
+    sector_pairs: dict = {}
+    for a, b, keep in zip(iu_r[0], iu_r[1], both_r):
+        if not keep:
+            continue
+        sa, sb = sectors[a], sectors[b]
+        if sa is None or sb is None:
+            continue
+        key = "–".join(sorted((sa, sb)))
+        rec = sector_pairs.setdefault(key, {"n_pairs": 0, "jaccard": 0.0,
+                                            "cosine_idf": 0.0})
+        rec["n_pairs"] += 1
+        rec["jaccard"] += float(jm[a, b])
+        rec["cosine_idf"] += float(cm[a, b])
+    for rec in sector_pairs.values():
+        cnt = rec.pop("n_pairs")
+        rec["n_pairs"] = cnt
+        rec["jaccard"] = round(rec["jaccard"] / cnt, 4)
+        rec["cosine_idf"] = round(rec["cosine_idf"] / cnt, 4)
+
+    # turnover vs nestedness over the >=10-street presentation pairs
+    sim_all, sne_all = tm[iu], nm[iu]
+    mean_sim, mean_sne = float(sim_all.mean()), float(sne_all.mean())
+
+    summary = {
+        "n_places": n,
+        "n_ge10": int(big.sum()),
+        "means": {
+            "jaccard": round(float(jvals.mean()), 4),
+            "jaccard_all_pairs": round(_mean_offdiag(jm), 4),
+            "cosine_idf": round(_mean_offdiag(cm), 4),
+            "turnover": round(mean_sim, 4),
+            "nestedness": round(mean_sne, 4),
+        },
+        "medians": {"jaccard": round(float(np.median(jvals)), 4)},
+        "closest": closest,
+        "farthest": farthest,
+        "distinctive": distinctive,
+        "turnover_vs_nestedness": {
+            "mean_beta_sim": round(mean_sim, 4),
+            "mean_beta_sne": round(mean_sne, 4),
+            "turnover_share_of_total_beta": round(
+                mean_sim / (mean_sim + mean_sne), 4)
+            if (mean_sim + mean_sne) > 0 else 0.0,
+            "pct_pairs_turnover_dominant": round(
+                float((sim_all > sne_all).mean()) * 100.0, 1),
+        },
+        "sector_pair_means": dict(sorted(sector_pairs.items())),
+    }
+
+    payload = {
+        "version": 1,
+        "updated_at": datetime.now(timezone.utc).strftime("%Y-%m-%d"),
+        "source_updated_at": idx.get("updated_at"),
+        "n_places": n,
+        "places": places,
+        "mds": {"metric": "jaccard", "presets": presets},
+        "profiles": profiles,
+        "summary": summary,
+    }
+    out_path.write_text(
+        json.dumps(payload, ensure_ascii=False, separators=(",", ":")),
+        encoding="utf-8",
+    )
+    print(f"Wrote {out_path.name} ({out_path.stat().st_size / 1e6:.2f} MB), "
+          f"presets: " + ", ".join(f"{p['id']}={p['n']}" for p in presets))
+    return payload
+
+
+# --------------------------------------------------------------------------- #
 # Main
 # --------------------------------------------------------------------------- #
 def district_presence(districts: list[str | None], X: np.ndarray) -> tuple[list[str], np.ndarray]:
@@ -305,6 +526,8 @@ def main() -> None:
     ap.add_argument("--out", type=Path, default=None, help="output JSON path")
     ap.add_argument("--summary-only", action="store_true",
                     help="write only summary + district matrices (no city matrices)")
+    ap.add_argument("--dashboard", action="store_true",
+                    help="also write beta_dashboard.json (MDS + profiles for the UI)")
     args = ap.parse_args()
 
     root: Path = args.root
@@ -351,6 +574,9 @@ def main() -> None:
         json.dumps(payload, ensure_ascii=False, separators=(",", ":")),
         encoding="utf-8",
     )
+
+    if args.dashboard:
+        build_dashboard(root, root / "beta_dashboard.json")
 
     # ---- human-readable console summary ----
     print(f"\nBeta diversity — scope={args.scope}, places={len(names)}, "

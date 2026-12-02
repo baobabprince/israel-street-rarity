@@ -201,3 +201,124 @@ def test_beta_diversity_output_integrity():
     assert 0.0 <= share <= 1.0
     # District matrices: 7 districts
     assert len(out["districts"]["names"]) == 7
+
+
+# --------------------------------------------------------------------------- #
+# PCoA (classical MDS)
+# --------------------------------------------------------------------------- #
+def test_pcoa_line_preserves_distances():
+    from beta_diversity import pcoa
+    D = np.array([[0.0, 1.0, 2.0],
+                  [1.0, 0.0, 1.0],
+                  [2.0, 1.0, 0.0]])
+    coords, explained = pcoa(D)
+    assert coords.shape == (3, 2)
+    assert explained == pytest.approx(1.0, abs=1e-6)
+    # collinear points are perfectly representable in 1D -> distances match
+    for i in range(3):
+        for j in range(3):
+            d_emb = float(np.linalg.norm(coords[i] - coords[j]))
+            assert d_emb == pytest.approx(D[i, j], abs=1e-6)
+
+
+def test_pcoa_equilateral_triangle():
+    from beta_diversity import pcoa
+    D = np.array([[0.0, 1.0, 1.0],
+                  [1.0, 0.0, 1.0],
+                  [1.0, 1.0, 0.0]])
+    coords, explained = pcoa(D)
+    assert coords.shape == (3, 2)
+    # a planar triangle carries all its variance in the two axes
+    assert explained == pytest.approx(1.0, abs=1e-6)
+    for i, j in ((0, 1), (1, 2), (0, 2)):
+        d_emb = float(np.linalg.norm(coords[i] - coords[j]))
+        assert d_emb == pytest.approx(1.0, abs=1e-6)
+
+
+def test_pcoa_zero_distance_matrix():
+    from beta_diversity import pcoa
+    coords, explained = pcoa(np.zeros((4, 4)))
+    assert coords.shape == (4, 2)
+    assert np.allclose(coords, 0.0)
+    assert explained == 0.0
+
+
+# --------------------------------------------------------------------------- #
+# beta_dashboard.json payload (web UI)
+# --------------------------------------------------------------------------- #
+DASH = ROOT / "beta_dashboard.json"
+
+
+@pytest.mark.skipif(not DASH.exists(), reason="beta_dashboard.json not built yet")
+def test_dashboard_payload_integrity():
+    b = json.loads(DASH.read_text(encoding="utf-8"))
+    places = b["places"]
+    n = b["n_places"]
+    assert n == 817
+    assert len(places) == n == len(b["profiles"])
+
+    # place rows carry everything the UI needs
+    for p in places:
+        assert isinstance(p["code"], int)
+        assert p["name"]
+        assert p["streets"] >= 1
+        assert p["ranked"] in (True, False)
+        assert p["sector"] is None or p["sector"] in ("יהודי", "ערבי", "מעורב")
+
+    # MDS presets: ids, index/coord alignment, explained share in (0, 1]
+    presets = {ps["id"]: ps for ps in b["mds"]["presets"]}
+    assert set(presets) == {"all", "s5", "s10", "s25", "ranked"}
+    assert presets["all"]["n"] == 817
+    assert presets["ranked"]["n"] == 193
+    assert presets["s10"]["n"] == 557
+    for ps in presets.values():
+        assert len(ps["idx"]) == ps["n"] == len(ps["xy"])
+        assert len(set(ps["idx"])) == ps["n"]
+        assert 0.0 < ps["explained"] <= 1.0
+        for i, (x, y) in zip(ps["idx"], ps["xy"]):
+            assert 0 <= i < n
+            assert isinstance(x, float) and isinstance(y, float)
+
+    # profiles: means in [0,1], twins exclude self and use >=10-street peers
+    for i, pr in enumerate(b["profiles"]):
+        for key in ("jm", "cm", "tm", "nm", "jm10"):
+            assert pr[key] is not None and 0.0 <= pr[key] <= 1.0, (i, key)
+        for group in ("tw", "twc", "far"):
+            for t, val in pr[group]:
+                assert t != i
+                assert places[t]["streets"] >= 10, (i, group, t)
+                assert 0.0 <= val <= 1.0
+        # ordered: tw/twc ascending (closest first), far descending
+        assert all(pr["tw"][k][1] <= pr["tw"][k + 1][1]
+                   for k in range(len(pr["tw"]) - 1))
+        assert all(pr["far"][k][1] >= pr["far"][k + 1][1]
+                   for k in range(len(pr["far"]) - 1))
+
+    s = b["summary"]
+    assert s["n_ge10"] == 557
+    for key, val in s["means"].items():
+        assert 0.0 <= val <= 1.0, key
+    # closest/farthest tables: >=10-street floor on both sides
+    for group in ("closest", "farthest"):
+        assert len(s[group]) == 15
+        for a, c, j, cos in s[group]:
+            assert places[a]["streets"] >= 10 and places[c]["streets"] >= 10
+            assert 0.0 <= j <= 1.0 and 0.0 <= cos <= 1.0
+    # closest strictly <= farthest overall
+    assert s["closest"][0][2] <= s["farthest"][-1][2]
+    # distinctive: top-15 by mean distance among >=10-street places
+    assert len(s["distinctive"]) == 15
+    for i, val in s["distinctive"]:
+        assert places[i]["streets"] >= 10
+        assert 0.0 <= val <= 1.0
+    # turnover share sane
+    tvn = s["turnover_vs_nestedness"]
+    assert 0.0 <= tvn["turnover_share_of_total_beta"] <= 1.0
+    assert 0.0 <= tvn["pct_pairs_turnover_dominant"] <= 100.0
+    # sector pairs cover every ranked pair exactly once (C(193,2) = 18528)
+    assert sum(r["n_pairs"] for r in s["sector_pair_means"].values()) == 193 * 192 // 2
+    for key, rec in s["sector_pair_means"].items():
+        parts = key.split("–")
+        assert len(parts) == 2 and parts == sorted(parts)
+        assert 0.0 <= rec["jaccard"] <= 1.0
+        assert 0.0 <= rec["cosine_idf"] <= 1.0
