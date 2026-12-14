@@ -16,7 +16,7 @@
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{font-family:system-ui,-apple-system,Segoe UI,Tahoma,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;padding-bottom:calc(3.5rem + env(safe-area-inset-bottom,0px))}
+body{font-family:system-ui,-apple-system,Segoe UI,Tahoma,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;padding-bottom:calc(3.5rem + env(safe-area-inset-bottom,0px));overflow-x:clip}
 a{color:#93c5fd}
 
 /* Header */
@@ -43,6 +43,7 @@ body.nav-locked{overflow:hidden}
 /* Layout */
 .container{max-width:1180px;margin:0 auto;padding:1.25rem 1.2rem 0}
 .grid-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.15rem;margin-bottom:1.15rem;scroll-margin-top:4.2rem}
+.grid-2 > *,.map-layout > *,.cat-overview-grid > *,.cmp-grid > *,.cmp-pies > *,.cat-subcard,.cmp-pie-card,.cmp-pies-wrap{min-width:0}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(175px,1fr));gap:.85rem;margin-bottom:1.15rem}
 .card{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:1rem .9rem;text-align:center}
 .card .num{font-size:1.55rem;font-weight:700;color:var(--accent);line-height:1.2}
@@ -87,11 +88,13 @@ code{background:#090e17;padding:.1rem .35rem;border-radius:4px;font-size:.84rem;
 .map-stage{position:relative;display:flex;flex-direction:column;gap:.5rem}
 #map{height:550px;width:100%;border-radius:12px;border:1px solid var(--border);background:#0c1421;z-index:1}
 .map-legend{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.6rem;font-size:.8rem;color:var(--muted);padding:.15rem .25rem}
+.map-cat-legend{display:inline-flex;flex-wrap:wrap;gap:.25rem .6rem;align-items:center}
 .grad-bar{display:inline-block;width:130px;height:10px;border-radius:999px;background:linear-gradient(to left,#10b981,#38bdf8,#f59e0b,#ef4444);vertical-align:middle;margin:0 .4rem;border:1px solid rgba(255,255,255,.15)}
 
 /* Map Side Inspector */
 .inspector{background:var(--surface2);border:1px solid var(--border);border-radius:12px;padding:1rem 1.05rem;height:550px;overflow:auto;display:flex;flex-direction:column}
-.insp-head{display:flex;align-items:flex-start;justify-content:space-between;gap:.5rem;padding-bottom:.65rem;border-bottom:1px solid var(--border)}
+.insp-head{display:flex;flex-wrap:wrap;align-items:flex-start;justify-content:space-between;gap:.5rem;padding-bottom:.65rem;border-bottom:1px solid var(--border)}
+.insp-head > div:first-child{min-width:0;flex:1 1 auto}
 .insp-head h3{margin:0;font-size:1.25rem;color:var(--text)}
 .insp-stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem;margin:.8rem 0}
 .insp-stat{background:var(--bg);border:1px solid var(--border);border-radius:9px;padding:.55rem .6rem;text-align:center}
@@ -100,7 +103,7 @@ code{background:#090e17;padding:.1rem .35rem;border-radius:4px;font-size:.84rem;
 .insp-block{margin-top:.75rem}
 .insp-block h4{font-size:.84rem;color:#cbd5e1;margin-bottom:.35rem}
 .quick-list{display:flex;flex-direction:column;gap:.35rem;margin-top:.3rem}
-.quick-item{display:flex;align-items:center;justify-content:space-between;gap:.5rem;padding:.4rem .6rem;background:var(--bg);border:1px solid var(--border);border-radius:8px;cursor:pointer;font-size:.84rem;transition:border-color .12s,background .12s;text-align:right;color:var(--text);font-family:inherit;width:100%}
+.quick-item{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.5rem;padding:.4rem .6rem;background:var(--bg);border:1px solid var(--border);border-radius:8px;cursor:pointer;font-size:.84rem;transition:border-color .12s,background .12s;text-align:right;color:var(--text);font-family:inherit;width:100%}
 .quick-item:hover{border-color:rgba(59,130,246,.55);background:rgba(59,130,246,.1)}
 @keyframes sheetUp{from{transform:translateY(100%)}to{transform:translateY(0)}}
 
@@ -210,7 +213,7 @@ tbody tr:hover{background:rgba(59,130,246,.1)}
 .st-sub strong{color:#cbd5e1}
 
 /* Methodology / Collapsible Details */
-.method-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1rem;margin-top:.5rem}
+.method-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:1rem;margin-top:.5rem}
 .method-box{background:var(--surface2);border:1px solid var(--border);border-radius:11px;padding:.95rem 1.05rem}
 .method-box h3{margin:0 0 .4rem;font-size:.95rem}
 .method-box ol,.method-box ul{margin:.3rem 1.15rem 0;font-size:.88rem;color:#cbd5e1}
@@ -254,12 +257,18 @@ footer{text-align:center;color:var(--muted);font-size:.82rem;margin-top:1.5rem}
 .cat-panel.compact{grid-template-columns:1fr;gap:.6rem}
 .cat-pie-box{position:relative;height:195px;width:100%}
 .cat-pie-box.compact{height:165px;max-width:210px;margin:0 auto}
-.cat-pie-center{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;pointer-events:none;text-align:center;padding:0 1.6rem}
+.cat-pie-center{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;pointer-events:none;text-align:center;padding:0 21%}
 .cat-pie-center .pct{font-size:1.12rem;font-weight:700;line-height:1.1;color:var(--text)}
-.cat-pie-center .lbl{font-size:.72rem;color:var(--muted);margin-top:.12rem;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.cat-pie-center .lbl{font-size:.72rem;color:var(--muted);margin-top:.12rem;line-height:1.15;max-width:100%;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;word-break:break-word}
 .cat-rows{display:flex;flex-direction:column;gap:.32rem}
 .cat-row{display:grid;grid-template-columns:minmax(96px,auto) minmax(42px,1fr) auto auto;align-items:center;gap:.42rem;font-size:.82rem}
 .cat-row.no-delta{grid-template-columns:minmax(96px,auto) minmax(42px,1fr) auto}
+.cat-panel.compact .cat-row{grid-template-columns:minmax(0,1fr) auto auto;row-gap:.22rem;column-gap:.4rem;padding:.18rem 0}
+.cat-panel.compact .cat-row.no-delta{grid-template-columns:minmax(0,1fr) auto}
+.cat-panel.compact .cat-name{grid-column:1;grid-row:1;min-width:0;overflow:hidden;text-overflow:ellipsis}
+.cat-panel.compact .cat-val{grid-column:2;grid-row:1}
+.cat-panel.compact .cat-delta{grid-column:3;grid-row:1;min-width:3.3rem}
+.cat-panel.compact .cat-bar-track{grid-column:1 / -1;grid-row:2;height:6px}
 .cat-name{display:inline-flex;align-items:center;gap:.34rem;white-space:nowrap;color:var(--text)}
 .cat-dot{width:9px;height:9px;border-radius:50%;flex:0 0 auto}
 .cat-bar-track{height:7px;border-radius:999px;background:rgba(148,163,184,.12);overflow:hidden}
@@ -274,7 +283,7 @@ footer{text-align:center;color:var(--muted);font-size:.82rem;margin-top:1.5rem}
 .cat-subcard{background:var(--surface2);border:1px solid var(--border);border-radius:12px;padding:.95rem 1rem;display:flex;flex-direction:column}
 .cat-subcard h3{margin:0 0 .2rem;font-size:.96rem;color:#cbd5e1}
 .cat-pie-lg{position:relative;height:245px;margin:.45rem auto 0;width:100%;max-width:290px}
-.cat-stacked-wrap{position:relative;height:235px;margin-top:.45rem;flex:1}
+.cat-stacked-wrap{position:relative;height:210px;margin-top:.45rem;flex:1}
 .cat-legend-list{display:flex;flex-wrap:wrap;gap:.35rem .75rem;justify-content:center;margin-top:.55rem;font-size:.78rem;color:#cbd5e1}
 .cat-legend-item{display:inline-flex;align-items:center;gap:.32rem}
 .cat-spec-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:.65rem;margin-top:.9rem}
@@ -288,15 +297,17 @@ footer{text-align:center;color:var(--muted);font-size:.82rem;margin-top:1.5rem}
 .cmp-controls select{background:var(--bg);color:var(--text);border:1px solid var(--border);border-radius:8px;padding:.42rem .65rem;font-family:inherit;font-size:.87rem;min-width:170px;flex:1 1 180px;max-width:260px}
 .cmp-presets{display:flex;flex-wrap:wrap;gap:.35rem;align-items:center;margin-bottom:.8rem;font-size:.8rem;color:var(--muted)}
 .cmp-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:.95rem;align-items:stretch}
+.cmp-pies-wrap{display:flex;flex-direction:column;gap:.6rem;min-width:0}
 .cmp-pies{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem}
 .cmp-pie-card{background:var(--surface2);border:1px solid var(--border);border-radius:12px;padding:.85rem .9rem;text-align:center;display:flex;flex-direction:column}
 .cmp-pie-card .head{display:flex;align-items:center;justify-content:space-between;gap:.4rem;margin-bottom:.25rem;text-align:right}
-.cmp-pie-card .head strong{font-size:.95rem}
+.cmp-pie-card .head strong{font-size:.95rem;line-height:1.25;overflow-wrap:anywhere}
+.cmp-meta{display:flex;flex-wrap:wrap;gap:.3rem;align-items:center}
 .cmp-pie-box{position:relative;height:200px;margin:.35rem auto 0;width:100%;max-width:230px}
 .cmp-diff-wrap{position:relative;height:265px;margin-top:.45rem;flex:1}
 
 @media(max-width:920px){
-  .grid-2,.map-layout,.cat-overview-grid,.cmp-grid{grid-template-columns:1fr}
+  .grid-2,.map-layout,.cat-overview-grid,.cmp-grid{grid-template-columns:minmax(0,1fr)}
   #sec-map.street-mode .st-list{max-height:420px;overflow:auto}
   #map{height:430px}
   .inspector{height:auto;max-height:460px}
@@ -308,7 +319,7 @@ footer{text-align:center;color:var(--muted);font-size:.82rem;margin-top:1.5rem}
   header p{font-size:.92rem}
   .header-meta{gap:.4rem}
   .pill{padding:.4rem .8rem}
-  .sticky-inner{gap:.5rem;padding:.4rem .75rem}
+  .sticky-inner{flex-wrap:nowrap;gap:.45rem;padding:.4rem .65rem}
   .nav-burger{display:inline-flex}
   .nav-links{display:none}
   .metric-ctrl{min-width:0;max-width:100%;justify-content:center;flex-wrap:nowrap}
@@ -342,6 +353,7 @@ footer{text-align:center;color:var(--muted);font-size:.82rem;margin-top:1.5rem}
   code{overflow-wrap:anywhere}
 
   /* Map: full-bleed, collapsible filters, bottom-sheet inspector */
+  #sec-map .map-search .st-search{flex:1 1 100%;min-width:0}
   .map-controls{padding:0;overflow:hidden}
   .map-controls-head{display:flex;align-items:center;gap:.6rem;width:100%;min-height:46px;padding:.65rem .85rem;background:transparent;border:0;color:#cbd5e1;font-family:inherit;font-size:.88rem;cursor:pointer;text-align:right}
   .map-controls-head>span:first-child{flex:0 0 auto;font-weight:600}
@@ -364,11 +376,12 @@ footer{text-align:center;color:var(--muted);font-size:.82rem;margin-top:1.5rem}
 
   /* City info as a bottom sheet over the map */
   .inspector{max-height:none;padding:.9rem .8rem}
-  .inspector.sheet-open{position:fixed;left:0;right:0;bottom:0;top:auto;height:auto;max-height:48vh;overflow:auto;border-radius:16px 16px 0 0;border-left:0;border-right:0;border-bottom:0;box-shadow:0 -14px 36px rgba(0,0,0,.55);z-index:650;animation:sheetUp .26s cubic-bezier(.32,.72,0,1);padding:.75rem 1rem calc(1rem + env(safe-area-inset-bottom,0px));-webkit-overflow-scrolling:touch;overscroll-behavior:contain}
+  .inspector.sheet-open{position:fixed;left:0;right:0;bottom:0;top:auto;height:auto;max-height:60vh;overflow:auto;border-radius:16px 16px 0 0;border-left:0;border-right:0;border-bottom:0;box-shadow:0 -14px 36px rgba(0,0,0,.55);z-index:650;animation:sheetUp .26s cubic-bezier(.32,.72,0,1);padding:.75rem 1rem calc(1rem + env(safe-area-inset-bottom,0px));-webkit-overflow-scrolling:touch;overscroll-behavior:contain}
   .inspector.sheet-open::before{content:'';display:block;flex:0 0 auto;width:44px;height:4px;border-radius:99px;background:#3b4a63;margin:0 auto .55rem}
+  .inspector.sheet-open .cat-pie-box.compact{height:145px;max-width:165px}
   .quick-item{padding:.55rem .65rem;min-height:44px}
 
-  /* Table: readable + horizontally scrollable with sticky name column */
+  /* Tables: scoped horizontally scrollable settlements table + beta tables */
   .filters{gap:.5rem}
   .filters select{flex:1 1 calc(50% - .25rem);min-width:0;font-size:16px}
   .filters select#fc{flex:1 1 100%}
@@ -377,19 +390,58 @@ footer{text-align:center;color:var(--muted);font-size:.82rem;margin-top:1.5rem}
   .st-head h3{font-size:1.2rem}
   .table-count{margin-right:0;flex-basis:100%;text-align:center}
   .table-wrap{max-height:70vh;-webkit-overflow-scrolling:touch}
-  table{min-width:650px;font-size:.82rem}
-  .cat-panel{grid-template-columns:1fr}
-  .cmp-pies{grid-template-columns:1fr}
-  .cmp-controls select{max-width:none;font-size:16px}
-  th,td{padding:.5rem .45rem}
-  thead th:nth-child(1),tbody td:nth-child(1),
-  thead th:nth-child(3),tbody td:nth-child(3),
-  thead th:nth-child(6),tbody td:nth-child(6),
-  thead th:nth-child(9),tbody td:nth-child(9){display:none}
-  thead th:nth-child(2),tbody td:nth-child(2){position:sticky;right:0;background:var(--surface2);z-index:1;min-width:6.5rem}
-  thead th:nth-child(2){z-index:3;background:var(--surface)}
-  tbody tr:hover td:nth-child(2){background:#16233a}
-  tbody td:nth-child(2) strong{white-space:nowrap}
+  #sec-table table{min-width:640px;font-size:.82rem}
+  #sec-table th,#sec-table td{padding:.5rem .45rem}
+  #sec-table thead th:nth-child(1),#sec-table tbody td:nth-child(1),
+  #sec-table thead th:nth-child(3),#sec-table tbody td:nth-child(3),
+  #sec-table thead th:nth-child(6),#sec-table tbody td:nth-child(6),
+  #sec-table thead th:nth-child(9),#sec-table tbody td:nth-child(9){display:none}
+  #sec-table thead th:nth-child(2),#sec-table tbody td:nth-child(2){position:sticky;right:0;background:var(--surface2);z-index:1;min-width:6.5rem}
+  #sec-table thead th:nth-child(2){z-index:3;background:var(--surface)}
+  #sec-table tbody tr:hover td:nth-child(2){background:#16233a}
+  #sec-table tbody td:nth-child(2) strong{white-space:nowrap}
+  #sec-beta .table-wrap{max-width:100%;overflow-x:auto}
+  #sec-beta table{min-width:460px;font-size:.78rem}
+  #sec-beta th,#sec-beta td{padding:.42rem .38rem;white-space:nowrap}
+  #sec-beta h2 > span:last-child{width:100%;max-width:100%}
+  #sec-beta h2 .seg-btns{max-width:100%}
+
+  /* Categories & city comparison on mobile */
+  .cat-block-head{flex-direction:column;align-items:stretch;gap:.45rem}
+  .cat-controls-inline{width:100%;flex-direction:column;align-items:stretch;gap:.4rem}
+  .cat-controls-inline .seg-btns,#cat-compare .cat-block-head .seg-btns{width:100%;display:flex}
+  .cat-controls-inline .seg-btns button,#cat-compare .cat-block-head .seg-btns button{flex:1 1 0;text-align:center;padding:.38rem .32rem;font-size:.77rem;min-height:36px}
+  .cat-subcard{padding:.8rem .75rem}
+  .cat-pie-lg{height:210px;max-width:230px}
+  .cat-stacked-wrap{height:195px}
+  .cat-legend-list{gap:.3rem .6rem;font-size:.75rem}
+  .cat-spec-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem}
+  .cat-spec-card{padding:.62rem .65rem}
+  .cat-spec-card .top-lbl{font-size:.72rem}
+  .cat-spec-card .city-nm{font-size:.9rem}
+  .cat-spec-card .city-val{font-size:.78rem}
+  .cat-panel{grid-template-columns:minmax(0,1fr)}
+  .cat-pie-box{height:185px;max-width:205px;margin:0 auto}
+  .cat-row{grid-template-columns:minmax(0,1fr) auto auto;row-gap:.22rem;column-gap:.4rem;padding:.2rem 0}
+  .cat-row.no-delta{grid-template-columns:minmax(0,1fr) auto}
+  .cat-name{grid-column:1;grid-row:1;min-width:0;overflow:hidden;text-overflow:ellipsis}
+  .cat-val{grid-column:2;grid-row:1}
+  .cat-delta{grid-column:3;grid-row:1;min-width:3.3rem}
+  .cat-bar-track{grid-column:1 / -1;grid-row:2;height:6px}
+  .cmp-controls{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.45rem .5rem;align-items:center}
+  .cmp-controls #cmp-city-a{grid-column:1;grid-row:1;width:100%;min-width:0;max-width:none;font-size:16px}
+  .cmp-controls #cmp-city-b{grid-column:1;grid-row:2;width:100%;min-width:0;max-width:none;font-size:16px}
+  .cmp-controls #cmp-swap{grid-column:2;grid-row:1 / 3;align-self:center;min-height:44px;padding:.45rem .65rem;white-space:nowrap}
+  .cmp-presets .place-chip{padding:.28rem .55rem;font-size:.77rem}
+  .cmp-pies{grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem}
+  .cmp-pie-card{padding:.65rem .5rem}
+  .cmp-pie-card .head{justify-content:center;text-align:center}
+  .cmp-pie-card .head strong{font-size:.88rem}
+  .cmp-meta{justify-content:center;font-size:.72rem;line-height:1.3}
+  .cmp-pie-box{height:136px;max-width:136px}
+  .cmp-pie-box .cat-pie-center .pct{font-size:.92rem}
+  .cmp-pie-box .cat-pie-center .lbl{font-size:.64rem}
+  .cmp-diff-wrap{height:245px}
 
   /* Segmented toggles inside section headers */
   section h2 .seg-btns button{padding:.42rem .7rem}
@@ -397,9 +449,12 @@ footer{text-align:center;color:var(--muted);font-size:.82rem;margin-top:1.5rem}
   /* Modal */
   .modal-backdrop{padding:.6rem}
   .modal{padding:1.1rem 1rem;max-height:92vh}
-  .modal-head{flex-wrap:wrap}
+  .modal-head{position:relative;flex-direction:column;align-items:stretch;gap:.55rem;padding-inline-end:46px}
+  .modal-head > div:first-child{min-width:0}
   .modal-head h3{font-size:1.2rem}
-  .modal-close{width:40px;height:40px}
+  .modal-close{position:absolute;top:0;inset-inline-end:0;width:38px;height:38px}
+  .modal-actions{display:flex;flex-wrap:wrap;gap:.4rem;margin-inline-end:-46px}
+  .modal-actions .btn{flex:1 1 auto;text-align:center;padding:.42rem .55rem;font-size:.8rem;min-height:38px}
   .modal-stats{grid-template-columns:repeat(auto-fit,minmax(105px,1fr))}
 }
 @media(max-width:400px){
@@ -411,6 +466,10 @@ footer{text-align:center;color:var(--muted);font-size:.82rem;margin-top:1.5rem}
   .chart-wrap.tall{height:420px}
   .seg-btns button{padding:.4rem .6rem;font-size:.79rem}
   .nav-links a{font-size:.84rem;padding:.45rem .65rem}
+}
+@media(max-width:355px){
+  .metric-ctrl > span{display:none}
+  .cmp-pies{grid-template-columns:minmax(0,1fr)}
 }
 </style>
 </head>
@@ -776,7 +835,7 @@ function renderPieChart(chartKey, canvasId, sharesObj, opts={}){
     options:{
       responsive:true,
       maintainAspectRatio:false,
-      cutout:opts.cutout||'54%',
+      cutout:opts.cutout||'56%',
       plugins:{
         legend:{display:false},
         tooltip:{
@@ -1160,14 +1219,14 @@ function updateMapLegend(){
       <span>גודל העיגול ∝ מספר הרחובות</span>`;
   }else if(mapColorMode==='category'){
     leg.innerHTML=`
-      <span>${catOrder().map(k=>`<span class="legend-dot" style="background:${catColor(k)}"></span>${esc(catLabel(k))}`).join(' &nbsp; ')}</span>
+      <span class="map-cat-legend">${catOrder().map(k=>`<span class="cat-legend-item"><span class="legend-dot" style="background:${catColor(k)}"></span>${esc(catLabel(k))}</span>`).join('')}</span>
       <span>גודל העיגול ∝ מספר הרחובות</span>`;
   }else{
     leg.innerHTML=`
-      <span>
-        <span class="legend-dot" style="background:var(--jew)"></span>יהודי
-        &nbsp; <span class="legend-dot" style="background:var(--arab)"></span>ערבי
-        &nbsp; <span class="legend-dot" style="background:var(--mixed)"></span>מעורב
+      <span class="map-cat-legend">
+        <span class="cat-legend-item"><span class="legend-dot" style="background:var(--jew)"></span>יהודי</span>
+        <span class="cat-legend-item"><span class="legend-dot" style="background:var(--arab)"></span>ערבי</span>
+        <span class="cat-legend-item"><span class="legend-dot" style="background:var(--mixed)"></span>מעורב</span>
       </span>
       <span>גודל העיגול ∝ מספר הרחובות</span>`;
   }
@@ -2002,7 +2061,7 @@ function rebuildCategoriesSection(){
     ovSub.textContent=`${scopeTxt} (${fmt(list.length)} יישובים, ${fmt(sh.total)} רחובות · ${modeTxt})`;
   }
 
-  renderPieChart('catOverview','cCatOverviewPie',sh,{cutout:'56%',borderColor:'#0f1724'});
+  renderPieChart('catOverview','cCatOverviewPie',sh,{cutout:'58%',borderColor:'#0f1724'});
   const legEl=document.getElementById('cat-ov-legend');
   if(legEl){
     legEl.innerHTML=keys.map(k=>`<span class="cat-legend-item"><span class="cat-dot" style="background:${catColor(k)}"></span>${esc(catLabel(k))} <strong>${sh.pcts[k].toFixed(1)}%</strong></span>`).join('');
@@ -2016,6 +2075,7 @@ function rebuildCategoriesSection(){
     {label:'ערבי', list:DATA.filter(d=>sectorOf(d)==='ערבי')}
   ].filter(s=>s.list.length>0);
   const secShares=sectorScopes.map(s=>catWeightedShares(s.list, catExcludeOther));
+  const narrow=window.innerWidth<=480;
 
   destroyChart('catSectors');
   const secCanvas=document.getElementById('cCatSectors');
@@ -2029,7 +2089,7 @@ function rebuildCategoriesSection(){
           data:secShares.map(ss=>ss.pcts[k]),
           backgroundColor:catColor(k),
           borderWidth:0,
-          barPercentage:0.68
+          barPercentage:0.72
         }))
       },
       options:{
@@ -2037,15 +2097,19 @@ function rebuildCategoriesSection(){
         responsive:true,
         maintainAspectRatio:false,
         plugins:{
-          legend:{labels:{color:'#e8eef6',boxWidth:10,font:{size:11}}},
+          legend:{display:false},
           tooltip:{callbacks:{label:ctx=>` ${ctx.dataset.label}: ${Number(ctx.raw).toFixed(1)}%`}}
         },
         scales:{
-          x:{stacked:true,min:0,max:100,ticks:{color:'#8fa1bc',callback:v=>v+'%'},grid:{color:'#243247'}},
-          y:{stacked:true,ticks:{color:'#e8eef6',font:{size:11}},grid:{display:false}}
+          x:{stacked:true,min:0,max:100,ticks:{color:'#8fa1bc',maxTicksLimit:narrow?5:6,callback:v=>v+'%'},grid:{color:'#243247'}},
+          y:{stacked:true,ticks:{color:'#e8eef6',font:{size:narrow?10:11}},grid:{display:false}}
         }
       }
     });
+  }
+  const secLeg=document.getElementById('cat-sec-legend');
+  if(secLeg){
+    secLeg.innerHTML=keys.map(k=>`<span class="cat-legend-item"><span class="cat-dot" style="background:${catColor(k)}"></span>${esc(catLabel(k))}</span>`).join('');
   }
 
   // Specialist leader cards (>=30 streets)
@@ -2099,12 +2163,17 @@ function rebuildCategoryCompare(){
   setPieHead('cmp-title-a','cmp-meta-a','cmp-center-pct-a','cmp-center-lbl-a',a,shA);
   setPieHead('cmp-title-b','cmp-meta-b','cmp-center-pct-b','cmp-center-lbl-b',b,shB);
 
-  renderPieChart('cmpA','cCmpA',shA,{cutout:'54%',borderColor:'#0f1724'});
-  renderPieChart('cmpB','cCmpB',shB,{cutout:'54%',borderColor:'#0f1724'});
+  renderPieChart('cmpA','cCmpA',shA,{cutout:'56%',borderColor:'#0f1724'});
+  renderPieChart('cmpB','cCmpB',shB,{cutout:'56%',borderColor:'#0f1724'});
 
   const keys=shA.keys;
+  const cmpLeg=document.getElementById('cmp-legend');
+  if(cmpLeg){
+    cmpLeg.innerHTML=keys.map(k=>`<span class="cat-legend-item"><span class="cat-dot" style="background:${catColor(k)}"></span>${esc(catLabel(k))}</span>`).join('');
+  }
   const diffs=keys.map(k=>+(shA.pcts[k]-shB.pcts[k]).toFixed(1));
   const tvd=+(0.5*keys.reduce((s,k)=>s+Math.abs(shA.pcts[k]-shB.pcts[k]),0)).toFixed(1);
+  const narrow=window.innerWidth<=480;
 
   destroyChart('cmpDiff');
   const diffCanvas=document.getElementById('cCmpDiff');
@@ -2135,10 +2204,10 @@ function rebuildCategoryCompare(){
         },
         scales:{
           x:{
-            ticks:{color:'#8fa1bc',callback:v=>(v>0?'+':'')+v+'%'},
+            ticks:{color:'#8fa1bc',maxTicksLimit:narrow?5:7,callback:v=>(v>0?'+':'')+v+'%'},
             grid:{color:'#243247'}
           },
-          y:{ticks:{color:'#e8eef6',font:{size:11}},grid:{display:false}}
+          y:{ticks:{color:'#e8eef6',font:{size:narrow?10:11}},grid:{display:false}}
         }
       }
     });
@@ -2652,6 +2721,7 @@ async function main(){
         <h3>היחסים בין המגזרים (100% מוערם)</h3>
         <p class="muted">חלקן של כל 7 הקטגוריות מתוך סך הרחובות בכל מגזר (למ״ס).</p>
         <div class="cat-stacked-wrap"><canvas id="cCatSectors"></canvas></div>
+        <div class="cat-legend-list" id="cat-sec-legend"></div>
       </div>
     </div>
 
@@ -2686,29 +2756,32 @@ async function main(){
       <div class="insight" id="cmp-insight"></div>
 
       <div class="cmp-grid">
-        <div class="cmp-pies">
-          <div class="cmp-pie-card">
-            <div class="head"><strong id="cmp-title-a"></strong></div>
-            <div id="cmp-meta-a" style="display:flex;flex-wrap:wrap;gap:.3rem;align-items:center"></div>
-            <div class="cmp-pie-box">
-              <canvas id="cCmpA"></canvas>
-              <div class="cat-pie-center">
-                <span class="pct" id="cmp-center-pct-a">—</span>
-                <span class="lbl" id="cmp-center-lbl-a"></span>
+        <div class="cmp-pies-wrap">
+          <div class="cmp-pies">
+            <div class="cmp-pie-card">
+              <div class="head"><strong id="cmp-title-a"></strong></div>
+              <div class="cmp-meta" id="cmp-meta-a"></div>
+              <div class="cmp-pie-box">
+                <canvas id="cCmpA"></canvas>
+                <div class="cat-pie-center">
+                  <span class="pct" id="cmp-center-pct-a">—</span>
+                  <span class="lbl" id="cmp-center-lbl-a"></span>
+                </div>
+              </div>
+            </div>
+            <div class="cmp-pie-card">
+              <div class="head"><strong id="cmp-title-b"></strong></div>
+              <div class="cmp-meta" id="cmp-meta-b"></div>
+              <div class="cmp-pie-box">
+                <canvas id="cCmpB"></canvas>
+                <div class="cat-pie-center">
+                  <span class="pct" id="cmp-center-pct-b">—</span>
+                  <span class="lbl" id="cmp-center-lbl-b"></span>
+                </div>
               </div>
             </div>
           </div>
-          <div class="cmp-pie-card">
-            <div class="head"><strong id="cmp-title-b"></strong></div>
-            <div id="cmp-meta-b" style="display:flex;flex-wrap:wrap;gap:.3rem;align-items:center"></div>
-            <div class="cmp-pie-box">
-              <canvas id="cCmpB"></canvas>
-              <div class="cat-pie-center">
-                <span class="pct" id="cmp-center-pct-b">—</span>
-                <span class="lbl" id="cmp-center-lbl-b"></span>
-              </div>
-            </div>
-          </div>
+          <div class="cat-legend-list" id="cmp-legend"></div>
         </div>
         <div class="cat-subcard">
           <h3>הבדלים לפי קטגוריה (Δ% נקודות אחוז)</h3>

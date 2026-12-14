@@ -160,15 +160,29 @@ def test_dashboard_html_and_js_syntax():
         "sec-categories",
         "cCatOverviewPie",
         "cCatSectors",
+        "cat-sec-legend",
         "cmp-city-a",
         "cmp-city-b",
         "cCmpA",
         "cCmpB",
+        "cmp-legend",
         "cCmpDiff",
         "fc",
         "modal-compare",
     ):
         assert f'id="{req_id}"' in html, f"Missing element id={req_id!r} in index.html"
+
+    # Mobile & layout regression guards
+    style_match = re.search(r"<style>(.*?)</style>", html, re.S)
+    assert style_match is not None
+    css = style_match.group(1)
+    assert "overflow-x:clip" in css
+    assert "overflow-x:hidden" not in css
+    assert "#sec-table table{min-width:640px" in css
+    assert "#sec-table thead th:nth-child(1)" in css
+    assert "table{min-width:650px" not in css
+    assert "\n  thead th:nth-child(1)" not in css
+    assert ".grid-2,.map-layout,.cat-overview-grid,.cmp-grid{grid-template-columns:minmax(0,1fr)}" in css
 
     scripts = re.findall(r"<script(?![^>]*src=)[^>]*>(.*?)</script>", html, re.S)
     assert len(scripts) == 1
