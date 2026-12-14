@@ -2,6 +2,7 @@
 """Fetch Israel streets + CBS demographics, normalize, compute rarity scores, write outputs."""
 from __future__ import annotations
 
+import argparse
 import json
 import random
 import sys
@@ -9,21 +10,29 @@ from collections import Counter
 from datetime import datetime, timezone
 from pathlib import Path
 
-try:
-    import numpy as np
-    import pandas as pd
-    import requests
-except ImportError:
-    import subprocess
-    subprocess.check_call([sys.executable, "-m", "pip", "install", "requests", "pandas", "numpy", "-q"])
-    import numpy as np
-    import pandas as pd
-    import requests
+if "--categories-only" not in sys.argv:
+    try:
+        import numpy as np
+        import pandas as pd
+        import requests
+    except ImportError:
+        import subprocess
+        subprocess.check_call([sys.executable, "-m", "pip", "install", "requests", "pandas", "numpy", "-q"])
+        import numpy as np
+        import pandas as pd
+        import requests
 
 SCRIPT_DIR = Path(__file__).resolve().parent
 if str(SCRIPT_DIR) not in sys.path:
     sys.path.insert(0, str(SCRIPT_DIR))
 
+from categories import (  # noqa: E402
+    CATEGORY_ORDER,
+    build_categories_meta,
+    build_classifier_context,
+    enrich_local_outputs,
+    summarize_city_streets,
+)
 from normalize import (  # noqa: E402
     build_article_variant_map,
     build_reversed_pair_map,
@@ -162,7 +171,18 @@ def build_street_index(
     }
 
 
-def main() -> None:
+def main(argv: list[str] | None = None) -> None:
+    parser = argparse.ArgumentParser(description="Build Israel street rarity and category outputs.")
+    parser.add_argument(
+        "--categories-only",
+        action="store_true",
+        help="Enrich local data.json/data.min.json/meta.json with street category metrics without fetching data.",
+    )
+    args = parser.parse_args(argv)
+    if args.categories_only:
+        enrich_local_outputs(OUT)
+        return
+
     aliases = load_aliases(ALIASES_PATH)
     print(f"Loaded {len(aliases)} Mazal-style aliases")
 
@@ -370,6 +390,13 @@ def main() -> None:
     places_dropped = places_before_min - len(places)
     print(f"places status filter={places_before_min}, after min {MIN_STREETS} streets={len(places)} (dropped {places_dropped})")
 
+    cat_ctx = build_classifier_context(aliases)
+    city_streets_map: dict[int, list[str]] = {
+        int(code): [str(x) for x in grp["norm"].tolist()]
+        for code, grp in df_dedup.groupby("סמל_ישוב")
+        if pd.notna(code)
+    }
+
     out: list[dict] = []
     for _, r in places.iterrows():
         st = str(r["status"]).strip() if pd.notna(r["status"]) else None
@@ -388,6 +415,8 @@ def main() -> None:
         sum_idf = float(r["rarity_sum_idf"])
         mean_idf = float(r["rarity_mean_idf"])
 
+        cat_info = summarize_city_streets(city_streets_map.get(code_int, []), sector == "ערבי", cat_ctx)
+
         # Mathematical invariants (guard against regressions)
         assert 0 <= excl_n <= streets_n, f"pure_exclusive > streets for {r['שם_ישוב']}"
         assert sum_log <= streets_n + 0.15, f"rarity_sum_log > streets for {r['שם_ישוב']}"
@@ -396,6 +425,10 @@ def main() -> None:
         assert 0.0 <= mean_log <= 100.0, f"rarity_mean_log out of range for {r['שם_ישוב']}"
         assert 0.0 <= mean_sqrt <= 100.0, f"rarity_mean_sqrt out of range for {r['שם_ישוב']}"
         assert 0.0 <= mean_idf <= 100.0, f"rarity_mean_idf out of range for {r['שם_ישוב']}"
+        assert sum(cat_info["category_counts"].values()) == streets_n, f"category_counts sum mismatch for {r['שם_ישוב']}"
+        assert all(0.0 <= v <= 100.0 for v in cat_info["categories"].values()), f"categories % out of range for {r['שם_ישוב']}"
+        assert abs(sum(cat_info["categories"].values()) - 100.0) <= 0.5, f"categories % sum mismatch for {r['שם_ישוב']}"
+        assert cat_info["top_category"] in CATEGORY_ORDER, f"invalid top_category for {r['שם_ישוב']}"
 
         out.append({
             "code": code_int,
@@ -422,6 +455,7 @@ def main() -> None:
             "is_mixed": sector == "מעורב",
             "sample_unique": uniq_sample,
             "sample_common": common_sample,
+            **cat_info,
         })
 
     out.sort(key=lambda x: (-x["rarity_mean_sqrt"], -x["streets"], x["name"]))
@@ -473,6 +507,7 @@ def main() -> None:
         "sector_source": "CBS official דת יישוב (1=יהודי, 2=ערבי כולל דרוזים וצ׳רקסים, 4=מעורב)",
         "normalize_mode": "structural + parenthetical name rejoin + dedup per city + reversed person names + cleaned mazal_aliases + definite-article variant merge (הX↔X, only when both spellings occur — no blind ה strip)",
         "top_shared": top_shared,
+        "categories": build_categories_meta(out),
     }
     (OUT / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"Wrote {len(out)} places", Counter(x["kind"] for x in out), "sectors:", sector_counts)
