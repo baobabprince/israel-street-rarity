@@ -254,8 +254,20 @@ def test_dashboard_payload_integrity():
     b = json.loads(DASH.read_text(encoding="utf-8"))
     places = b["places"]
     n = b["n_places"]
-    assert n == 817
+    # Cross-check against the street index instead of a hardcoded total — the
+    # corpus size moves as localities are added and as article variants merge.
+    idx_path = ROOT / "streets.json"
+    if idx_path.exists():
+        assert n == json.loads(idx_path.read_text(encoding="utf-8"))["N"]
+    else:
+        assert n >= 800
     assert len(places) == n == len(b["profiles"])
+
+    # Counts derived from the payload itself (presets/summary must agree with it)
+    n_ranked = sum(1 for p in places if p["ranked"])
+    n_ge5 = sum(1 for p in places if p["streets"] >= 5)
+    n_ge10 = sum(1 for p in places if p["streets"] >= 10)
+    n_ge25 = sum(1 for p in places if p["streets"] >= 25)
 
     # place rows carry everything the UI needs
     for p in places:
@@ -268,9 +280,11 @@ def test_dashboard_payload_integrity():
     # MDS presets: ids, index/coord alignment, explained share in (0, 1]
     presets = {ps["id"]: ps for ps in b["mds"]["presets"]}
     assert set(presets) == {"all", "s5", "s10", "s25", "ranked"}
-    assert presets["all"]["n"] == 817
-    assert presets["ranked"]["n"] == 193
-    assert presets["s10"]["n"] == 557
+    assert presets["all"]["n"] == n
+    assert presets["s5"]["n"] == n_ge5
+    assert presets["s10"]["n"] == n_ge10
+    assert presets["s25"]["n"] == n_ge25
+    assert presets["ranked"]["n"] == n_ranked
     for ps in presets.values():
         assert len(ps["idx"]) == ps["n"] == len(ps["xy"])
         assert len(set(ps["idx"])) == ps["n"]
@@ -295,7 +309,8 @@ def test_dashboard_payload_integrity():
                    for k in range(len(pr["far"]) - 1))
 
     s = b["summary"]
-    assert s["n_ge10"] == 557
+    assert s["n_places"] == n
+    assert s["n_ge10"] == n_ge10
     for key, val in s["means"].items():
         assert 0.0 <= val <= 1.0, key
     # closest/farthest tables: >=10-street floor on both sides
@@ -315,8 +330,8 @@ def test_dashboard_payload_integrity():
     tvn = s["turnover_vs_nestedness"]
     assert 0.0 <= tvn["turnover_share_of_total_beta"] <= 1.0
     assert 0.0 <= tvn["pct_pairs_turnover_dominant"] <= 100.0
-    # sector pairs cover every ranked pair exactly once (C(193,2) = 18528)
-    assert sum(r["n_pairs"] for r in s["sector_pair_means"].values()) == 193 * 192 // 2
+    # sector pairs cover every ranked pair exactly once (C(n_ranked, 2))
+    assert sum(r["n_pairs"] for r in s["sector_pair_means"].values()) == n_ranked * (n_ranked - 1) // 2
     for key, rec in s["sector_pair_means"].items():
         parts = key.split("–")
         assert len(parts) == 2 and parts == sorted(parts)

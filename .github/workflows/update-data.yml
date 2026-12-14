@@ -35,7 +35,14 @@ jobs:
         run: python scripts/beta_diversity.py --dashboard
 
       - name: Run tests
-        run: pytest -q
+        run: |
+          set -o pipefail
+          pytest -q 2>&1 | tee pytest-ci.log || status=$?
+          if [ "${status:-0}" -ne 0 ]; then
+            # Surface the pytest tail as a run annotation (logs need sign-in to fetch)
+            tail -c 3500 pytest-ci.log | tr '\n' '~' | sed 's/^/::error::/'
+          fi
+          exit "${status:-0}"
 
       - name: Commit and push if changed
         run: |
