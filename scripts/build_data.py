@@ -25,6 +25,7 @@ if str(SCRIPT_DIR) not in sys.path:
     sys.path.insert(0, str(SCRIPT_DIR))
 
 from normalize import (  # noqa: E402
+    build_article_variant_map,
     build_reversed_pair_map,
     classify_sector,
     is_numeric,
@@ -201,6 +202,16 @@ def main() -> None:
 
     # Pass 3: second alias pass in case reversal unlocked an alias (e.g. "עגנון ש״י" -> "ש״י עגנון" -> "שמואל יוסף עגנון")
     df["norm"] = df["norm"].map(lambda s: aliases.get(s, s))
+
+    # Pass 4: merge definite-article variants of the same name ("הרותם" <-> "רותם").
+    #    Municipal records disagree on the article, which used to split one street
+    #    into two names with disjoint locality sets (55 vs 48 for רותם). Only twin
+    #    spellings that BOTH occur in the corpus are merged (guarded — no blind ה
+    #    strip), and the spelling used by more localities becomes canonical.
+    n_by_norm = df.groupby("norm")["סמל_ישוב"].nunique().to_dict()
+    article_map = build_article_variant_map(n_by_norm)
+    print(f"Merged {len(article_map)} definite-article variants into their canonical spelling")
+    df["norm"] = df["norm"].map(lambda s: article_map.get(s, s))
 
     rows_clean_before_dedup = len(df)
 
@@ -456,10 +467,11 @@ def main() -> None:
         "places_dropped_lt_min_streets": int(places_dropped),
         "mazal_aliases_count": len(aliases),
         "reversed_pairs_merged": len(reversed_map),
+        "article_variants_merged": len(article_map),
         "paren_names_joined": paren_names_joined,
         "idf_corpus_localities": corpus_localities,
         "sector_source": "CBS official דת יישוב (1=יהודי, 2=ערבי כולל דרוזים וצ׳רקסים, 4=מעורב)",
-        "normalize_mode": "structural + parenthetical name rejoin + dedup per city + reversed person names + cleaned mazal_aliases (no auto definite-article strip)",
+        "normalize_mode": "structural + parenthetical name rejoin + dedup per city + reversed person names + cleaned mazal_aliases + definite-article variant merge (הX↔X, only when both spellings occur — no blind ה strip)",
         "top_shared": top_shared,
     }
     (OUT / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2), encoding="utf-8")

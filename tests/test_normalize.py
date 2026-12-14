@@ -10,6 +10,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 
 from normalize import (  # noqa: E402
+    build_article_variant_map,
     build_reversed_pair_map,
     classify_sector,
     is_numeric,
@@ -87,6 +88,37 @@ def test_reversed_pair_canonicalization():
     # Different people & non-person constructs must NOT be merged
     assert "שניאור זלמן" not in rev and "זלמן שניאור" not in rev
     assert "בית גן" not in rev and "גן בית" not in rev
+
+
+def test_article_variant_merge():
+    counts = Counter({
+        "רותם": 55,           # the reported case: canonical = spelling used by more localities
+        "הרותם": 48,
+        "הזית": 232,          # the other direction: bare twin folds into the ה spelling
+        "זית": 63,
+        "השכיח": 7,           # no bare twin in the corpus -> untouched (no blind ה strip)
+        "הרדוף": 59,          # ה that is part of the name is kept as-is
+        "ההרדוף": 15,         # ...but a nested double article folds into its real twin
+        "ההדרים": 5,          # chain: all three collapse into the most common spelling
+        "הדרים": 10,
+        "דרים": 3,
+        "ייחודי": 1,
+    })
+    m = build_article_variant_map(counts)
+    assert m["הרותם"] == "רותם"
+    assert m["זית"] == "הזית"
+    assert m["ההרדוף"] == "הרדוף"
+    assert m["ההדרים"] == "הדרים"
+    assert m["דרים"] == "הדרים"
+    # Canonicals and names without a twin are never remapped
+    for keep in ("רותם", "הזית", "השכיח", "הרדוף", "הדרים", "ייחודי"):
+        assert keep not in m, keep
+    # Ties go to the article-less lemma
+    assert build_article_variant_map({"האגס": 24, "אגס": 24}) == {"האגס": "אגס"}
+    # Multi-word twins (title/construct) merge too
+    assert build_article_variant_map({"הרב כהנא": 1, "רב כהנא": 1}) == {"הרב כהנא": "רב כהנא"}
+    # Nothing to merge -> empty mapping
+    assert build_article_variant_map({"ייחודי": 1, "זאת": 2}) == {}
 
 
 def test_norm_idf_weight():
@@ -325,6 +357,17 @@ def test_generated_street_index_integrity():
         ranked = {row[0] for row in idx["loc"] if row[6]}
         data = json.loads(data_path.read_text(encoding="utf-8"))
         assert ranked == {d["code"] for d in data}
+
+
+def test_generated_street_index_has_no_article_twins():
+    """Definite-article variants must be merged in the generated index (e.g. רותם / הרותם)."""
+    path = ROOT / "streets.json"
+    if not path.exists():
+        return
+    idx = json.loads(path.read_text(encoding="utf-8"))
+    norms = [row[0] for row in idx["st"]]
+    twins = build_article_variant_map({n: 1 for n in norms})
+    assert twins == {}, f"unmerged definite-article twins in streets.json: {twins}"
 
 
 def test_parenthetical_one_word_name_rejoin():

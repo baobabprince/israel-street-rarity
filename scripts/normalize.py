@@ -7,7 +7,7 @@ import math
 import re
 from collections import Counter
 from pathlib import Path
-from typing import Any, Callable
+from typing import Any, Callable, Mapping
 
 # Hebrew niqqud / cantillation marks (intentionally excluding U+05BE maqaf ־)
 _NIQQUD_RE = re.compile(r"[\u0591-\u05BD\u05BF\u05C1\u05C2\u05C4\u05C5\u05C7]")
@@ -272,6 +272,74 @@ def build_reversed_pair_map(
             mapping[name] = canon
         if rev != canon:
             mapping[rev] = canon
+    return mapping
+
+
+def _leading_article_depth(name: str) -> int:
+    """Number of leading ה chars on the first word ("הרותם" -> 1, "ההדרים" -> 2)."""
+    parts = name.split()
+    if not parts:
+        return 0
+    depth = 0
+    while depth < len(parts[0]) and parts[0][depth] == "ה":
+        depth += 1
+    return depth
+
+
+def build_article_variant_map(counts: Mapping[str, int]) -> dict[str, str]:
+    """Map definite-article (ה) variants of the same street name to one canonical form.
+
+    Municipal records disagree about the definite article: one locality files
+    "רחוב רותם", another "רחוב הרותם". Counting them as different names splits a
+    single street into two smaller ``n``'s (e.g. 55 vs 48 localities) whose locality
+    sets barely overlap.
+
+    A name is merged with its article-less twin **only when both spellings occur in
+    ``counts``**, so a name whose first word merely happens to start with ה is left
+    alone unless the bare spelling is really present as its own name in the corpus.
+    The canonical spelling is the one used by more localities; ties go to the
+    article-less lemma. Chains of nested articles ("ההדרים" / "הדרים" / "דרים")
+    collapse into a single component.
+
+    ``counts`` maps a normalized name to its number of localities (plain dict,
+    ``Counter`` or ``pandas.Series`` all work). Returns ``{variant: canonical}``.
+    """
+    d = {str(k): int(v) for k, v in dict(counts).items()}
+    parent: dict[str, str] = {name: name for name in d}
+
+    def find(x: str) -> str:
+        while parent[x] != x:
+            parent[x] = parent[parent[x]]
+            x = parent[x]
+        return x
+
+    def union(a: str, b: str) -> None:
+        ra, rb = find(a), find(b)
+        if ra != rb:
+            parent[rb] = ra
+
+    for name in sorted(d):
+        parts = name.split()
+        if not parts or len(parts[0]) < 2 or not parts[0].startswith("ה"):
+            continue
+        twin_parts = parts.copy()
+        twin_parts[0] = parts[0][1:]
+        twin = " ".join(twin_parts)
+        if twin != name and twin in d:
+            union(name, twin)
+
+    groups: dict[str, list[str]] = {}
+    for name in d:
+        groups.setdefault(find(name), []).append(name)
+
+    mapping: dict[str, str] = {}
+    for group in groups.values():
+        if len(group) < 2:
+            continue
+        canonical = min(group, key=lambda m: (-d[m], _leading_article_depth(m), m))
+        for name in group:
+            if name != canonical:
+                mapping[name] = canonical
     return mapping
 
 

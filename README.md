@@ -18,7 +18,7 @@ pytest
 ```
 
 ## מבנה הפרויקט
-- `scripts/normalize.py` — לוגיקת ניקוי מבני, איחוד שמות אישים הפוכים, וסיווג מגזרי לפי הלמ״ס
+- `scripts/normalize.py` — לוגיקת ניקוי מבני, איחוד שמות אישים הפוכים, איחוד צורות הידוע (הX ↔ X כששתי הכתיבות קיימות במאגר), וסיווג מגזרי לפי הלמ״ס
 - `scripts/build_data.py` — הורדת נתונים, נרמול, הסרת כפילויות וחישוב מדדי נדירות
 - `scripts/beta_diversity.py` — חישוב **שונות ביטא (Beta Diversity)**: מטריצות מרחקים בין כל זוג יישובים (وجежду כל זוג מחוזות) — Jaccard, Sørensen–Dice, Cosine על ווקטורי Norm-IDF, ופירוק Baselga (2010) לתחלופה (Turnover, β_sim) מול קינון (Nestedness, β_sne). פלט: `beta_diversity.json` (+ ‏`beta_dashboard.json` עם `--dashboard` — נתוני MDS/פרופילים לדשבורד)
 - `scripts/build_mazal_aliases.py` — בניית מפת כינויים מבוקרת ישירות מרשומות מז״ל (MARC21 XML ב־`iiif.nli.org.il/IIIFv21/marc/authority/{J9U}`) + Wikidata `P8189` + VIAF `J9U` + הרחבת נרדפות ב־NLI API (`NLI_API_KEY`) + עקיפות ידניות
