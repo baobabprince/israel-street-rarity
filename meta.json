@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-16",
   "rows_raw": 64027,
   "unique_raw": 31903,
   "rows_placeholder_9000": 1327,
@@ -30,262 +30,430 @@
       "n_places": 297,
       "weight_log": 0.122,
       "weight_sqrt": 0.058,
-      "weight_norm_idf": 0.152
+      "weight_norm_idf": 0.152,
+      "category": "nature"
     },
     {
       "name": "הגפן",
       "n_places": 292,
       "weight_log": 0.122,
       "weight_sqrt": 0.059,
-      "weight_norm_idf": 0.154
+      "weight_norm_idf": 0.154,
+      "category": "nature"
     },
     {
       "name": "הרימון",
       "n_places": 266,
       "weight_log": 0.124,
       "weight_sqrt": 0.061,
-      "weight_norm_idf": 0.168
+      "weight_norm_idf": 0.168,
+      "category": "nature"
     },
     {
       "name": "התאנה",
       "n_places": 252,
       "weight_log": 0.125,
       "weight_sqrt": 0.063,
-      "weight_norm_idf": 0.176
+      "weight_norm_idf": 0.176,
+      "category": "nature"
     },
     {
       "name": "התמר",
       "n_places": 222,
       "weight_log": 0.128,
       "weight_sqrt": 0.067,
-      "weight_norm_idf": 0.195
+      "weight_norm_idf": 0.195,
+      "category": "nature"
     },
     {
       "name": "השקד",
       "n_places": 193,
       "weight_log": 0.132,
       "weight_sqrt": 0.072,
-      "weight_norm_idf": 0.216
+      "weight_norm_idf": 0.216,
+      "category": "nature"
     },
     {
       "name": "האלון",
       "n_places": 192,
       "weight_log": 0.132,
       "weight_sqrt": 0.072,
-      "weight_norm_idf": 0.217
+      "weight_norm_idf": 0.217,
+      "category": "nature"
     },
     {
       "name": "האלה",
       "n_places": 186,
       "weight_log": 0.133,
       "weight_sqrt": 0.073,
-      "weight_norm_idf": 0.222
+      "weight_norm_idf": 0.222,
+      "category": "nature"
     },
     {
       "name": "הדקל",
       "n_places": 169,
       "weight_log": 0.135,
       "weight_sqrt": 0.077,
-      "weight_norm_idf": 0.236
+      "weight_norm_idf": 0.236,
+      "category": "nature"
     },
     {
       "name": "הברוש",
       "n_places": 163,
       "weight_log": 0.136,
       "weight_sqrt": 0.078,
-      "weight_norm_idf": 0.241
+      "weight_norm_idf": 0.241,
+      "category": "nature"
     },
     {
       "name": "החרוב",
       "n_places": 158,
       "weight_log": 0.137,
       "weight_sqrt": 0.08,
-      "weight_norm_idf": 0.246
+      "weight_norm_idf": 0.246,
+      "category": "nature"
     },
     {
       "name": "האורן",
       "n_places": 157,
       "weight_log": 0.137,
       "weight_sqrt": 0.08,
-      "weight_norm_idf": 0.247
+      "weight_norm_idf": 0.247,
+      "category": "nature"
     },
     {
       "name": "הכלנית",
       "n_places": 145,
       "weight_log": 0.139,
       "weight_sqrt": 0.083,
-      "weight_norm_idf": 0.259
+      "weight_norm_idf": 0.259,
+      "category": "nature"
     },
     {
       "name": "הערבה",
       "n_places": 141,
       "weight_log": 0.14,
       "weight_sqrt": 0.084,
-      "weight_norm_idf": 0.263
+      "weight_norm_idf": 0.263,
+      "category": "geography"
     },
     {
       "name": "המייסדים",
       "n_places": 139,
       "weight_log": 0.14,
       "weight_sqrt": 0.085,
-      "weight_norm_idf": 0.265
+      "weight_norm_idf": 0.265,
+      "category": "culture"
     },
     {
       "name": "הדס",
       "n_places": 136,
       "weight_log": 0.141,
       "weight_sqrt": 0.086,
-      "weight_norm_idf": 0.268
+      "weight_norm_idf": 0.268,
+      "category": "nature"
     },
     {
       "name": "הרקפת",
       "n_places": 129,
       "weight_log": 0.142,
       "weight_sqrt": 0.088,
-      "weight_norm_idf": 0.276
+      "weight_norm_idf": 0.276,
+      "category": "nature"
     },
     {
       "name": "החצב",
       "n_places": 123,
       "weight_log": 0.144,
       "weight_sqrt": 0.09,
-      "weight_norm_idf": 0.283
+      "weight_norm_idf": 0.283,
+      "category": "nature"
     },
     {
       "name": "הארז",
       "n_places": 115,
       "weight_log": 0.146,
       "weight_sqrt": 0.093,
-      "weight_norm_idf": 0.293
+      "weight_norm_idf": 0.293,
+      "category": "nature"
     },
     {
       "name": "הנרקיס",
       "n_places": 112,
       "weight_log": 0.147,
       "weight_sqrt": 0.094,
-      "weight_norm_idf": 0.297
+      "weight_norm_idf": 0.297,
+      "category": "nature"
     },
     {
       "name": "יסמין",
       "n_places": 110,
       "weight_log": 0.147,
       "weight_sqrt": 0.095,
-      "weight_norm_idf": 0.3
+      "weight_norm_idf": 0.3,
+      "category": "nature"
     },
     {
       "name": "דולב",
       "n_places": 107,
       "weight_log": 0.148,
       "weight_sqrt": 0.097,
-      "weight_norm_idf": 0.304
+      "weight_norm_idf": 0.304,
+      "category": "nature"
     },
     {
       "name": "רותם",
       "n_places": 104,
       "weight_log": 0.149,
       "weight_sqrt": 0.098,
-      "weight_norm_idf": 0.308
+      "weight_norm_idf": 0.308,
+      "category": "nature"
     },
     {
       "name": "השיטה",
       "n_places": 104,
       "weight_log": 0.149,
       "weight_sqrt": 0.098,
-      "weight_norm_idf": 0.308
+      "weight_norm_idf": 0.308,
+      "category": "nature"
     },
     {
-      "name": "האשל",
+      "name": "נורית",
       "n_places": 99,
       "weight_log": 0.151,
       "weight_sqrt": 0.101,
-      "weight_norm_idf": 0.315
+      "weight_norm_idf": 0.315,
+      "category": "nature"
     }
   ],
   "categories": {
     "order": [
       "persons",
-      "nature",
       "geography",
+      "landmarks",
+      "work_agri",
+      "culture",
+      "nature",
       "tradition",
       "security",
-      "culture",
       "other"
     ],
     "labels": {
       "persons": "אישים",
-      "nature": "טבע וצומח",
-      "geography": "גאוגרפיה ומקומות",
       "tradition": "דת ומסורת",
-      "security": "ביטחון ומחתרות",
-      "culture": "ערכים ותרבות",
+      "nature": "טבע, צומח וחי",
+      "geography": "גאוגרפיה ומקומות",
+      "security": "ביטחון, צבא ומאבק",
+      "work_agri": "עבודה, חקלאות ומלאכה",
+      "culture": "ערכים, תרבות ואמנות",
+      "landmarks": "שכונות, מוסדות ומרחב מקומי",
+      "other": "אחר"
+    },
+    "short_labels": {
+      "persons": "אישים",
+      "tradition": "דת ומסורת",
+      "nature": "טבע וחי",
+      "geography": "גאוגרפיה",
+      "security": "ביטחון",
+      "work_agri": "עבודה וחקלאות",
+      "culture": "תרבות וערכים",
+      "landmarks": "מרחב ומוסדות",
       "other": "אחר"
     },
     "descriptions": {
-      "persons": "אנשי ציבור, תרבות, מדע, ספרות והיסטוריה",
-      "nature": "עצים, פרחים, צמחייה ובעלי חיים",
-      "geography": "חבלי ארץ, נחלים, הרים, יישובים ומקומות",
-      "tradition": "רבנים, נביאים, כתבי קודש ומורשת דתית",
-      "security": "צה״ל, מחתרות, מבצעים, חטיבות וזיכרון",
-      "culture": "ערכים, מלאכות, אבני חן, חודשים, אמנות ותרבות",
-      "other": "שמות שלא שויכו אוטומטית לאחת הקטגוריות"
+      "persons": "אנשי ציבור, תרבות, מדע, ספרות והיסטוריה (חילוניים וכלליים)",
+      "tradition": "רבנים, נביאים, דמויות מקראיות/אסלאמיות/נוצריות/דרוזיות, כתבי קודש וחגים",
+      "nature": "עצים, פרחים, צמחייה, בעלי חיים, עונות ותופעות טבע",
+      "geography": "חבלי ארץ, נחלים, הרים, יישובים, מדינות ואתרים היסטוריים",
+      "security": "צה״ל, מחתרות, מבצעים, חטיבות, מלחמות וזיכרון לוחמים",
+      "work_agri": "חקלאות, בציר וקציר, מלאכות, תעשייה, בעלי מקצוע וימאות",
+      "culture": "ערכים, אמנות, מוזיקה, ספרות, מדע, אבני חן, חודשים וסמלים",
+      "landmarks": "שכונות, שיכונים, מבני ציבור, מוסדות, חארה וציוני דרך מקומיים",
+      "other": "שמות מספריים/אותיות, קודים או שמות שלא שויכו בביטחון"
     },
     "colors": {
-      "persons": "#60a5fa",
-      "nature": "#34d399",
-      "geography": "#f59e0b",
-      "tradition": "#a78bfa",
-      "security": "#f87171",
-      "culture": "#f472b6",
+      "persons": "#338ced",
+      "geography": "#e76624",
+      "landmarks": "#00a888",
+      "work_agri": "#d28e05",
+      "culture": "#e24d8b",
+      "nature": "#0aac23",
+      "tradition": "#9887ef",
+      "security": "#eb6263",
       "other": "#64748b"
     },
     "national_pct": {
-      "persons": 19.9,
-      "nature": 15.3,
-      "geography": 13.8,
-      "tradition": 7.7,
-      "security": 3.8,
-      "culture": 6.7,
-      "other": 32.7
+      "persons": 23.5,
+      "geography": 16.9,
+      "landmarks": 8.0,
+      "work_agri": 4.7,
+      "culture": 8.1,
+      "nature": 19.4,
+      "tradition": 13.9,
+      "security": 4.6,
+      "other": 1.0
     },
     "city_avg_pct": {
-      "persons": 13.8,
-      "nature": 21.6,
-      "geography": 15.9,
-      "tradition": 6.5,
-      "security": 3.0,
-      "culture": 7.0,
-      "other": 32.3
+      "persons": 14.6,
+      "geography": 19.8,
+      "landmarks": 9.5,
+      "work_agri": 5.2,
+      "culture": 8.2,
+      "nature": 25.6,
+      "tradition": 12.5,
+      "security": 3.4,
+      "other": 1.2
     },
     "sector_avg_pct": {
       "יהודי": {
-        "persons": 14.5,
-        "nature": 27.6,
-        "geography": 15.0,
-        "tradition": 8.2,
-        "security": 4.8,
-        "culture": 8.0,
-        "other": 21.8
+        "persons": 15.0,
+        "geography": 15.7,
+        "landmarks": 5.8,
+        "work_agri": 5.1,
+        "culture": 8.6,
+        "nature": 31.7,
+        "tradition": 12.4,
+        "security": 5.2,
+        "other": 0.5
       },
       "ערבי": {
-        "persons": 11.6,
-        "nature": 12.7,
-        "geography": 17.7,
-        "tradition": 3.6,
-        "security": 0.0,
-        "culture": 5.4,
-        "other": 49.1
+        "persons": 12.3,
+        "geography": 27.2,
+        "landmarks": 15.4,
+        "work_agri": 5.4,
+        "culture": 7.6,
+        "nature": 16.6,
+        "tradition": 12.7,
+        "security": 0.4,
+        "other": 2.4
       },
       "מעורב": {
-        "persons": 24.1,
-        "nature": 15.7,
-        "geography": 11.7,
-        "tradition": 7.2,
-        "security": 3.5,
-        "culture": 7.1,
-        "other": 30.6
+        "persons": 29.0,
+        "geography": 12.4,
+        "landmarks": 8.4,
+        "work_agri": 5.3,
+        "culture": 6.7,
+        "nature": 18.8,
+        "tradition": 13.1,
+        "security": 4.6,
+        "other": 1.7
       }
     },
-    "classified_pct": 67.3,
-    "total_ranked_streets": 48689
+    "classified_pct": 99.0,
+    "total_ranked_streets": 48689,
+    "classifier": "gemini-decision-2",
+    "gemini_classified_unique": 22112,
+    "mean_confidence": 0.76,
+    "classified_at": "2026-12-16",
+    "confidence_buckets": [
+      {
+        "label": "<40%",
+        "min": 0,
+        "max": 39,
+        "count": 1908,
+        "pct": 8.6
+      },
+      {
+        "label": "40–54%",
+        "min": 40,
+        "max": 54,
+        "count": 2504,
+        "pct": 11.3
+      },
+      {
+        "label": "55–69%",
+        "min": 55,
+        "max": 69,
+        "count": 2889,
+        "pct": 13.1
+      },
+      {
+        "label": "70–84%",
+        "min": 70,
+        "max": 84,
+        "count": 3926,
+        "pct": 17.8
+      },
+      {
+        "label": "85–94%",
+        "min": 85,
+        "max": 94,
+        "count": 5591,
+        "pct": 25.3
+      },
+      {
+        "label": "95–100%",
+        "min": 95,
+        "max": 100,
+        "count": 5294,
+        "pct": 23.9
+      }
+    ],
+    "per_category_stats": {
+      "persons": {
+        "unique_streets": 6015,
+        "total_occurrences": 11574,
+        "exclusive_pct": 79.5,
+        "mean_confidence": 83.2,
+        "low_conf_count": 667
+      },
+      "geography": {
+        "unique_streets": 4315,
+        "total_occurrences": 9850,
+        "exclusive_pct": 72.7,
+        "mean_confidence": 73.0,
+        "low_conf_count": 1024
+      },
+      "landmarks": {
+        "unique_streets": 3081,
+        "total_occurrences": 4356,
+        "exclusive_pct": 86.2,
+        "mean_confidence": 68.6,
+        "low_conf_count": 857
+      },
+      "work_agri": {
+        "unique_streets": 915,
+        "total_occurrences": 2966,
+        "exclusive_pct": 65.0,
+        "mean_confidence": 70.2,
+        "low_conf_count": 250
+      },
+      "culture": {
+        "unique_streets": 1454,
+        "total_occurrences": 4765,
+        "exclusive_pct": 63.9,
+        "mean_confidence": 69.7,
+        "low_conf_count": 390
+      },
+      "nature": {
+        "unique_streets": 2182,
+        "total_occurrences": 14292,
+        "exclusive_pct": 60.4,
+        "mean_confidence": 77.1,
+        "low_conf_count": 400
+      },
+      "tradition": {
+        "unique_streets": 3045,
+        "total_occurrences": 7223,
+        "exclusive_pct": 69.6,
+        "mean_confidence": 80.1,
+        "low_conf_count": 436
+      },
+      "security": {
+        "unique_streets": 644,
+        "total_occurrences": 2431,
+        "exclusive_pct": 60.6,
+        "mean_confidence": 78.8,
+        "low_conf_count": 107
+      },
+      "other": {
+        "unique_streets": 461,
+        "total_occurrences": 521,
+        "exclusive_pct": 91.5,
+        "mean_confidence": 52.1,
+        "low_conf_count": 281
+      }
+    },
+    "total_unique_streets": 22112
   }
 }

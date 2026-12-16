@@ -1,0 +1,90 @@
+name: Classify streets with Gemini Decision 2
+
+on:
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Reclassify all street names from scratch (ignore cache)"
+        type: boolean
+        default: false
+      model:
+        description: "Gemini Decisions model ID"
+        type: string
+        default: "gemini-decision-2"
+      batch_size:
+        description: "Questions per Decisions API request (1-1000)"
+        type: string
+        default: "50"
+      workers:
+        description: "Concurrent HTTP workers"
+        type: string
+        default: "6"
+      limit:
+        description: "Optional cap on pending streets to classify (0 = all)"
+        type: string
+        default: "0"
+
+permissions:
+  contents: write
+
+jobs:
+  classify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Classify street names with Gemini Decision 2
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          FORCE_FLAG: ${{ inputs.force && '--force' || '' }}
+          MODEL_ID: ${{ inputs.model || 'gemini-decision-2' }}
+          BATCH_SIZE: ${{ inputs.batch_size || '50' }}
+          WORKERS: ${{ inputs.workers || '6' }}
+          LIMIT: ${{ inputs.limit || '0' }}
+        run: |
+          if [ -z "$GEMINI_API_KEY" ]; then
+            echo "::error::GEMINI_API_KEY secret is not configured in repository secrets."
+            exit 1
+          fi
+          python scripts/classify_streets_gemini.py \
+            --model "$MODEL_ID" \
+            --batch-size "$BATCH_SIZE" \
+            --workers "$WORKERS" \
+            --limit "$LIMIT" \
+            $FORCE_FLAG
+
+      - name: Enrich site outputs with updated categories
+        run: python scripts/build_data.py --categories-only
+
+      - name: Run tests
+        run: |
+          set -o pipefail
+          pytest -q 2>&1 | tee pytest-ci.log || status=$?
+          if [ "${status:-0}" -ne 0 ]; then
+            tail -c 3500 pytest-ci.log | tr '\n' '~' | sed 's/^/::error::/'
+          fi
+          exit "${status:-0}"
+
+      - name: Commit and push if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/street_categories.json data.json data.min.json meta.json streets.json examples.json
+          if git diff --staged --quiet; then
+            echo "No category changes"
+          else
+            git commit -m "chore: classify street categories with Gemini Decision 2 ($(date -u +%Y-%m-%d))"
+            git push origin "${{ github.ref_name }}"
+          fi

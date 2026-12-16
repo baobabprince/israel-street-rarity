@@ -12,6 +12,7 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 120
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -31,6 +32,17 @@ jobs:
       - name: Build data
         run: python scripts/build_data.py
 
+      - name: Classify any new street names with Gemini Decision 2
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          if [ -n "$GEMINI_API_KEY" ]; then
+            python scripts/classify_streets_gemini.py
+            python scripts/build_data.py --categories-only
+          else
+            echo "GEMINI_API_KEY not set — skipping incremental Gemini classification."
+          fi
+
       - name: Build beta diversity
         run: python scripts/beta_diversity.py --dashboard
 
@@ -48,7 +60,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data.json data.min.json examples.json meta.json streets.json beta_diversity.json beta_dashboard.json
+          git add data/street_categories.json data.json data.min.json examples.json meta.json streets.json beta_diversity.json beta_dashboard.json
           if git diff --staged --quiet; then
             echo "No data changes"
           else

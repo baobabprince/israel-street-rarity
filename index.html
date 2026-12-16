@@ -286,12 +286,59 @@ footer{text-align:center;color:var(--muted);font-size:.82rem;margin-top:1.5rem}
 .cat-stacked-wrap{position:relative;height:210px;margin-top:.45rem;flex:1}
 .cat-legend-list{display:flex;flex-wrap:wrap;gap:.35rem .75rem;justify-content:center;margin-top:.55rem;font-size:.78rem;color:#cbd5e1}
 .cat-legend-item{display:inline-flex;align-items:center;gap:.32rem}
-.cat-spec-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:.65rem;margin-top:.9rem}
+.cat-spec-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.65rem;margin-top:.9rem}
 .cat-spec-card{background:var(--surface2);border:1px solid var(--border);border-radius:11px;padding:.72rem .8rem;cursor:pointer;text-align:right;font-family:inherit;color:var(--text);transition:border-color .15s,background .15s}
 .cat-spec-card:hover{border-color:rgba(59,130,246,.55);background:rgba(59,130,246,.08)}
 .cat-spec-card .top-lbl{display:flex;align-items:center;gap:.35rem;font-size:.76rem;color:var(--muted)}
 .cat-spec-card .city-nm{font-size:.96rem;font-weight:700;margin-top:.18rem}
 .cat-spec-card .city-val{font-size:.82rem;font-weight:600;margin-top:.08rem}
+.cat-row.clickable{cursor:pointer;border-radius:7px;padding:.16rem .3rem;margin:0 -.3rem;transition:background .12s}
+.cat-row.clickable:hover{background:rgba(59,130,246,.1)}
+.cat-row.clickable.active{background:rgba(59,130,246,.18)}
+.cat-drill{margin-top:.65rem;padding:.7rem .8rem;border-radius:10px;background:rgba(15,23,36,.75);border:1px solid var(--border)}
+.cat-drill-head{display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin-bottom:.45rem;font-size:.83rem;color:#cbd5e1}
+.cat-drill-list{display:flex;flex-wrap:wrap;gap:.28rem;max-height:190px;overflow-y:auto;padding-left:.2rem}
+.st-cat-pill{display:inline-flex;align-items:center;gap:.25rem;font-size:.69rem;padding:.06rem .38rem;border-radius:999px;border:1px solid transparent;white-space:nowrap;font-weight:600}
+.chip-dot{display:inline-block;width:7px;height:7px;border-radius:50%;margin-left:.28rem;vertical-align:middle;flex:0 0 auto}
+.ex-controls{display:flex;flex-wrap:wrap;gap:.45rem;align-items:center}
+.ex-controls select{background:var(--bg);color:var(--text);border:1px solid var(--border);border-radius:8px;padding:.34rem .55rem;font-family:inherit;font-size:.82rem}
+.cat-model-pill{display:inline-flex;align-items:center;gap:.3rem;font-size:.73rem;padding:.14rem .55rem;border-radius:999px;background:rgba(56,189,248,.13);color:#7dd3fc;border:1px solid rgba(56,189,248,.3)}
+.cat-diag-grid{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.25fr);gap:1.05rem;align-items:stretch;margin-top:.85rem}
+.cat-hist-wrap{position:relative;height:215px;margin-top:.5rem;flex:1}
+.cat-lb-wrap{position:relative;height:360px;margin-top:.55rem}
+.cat-depth-table{width:100%;border-collapse:collapse;font-size:.8rem;margin-top:.45rem}
+.cat-depth-table th,.cat-depth-table td{padding:.42rem .45rem;border-bottom:1px solid var(--border);text-align:right;white-space:nowrap}
+.cat-depth-table th{color:var(--muted);font-weight:600;font-size:.75rem}
+.cat-depth-table td.num{font-variant-numeric:tabular-nums}
+.cat-depth-table tr:last-child td{border-bottom:0}
+.exp-pills{display:flex;flex-wrap:wrap;gap:.36rem;margin:.6rem 0}
+.exp-pill{display:inline-flex;align-items:center;gap:.34rem;padding:.28rem .62rem;border-radius:999px;border:1px solid var(--border);background:var(--surface2);color:var(--text);font-family:inherit;font-size:.79rem;cursor:pointer;transition:border-color .12s,background .12s}
+.exp-pill:hover{border-color:rgba(59,130,246,.55)}
+.exp-pill.active{background:rgba(59,130,246,.22);border-color:#60a5fa;color:#fff;font-weight:600}
+.exp-pill .cnt{color:var(--muted);font-size:.73rem;font-variant-numeric:tabular-nums}
+.exp-pill.active .cnt{color:#bfdbfe}
+.exp-filters{display:flex;flex-wrap:wrap;gap:.45rem;align-items:center;margin:.5rem 0}
+.exp-filters input,.exp-filters select{background:var(--bg);color:var(--text);border:1px solid var(--border);border-radius:8px;padding:.4rem .6rem;font-family:inherit;font-size:.84rem}
+.exp-filters input{flex:1 1 210px;min-width:170px}
+.exp-summary{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.5rem;font-size:.82rem;color:#cbd5e1;margin:.5rem 0 .35rem}
+.exp-dist-bar{display:flex;height:9px;border-radius:999px;overflow:hidden;background:rgba(148,163,184,.12);gap:2px;margin-bottom:.7rem}
+.exp-dist-bar i{display:block;height:100%;min-width:2px;transition:width .2s ease}
+.conf-cell{display:inline-flex;align-items:center;gap:.38rem;white-space:nowrap}
+.conf-track{display:inline-block;width:46px;height:6px;border-radius:999px;background:rgba(148,163,184,.16);overflow:hidden;vertical-align:middle}
+.conf-fill{display:block;height:100%;border-radius:999px}
+.conf-tag{font-size:.69rem;padding:.05rem .36rem;border-radius:5px;font-weight:600}
+.conf-tag.hi{background:rgba(10,172,35,.18);color:#86efac}
+.conf-tag.md{background:rgba(251,179,21,.16);color:#fde68a}
+.conf-tag.lo{background:rgba(220,60,61,.2);color:#fca5a5}
+.exp-pager{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.6rem;margin-top:.65rem;font-size:.82rem;color:var(--muted)}
+.exp-pager-btns{display:flex;gap:.4rem;align-items:center}
+#exp-table{width:100%;min-width:680px;border-collapse:collapse;font-size:.83rem}
+#exp-table th,#exp-table td{padding:.48rem .55rem;border-bottom:1px solid var(--border);text-align:right;vertical-align:middle}
+#exp-table th{color:var(--muted);font-weight:600;font-size:.76rem;white-space:nowrap}
+#exp-table tbody tr:hover{background:rgba(59,130,246,.07)}
+.exp-raw{display:block;font-size:.72rem;color:var(--muted);margin-top:.08rem}
+.cat-lb-controls{display:flex;flex-wrap:wrap;gap:.45rem;align-items:center;margin:.5rem 0}
+.cat-lb-controls select{background:var(--bg);color:var(--text);border:1px solid var(--border);border-radius:8px;padding:.38rem .58rem;font-family:inherit;font-size:.83rem}
 .cmp-divider{border:0;border-top:1px solid var(--border);margin:1.25rem 0 1rem}
 .cmp-controls{display:flex;flex-wrap:wrap;align-items:center;gap:.55rem;margin:.6rem 0}
 .cmp-controls select{background:var(--bg);color:var(--text);border:1px solid var(--border);border-radius:8px;padding:.42rem .65rem;font-family:inherit;font-size:.87rem;min-width:170px;flex:1 1 180px;max-width:260px}
@@ -308,6 +355,8 @@ footer{text-align:center;color:var(--muted);font-size:.82rem;margin-top:1.5rem}
 
 @media(max-width:920px){
   .grid-2,.map-layout,.cat-overview-grid,.cmp-grid{grid-template-columns:minmax(0,1fr)}
+  .cat-diag-grid{grid-template-columns:minmax(0,1fr)}
+  .cat-spec-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
   #sec-map.street-mode .st-list{max-height:420px;overflow:auto}
   #map{height:430px}
   .inspector{height:auto;max-height:460px}
@@ -537,9 +586,14 @@ footer{text-align:center;color:var(--muted);font-size:.82rem;margin-top:1.5rem}
   <section id="sec-examples">
     <h2>
       <span>דוגמאות אקראיות להמחשה</span>
-      <button type="button" class="btn" id="shuffle-ex">החלף דוגמאות ↻</button>
+      <div class="ex-controls">
+        <select id="ex-cat-filter" aria-label="סינון דוגמאות לפי קטגוריה">
+          <option value="all">כל הקטגוריות</option>
+        </select>
+        <button type="button" class="btn" id="shuffle-ex">החלף דוגמאות ↻</button>
+      </div>
     </h2>
-    <p class="muted">חמש דוגמאות ממאגר הרחובות המנורמל (תמיד לפחות שם ייחודי אחד).</p>
+    <p class="muted">חמש דוגמאות ממאגר הרחובות המנורמל, כולל תגית הקטגוריה של כל רחוב (תמיד לפחות שם ייחודי אחד כשאפשר).</p>
     <div class="ex-grid" id="examples">טוען דוגמאות…</div>
   </section>
 
@@ -565,11 +619,11 @@ footer{text-align:center;color:var(--muted);font-size:.82rem;margin-top:1.5rem}
         </ul>
       </div>
       <div class="method-box">
-        <h3>קטגוריות שמות הרחובות והשוואה</h3>
+        <h3>קטגוריות שמות הרחובות (Gemini Decision 2) והשוואה</h3>
         <ul>
-          <li>כל שם רחוב מנורמל משויך חד־ערכית לאחת מ־7 קטגוריות בעברית ובערבית (כולל גיבוי דו־לשוני בערים מעורבות ויישובים דו־לשוניים): <strong>אישים</strong>, <strong>טבע וצומח</strong>, <strong>גאוגרפיה ומקומות</strong>, <strong>דת ומסורת</strong>, <strong>ביטחון ומחתרות</strong>, <strong>ערכים ותרבות</strong> ו־<strong>אחר</strong>.</li>
-          <li><strong>כל הרחובות vs מסווגים בלבד:</strong> אפשר לעבור מתצוגת 100% הכוללת שמות לא מסווגים לתצוגת התפלגות פנימית בין 6 הקטגוריות המזוהות בלבד, ולהשוות <code>Δ%</code> מול הממוצע הארצי או המגזרי.</li>
-          <li><strong>מדד שוני הרכב (Total Variation):</strong> חצי סכום ההפרשים המוחלטים בין התפלגויות שתי ערים (<code>0%</code> = הרכב זהה, <code>100%</code> = אין חפיפה בקטגוריות).</li>
+          <li>כל שם רחוב מנורמל בכלל המאגר מסווג חד־ערכית לאחת מ־9 קטגוריות בעברית ובערבית באמצעות מודל <strong>Google Gemini Decision 2</strong> (<code>gemini-decision-2</code>, עם הקשר מגזרי, יישובים לדוגמה וכתיב מקורי, וגיבוי כללים דטרמיניסטי): <strong>אישים</strong>, <strong>דת ומסורת</strong>, <strong>טבע, צומח וחי</strong>, <strong>גאוגרפיה ומקומות</strong>, <strong>ביטחון, צבא ומאבק</strong>, <strong>עבודה, חקלאות ומלאכה</strong>, <strong>ערכים, תרבות ואמנות</strong>, <strong>שכונות, מוסדות ומרחב מקומי</strong> ו־<strong>אחר</strong>.</li>
+          <li><strong>פירוט ברמת רחוב:</strong> הקטגוריה מוצגת בחיפוש הרחובות, בחלונית הרחוב, בדוגמאות ובגרף הנפוצים ביותר; בחלונית היישוב ניתן ללחוץ על כל שורת קטגוריה כדי לצפות בכל רחובות הקטגוריה באותו יישוב.</li>
+          <li><strong>כל הרחובות vs מסווגים בלבד ומדד TVD:</strong> אפשר לעבור לתצוגת התפלגות פנימית בין 8 הקטגוריות המזוהות ולהשוות <code>Δ%</code> ומדד שוני הרכב (Total Variation, <code>0%</code> = הרכב זהה, <code>100%</code> = אין חפיפה) בין שתי ערים.</li>
         </ul>
       </div>
     </div>
@@ -717,6 +771,7 @@ let metric='sqrt';        // default formula: 1/√n ('log' | 'sqrt' | 'idf')
 let rankMode='top';       // 'top' | 'bottom' | 'sum'
 let scatterY='mean';      // 'mean' | 'exclusive'
 let mapColorMode='rarity';// 'rarity' | 'sector' | 'category'
+let mapCatFocus='__top__';// '__top__' or a specific category key for intensity map
 let mapMinStreets=5;
 let mapSector='all';
 let selectedMapCity=null;
@@ -727,35 +782,50 @@ let BETA=null;                 // beta_dashboard.json (fail-soft: section degrad
 let mdsPreset='all', mdsColorMode='sector', pairsMode='closest';
 let sortCol='rarity_mean_log', sortDir=-1;
 
-const DEFAULT_CAT_ORDER = ['persons','nature','geography','tradition','security','culture','other'];
+const DEFAULT_CAT_ORDER = ['persons','geography','landmarks','work_agri','culture','nature','tradition','security','other'];
 const DEFAULT_CAT_LABELS = {
-  persons:'אישים', nature:'טבע וצומח', geography:'גאוגרפיה ומקומות',
-  tradition:'דת ומסורת', security:'ביטחון ומחתרות', culture:'ערכים ותרבות', other:'אחר'
+  persons:'אישים', geography:'גאוגרפיה ומקומות', landmarks:'שכונות, מוסדות ומרחב מקומי',
+  work_agri:'עבודה, חקלאות ומלאכה', culture:'ערכים, תרבות ואמנות',
+  nature:'טבע, צומח וחי', tradition:'דת ומסורת', security:'ביטחון, צבא ומאבק', other:'אחר'
+};
+const DEFAULT_CAT_SHORT_LABELS = {
+  persons:'אישים', geography:'גאוגרפיה', landmarks:'מרחב ומוסדות',
+  work_agri:'עבודה וחקלאות', culture:'תרבות וערכים',
+  nature:'טבע וחי', tradition:'דת ומסורת', security:'ביטחון', other:'אחר'
 };
 const DEFAULT_CAT_COLORS = {
-  persons:'#60a5fa', nature:'#34d399', geography:'#f59e0b',
-  tradition:'#a78bfa', security:'#f87171', culture:'#f472b6', other:'#64748b'
+  persons:'#338ced', geography:'#e76624', landmarks:'#00a888',
+  work_agri:'#d28e05', culture:'#e24d8b', nature:'#0aac23',
+  tradition:'#9887ef', security:'#eb6263', other:'#64748b'
 };
 const DEFAULT_CAT_DESC = {
-  persons:'אנשי ציבור, תרבות, מדע, ספרות והיסטוריה',
-  nature:'עצים, פרחים, צמחייה ובעלי חיים',
-  geography:'חבלי ארץ, נחלים, הרים, יישובים ומקומות',
-  tradition:'רבנים, נביאים, כתבי קודש ומורשת דתית',
-  security:'צה״ל, מחתרות, מבצעים, חטיבות וזיכרון',
-  culture:'ערכים, מלאכות, אבני חן, חודשים, אמנות ותרבות',
-  other:'שמות שלא שויכו אוטומטית לאחת הקטגוריות'
+  persons:'אנשי ציבור, תרבות, מדע, ספרות והיסטוריה (חילוניים וכלליים)',
+  geography:'חבלי ארץ, נחלים, הרים, יישובים, מדינות ואתרים היסטוריים',
+  landmarks:'שכונות, שיכונים, מבני ציבור, מוסדות, חארה וציוני דרך מקומיים',
+  work_agri:'חקלאות, בציר וקציר, מלאכות, תעשייה, בעלי מקצוע וימאות',
+  culture:'ערכים, אמנות, מוזיקה, ספרות, מדע, אבני חן, חודשים וסמלים',
+  nature:'עצים, פרחים, צמחייה, בעלי חיים, עונות ותופעות טבע',
+  tradition:'רבנים, נביאים, דמויות מקראיות/אסלאמיות/נוצריות/דרוזיות, כתבי קודש וחגים',
+  security:'צה״ל, מחתרות, מבצעים, חטיבות, מלחמות וזיכרון לוחמים',
+  other:'שמות מספריים/אותיות, קודים או שמות שלא שויכו בביטחון'
 };
 let catOverviewSector='all';
 let catExcludeOther=false;
 let modalCatExcludeOther=false;
 let modalCatBaseline='national';
+let modalDrillCat=null;
 let inspCatExcludeOther=false;
+let exCatFilter='all';
 let cmpCityA=null, cmpCityB=null;
 let cmpExcludeOther=false;
+let lbCat='persons', lbSector='all', lbMinStreets=30, lbDir='top';
+let expCat='all', expSector='all', expRarity='all', expConf='all', expConfRange=null, expSort='common', expQuery='', expPage=1;
+let expFilteredCache=[];
 
 function catOrder(){return META.categories?.order || DEFAULT_CAT_ORDER}
 function catNamed(){return catOrder().filter(k=>k!=='other')}
 function catLabel(k){return META.categories?.labels?.[k] || DEFAULT_CAT_LABELS[k] || k}
+function catShortLabel(k){return META.categories?.short_labels?.[k] || DEFAULT_CAT_SHORT_LABELS[k] || catLabel(k)}
 function catColor(k){return META.categories?.colors?.[k] || DEFAULT_CAT_COLORS[k] || '#64748b'}
 function catDesc(k){return META.categories?.descriptions?.[k] || DEFAULT_CAT_DESC[k] || ''}
 function catBadge(k, pct=null){
@@ -763,6 +833,59 @@ function catBadge(k, pct=null){
   const c=catColor(key);
   const txt=pct!=null?`${catLabel(key)} · ${Number(pct).toFixed(1)}%`:catLabel(key);
   return `<span class="badge cat-badge" style="background:${c}24;color:${c};border-color:${c}55" title="${esc(catDesc(key))}">${esc(txt)}</span>`;
+}
+function hexToRgb(hex){
+  const h=String(hex||'#338ced').replace('#','');
+  const v=parseInt(h.length===3?h.split('').map(c=>c+c).join(''):h,16);
+  return [(v>>16)&255,(v>>8)&255,v&255];
+}
+function categoryIntensityColor(catKey, pct, maxPct){
+  const t=Math.max(0,Math.min(1,(pct||0)/Math.max(1,maxPct||100)));
+  // Single-hue sequential ramp: dark muted slate -> full validated category hue
+  const base=[30,41,59];
+  const hi=hexToRgb(catColor(catKey));
+  const eased=Math.pow(t,0.72);
+  const r=Math.round(base[0]+(hi[0]-base[0])*eased);
+  const g=Math.round(base[1]+(hi[1]-base[1])*eased);
+  const b=Math.round(base[2]+(hi[2]-base[2])*eased);
+  return `rgb(${r},${g},${b})`;
+}
+function confMeta(confPct){
+  if(confPct==null||confPct<0) return {cls:'md',label:'כללים',color:'#94a3b8'};
+  if(confPct>=85) return {cls:'hi',label:'גבוה',color:'#0aac23'};
+  if(confPct>=55) return {cls:'md',label:'בינוני',color:'#fbb315'};
+  return {cls:'lo',label:'גבולי',color:'#dc3c3d'};
+}
+function confBadgeHtml(confPct){
+  if(confPct==null||confPct<0) return '';
+  const m=confMeta(confPct);
+  return `<span class="conf-tag ${m.cls}" title="ציון ביטחון של מודל Gemini Decision 2">ביטחון ${confPct}% · ${m.label}</span>`;
+}
+function stCatPill(k){
+  if(!k) return '';
+  const c=catColor(k);
+  return `<span class="st-cat-pill" style="background:${c}1f;color:${c};border-color:${c}44" title="${esc(catLabel(k))}">${esc(catShortLabel(k))}</span>`;
+}
+function streetCatOf(normName){
+  if(!STREETS||!STREETS.byNorm) return null;
+  const idx=STREETS.byNorm.get(normName);
+  return idx!=null?(STREETS.st[idx].cat||null):null;
+}
+async function getCityStreetsByCategory(cityCode, catKey){
+  const idx=await loadStreetIndex();
+  if(!idx._locIdxByCode){
+    idx._locIdxByCode=new Map(idx.loc.map((r,i)=>[r[0],i]));
+  }
+  const li=idx._locIdxByCode.get(Number(cityCode));
+  if(li==null) return [];
+  const out=[];
+  for(const s of idx.st){
+    if((s.cat||'other')!==catKey) continue;
+    const has=s[2].some(o=>(typeof o==='number'?o:o[0])===li);
+    if(has) out.push({name:s[0], n:s.n});
+  }
+  out.sort((a,b)=>a.n-b.n || a.name.localeCompare(b.name,'he'));
+  return out;
 }
 function catSharesOf(d, excludeOther=false){
   if(!d||!d.categories) return null;
@@ -906,6 +1029,9 @@ function renderCityCategoryBlock(containerId, chartKey, canvasId, d, opts={}){
   const leadPct=shares.pcts[leadKey]||0;
   const topShownKey=(shares.total>0)?(leadPct>0?leadKey:'other'):'other';
 
+  const allowDrill=!!opts.allowDrill;
+  const activeDrill=allowDrill?opts.drillCat:null;
+
   const rowsHtml=rowKeys.map(k=>{
     const pct=shares.pcts[k];
     const cnt=shares.counts[k];
@@ -917,7 +1043,11 @@ function renderCityCategoryBlock(containerId, chartKey, canvasId, d, opts={}){
       const sign=diff>0?'+':'';
       deltaHtml=`<span class="cat-delta ${cls}" title="הפרש מול ${esc(baseLabel)} (${(base[k]||0).toFixed(1)}%)">${sign}${diff.toFixed(1)}%</span>`;
     }
-    return `<div class="cat-row${showDelta?'':' no-delta'}" title="${esc(catDesc(k))}">
+    const canClick=allowDrill && cnt>0;
+    const clsExtra=canClick?` clickable${activeDrill===k?' active':''}`:'';
+    const clickAttr=canClick?` data-drill-cat="${esc(k)}" role="button" tabindex="0"`:'';
+    const tip=canClick?`${catDesc(k)} · לחצו לצפייה בכל ${cnt} הרחובות בקטגוריה זו`:catDesc(k);
+    return `<div class="cat-row${showDelta?'':' no-delta'}${clsExtra}"${clickAttr} title="${esc(tip)}">
       <span class="cat-name"><span class="cat-dot" style="background:${col}"></span>${esc(catLabel(k))}</span>
       <span class="cat-bar-track"><span class="cat-bar-fill" style="width:${Math.min(100,pct).toFixed(1)}%;background:${col}"></span></span>
       <span class="cat-val"><strong>${pct.toFixed(1)}%</strong> <span class="cnt">(${fmt(cnt)})</span></span>
@@ -950,7 +1080,8 @@ function renderCityCategoryBlock(containerId, chartKey, canvasId, d, opts={}){
       </div>
       <div class="cat-rows">${rowsHtml}</div>
     </div>
-    ${showDelta?`<div class="muted" style="font-size:.73rem;margin-top:.45rem">עמודת Δ% מציגה הפרש ממוצע היישובים (${esc(baseLabel)}) · <button type="button" class="street-link" data-cmp-city="${esc(d.name)}" style="background:none;color:#93c5fd;padding:0;font-size:inherit">השוו מול עיר אחרת ←</button></div>`:''}`;
+    ${allowDrill?`<div id="${containerId}-drill" class="cat-drill" style="display:${activeDrill?'block':'none'}"></div>`:''}
+    ${showDelta?`<div class="muted" style="font-size:.73rem;margin-top:.45rem">${allowDrill?'לחצו על קטגוריה לפירוט רחובותיה · ':''}עמודת Δ% מציגה הפרש ממוצע היישובים (${esc(baseLabel)}) · <button type="button" class="street-link" data-cmp-city="${esc(d.name)}" style="background:none;color:#93c5fd;padding:0;font-size:inherit">השוו מול עיר אחרת ←</button></div>`:''}`;
 
   box.querySelectorAll('[data-excl]').forEach(btn=>{
     btn.onclick=()=>opts.onChange?.({excludeOther:btn.dataset.excl==='1', baselineMode});
@@ -958,6 +1089,34 @@ function renderCityCategoryBlock(containerId, chartKey, canvasId, d, opts={}){
   box.querySelectorAll('[data-base]').forEach(btn=>{
     btn.onclick=()=>opts.onChange?.({excludeOther, baselineMode:btn.dataset.base});
   });
+  if(allowDrill){
+    const toggleDrill=k=>{opts.onDrill?.(activeDrill===k?null:k)};
+    box.querySelectorAll('[data-drill-cat]').forEach(row=>{
+      row.onclick=()=>toggleDrill(row.dataset.drillCat);
+      row.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault(); toggleDrill(row.dataset.drillCat)}};
+    });
+    if(activeDrill){
+      const drillEl=document.getElementById(`${containerId}-drill`);
+      if(drillEl){
+        drillEl.innerHTML=`<div class="muted" style="font-size:.82rem">טוען רחובות בקטגוריית ${esc(catLabel(activeDrill))}…</div>`;
+        getCityStreetsByCategory(d.code, activeDrill).then(items=>{
+          if(!document.getElementById(`${containerId}-drill`) || modalDrillCat!==activeDrill || modalCity?.code!==d.code) return;
+          const col=catColor(activeDrill);
+          drillEl.innerHTML=`
+            <div class="cat-drill-head">
+              <span><span class="cat-dot" style="background:${col};display:inline-block;margin-left:.35rem;vertical-align:middle"></span><strong>${esc(catLabel(activeDrill))}</strong> ב־${esc(d.name)} (${fmt(items.length)} רחובות)</span>
+              <button type="button" class="btn subtle" data-drill-close style="padding:.12rem .45rem;font-size:.74rem">סגור ✕</button>
+            </div>
+            <div class="cat-drill-list">${items.length
+              ? items.map(it=>`<button type="button" class="place-chip ${it.n===1?'uniq':'common'} street-link" data-street="${esc(it.name)}" title="${it.n===1?'ייחודי ליישוב זה':'ב־'+fmt(it.n)+' יישובים'}">${esc(it.name)}${it.n===1?' ★':''}</button>`).join('')
+              : '<span class="muted">לא נמצאו רחובות בקטגוריה זו.</span>'}</div>`;
+          drillEl.querySelector('[data-drill-close]')?.addEventListener('click',()=>opts.onDrill?.(null));
+        }).catch(()=>{
+          if(drillEl) drillEl.innerHTML='<span class="muted">לא ניתן לטעון את רשימת הרחובות.</span>';
+        });
+      }
+    }
+  }
   const cmpLink=box.querySelector('[data-cmp-city]');
   if(cmpLink){
     cmpLink.onclick=()=>{
@@ -980,11 +1139,23 @@ function cityRank(name){
 }
 
 function buildStreetBlocksHtml(d){
+  const dotFor=name=>{
+    const c=streetCatOf(name);
+    return c?`<span class="chip-dot" style="background:${catColor(c)}" title="${esc(catLabel(c))}"></span>`:'';
+  };
   const uniqChips=(d.sample_unique&&d.sample_unique.length)
-    ? d.sample_unique.map(s=>`<button type="button" class="place-chip uniq street-link" data-street="${esc(s)}" title="חיפוש הרחוב">${esc(s)}</button>`).join('')
+    ? d.sample_unique.map(s=>{
+        const c=streetCatOf(s);
+        const tip=c?`${catLabel(c)} · חיפוש הרחוב`:'חיפוש הרחוב';
+        return `<button type="button" class="place-chip uniq street-link" data-street="${esc(s)}" title="${esc(tip)}">${dotFor(s)}${esc(s)}</button>`;
+      }).join('')
     : '<span class="muted">אין רחובות ייחודיים לגמרי ביישוב זה</span>';
   const commonChips=(d.sample_common&&d.sample_common.length)
-    ? d.sample_common.map(s=>`<button type="button" class="place-chip common street-link" data-street="${esc(s.name)}" title="איפה עוד? חיפוש הרחוב">${esc(s.name)} · ב־${fmt(s.n)} יישובים</button>`).join('')
+    ? d.sample_common.map(s=>{
+        const c=streetCatOf(s.name);
+        const tip=c?`${catLabel(c)} · איפה עוד? חיפוש הרחוב`:'איפה עוד? חיפוש הרחוב';
+        return `<button type="button" class="place-chip common street-link" data-street="${esc(s.name)}" title="${esc(tip)}">${dotFor(s.name)}${esc(s.name)} · ב־${fmt(s.n)} יישובים</button>`;
+      }).join('')
     : '<span class="muted">אין רחובות משותפים</span>';
   return {uniqChips, commonChips};
 }
@@ -995,17 +1166,24 @@ function renderModalCategories(d){
     baselineMode:modalCatBaseline,
     showBaselineToggle:true,
     showDelta:true,
+    allowDrill:true,
+    drillCat:modalDrillCat,
     borderColor:'#131c2b',
     onChange:st=>{
       modalCatExcludeOther=st.excludeOther;
       modalCatBaseline=st.baselineMode;
       renderModalCategories(d);
+    },
+    onDrill:k=>{
+      modalDrillCat=k;
+      renderModalCategories(d);
     }
   });
 }
 
-function openCityModal(d){
+function openCityModal(d, opts={}){
   modalCity=d;
+  modalDrillCat=opts.drillCat||null;
   // Keep the address bar in sync so the settlement result is directly linkable (#city=<name>)
   const cityHash='#city='+encodeURIComponent(d.name);
   if(location.hash!==cityHash) history.replaceState(null,'',cityHash);
@@ -1210,12 +1388,21 @@ function renderMapInspector(visible){
   });
 }
 
-function updateMapLegend(){
+function updateMapLegend(visible=[]){
   const leg=document.getElementById('map-legend');
   if(!leg) return;
+  const focusSel=document.getElementById('map-cat-focus');
+  if(focusSel) focusSel.style.display=mapColorMode==='category'?'inline-block':'none';
   if(mapColorMode==='rarity'){
     leg.innerHTML=`
       <span>שגרתי (22%) <span class="grad-bar"></span> ייחודי (90%+)</span>
+      <span>גודל העיגול ∝ מספר הרחובות</span>`;
+  }else if(mapColorMode==='category' && mapCatFocus!=='__top__'){
+    const vals=visible.map(d=>Number(d.categories?.[mapCatFocus]??0));
+    const maxV=Math.max(10, ...vals);
+    const col=catColor(mapCatFocus);
+    leg.innerHTML=`
+      <span>${esc(catLabel(mapCatFocus))}: 0% <span class="grad-bar" style="background:linear-gradient(to left,#1e293b,${col})"></span> ${maxV.toFixed(0)}%</span>
       <span>גודל העיגול ∝ מספר הרחובות</span>`;
   }else if(mapColorMode==='category'){
     leg.innerHTML=`
@@ -1278,10 +1465,13 @@ function updateMap(){
   document.querySelectorAll('#map-presets button').forEach(b=>{
     b.classList.toggle('active', Number(b.dataset.min)===mapMinStreets);
   });
-  updateMapLegend();
+  updateMapLegend(visible);
 
   // Draw larger cities first so smaller nearby towns stay clickable on top
   const ordered=[...visible].sort((a,b)=>(b.streets||0)-(a.streets||0));
+  const catFocusMax=(mapColorMode==='category' && mapCatFocus!=='__top__')
+    ? Math.max(10, ...visible.map(d=>Number(d.categories?.[mapCatFocus]??0)))
+    : 100;
   let selectedMarker=null;
 
   for(const d of ordered){
@@ -1289,7 +1479,9 @@ function updateMap(){
     const fill=mapColorMode==='rarity'
       ? rarityColor(meanOf(d))
       : mapColorMode==='category'
-        ? catColor(d.top_category||'other')
+        ? (mapCatFocus==='__top__'
+            ? catColor(d.top_category||'other')
+            : categoryIntensityColor(mapCatFocus, Number(d.categories?.[mapCatFocus]??0), catFocusMax))
         : (SECTOR_COLORS[sectorOf(d)]||SECTOR_COLORS['אחר']);
     const r=cityRadius(d);
     const marker=L.circleMarker([d.lat,d.lon],{
@@ -1298,10 +1490,12 @@ function updateMap(){
       color:isSel?'#ffffff':'#0b111b',
       weight:isSel?2.8:1.1,
       opacity:1,
-      fillOpacity:isSel?0.98:0.84,
+      fillOpacity:isSel?0.98:0.86,
       bubblingMouseEvents:false
     });
-    const catLine=d.top_category?`<br>קטגוריה מובילה: ${esc(catLabel(d.top_category))} (${(d.top_category_pct||0).toFixed(1)}%)`:'';
+    const catLine=(mapColorMode==='category' && mapCatFocus!=='__top__' && d.categories)
+      ? `<br>${esc(catLabel(mapCatFocus))}: <strong>${Number(d.categories[mapCatFocus]??0).toFixed(1)}%</strong> (${fmt(d.category_counts?.[mapCatFocus]??0)}/${fmt(d.streets)})`
+      : (d.top_category?`<br>קטגוריה מובילה: ${esc(catLabel(d.top_category))} (${(d.top_category_pct||0).toFixed(1)}%)`:'');
     marker.bindTooltip(
       `<strong>${esc(d.name)}</strong> · ${meanOf(d).toFixed(1)}%<br>`+
       `${fmt(d.pure_exclusive)} / ${fmt(d.streets)} ייחודיים · ${esc(sectorOf(d))}${catLine}`,
@@ -1411,12 +1605,35 @@ function loadStreetIndex(){
     .then(idx=>{
       const N=idx.N||idx.loc.length;
       const byNorm=new Map();
+      const catOrderArr=Array.isArray(idx.cat_order)?idx.cat_order:null;
+      const stCatArr=Array.isArray(idx.st_cat)?idx.st_cat:null;
+      const stConfArr=Array.isArray(idx.st_conf)?idx.st_conf:null;
+      const secByCode=new Map(DATA.map(d=>[d.code,sectorOf(d)]));
+      const locSec=idx.loc.map(r=>secByCode.get(r[0])||'קטן');
       // occurrence-weighted "how many streets carry a more common name" helpers
       let totalPairs=0;
       idx.st.forEach((s,i)=>{
         const keys=[...new Set([s[0],...s[1]].map(searchKey).filter(Boolean))];
         s.keys=keys;
         s.n=s[2].length;
+        s.cat=(catOrderArr && stCatArr && stCatArr[i]!=null)?(catOrderArr[stCatArr[i]]||'other'):null;
+        s.conf=(stConfArr && stConfArr[i]!=null && stConfArr[i]>=0)?Number(stConfArr[i]):null;
+        let nj=0, na=0, nm=0;
+        for(let k=0;k<s[2].length;k++){
+          const o=s[2][k];
+          const li=typeof o==='number'?o:o[0];
+          const sc=locSec[li];
+          if(sc==='יהודי') nj++;
+          else if(sc==='ערבי') na++;
+          else if(sc==='מעורב') nm++;
+        }
+        if(na>0&&nj===0&&nm===0) s.sector='ערבי';
+        else if(nj>0&&na===0&&nm===0) s.sector='יהודי';
+        else if(nm>0&&nj===0&&na===0) s.sector='מעורב';
+        else if(nj>=na&&nj>0) s.sector='יהודי';
+        else if(na>0) s.sector='ערבי';
+        else if(nm>0) s.sector='מעורב';
+        else s.sector='קטן';
         byNorm.set(s[0],i);
         totalPairs+=s.n;
       });
@@ -1431,6 +1648,7 @@ function loadStreetIndex(){
       idx.N=N; idx.byNorm=byNorm; idx.totalPairs=totalPairs;
       idx.uniqueNames=idx.st.filter(s=>s.n===1).length;
       STREETS=idx;
+      renderCategoryExplorer();
       return idx;
     })
     .catch(e=>{STREETS_ERR=true; throw e});
@@ -1536,7 +1754,7 @@ function renderSuggestions(q){
     const showVia=!streets.loose&&viaKey&&viaKey!==searchKey(s[0]);
     return `<div class="st-opt${k===stActive?' active':''}" role="option" data-k="${k}">
       <span><span class="opt-kind street">רחוב</span>${streets.loose?esc(s[0]):hl(s[0],q)}${showVia?`<span class="via">(נכתב גם „${hl(viaKey,q)}״)</span>`:''}</span>
-      ${nBadge(s.n)}
+      <span style="display:inline-flex;align-items:center;gap:.3rem;flex:0 0 auto">${stCatPill(s.cat)}${nBadge(s.n)}</span>
     </div>`;
   };
   let html='';
@@ -1699,8 +1917,10 @@ function renderStreetInspector(locs){
     <div class="insp-head">
       <div>
         <h3>${esc(s[0])}</h3>
-        <div style="margin-top:.3rem;display:flex;flex-wrap:wrap;gap:.3rem">
+        <div style="margin-top:.3rem;display:flex;flex-wrap:wrap;gap:.3rem;align-items:center">
           ${nBadge(s.n)}
+          ${s.cat?catBadge(s.cat):''}
+          ${s.conf!=null?confBadgeHtml(s.conf):''}
           <span class="badge other">משקל ${(w*100).toFixed(1)}% (${metricLabel()})</span>
         </div>
       </div>
@@ -1833,7 +2053,7 @@ function initStreetSearch(){
 function renderExamples(){
   const el=document.getElementById('examples');
   if(!PICKED.length){
-    el.innerHTML='<p class="muted">אין examples.json — הריצו את ה-Action.</p>';
+    el.innerHTML='<p class="muted">לא נמצאו דוגמאות לקטגוריה זו.</p>';
     return;
   }
   el.innerHTML=PICKED.map(e=>{
@@ -1844,8 +2064,12 @@ function renderExamples(){
     const extra=Math.max(0, totalPlaces - shown.length);
     const chips=shown.map(p=>`<span class="place-chip">${esc(p)}</span>`).join('')
       +(extra>0?`<span class="place-chip more">+${fmt(extra)} נוספים</span>`:'');
+    const cat=e.category || streetCatOf(e.name);
     return `<div class="ex-card">
-      <button type="button" class="en street-link" data-street="${esc(e.name)}" title="חיפוש הרחוב במפה">${esc(e.name)}</button>
+      <div style="display:flex;align-items:center;justify-content:space-between;gap:.4rem;flex-wrap:wrap">
+        <button type="button" class="en street-link" data-street="${esc(e.name)}" title="חיפוש הרחוב במפה">${esc(e.name)}</button>
+        ${cat?stCatPill(cat):''}
+      </div>
       <div class="meta">${e.unique
         ? `<span class="badge uniq">ייחודי לגמרי</span> · משקל 1.0`
         : `<span class="badge common">ב־${fmt(e.n_places)} יישובים</span> · משקל ${w}`}
@@ -2011,7 +2235,7 @@ function rebuildCharts(){
         labels:shared.map(s=>s.name),
         datasets:[{
           data:shared.map(s=>s.n_places),
-          backgroundColor:'rgba(59,130,246,.8)',
+          backgroundColor:shared.map(s=>s.category?catColor(s.category):'rgba(59,130,246,.8)'),
           borderRadius:4
         }]
       },
@@ -2024,7 +2248,8 @@ function rebuildCharts(){
           tooltip:{callbacks:{label:ctx=>{
             const s=shared[ctx.dataIndex];
             const w=metric==='sqrt'?s.weight_sqrt:metric==='idf'?(s.weight_norm_idf??s.weight_sqrt):s.weight_log;
-            return ` מופיע ב־${fmt(s.n_places)} יישובים (משקל ${w}) · לחצו למפה`;
+            const cTxt=s.category?` · ${catLabel(s.category)}`:'';
+            return ` מופיע ב־${fmt(s.n_places)} יישובים (משקל ${w})${cTxt} · לחצו למפה`;
           }}}
         },
         scales:{
@@ -2058,7 +2283,11 @@ function rebuildCategoriesSection(){
   if(ovSub){
     const scopeTxt=catOverviewSector==='all'?'כל היישובים בדירוג':`מגזר ${catOverviewSector}`;
     const modeTxt=catExcludeOther?'מתוך שמות מסווגים בלבד':'מתוך כלל הרחובות המנורמלים';
-    ovSub.textContent=`${scopeTxt} (${fmt(list.length)} יישובים, ${fmt(sh.total)} רחובות · ${modeTxt})`;
+    const clsMeta=META.categories||{};
+    const modelPill=clsMeta.classifier && clsMeta.classifier!=='heuristic'
+      ? ` <span class="cat-model-pill" title="סיווג סמנטי לכל שם רחוב במאגר">✦ ${esc(clsMeta.classifier)}${clsMeta.mean_confidence!=null?` · ביטחון ממוצע ${(clsMeta.mean_confidence*100).toFixed(0)}%`:''}</span>`
+      : '';
+    ovSub.innerHTML=`${esc(scopeTxt)} (${fmt(list.length)} יישובים, ${fmt(sh.total)} רחובות · ${esc(modeTxt)})${modelPill}`;
   }
 
   renderPieChart('catOverview','cCatOverviewPie',sh,{cutout:'58%',borderColor:'#0f1724'});
@@ -2121,21 +2350,24 @@ function rebuildCategoriesSection(){
       const best=[...pool].sort((a,b)=>(b.categories[k]||0)-(a.categories[k]||0)||(b.streets||0)-(a.streets||0))[0];
       if(!best) return '';
       const c=catColor(k);
-      return `<button type="button" class="cat-spec-card" data-spec-city="${esc(best.name)}" title="${esc(catDesc(k))}">
+      return `<button type="button" class="cat-spec-card" data-spec-city="${esc(best.name)}" data-spec-cat="${esc(k)}" title="${esc(catDesc(k))} · לחצו לצפייה ברחובות הקטגוריה ביישוב">
         <div class="top-lbl"><span class="cat-dot" style="background:${c}"></span>שיאנית ${esc(catLabel(k))}</div>
         <div class="city-nm">${esc(best.name)}</div>
-        <div class="city-val" style="color:${c}">${best.categories[k].toFixed(1)}% <span class="muted" style="font-weight:400">(${fmt(best.category_counts?.[k]??0)}/${fmt(best.streets)})</span></div>
+        <div class="city-val">${best.categories[k].toFixed(1)}% <span class="muted" style="font-weight:400">(${fmt(best.category_counts?.[k]??0)}/${fmt(best.streets)})</span></div>
       </button>`;
     }).join('');
     specEl.querySelectorAll('[data-spec-city]').forEach(btn=>{
       btn.onclick=()=>{
         const c=DATA.find(x=>x.name===btn.dataset.specCity);
-        if(c) openCityModal(c);
+        if(c) openCityModal(c, {drillCat:btn.dataset.specCat});
       };
     });
   }
 
   rebuildCategoryCompare();
+  rebuildCategoryLeaderboard();
+  renderCategoryDiagnostics();
+  renderCategoryExplorer();
 }
 
 function rebuildCategoryCompare(){
@@ -2231,6 +2463,335 @@ function rebuildCategoryCompare(){
         `בעוד ב־<strong>${esc(b.name)}</strong> בולטת קטגוריית <strong>${esc(catLabel(maxB))}</strong> (+${dB} נק׳ אחוז: ${shB.pcts[maxB].toFixed(1)}% מול ${shA.pcts[maxB].toFixed(1)}%).`;
     }
   }
+}
+
+function rebuildCategoryLeaderboard(){
+  const canvas=document.getElementById('cCatLeaders');
+  if(!canvas||!DATA.some(d=>d.categories)) return;
+  let pool=DATA.filter(d=>d.categories && (d.streets||0)>=lbMinStreets);
+  if(lbSector!=='all') pool=pool.filter(d=>sectorOf(d)===lbSector);
+  const sorted=[...pool].sort((a,b)=>{
+    const va=Number(a.categories[lbCat]||0), vb=Number(b.categories[lbCat]||0);
+    return lbDir==='top'?(vb-va)||(b.streets-a.streets):(va-vb)||(b.streets-a.streets);
+  }).slice(0,15);
+
+  const sub=document.getElementById('cat-lb-sub');
+  if(sub){
+    sub.textContent=sorted.length
+      ? `${lbDir==='top'?'15 היישובים עם השיעור הגבוה ביותר':'15 היישובים עם השיעור הנמוך ביותר'} של ${catLabel(lbCat)} (מתוך ${fmt(pool.length)} יישובים עם ${lbMinStreets}+ רחובות) · לחצו על עמודה לפתיחת רחובות הקטגוריה ביישוב`
+      : 'אין יישובים התואמים לסינון הנוכחי.';
+  }
+  destroyChart('catLeaders');
+  const col=catColor(lbCat);
+  charts.catLeaders=new Chart(canvas,{
+    type:'bar',
+    data:{
+      labels:sorted.map(d=>d.name),
+      datasets:[{
+        data:sorted.map(d=>Number(d.categories[lbCat]||0)),
+        backgroundColor:col,
+        borderRadius:4,
+        barPercentage:0.74
+      }]
+    },
+    options:{
+      indexAxis:'y',
+      responsive:true,
+      maintainAspectRatio:false,
+      onClick:(_,els)=>{
+        if(els&&els.length){
+          const city=sorted[els[0].index];
+          if(city) openCityModal(city, {drillCat:lbCat});
+        }
+      },
+      onHover:(e,els)=>{if(e.native&&e.native.target) e.native.target.style.cursor=els.length?'pointer':'default'},
+      plugins:{
+        legend:{display:false},
+        tooltip:{callbacks:{label:ctx=>{
+          const d=sorted[ctx.dataIndex];
+          return ` ${catLabel(lbCat)}: ${Number(d.categories[lbCat]||0).toFixed(1)}% (${fmt(d.category_counts?.[lbCat]??0)}/${fmt(d.streets)} רח׳ · ${sectorOf(d)}) · לחצו לרחובות`;
+        }}}
+      },
+      scales:{
+        x:{min:0,ticks:{color:'#8fa1bc',callback:v=>v+'%'},grid:{color:'#243247'}},
+        y:{ticks:{color:'#e8eef6',font:{size:11}},grid:{display:false}}
+      }
+    }
+  });
+}
+
+function renderCategoryDiagnostics(){
+  const diagEl=document.getElementById('cat-diagnostics');
+  if(!diagEl) return;
+  const cm=META.categories||{};
+  const buckets=cm.confidence_buckets||[];
+  const pstats=cm.per_category_stats||{};
+
+  const histCanvas=document.getElementById('cCatConfHist');
+  if(histCanvas && buckets.length){
+    destroyChart('catConfHist');
+    // Single-hue sequential blue ramp (receding -> saturated) for ordered confidence magnitude
+    const seqBlues=['#1b64be','#2370cd','#257de0','#338ced','#519ced','#6aabf1'];
+    charts.catConfHist=new Chart(histCanvas,{
+      type:'bar',
+      data:{
+        labels:buckets.map(b=>b.min===0?'עד 39%':`⁦${b.min}–${b.max}%⁩`),
+        datasets:[{
+          data:buckets.map(b=>b.count),
+          backgroundColor:buckets.map((_,i)=>seqBlues[Math.min(i,seqBlues.length-1)]),
+          borderRadius:4,
+          barPercentage:0.74
+        }]
+      },
+      options:{
+        responsive:true,
+        maintainAspectRatio:false,
+        onClick:(_,els)=>{
+          if(els&&els.length){
+            const b=buckets[els[0].index];
+            if(b) jumpToExplorer({conf:'custom', confRange:[b.min, b.max], sort:'conf_asc'});
+          }
+        },
+        onHover:(e,els)=>{if(e.native&&e.native.target) e.native.target.style.cursor=els.length?'pointer':'default'},
+        plugins:{
+          legend:{display:false},
+          tooltip:{callbacks:{label:ctx=>{
+            const b=buckets[ctx.dataIndex];
+            return ` ${fmt(b.count)} שמות רחובות (${b.pct.toFixed(1)}%) · לחצו לסינון בחוקר`;
+          }}}
+        },
+        scales:{
+          x:{ticks:{color:'#e8eef6',font:{size:11}},grid:{display:false}},
+          y:{ticks:{color:'#8fa1bc'},grid:{color:'#243247'}}
+        }
+      }
+    });
+  }
+
+  const tb=document.getElementById('cat-depth-tb');
+  if(tb){
+    tb.innerHTML=catOrder().map(k=>{
+      const s=pstats[k]||{};
+      const col=catColor(k);
+      const mc=s.mean_confidence!=null?Number(s.mean_confidence):null;
+      const cmInfo=confMeta(mc);
+      return `<tr>
+        <td><span class="cat-name"><span class="cat-dot" style="background:${col}"></span>${esc(catShortLabel(k))}</span></td>
+        <td class="num"><strong>${fmt(s.unique_streets??0)}</strong></td>
+        <td class="num">${fmt(s.total_occurrences??0)}</td>
+        <td class="num">${s.exclusive_pct!=null?Number(s.exclusive_pct).toFixed(1)+'%':'—'}</td>
+        <td class="num">${mc!=null?`<span class="conf-cell"><span class="conf-track"><span class="conf-fill" style="width:${mc.toFixed(0)}%;background:${cmInfo.color}"></span></span>${mc.toFixed(0)}%</span>`:'—'}</td>
+        <td><button type="button" class="btn subtle" data-exp-cat="${esc(k)}" style="padding:.14rem .45rem;font-size:.73rem">חקור ←</button></td>
+      </tr>`;
+    }).join('');
+    tb.querySelectorAll('[data-exp-cat]').forEach(btn=>{
+      btn.onclick=()=>jumpToExplorer({cat:btn.dataset.expCat});
+    });
+  }
+}
+
+function jumpToExplorer(opts={}){
+  if(opts.cat!==undefined) expCat=opts.cat;
+  if(opts.sector!==undefined) expSector=opts.sector;
+  if(opts.rarity!==undefined) expRarity=opts.rarity;
+  if(opts.conf!==undefined) expConf=opts.conf;
+  expConfRange=opts.confRange||null;
+  if(opts.sort!==undefined) expSort=opts.sort;
+  if(opts.q!==undefined) expQuery=opts.q;
+  expPage=1;
+  const qEl=document.getElementById('exp-q'); if(qEl) qEl.value=expQuery;
+  const sEl=document.getElementById('exp-sec'); if(sEl) sEl.value=expSector;
+  const rEl=document.getElementById('exp-rarity'); if(rEl) rEl.value=expRarity;
+  const cEl=document.getElementById('exp-conf');
+  if(cEl){
+    if(expConf==='custom'&&expConfRange){
+      let opt=cEl.querySelector('option[value="custom"]');
+      if(!opt){opt=document.createElement('option'); opt.value='custom'; cEl.appendChild(opt);}
+      opt.textContent=`טווח נבחר (${expConfRange[0]}%–${expConfRange[1]}%)`;
+    }
+    cEl.value=expConf;
+  }
+  const oEl=document.getElementById('exp-sort'); if(oEl) oEl.value=expSort;
+  renderCategoryExplorer();
+  document.getElementById('cat-explorer')?.scrollIntoView({behavior:'smooth',block:'start'});
+}
+
+function renderCategoryExplorer(){
+  const root=document.getElementById('cat-explorer');
+  if(!root) return;
+  const tb=document.getElementById('exp-tb');
+  const sumEl=document.getElementById('exp-summary');
+  const barEl=document.getElementById('exp-dist-bar');
+  const pillsEl=document.getElementById('exp-cat-pills');
+  const pagerEl=document.getElementById('exp-pager');
+
+  if(!STREETS){
+    if(sumEl) sumEl.textContent='טוען את אינדקס כל 22,112 שמות הרחובות (streets.json)…';
+    if(tb) tb.innerHTML='<tr><td colspan="6" class="muted" style="text-align:center;padding:1.2rem">טוען נתוני רחובות…</td></tr>';
+    loadStreetIndex().catch(()=>{
+      if(sumEl) sumEl.textContent='שגיאה בטעינת streets.json.';
+    });
+    return;
+  }
+
+  const qRaw=expQuery.trim();
+  const qNorm=qRaw?searchKey(qRaw):'';
+  const locRows=STREETS.loc;
+  const cityByCode=new Map(DATA.map(d=>[d.code,d]));
+
+  // Pre-filter by everything EXCEPT category so category pill counts reflect current facets
+  const baseMatches=[];
+  const catCounts={};
+  catOrder().forEach(k=>{catCounts[k]=0});
+
+  for(let i=0;i<STREETS.st.length;i++){
+    const s=STREETS.st[i];
+    if(expSector!=='all' && s.sector!==expSector) continue;
+    if(expRarity==='unique' && s.n!==1) continue;
+    if(expRarity==='rare' && !(s.n>=2 && s.n<=10)) continue;
+    if(expRarity==='mid' && !(s.n>=11 && s.n<=40)) continue;
+    if(expRarity==='common' && s.n<41) continue;
+    if(expConf==='high' && !(s.conf!=null && s.conf>=85)) continue;
+    if(expConf==='mid' && !(s.conf!=null && s.conf>=55 && s.conf<85)) continue;
+    if(expConf==='low' && !(s.conf!=null && s.conf<55)) continue;
+    if(expConf==='vlow' && !(s.conf!=null && s.conf<40)) continue;
+    if(expConf==='custom' && expConfRange && !(s.conf!=null && s.conf>=expConfRange[0] && s.conf<=expConfRange[1])) continue;
+    if(qRaw){
+      let hit=s[0].includes(qRaw) || (qNorm && s.keys.some(k=>k.includes(qNorm)));
+      if(!hit){
+        for(let j=0;j<s[2].length;j++){
+          const o=s[2][j];
+          const li=typeof o==='number'?o:o[0];
+          if(locRows[li][1].includes(qRaw)){hit=true; break;}
+        }
+      }
+      if(!hit) continue;
+    }
+    const ck=s.cat||'other';
+    catCounts[ck]=(catCounts[ck]||0)+1;
+    baseMatches.push(i);
+  }
+
+  if(pillsEl){
+    pillsEl.innerHTML=[
+      `<button type="button" class="exp-pill${expCat==='all'?' active':''}" data-pcat="all">הכל <span class="cnt">(${fmt(baseMatches.length)})</span></button>`,
+      ...catOrder().map(k=>`<button type="button" class="exp-pill${expCat===k?' active':''}" data-pcat="${esc(k)}"><span class="cat-dot" style="background:${catColor(k)}"></span>${esc(catShortLabel(k))} <span class="cnt">(${fmt(catCounts[k]||0)})</span></button>`)
+    ].join('');
+    pillsEl.querySelectorAll('[data-pcat]').forEach(btn=>{
+      btn.onclick=()=>{expCat=btn.dataset.pcat; expPage=1; renderCategoryExplorer();};
+    });
+  }
+
+  const filtered=expCat==='all'?baseMatches:baseMatches.filter(i=>(STREETS.st[i].cat||'other')===expCat);
+  filtered.sort((ia,ib)=>{
+    const a=STREETS.st[ia], b=STREETS.st[ib];
+    if(expSort==='common') return (b.n-a.n)||a[0].localeCompare(b[0],'he');
+    if(expSort==='unique') return (a.n-b.n)||a[0].localeCompare(b[0],'he');
+    if(expSort==='conf_asc') return ((a.conf??999)-(b.conf??999))||(b.n-a.n)||a[0].localeCompare(b[0],'he');
+    if(expSort==='conf_desc') return ((b.conf??-1)-(a.conf??-1))||(b.n-a.n)||a[0].localeCompare(b[0],'he');
+    return a[0].localeCompare(b[0],'he');
+  });
+  expFilteredCache=filtered;
+
+  // Live summary & proportional distribution bar
+  let confSum=0, confN=0, uniqN=0;
+  for(const i of filtered){
+    const s=STREETS.st[i];
+    if(s.n===1) uniqN++;
+    if(s.conf!=null){confSum+=s.conf; confN++;}
+  }
+  if(sumEl){
+    const avgC=confN?(confSum/confN).toFixed(1)+'%':'—';
+    const uniqPct=filtered.length?(uniqN/filtered.length*100).toFixed(1)+'%':'0%';
+    sumEl.innerHTML=`<span>מציג <strong>${fmt(filtered.length)}</strong> מתוך ${fmt(STREETS.st.length)} שמות רחובות · ביטחון ממוצע <strong>${avgC}</strong> · ייחודיים ליישוב אחד: <strong>${uniqPct}</strong></span>`;
+  }
+  if(barEl){
+    const tot=baseMatches.length||1;
+    barEl.innerHTML=catOrder().filter(k=>(catCounts[k]||0)>0).map(k=>{
+      const pct=(catCounts[k]/tot*100);
+      return `<i style="width:${pct.toFixed(2)}%;background:${catColor(k)};opacity:${expCat==='all'||expCat===k?1:0.25}" title="${esc(catLabel(k))}: ${fmt(catCounts[k])} (${pct.toFixed(1)}%)"></i>`;
+    }).join('');
+  }
+
+  const PAGE_SIZE=50;
+  const totalPages=Math.max(1, Math.ceil(filtered.length/PAGE_SIZE));
+  if(expPage>totalPages) expPage=totalPages;
+  const start=(expPage-1)*PAGE_SIZE;
+  const slice=filtered.slice(start, start+PAGE_SIZE);
+
+  if(tb){
+    if(!slice.length){
+      tb.innerHTML='<tr><td colspan="6" class="muted" style="text-align:center;padding:1.2rem">לא נמצאו רחובות התואמים לסינון הנוכחי — נסו להרחיב את הסינון.</td></tr>';
+    }else{
+      tb.innerHTML=slice.map(idx=>{
+        const s=STREETS.st[idx];
+        const rawVars=s[1].filter(v=>v!==s[0]).slice(0,2);
+        const cmInfo=confMeta(s.conf);
+        const confHtml=s.conf!=null
+          ? `<span class="conf-cell"><span class="conf-track"><span class="conf-fill" style="width:${s.conf}%;background:${cmInfo.color}"></span></span><strong>${s.conf}%</strong> <span class="conf-tag ${cmInfo.cls}">${cmInfo.label}</span></span>`
+          : '<span class="muted">כללים</span>';
+        const secClass=s.sector==='ערבי'?'arab':s.sector==='יהודי'?'jew':s.sector==='מעורב'?'mixed':'other';
+        const sampleLocs=s[2].slice(0,3).map(o=>{
+          const li=typeof o==='number'?o:o[0];
+          const L=locRows[li];
+          const city=cityByCode.get(L[0]);
+          return city
+            ? `<button type="button" class="place-chip street-link" data-open-city="${L[0]}" style="font-size:.72rem;padding:.1rem .4rem">${esc(L[1])}</button>`
+            : `<span class="place-chip" style="font-size:.72rem;padding:.1rem .4rem">${esc(L[1])}</span>`;
+        }).join('')+(s.n>3?`<span class="place-chip more" style="font-size:.72rem;padding:.1rem .38rem">+${fmt(s.n-3)}</span>`:'');
+        return `<tr>
+          <td>
+            <button type="button" class="street-link" data-street="${esc(s[0])}" style="background:none;border:0;color:#93c5fd;font-weight:600;padding:0;font-family:inherit;font-size:.86rem;cursor:pointer;text-align:right">${esc(s[0])}</button>
+            ${rawVars.length?`<span class="exp-raw">כתיב מקורי: ${esc(rawVars.join(' · '))}</span>`:''}
+          </td>
+          <td><button type="button" data-quick-cat="${esc(s.cat||'other')}" style="background:none;border:0;padding:0;cursor:pointer">${stCatPill(s.cat||'other')}</button></td>
+          <td>${confHtml}</td>
+          <td>${nBadge(s.n)}</td>
+          <td><span class="badge ${secClass}">${esc(s.sector)}</span></td>
+          <td>${sampleLocs}</td>
+        </tr>`;
+      }).join('');
+      tb.querySelectorAll('[data-quick-cat]').forEach(b=>{
+        b.onclick=()=>{expCat=b.dataset.quickCat; expPage=1; renderCategoryExplorer();};
+      });
+    }
+  }
+
+  if(pagerEl){
+    pagerEl.innerHTML=`
+      <span>עמוד ${fmt(expPage)} מתוך ${fmt(totalPages)} (${filtered.length?`${fmt(start+1)}–${fmt(Math.min(start+PAGE_SIZE,filtered.length))}`:'0'} מתוך ${fmt(filtered.length)})</span>
+      <div class="exp-pager-btns">
+        <button type="button" class="btn subtle" id="exp-prev" ${expPage<=1?'disabled':''}>הקודם</button>
+        <button type="button" class="btn subtle" id="exp-next" ${expPage>=totalPages?'disabled':''}>הבא</button>
+      </div>`;
+    const prev=document.getElementById('exp-prev');
+    const next=document.getElementById('exp-next');
+    if(prev) prev.onclick=()=>{if(expPage>1){expPage--; renderCategoryExplorer();}};
+    if(next) next.onclick=()=>{if(expPage<totalPages){expPage++; renderCategoryExplorer();}};
+  }
+}
+
+function exportExplorerCsv(){
+  if(!STREETS||!expFilteredCache.length) return;
+  const csvEsc=v=>`"${String(v??'').replace(/"/g,'""')}"`;
+  const lines=[['שם רחוב','קטגוריה','קוד קטגוריה','ביטחון (%)','מספר יישובים','מגזר דומיננטי','יישובים לדוגמה','כתיב מקורי'].map(csvEsc).join(',')];
+  const locRows=STREETS.loc;
+  for(const idx of expFilteredCache){
+    const s=STREETS.st[idx];
+    const ck=s.cat||'other';
+    const locs=s[2].slice(0,6).map(o=>locRows[typeof o==='number'?o:o[0]][1]).join(' | ');
+    const vars=s[1].filter(v=>v!==s[0]).slice(0,4).join(' | ');
+    lines.push([s[0],catLabel(ck),ck,s.conf??'',s.n,s.sector,locs,vars].map(csvEsc).join(','));
+  }
+  const blob=new Blob(['﻿'+lines.join('\n')],{type:'text/csv;charset=utf-8'});
+  const url=URL.createObjectURL(blob);
+  const a=document.createElement('a');
+  a.href=url;
+  a.download=`israel-streets-${expCat}-${new Date().toISOString().slice(0,10)}.csv`;
+  document.body.appendChild(a);
+  a.click();
+  document.body.removeChild(a);
+  setTimeout(()=>URL.revokeObjectURL(url),1000);
 }
 
 function updateSortHeaders(){
@@ -2636,6 +3197,10 @@ async function main(){
           <button type="button" data-color="sector">צבע לפי מגזר</button>
           <button type="button" data-color="category">צבע לפי קטגוריה</button>
         </div>
+        <select id="map-cat-focus" style="display:none" aria-label="מיקוד קטגוריה במפה">
+          <option value="__top__">קטגוריה מובילה (כל הקטגוריות)</option>
+          ${catOrder().map(k=>`<option value="${esc(k)}">עוצמת ${esc(catLabel(k))} (%)</option>`).join('')}
+        </select>
       </div>
     </div>
     <div class="map-layout">
@@ -2719,7 +3284,7 @@ async function main(){
       </div>
       <div class="cat-subcard">
         <h3>היחסים בין המגזרים (100% מוערם)</h3>
-        <p class="muted">חלקן של כל 7 הקטגוריות מתוך סך הרחובות בכל מגזר (למ״ס).</p>
+        <p class="muted">חלקן של כל ${catOrder().length} הקטגוריות מתוך סך הרחובות בכל מגזר (למ״ס).</p>
         <div class="cat-stacked-wrap"><canvas id="cCatSectors"></canvas></div>
         <div class="cat-legend-list" id="cat-sec-legend"></div>
       </div>
@@ -2789,6 +3354,120 @@ async function main(){
           <div class="cmp-diff-wrap"><canvas id="cCmpDiff"></canvas></div>
         </div>
       </div>
+    </div>
+
+    <hr class="cmp-divider">
+    <div id="cat-leaderboard">
+      <div class="cat-block-head">
+        <div>
+          <h3 style="margin:0;color:var(--text)">דירוג יישובים לפי קטגוריה</h3>
+          <p class="muted" id="cat-lb-sub" style="margin:.15rem 0 0"></p>
+        </div>
+        <button type="button" class="btn subtle" id="cat-lb-to-exp" style="font-size:.79rem">חקור רחובות הקטגוריה ←</button>
+      </div>
+      <div class="cat-lb-controls">
+        <select id="cat-lb-cat" aria-label="בחירת קטגוריה לדירוג יישובים">
+          ${catOrder().map(k=>`<option value="${esc(k)}">${esc(catLabel(k))}</option>`).join('')}
+        </select>
+        <select id="cat-lb-sec" aria-label="סינון מגזר בדירוג קטגוריה">
+          <option value="all">כל המגזרים</option>
+          <option value="יהודי">יהודי</option>
+          <option value="ערבי">ערבי</option>
+          <option value="מעורב">מעורב</option>
+        </select>
+        <select id="cat-lb-min" aria-label="מינימום רחובות בדירוג קטגוריה">
+          <option value="5">5+ רחובות</option>
+          <option value="30" selected>30+ רחובות</option>
+          <option value="100">100+ רחובות</option>
+        </select>
+        <div class="seg-btns xs" id="cat-lb-dir" role="group" aria-label="כיוון דירוג">
+          <button type="button" data-dir="top" class="active">המובילות</button>
+          <button type="button" data-dir="bottom">הנמוכות</button>
+        </div>
+      </div>
+      <div class="cat-lb-wrap"><canvas id="cCatLeaders"></canvas></div>
+    </div>
+
+    <hr class="cmp-divider">
+    <div id="cat-diagnostics">
+      <div class="cat-block-head">
+        <div>
+          <h3 style="margin:0;color:var(--text)">אבחון ואיכות הסיווג (Gemini Decision 2)</h3>
+          <p class="muted" style="margin:.15rem 0 0">התפלגות ציוני הביטחון וניתוח עומק לכל 22,112 שמות הרחובות — לחצו על עמודה או שורה לסינון בחוקר.</p>
+        </div>
+      </div>
+      <div class="cat-diag-grid">
+        <div class="cat-subcard">
+          <h3>התפלגות ביטחון המודל</h3>
+          <p class="muted" style="margin:0;font-size:.79rem">לחצו על עמודה כדי לצפות בשמות שבאחוזון הביטחון הזה.</p>
+          <div class="cat-hist-wrap"><canvas id="cCatConfHist"></canvas></div>
+        </div>
+        <div class="cat-subcard">
+          <h3>מדדי עומק לפי קטגוריה (כל 823 היישובים)</h3>
+          <div class="table-wrap" style="margin-top:.2rem">
+            <table class="cat-depth-table">
+              <thead><tr><th>קטגוריה</th><th>שמות ייחודיים</th><th>מופעים</th><th>% ביישוב יחיד</th><th>ביטחון ממוצע</th><th></th></tr></thead>
+              <tbody id="cat-depth-tb"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <hr class="cmp-divider">
+    <div id="cat-explorer">
+      <div class="cat-block-head">
+        <div>
+          <h3 style="margin:0;color:var(--text)">חוקר סיווגי הרחובות (22,112 שמות)</h3>
+          <p class="muted" style="margin:.15rem 0 0">סננו, חפשו ובדקו כל שם רחוב, ציון ביטחון, נדירות ומגזר — כולל איתור שמות גבוליים וייצוא CSV.</p>
+        </div>
+        <div style="display:flex;gap:.4rem;flex-wrap:wrap">
+          <button type="button" class="btn subtle" id="exp-audit-btn" title="הצגת שמות עם ביטחון גבולי מהנפוצים ביותר">בדיקת גבוליים (מתחת ל־55%)</button>
+          <button type="button" class="btn subtle" id="exp-csv" title="ייצוא הרשימה המסוננת לקובץ CSV">⬇ ייצוא CSV</button>
+          <button type="button" class="btn subtle" id="exp-reset">איפוס</button>
+        </div>
+      </div>
+      <div class="exp-pills" id="exp-cat-pills"></div>
+      <div class="exp-filters">
+        <input id="exp-q" type="search" placeholder="חיפוש שם רחוב, כתיב מקורי או יישוב..." aria-label="חיפוש בחוקר הרחובות">
+        <select id="exp-sec" aria-label="סינון מגזר בחוקר">
+          <option value="all">כל המגזרים</option>
+          <option value="יהודי">יהודי</option>
+          <option value="ערבי">ערבי</option>
+          <option value="מעורב">מעורב</option>
+          <option value="קטן">יישובים קטנים</option>
+        </select>
+        <select id="exp-rarity" aria-label="סינון שכיחות בחוקר">
+          <option value="all">כל השכיחויות</option>
+          <option value="unique">ייחודי (יישוב 1)</option>
+          <option value="rare">נדיר (2–10 יישובים)</option>
+          <option value="mid">בינוני (11–40 יישובים)</option>
+          <option value="common">נפוץ (41+ יישובים)</option>
+        </select>
+        <select id="exp-conf" aria-label="סינון ביטחון מודל בחוקר">
+          <option value="all">כל רמות הביטחון</option>
+          <option value="high">ביטחון גבוה (85%+)</option>
+          <option value="mid">ביטחון בינוני (55%–84%)</option>
+          <option value="low">גבולי לבדיקה (מתחת ל־55%)</option>
+          <option value="vlow">נמוך מאוד (מתחת ל־40%)</option>
+        </select>
+        <select id="exp-sort" aria-label="מיון בחוקר">
+          <option value="common">הנפוצים ביותר</option>
+          <option value="unique">הייחודיים ביותר</option>
+          <option value="conf_asc">ביטחון: נמוך → גבוה (לבדיקה)</option>
+          <option value="conf_desc">ביטחון: גבוה → נמוך</option>
+          <option value="alpha">סדר א–ב</option>
+        </select>
+      </div>
+      <div class="exp-summary" id="exp-summary"></div>
+      <div class="exp-dist-bar" id="exp-dist-bar"></div>
+      <div class="table-wrap">
+        <table id="exp-table">
+          <thead><tr><th>שם רחוב</th><th>קטגוריה</th><th>ביטחון מודל</th><th>שכיחות</th><th>מגזר</th><th>יישובים לדוגמה</th></tr></thead>
+          <tbody id="exp-tb"></tbody>
+        </table>
+      </div>
+      <div class="exp-pager" id="exp-pager"></div>
     </div>
   </section>`:''}
 
@@ -2934,12 +3613,22 @@ async function main(){
     clearStreet({redraw:false,resetView:false});
     mapMinStreets=5;
     mapSector='all';
+    mapCatFocus='__top__';
     selectedMapCity=null;
     minSlider.value='5';
     document.getElementById('map-sector').value='all';
+    const mcf=document.getElementById('map-cat-focus');
+    if(mcf) mcf.value='__top__';
     if(mapObj) mapObj.setView([31.65,34.95],8);
     updateMap();
   };
+  const mapCatFocusSel=document.getElementById('map-cat-focus');
+  if(mapCatFocusSel){
+    mapCatFocusSel.onchange=()=>{
+      mapCatFocus=mapCatFocusSel.value;
+      updateMap();
+    };
+  }
 
   // Mobile: collapsible filter panel
   const filterToggle=document.getElementById('map-filter-toggle');
@@ -3012,6 +3701,52 @@ async function main(){
     };
   });
 
+  // Category city leaderboard controls
+  const lbCatSel=document.getElementById('cat-lb-cat');
+  const lbSecSel=document.getElementById('cat-lb-sec');
+  const lbMinSel=document.getElementById('cat-lb-min');
+  if(lbCatSel) lbCatSel.onchange=()=>{lbCat=lbCatSel.value; rebuildCategoryLeaderboard();};
+  if(lbSecSel) lbSecSel.onchange=()=>{lbSector=lbSecSel.value; rebuildCategoryLeaderboard();};
+  if(lbMinSel) lbMinSel.onchange=()=>{lbMinStreets=Number(lbMinSel.value); rebuildCategoryLeaderboard();};
+  document.querySelectorAll('#cat-lb-dir button').forEach(btn=>{
+    btn.onclick=()=>{
+      lbDir=btn.dataset.dir;
+      document.querySelectorAll('#cat-lb-dir button').forEach(b=>b.classList.toggle('active',b===btn));
+      rebuildCategoryLeaderboard();
+    };
+  });
+  const lbToExp=document.getElementById('cat-lb-to-exp');
+  if(lbToExp) lbToExp.onclick=()=>jumpToExplorer({cat:lbCat, sector:lbSector==='all'?'all':lbSector});
+
+  // Street Classification Explorer controls
+  let expTimer=null;
+  const expQ=document.getElementById('exp-q');
+  if(expQ) expQ.oninput=()=>{
+    expQuery=expQ.value;
+    expPage=1;
+    clearTimeout(expTimer);
+    expTimer=setTimeout(renderCategoryExplorer, 140);
+  };
+  const expSecEl=document.getElementById('exp-sec');
+  if(expSecEl) expSecEl.onchange=()=>{expSector=expSecEl.value; expPage=1; renderCategoryExplorer();};
+  const expRarEl=document.getElementById('exp-rarity');
+  if(expRarEl) expRarEl.onchange=()=>{expRarity=expRarEl.value; expPage=1; renderCategoryExplorer();};
+  const expConfEl=document.getElementById('exp-conf');
+  if(expConfEl) expConfEl.onchange=()=>{
+    expConf=expConfEl.value;
+    if(expConf!=='custom') expConfRange=null;
+    expPage=1;
+    renderCategoryExplorer();
+  };
+  const expSortEl=document.getElementById('exp-sort');
+  if(expSortEl) expSortEl.onchange=()=>{expSort=expSortEl.value; expPage=1; renderCategoryExplorer();};
+  const expAuditBtn=document.getElementById('exp-audit-btn');
+  if(expAuditBtn) expAuditBtn.onclick=()=>jumpToExplorer({cat:'all', conf:'low', sort:'common', q:''});
+  const expCsvBtn=document.getElementById('exp-csv');
+  if(expCsvBtn) expCsvBtn.onclick=exportExplorerCsv;
+  const expResetBtn=document.getElementById('exp-reset');
+  if(expResetBtn) expResetBtn.onclick=()=>jumpToExplorer({cat:'all', sector:'all', rarity:'all', conf:'all', sort:'common', q:''});
+
   document.querySelectorAll('thead th.sortable').forEach(th=>{
     th.onclick=()=>{
       const col=th.dataset.col;
@@ -3067,8 +3802,19 @@ async function main(){
     };
   });
 
+  const exCatSel=document.getElementById('ex-cat-filter');
+  const filteredExamples=()=>exCatFilter==='all'?EXAMPLES:EXAMPLES.filter(e=>(e.category||'other')===exCatFilter);
+  if(exCatSel){
+    exCatSel.innerHTML=`<option value="all">כל הקטגוריות</option>`
+      +catOrder().map(k=>`<option value="${esc(k)}">${esc(catLabel(k))}</option>`).join('');
+    exCatSel.onchange=()=>{
+      exCatFilter=exCatSel.value;
+      PICKED=pickExamples(filteredExamples());
+      renderExamples();
+    };
+  }
   document.getElementById('shuffle-ex').onclick=()=>{
-    PICKED=pickExamples(EXAMPLES);
+    PICKED=pickExamples(filteredExamples());
     renderExamples();
   };
 

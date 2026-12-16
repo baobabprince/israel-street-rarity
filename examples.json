@@ -21,7 +21,8 @@
     "weight_log": 0.17,
     "weight_sqrt": 0.131,
     "weight_norm_idf": 0.395,
-    "unique": false
+    "unique": false,
+    "category": "persons"
   },
   {
     "name": "מתחם הרכבת",
@@ -34,7 +35,8 @@
     "weight_log": 1.0,
     "weight_sqrt": 1.0,
     "weight_norm_idf": 1.0,
-    "unique": true
+    "unique": true,
+    "category": "landmarks"
   },
   {
     "name": "הנס גלנר",
@@ -47,7 +49,8 @@
     "weight_log": 1.0,
     "weight_sqrt": 1.0,
     "weight_norm_idf": 1.0,
-    "unique": true
+    "unique": true,
+    "category": "persons"
   },
   {
     "name": "זוחל",
@@ -60,7 +63,8 @@
     "weight_log": 1.0,
     "weight_sqrt": 1.0,
     "weight_norm_idf": 1.0,
-    "unique": true
+    "unique": true,
+    "category": "nature"
   },
   {
     "name": "אבא נעמת",
@@ -73,7 +77,8 @@
     "weight_log": 1.0,
     "weight_sqrt": 1.0,
     "weight_norm_idf": 1.0,
-    "unique": true
+    "unique": true,
+    "category": "tradition"
   },
   {
     "name": "כרמל צור יגאל",
@@ -86,7 +91,8 @@
     "weight_log": 1.0,
     "weight_sqrt": 1.0,
     "weight_norm_idf": 1.0,
-    "unique": true
+    "unique": true,
+    "category": "geography"
   },
   {
     "name": "מצליח",
@@ -99,7 +105,8 @@
     "weight_log": 1.0,
     "weight_sqrt": 1.0,
     "weight_norm_idf": 1.0,
-    "unique": true
+    "unique": true,
+    "category": "persons"
   },
   {
     "name": "מבצע דקל",
@@ -115,7 +122,8 @@
     "weight_log": 0.431,
     "weight_sqrt": 0.5,
     "weight_norm_idf": 0.793,
-    "unique": false
+    "unique": false,
+    "category": "security"
   },
   {
     "name": "פאנוס",
@@ -128,7 +136,8 @@
     "weight_log": 1.0,
     "weight_sqrt": 1.0,
     "weight_norm_idf": 1.0,
-    "unique": true
+    "unique": true,
+    "category": "landmarks"
   },
   {
     "name": "אלגוז",
@@ -141,7 +150,8 @@
     "weight_log": 1.0,
     "weight_sqrt": 1.0,
     "weight_norm_idf": 1.0,
-    "unique": true
+    "unique": true,
+    "category": "nature"
   },
   {
     "name": "בית רומנו",
@@ -154,7 +164,8 @@
     "weight_log": 1.0,
     "weight_sqrt": 1.0,
     "weight_norm_idf": 1.0,
-    "unique": true
+    "unique": true,
+    "category": "landmarks"
   },
   {
     "name": "קריית היובל",
@@ -167,7 +178,8 @@
     "weight_log": 1.0,
     "weight_sqrt": 1.0,
     "weight_norm_idf": 1.0,
-    "unique": true
+    "unique": true,
+    "category": "landmarks"
   },
   {
     "name": "אודם",
@@ -191,7 +203,8 @@
     "weight_log": 0.159,
     "weight_sqrt": 0.114,
     "weight_norm_idf": 0.353,
-    "unique": false
+    "unique": false,
+    "category": "culture"
   },
   {
     "name": "ביצ׳אצ׳ו אברהם",
@@ -204,7 +217,8 @@
     "weight_log": 1.0,
     "weight_sqrt": 1.0,
     "weight_norm_idf": 1.0,
-    "unique": true
+    "unique": true,
+    "category": "persons"
   },
   {
     "name": "אלבלאן",
@@ -220,7 +234,8 @@
     "weight_log": 0.431,
     "weight_sqrt": 0.5,
     "weight_norm_idf": 0.793,
-    "unique": false
+    "unique": false,
+    "category": "landmarks"
   },
   {
     "name": "בני אמדורסקי",
@@ -234,7 +249,8 @@
     "weight_log": 0.631,
     "weight_sqrt": 0.707,
     "weight_norm_idf": 0.897,
-    "unique": false
+    "unique": false,
+    "category": "persons"
   },
   {
     "name": "המרעה",
@@ -248,7 +264,8 @@
     "weight_log": 0.631,
     "weight_sqrt": 0.707,
     "weight_norm_idf": 0.897,
-    "unique": false
+    "unique": false,
+    "category": "work_agri"
   },
   {
     "name": "הערבה",
@@ -272,7 +289,8 @@
     "weight_log": 0.14,
     "weight_sqrt": 0.084,
     "weight_norm_idf": 0.263,
-    "unique": false
+    "unique": false,
+    "category": "geography"
   },
   {
     "name": "רמב״ם",
@@ -296,7 +314,8 @@
     "weight_log": 0.169,
     "weight_sqrt": 0.129,
     "weight_norm_idf": 0.39,
-    "unique": false
+    "unique": false,
+    "category": "tradition"
   },
   {
     "name": "עומר בן עבד אלעזיר",
@@ -309,7 +328,8 @@
     "weight_log": 1.0,
     "weight_sqrt": 1.0,
     "weight_norm_idf": 1.0,
-    "unique": true
+    "unique": true,
+    "category": "tradition"
   },
   {
     "name": "אלשאחוט",
@@ -323,7 +343,8 @@
     "weight_log": 0.631,
     "weight_sqrt": 0.707,
     "weight_norm_idf": 0.897,
-    "unique": false
+    "unique": false,
+    "category": "work_agri"
   },
   {
     "name": "ארגון צבאי לאומי",
@@ -347,7 +368,8 @@
     "weight_log": 0.174,
     "weight_sqrt": 0.137,
     "weight_norm_idf": 0.409,
-    "unique": false
+    "unique": false,
+    "category": "security"
   },
   {
     "name": "מרכז עסקים דרום",
@@ -360,7 +382,8 @@
     "weight_log": 1.0,
     "weight_sqrt": 1.0,
     "weight_norm_idf": 1.0,
-    "unique": true
+    "unique": true,
+    "category": "landmarks"
   },
   {
     "name": "מר אליאס",
@@ -374,7 +397,8 @@
     "weight_log": 0.631,
     "weight_sqrt": 0.707,
     "weight_norm_idf": 0.897,
-    "unique": false
+    "unique": false,
+    "category": "tradition"
   },
   {
     "name": "רומא",
@@ -389,7 +413,8 @@
     "weight_log": 0.5,
     "weight_sqrt": 0.577,
     "weight_norm_idf": 0.836,
-    "unique": false
+    "unique": false,
+    "category": "geography"
   },
   {
     "name": "שיזף",
@@ -413,7 +438,8 @@
     "weight_log": 0.162,
     "weight_sqrt": 0.118,
     "weight_norm_idf": 0.363,
-    "unique": false
+    "unique": false,
+    "category": "nature"
   },
   {
     "name": "הכרמל",
@@ -437,7 +463,8 @@
     "weight_log": 0.154,
     "weight_sqrt": 0.106,
     "weight_norm_idf": 0.331,
-    "unique": false
+    "unique": false,
+    "category": "geography"
   },
   {
     "name": "אל מסלא",
@@ -450,7 +477,8 @@
     "weight_log": 1.0,
     "weight_sqrt": 1.0,
     "weight_norm_idf": 1.0,
-    "unique": true
+    "unique": true,
+    "category": "landmarks"
   },
   {
     "name": "שוהם",
@@ -474,7 +502,8 @@
     "weight_log": 0.168,
     "weight_sqrt": 0.128,
     "weight_norm_idf": 0.388,
-    "unique": false
+    "unique": false,
+    "category": "culture"
   },
   {
     "name": "התפוח",
@@ -498,7 +527,8 @@
     "weight_log": 0.168,
     "weight_sqrt": 0.128,
     "weight_norm_idf": 0.388,
-    "unique": false
+    "unique": false,
+    "category": "nature"
   },
   {
     "name": "יז כ שלם",
@@ -511,7 +541,8 @@
     "weight_log": 1.0,
     "weight_sqrt": 1.0,
     "weight_norm_idf": 1.0,
-    "unique": true
+    "unique": true,
+    "category": "other"
   },
   {
     "name": "תהילה מטמון",
@@ -524,7 +555,8 @@
     "weight_log": 1.0,
     "weight_sqrt": 1.0,
     "weight_norm_idf": 1.0,
-    "unique": true
+    "unique": true,
+    "category": "persons"
   },
   {
     "name": "חרצית",
@@ -548,7 +580,8 @@
     "weight_log": 0.154,
     "weight_sqrt": 0.107,
     "weight_norm_idf": 0.333,
-    "unique": false
+    "unique": false,
+    "category": "nature"
   },
   {
     "name": "אופירה",
@@ -570,7 +603,8 @@
     "weight_log": 0.289,
     "weight_sqrt": 0.316,
     "weight_norm_idf": 0.657,
-    "unique": false
+    "unique": false,
+    "category": "geography"
   },
   {
     "name": "שדי חמד",
@@ -583,7 +617,8 @@
     "weight_log": 1.0,
     "weight_sqrt": 1.0,
     "weight_norm_idf": 1.0,
-    "unique": true
+    "unique": true,
+    "category": "tradition"
   },
   {
     "name": "עפרה",
@@ -597,7 +632,8 @@
     "weight_log": 0.631,
     "weight_sqrt": 0.707,
     "weight_norm_idf": 0.897,
-    "unique": false
+    "unique": false,
+    "category": "geography"
   },
   {
     "name": "א סוידיה",
@@ -610,7 +646,8 @@
     "weight_log": 1.0,
     "weight_sqrt": 1.0,
     "weight_norm_idf": 1.0,
-    "unique": true
+    "unique": true,
+    "category": "geography"
   },
   {
     "name": "אדיר",
@@ -627,7 +664,8 @@
     "weight_log": 0.387,
     "weight_sqrt": 0.447,
     "weight_norm_idf": 0.76,
-    "unique": false
+    "unique": false,
+    "category": "culture"
   },
   {
     "name": "ארבל",
@@ -651,7 +689,8 @@
     "weight_log": 0.175,
     "weight_sqrt": 0.139,
     "weight_norm_idf": 0.411,
-    "unique": false
+    "unique": false,
+    "category": "geography"
   },
   {
     "name": "אבו ח׳יאל",
@@ -664,7 +703,8 @@
     "weight_log": 1.0,
     "weight_sqrt": 1.0,
     "weight_norm_idf": 1.0,
-    "unique": true
+    "unique": true,
+    "category": "persons"
   },
   {
     "name": "הרתך",
@@ -681,7 +721,8 @@
     "weight_log": 0.387,
     "weight_sqrt": 0.447,
     "weight_norm_idf": 0.76,
-    "unique": false
+    "unique": false,
+    "category": "work_agri"
   },
   {
     "name": "אל ביק",
@@ -694,7 +735,8 @@
     "weight_log": 1.0,
     "weight_sqrt": 1.0,
     "weight_norm_idf": 1.0,
-    "unique": true
+    "unique": true,
+    "category": "geography"
   },
   {
     "name": "עין זיוון",
@@ -708,7 +750,8 @@
     "weight_log": 0.631,
     "weight_sqrt": 0.707,
     "weight_norm_idf": 0.897,
-    "unique": false
+    "unique": false,
+    "category": "geography"
   },
   {
     "name": "אנדרסן",
@@ -722,7 +765,8 @@
     "weight_log": 0.631,
     "weight_sqrt": 0.707,
     "weight_norm_idf": 0.897,
-    "unique": false
+    "unique": false,
+    "category": "persons"
   },
   {
     "name": "אלעולום",
@@ -737,7 +781,8 @@
     "weight_log": 0.5,
     "weight_sqrt": 0.577,
     "weight_norm_idf": 0.836,
-    "unique": false
+    "unique": false,
+    "category": "culture"
   },
   {
     "name": "השדרה הטמפלרית",
@@ -750,7 +795,8 @@
     "weight_log": 1.0,
     "weight_sqrt": 1.0,
     "weight_norm_idf": 1.0,
-    "unique": true
+    "unique": true,
+    "category": "landmarks"
   },
   {
     "name": "התבור",
@@ -774,7 +820,8 @@
     "weight_log": 0.16,
     "weight_sqrt": 0.115,
     "weight_norm_idf": 0.357,
-    "unique": false
+    "unique": false,
+    "category": "geography"
   },
   {
     "name": "אריה לייב הלר",
@@ -788,7 +835,8 @@
     "weight_log": 0.631,
     "weight_sqrt": 0.707,
     "weight_norm_idf": 0.897,
-    "unique": false
+    "unique": false,
+    "category": "tradition"
   },
   {
     "name": "ג׳ורת אלסלמון",
@@ -801,7 +849,8 @@
     "weight_log": 1.0,
     "weight_sqrt": 1.0,
     "weight_norm_idf": 1.0,
-    "unique": true
+    "unique": true,
+    "category": "geography"
   },
   {
     "name": "הגדי",
@@ -816,7 +865,8 @@
     "weight_log": 0.5,
     "weight_sqrt": 0.577,
     "weight_norm_idf": 0.836,
-    "unique": false
+    "unique": false,
+    "category": "nature"
   },
   {
     "name": "חוואש",
@@ -829,7 +879,8 @@
     "weight_log": 1.0,
     "weight_sqrt": 1.0,
     "weight_norm_idf": 1.0,
-    "unique": true
+    "unique": true,
+    "category": "persons"
   },
   {
     "name": "אוניברסיטת ב גוריון",
@@ -842,7 +893,8 @@
     "weight_log": 1.0,
     "weight_sqrt": 1.0,
     "weight_norm_idf": 1.0,
-    "unique": true
+    "unique": true,
+    "category": "landmarks"
   },
   {
     "name": "נחל צאלים",
@@ -866,7 +918,8 @@
     "weight_log": 0.27,
     "weight_sqrt": 0.289,
     "weight_norm_idf": 0.63,
-    "unique": false
+    "unique": false,
+    "category": "geography"
   },
   {
     "name": "מעיין הגיחון",
@@ -879,7 +932,8 @@
     "weight_log": 1.0,
     "weight_sqrt": 1.0,
     "weight_norm_idf": 1.0,
-    "unique": true
+    "unique": true,
+    "category": "geography"
   },
   {
     "name": "אלאס",
@@ -893,7 +947,8 @@
     "weight_log": 0.631,
     "weight_sqrt": 0.707,
     "weight_norm_idf": 0.897,
-    "unique": false
+    "unique": false,
+    "category": "nature"
   },
   {
     "name": "האשל",
@@ -917,7 +972,8 @@
     "weight_log": 0.151,
     "weight_sqrt": 0.101,
     "weight_norm_idf": 0.315,
-    "unique": false
+    "unique": false,
+    "category": "nature"
   },
   {
     "name": "סחלב",
@@ -941,7 +997,8 @@
     "weight_log": 0.167,
     "weight_sqrt": 0.126,
     "weight_norm_idf": 0.383,
-    "unique": false
+    "unique": false,
+    "category": "nature"
   },
   {
     "name": "מצפה נפתלי",
@@ -954,7 +1011,8 @@
     "weight_log": 1.0,
     "weight_sqrt": 1.0,
     "weight_norm_idf": 1.0,
-    "unique": true
+    "unique": true,
+    "category": "geography"
   },
   {
     "name": "החצב",
@@ -978,7 +1036,8 @@
     "weight_log": 0.144,
     "weight_sqrt": 0.09,
     "weight_norm_idf": 0.283,
-    "unique": false
+    "unique": false,
+    "category": "nature"
   },
   {
     "name": "ברכה חבס",
@@ -991,7 +1050,8 @@
     "weight_log": 1.0,
     "weight_sqrt": 1.0,
     "weight_norm_idf": 1.0,
-    "unique": true
+    "unique": true,
+    "category": "persons"
   },
   {
     "name": "ניר",
@@ -1008,7 +1068,8 @@
     "weight_log": 0.387,
     "weight_sqrt": 0.447,
     "weight_norm_idf": 0.76,
-    "unique": false
+    "unique": false,
+    "category": "work_agri"
   },
   {
     "name": "חיות צבי פרץ",
@@ -1021,7 +1082,8 @@
     "weight_log": 1.0,
     "weight_sqrt": 1.0,
     "weight_norm_idf": 1.0,
-    "unique": true
+    "unique": true,
+    "category": "persons"
   },
   {
     "name": "שאול חרנם",
@@ -1034,7 +1096,8 @@
     "weight_log": 1.0,
     "weight_sqrt": 1.0,
     "weight_norm_idf": 1.0,
-    "unique": true
+    "unique": true,
+    "category": "persons"
   },
   {
     "name": "אל ימאמה",
@@ -1052,7 +1115,8 @@
     "weight_log": 0.356,
     "weight_sqrt": 0.408,
     "weight_norm_idf": 0.733,
-    "unique": false
+    "unique": false,
+    "category": "nature"
   },
   {
     "name": "שערי תורה",
@@ -1066,7 +1130,8 @@
     "weight_log": 0.631,
     "weight_sqrt": 0.707,
     "weight_norm_idf": 0.897,
-    "unique": false
+    "unique": false,
+    "category": "tradition"
   },
   {
     "name": "דוכיפת",
@@ -1090,7 +1155,8 @@
     "weight_log": 0.16,
     "weight_sqrt": 0.115,
     "weight_norm_idf": 0.357,
-    "unique": false
+    "unique": false,
+    "category": "nature"
   },
   {
     "name": "יהודית ומשה שמעוני",
@@ -1103,7 +1169,8 @@
     "weight_log": 1.0,
     "weight_sqrt": 1.0,
     "weight_norm_idf": 1.0,
-    "unique": true
+    "unique": true,
+    "category": "persons"
   },
   {
     "name": "יהלום",
@@ -1127,7 +1194,8 @@
     "weight_log": 0.163,
     "weight_sqrt": 0.12,
     "weight_norm_idf": 0.369,
-    "unique": false
+    "unique": false,
+    "category": "culture"
   },
   {
     "name": "אלברק",
@@ -1141,7 +1209,8 @@
     "weight_log": 0.631,
     "weight_sqrt": 0.707,
     "weight_norm_idf": 0.897,
-    "unique": false
+    "unique": false,
+    "category": "nature"
   },
   {
     "name": "ברל",
@@ -1155,7 +1224,8 @@
     "weight_log": 0.631,
     "weight_sqrt": 0.707,
     "weight_norm_idf": 0.897,
-    "unique": false
+    "unique": false,
+    "category": "persons"
   },
   {
     "name": "זהר חסן",
@@ -1168,7 +1238,8 @@
     "weight_log": 1.0,
     "weight_sqrt": 1.0,
     "weight_norm_idf": 1.0,
-    "unique": true
+    "unique": true,
+    "category": "persons"
   },
   {
     "name": "עברי",
@@ -1181,7 +1252,8 @@
     "weight_log": 1.0,
     "weight_sqrt": 1.0,
     "weight_norm_idf": 1.0,
-    "unique": true
+    "unique": true,
+    "category": "persons"
   },
   {
     "name": "אלכסנדר זרחין",
@@ -1195,7 +1267,8 @@
     "weight_log": 0.631,
     "weight_sqrt": 0.707,
     "weight_norm_idf": 0.897,
-    "unique": false
+    "unique": false,
+    "category": "persons"
   },
   {
     "name": "עירית",
@@ -1219,7 +1292,8 @@
     "weight_log": 0.174,
     "weight_sqrt": 0.137,
     "weight_norm_idf": 0.409,
-    "unique": false
+    "unique": false,
+    "category": "nature"
   },
   {
     "name": "עליאש מרדכי",
@@ -1232,7 +1306,8 @@
     "weight_log": 1.0,
     "weight_sqrt": 1.0,
     "weight_norm_idf": 1.0,
-    "unique": true
+    "unique": true,
+    "category": "persons"
   },
   {
     "name": "א נסמה",
@@ -1245,7 +1320,8 @@
     "weight_log": 1.0,
     "weight_sqrt": 1.0,
     "weight_norm_idf": 1.0,
-    "unique": true
+    "unique": true,
+    "category": "nature"
   },
   {
     "name": "פלומר",
@@ -1260,7 +1336,8 @@
     "weight_log": 0.5,
     "weight_sqrt": 0.577,
     "weight_norm_idf": 0.836,
-    "unique": false
+    "unique": false,
+    "category": "persons"
   },
   {
     "name": "ארץ שעלים",
@@ -1273,7 +1350,8 @@
     "weight_log": 1.0,
     "weight_sqrt": 1.0,
     "weight_norm_idf": 1.0,
-    "unique": true
+    "unique": true,
+    "category": "geography"
   },
   {
     "name": "דיבולט",
@@ -1286,7 +1364,8 @@
     "weight_log": 1.0,
     "weight_sqrt": 1.0,
     "weight_norm_idf": 1.0,
-    "unique": true
+    "unique": true,
+    "category": "persons"
   },
   {
     "name": "נורית",
@@ -1310,7 +1389,8 @@
     "weight_log": 0.151,
     "weight_sqrt": 0.101,
     "weight_norm_idf": 0.315,
-    "unique": false
+    "unique": false,
+    "category": "nature"
   },
   {
     "name": "חיוואי",
@@ -1324,7 +1404,8 @@
     "weight_log": 0.631,
     "weight_sqrt": 0.707,
     "weight_norm_idf": 0.897,
-    "unique": false
+    "unique": false,
+    "category": "nature"
   },
   {
     "name": "סוסיא",
@@ -1337,7 +1418,8 @@
     "weight_log": 1.0,
     "weight_sqrt": 1.0,
     "weight_norm_idf": 1.0,
-    "unique": true
+    "unique": true,
+    "category": "geography"
   },
   {
     "name": "הגולן",
@@ -1361,7 +1443,8 @@
     "weight_log": 0.17,
     "weight_sqrt": 0.131,
     "weight_norm_idf": 0.395,
-    "unique": false
+    "unique": false,
+    "category": "geography"
   },
   {
     "name": "אליעקובי",
@@ -1374,7 +1457,8 @@
     "weight_log": 1.0,
     "weight_sqrt": 1.0,
     "weight_norm_idf": 1.0,
-    "unique": true
+    "unique": true,
+    "category": "tradition"
   },
   {
     "name": "אל בראעם",
@@ -1388,7 +1472,8 @@
     "weight_log": 0.631,
     "weight_sqrt": 0.707,
     "weight_norm_idf": 0.897,
-    "unique": false
+    "unique": false,
+    "category": "nature"
   },
   {
     "name": "גלעד",
@@ -1412,7 +1497,8 @@
     "weight_log": 0.171,
     "weight_sqrt": 0.132,
     "weight_norm_idf": 0.398,
-    "unique": false
+    "unique": false,
+    "category": "geography"
   },
   {
     "name": "אל בואסל",
@@ -1425,7 +1511,8 @@
     "weight_log": 1.0,
     "weight_sqrt": 1.0,
     "weight_norm_idf": 1.0,
-    "unique": true
+    "unique": true,
+    "category": "persons"
   },
   {
     "name": "עומר אל ח׳יאם",
@@ -1439,7 +1526,8 @@
     "weight_log": 0.631,
     "weight_sqrt": 0.707,
     "weight_norm_idf": 0.897,
-    "unique": false
+    "unique": false,
+    "category": "persons"
   },
   {
     "name": "האגוז",
@@ -1463,7 +1551,8 @@
     "weight_log": 0.151,
     "weight_sqrt": 0.102,
     "weight_norm_idf": 0.319,
-    "unique": false
+    "unique": false,
+    "category": "nature"
   },
   {
     "name": "הירדן",
@@ -1487,7 +1576,8 @@
     "weight_log": 0.16,
     "weight_sqrt": 0.115,
     "weight_norm_idf": 0.357,
-    "unique": false
+    "unique": false,
+    "category": "geography"
   },
   {
     "name": "דוד רזניק",
@@ -1501,7 +1591,8 @@
     "weight_log": 0.631,
     "weight_sqrt": 0.707,
     "weight_norm_idf": 0.897,
-    "unique": false
+    "unique": false,
+    "category": "persons"
   },
   {
     "name": "זלפה",
@@ -1515,7 +1606,8 @@
     "weight_log": 0.631,
     "weight_sqrt": 0.707,
     "weight_norm_idf": 0.897,
-    "unique": false
+    "unique": false,
+    "category": "geography"
   },
   {
     "name": "הפריון",
@@ -1529,7 +1621,8 @@
     "weight_log": 0.631,
     "weight_sqrt": 0.707,
     "weight_norm_idf": 0.897,
-    "unique": false
+    "unique": false,
+    "category": "work_agri"
   },
   {
     "name": "אמיל תומא",
@@ -1544,7 +1637,8 @@
     "weight_log": 0.5,
     "weight_sqrt": 0.577,
     "weight_norm_idf": 0.836,
-    "unique": false
+    "unique": false,
+    "category": "persons"
   },
   {
     "name": "ירושלים",
@@ -1568,7 +1662,8 @@
     "weight_log": 0.169,
     "weight_sqrt": 0.129,
     "weight_norm_idf": 0.39,
-    "unique": false
+    "unique": false,
+    "category": "geography"
   },
   {
     "name": "חנה אבנור",
@@ -1582,7 +1677,8 @@
     "weight_log": 0.631,
     "weight_sqrt": 0.707,
     "weight_norm_idf": 0.897,
-    "unique": false
+    "unique": false,
+    "category": "persons"
   },
   {
     "name": "עדי",
@@ -1597,7 +1693,8 @@
     "weight_log": 0.5,
     "weight_sqrt": 0.577,
     "weight_norm_idf": 0.836,
-    "unique": false
+    "unique": false,
+    "category": "culture"
   },
   {
     "name": "הראובני",
@@ -1612,7 +1709,8 @@
     "weight_log": 0.5,
     "weight_sqrt": 0.577,
     "weight_norm_idf": 0.836,
-    "unique": false
+    "unique": false,
+    "category": "persons"
   },
   {
     "name": "אספסאף",
@@ -1625,7 +1723,8 @@
     "weight_log": 1.0,
     "weight_sqrt": 1.0,
     "weight_norm_idf": 1.0,
-    "unique": true
+    "unique": true,
+    "category": "nature"
   },
   {
     "name": "א תקוא",
@@ -1638,7 +1737,8 @@
     "weight_log": 1.0,
     "weight_sqrt": 1.0,
     "weight_norm_idf": 1.0,
-    "unique": true
+    "unique": true,
+    "category": "culture"
   },
   {
     "name": "יסמין",
@@ -1662,7 +1762,8 @@
     "weight_log": 0.147,
     "weight_sqrt": 0.095,
     "weight_norm_idf": 0.3,
-    "unique": false
+    "unique": false,
+    "category": "nature"
   },
   {
     "name": "חיים יסקי",
@@ -1675,7 +1776,8 @@
     "weight_log": 1.0,
     "weight_sqrt": 1.0,
     "weight_norm_idf": 1.0,
-    "unique": true
+    "unique": true,
+    "category": "persons"
   },
   {
     "name": "בורסה",
@@ -1688,7 +1790,8 @@
     "weight_log": 1.0,
     "weight_sqrt": 1.0,
     "weight_norm_idf": 1.0,
-    "unique": true
+    "unique": true,
+    "category": "landmarks"
   },
   {
     "name": "המלחים",
@@ -1705,7 +1808,8 @@
     "weight_log": 0.387,
     "weight_sqrt": 0.447,
     "weight_norm_idf": 0.76,
-    "unique": false
+    "unique": false,
+    "category": "work_agri"
   },
   {
     "name": "דובדבן",
@@ -1729,7 +1833,8 @@
     "weight_log": 0.172,
     "weight_sqrt": 0.135,
     "weight_norm_idf": 0.403,
-    "unique": false
+    "unique": false,
+    "category": "nature"
   },
   {
     "name": "אלראוודאת",
@@ -1743,7 +1848,8 @@
     "weight_log": 0.631,
     "weight_sqrt": 0.707,
     "weight_norm_idf": 0.897,
-    "unique": false
+    "unique": false,
+    "category": "nature"
   },
   {
     "name": "כפר הנופש הצרפתי",
@@ -1756,7 +1862,8 @@
     "weight_log": 1.0,
     "weight_sqrt": 1.0,
     "weight_norm_idf": 1.0,
-    "unique": true
+    "unique": true,
+    "category": "landmarks"
   },
   {
     "name": "א רוואבי",
@@ -1771,7 +1878,8 @@
     "weight_log": 0.5,
     "weight_sqrt": 0.577,
     "weight_norm_idf": 0.836,
-    "unique": false
+    "unique": false,
+    "category": "geography"
   },
   {
     "name": "כליל החורש",
@@ -1795,7 +1903,8 @@
     "weight_log": 0.169,
     "weight_sqrt": 0.13,
     "weight_norm_idf": 0.393,
-    "unique": false
+    "unique": false,
+    "category": "nature"
   },
   {
     "name": "שכטר יוסף ד״ר",
@@ -1808,7 +1917,8 @@
     "weight_log": 1.0,
     "weight_sqrt": 1.0,
     "weight_norm_idf": 1.0,
-    "unique": true
+    "unique": true,
+    "category": "persons"
   },
   {
     "name": "יחזקאל באטה",
@@ -1821,7 +1931,8 @@
     "weight_log": 1.0,
     "weight_sqrt": 1.0,
     "weight_norm_idf": 1.0,
-    "unique": true
+    "unique": true,
+    "category": "persons"
   },
   {
     "name": "א רביע",
@@ -1843,7 +1954,8 @@
     "weight_log": 0.289,
     "weight_sqrt": 0.316,
     "weight_norm_idf": 0.657,
-    "unique": false
+    "unique": false,
+    "category": "nature"
   },
   {
     "name": "בי״ח רבקה זיו",
@@ -1856,7 +1968,8 @@
     "weight_log": 1.0,
     "weight_sqrt": 1.0,
     "weight_norm_idf": 1.0,
-    "unique": true
+    "unique": true,
+    "category": "landmarks"
   },
   {
     "name": "אל מסק",
@@ -1870,7 +1983,8 @@
     "weight_log": 0.631,
     "weight_sqrt": 0.707,
     "weight_norm_idf": 0.897,
-    "unique": false
+    "unique": false,
+    "category": "nature"
   },
   {
     "name": "אל מאמון",
@@ -1885,7 +1999,8 @@
     "weight_log": 0.5,
     "weight_sqrt": 0.577,
     "weight_norm_idf": 0.836,
-    "unique": false
+    "unique": false,
+    "category": "persons"
   },
   {
     "name": "עין אורחות",
@@ -1898,7 +2013,8 @@
     "weight_log": 1.0,
     "weight_sqrt": 1.0,
     "weight_norm_idf": 1.0,
-    "unique": true
+    "unique": true,
+    "category": "geography"
   },
   {
     "name": "עפרוני",
@@ -1922,7 +2038,8 @@
     "weight_log": 0.169,
     "weight_sqrt": 0.13,
     "weight_norm_idf": 0.393,
-    "unique": false
+    "unique": false,
+    "category": "nature"
   },
   {
     "name": "14 ב",
@@ -1935,7 +2052,8 @@
     "weight_log": 1.0,
     "weight_sqrt": 1.0,
     "weight_norm_idf": 1.0,
-    "unique": true
+    "unique": true,
+    "category": "other"
   },
   {
     "name": "א תוובה",
@@ -1948,7 +2066,8 @@
     "weight_log": 1.0,
     "weight_sqrt": 1.0,
     "weight_norm_idf": 1.0,
-    "unique": true
+    "unique": true,
+    "category": "tradition"
   },
   {
     "name": "שדה התעופה",
@@ -1963,7 +2082,8 @@
     "weight_log": 0.5,
     "weight_sqrt": 0.577,
     "weight_norm_idf": 0.836,
-    "unique": false
+    "unique": false,
+    "category": "landmarks"
   },
   {
     "name": "חוני המעגל",
@@ -1981,7 +2101,8 @@
     "weight_log": 0.356,
     "weight_sqrt": 0.408,
     "weight_norm_idf": 0.733,
-    "unique": false
+    "unique": false,
+    "category": "tradition"
   },
   {
     "name": "נווה גן",
@@ -1997,7 +2118,8 @@
     "weight_log": 0.431,
     "weight_sqrt": 0.5,
     "weight_norm_idf": 0.793,
-    "unique": false
+    "unique": false,
+    "category": "landmarks"
   },
   {
     "name": "מערבית זלפה",
@@ -2010,7 +2132,8 @@
     "weight_log": 1.0,
     "weight_sqrt": 1.0,
     "weight_norm_idf": 1.0,
-    "unique": true
+    "unique": true,
+    "category": "landmarks"
   },
   {
     "name": "מוקסיי פנחס",
@@ -2023,7 +2146,8 @@
     "weight_log": 1.0,
     "weight_sqrt": 1.0,
     "weight_norm_idf": 1.0,
-    "unique": true
+    "unique": true,
+    "category": "persons"
   },
   {
     "name": "מלון מרידיאן",
@@ -2037,7 +2161,8 @@
     "weight_log": 0.631,
     "weight_sqrt": 0.707,
     "weight_norm_idf": 0.897,
-    "unique": false
+    "unique": false,
+    "category": "landmarks"
   },
   {
     "name": "אלחואריין",
@@ -2050,7 +2175,8 @@
     "weight_log": 1.0,
     "weight_sqrt": 1.0,
     "weight_norm_idf": 1.0,
-    "unique": true
+    "unique": true,
+    "category": "tradition"
   },
   {
     "name": "דב גרונר",
@@ -2074,7 +2200,8 @@
     "weight_log": 0.256,
     "weight_sqrt": 0.267,
     "weight_norm_idf": 0.607,
-    "unique": false
+    "unique": false,
+    "category": "persons"
   },
   {
     "name": "התהילה",
@@ -2091,7 +2218,8 @@
     "weight_log": 0.387,
     "weight_sqrt": 0.447,
     "weight_norm_idf": 0.76,
-    "unique": false
+    "unique": false,
+    "category": "culture"
   },
   {
     "name": "עקבי אבירים",
@@ -2104,7 +2232,8 @@
     "weight_log": 1.0,
     "weight_sqrt": 1.0,
     "weight_norm_idf": 1.0,
-    "unique": true
+    "unique": true,
+    "category": "tradition"
   },
   {
     "name": "קהילת פינסק",
@@ -2117,7 +2246,8 @@
     "weight_log": 1.0,
     "weight_sqrt": 1.0,
     "weight_norm_idf": 1.0,
-    "unique": true
+    "unique": true,
+    "category": "geography"
   },
   {
     "name": "מוראד",
@@ -2131,7 +2261,8 @@
     "weight_log": 0.631,
     "weight_sqrt": 0.707,
     "weight_norm_idf": 0.897,
-    "unique": false
+    "unique": false,
+    "category": "persons"
   },
   {
     "name": "רקאטי",
@@ -2144,7 +2275,8 @@
     "weight_log": 1.0,
     "weight_sqrt": 1.0,
     "weight_norm_idf": 1.0,
-    "unique": true
+    "unique": true,
+    "category": "persons"
   },
   {
     "name": "עבד אל גני",
@@ -2157,7 +2289,8 @@
     "weight_log": 1.0,
     "weight_sqrt": 1.0,
     "weight_norm_idf": 1.0,
-    "unique": true
+    "unique": true,
+    "category": "persons"
   },
   {
     "name": "א טור",
@@ -2171,7 +2304,8 @@
     "weight_log": 0.631,
     "weight_sqrt": 0.707,
     "weight_norm_idf": 0.897,
-    "unique": false
+    "unique": false,
+    "category": "geography"
   },
   {
     "name": "פייגה לרר",
@@ -2184,7 +2318,8 @@
     "weight_log": 1.0,
     "weight_sqrt": 1.0,
     "weight_norm_idf": 1.0,
-    "unique": true
+    "unique": true,
+    "category": "persons"
   },
   {
     "name": "מואתא",
@@ -2198,7 +2333,8 @@
     "weight_log": 0.631,
     "weight_sqrt": 0.707,
     "weight_norm_idf": 0.897,
-    "unique": false
+    "unique": false,
+    "category": "geography"
   },
   {
     "name": "מחנה יצחק",
@@ -2211,7 +2347,8 @@
     "weight_log": 1.0,
     "weight_sqrt": 1.0,
     "weight_norm_idf": 1.0,
-    "unique": true
+    "unique": true,
+    "category": "landmarks"
   },
   {
     "name": "אהבת אמת",
@@ -2224,7 +2361,8 @@
     "weight_log": 1.0,
     "weight_sqrt": 1.0,
     "weight_norm_idf": 1.0,
-    "unique": true
+    "unique": true,
+    "category": "culture"
   },
   {
     "name": "ענבל פרלמוטר",
@@ -2238,7 +2376,8 @@
     "weight_log": 0.631,
     "weight_sqrt": 0.707,
     "weight_norm_idf": 0.897,
-    "unique": false
+    "unique": false,
+    "category": "persons"
   },
   {
     "name": "עוזיהו המלך",
@@ -2253,7 +2392,8 @@
     "weight_log": 0.5,
     "weight_sqrt": 0.577,
     "weight_norm_idf": 0.836,
-    "unique": false
+    "unique": false,
+    "category": "tradition"
   },
   {
     "name": "הר שני",
@@ -2266,7 +2406,8 @@
     "weight_log": 1.0,
     "weight_sqrt": 1.0,
     "weight_norm_idf": 1.0,
-    "unique": true
+    "unique": true,
+    "category": "geography"
   },
   {
     "name": "אביר",
@@ -2280,7 +2421,8 @@
     "weight_log": 0.631,
     "weight_sqrt": 0.707,
     "weight_norm_idf": 0.897,
-    "unique": false
+    "unique": false,
+    "category": "culture"
   },
   {
     "name": "ההגנה",
@@ -2304,7 +2446,8 @@
     "weight_log": 0.166,
     "weight_sqrt": 0.125,
     "weight_norm_idf": 0.38,
-    "unique": false
+    "unique": false,
+    "category": "security"
   },
   {
     "name": "הגליל",
@@ -2328,7 +2471,8 @@
     "weight_log": 0.172,
     "weight_sqrt": 0.135,
     "weight_norm_idf": 0.403,
-    "unique": false
+    "unique": false,
+    "category": "geography"
   },
   {
     "name": "נוה עובד א",
@@ -2342,7 +2486,8 @@
     "weight_log": 0.631,
     "weight_sqrt": 0.707,
     "weight_norm_idf": 0.897,
-    "unique": false
+    "unique": false,
+    "category": "landmarks"
   },
   {
     "name": "החיטה",
@@ -2366,7 +2511,8 @@
     "weight_log": 0.16,
     "weight_sqrt": 0.115,
     "weight_norm_idf": 0.357,
-    "unique": false
+    "unique": false,
+    "category": "nature"
   },
   {
     "name": "קטמון הישנה",
@@ -2379,7 +2525,8 @@
     "weight_log": 1.0,
     "weight_sqrt": 1.0,
     "weight_norm_idf": 1.0,
-    "unique": true
+    "unique": true,
+    "category": "landmarks"
   },
   {
     "name": "הנרקיס",
@@ -2403,7 +2550,8 @@
     "weight_log": 0.147,
     "weight_sqrt": 0.094,
     "weight_norm_idf": 0.297,
-    "unique": false
+    "unique": false,
+    "category": "nature"
   },
   {
     "name": "אלטיון",
@@ -2420,7 +2568,8 @@
     "weight_log": 0.387,
     "weight_sqrt": 0.447,
     "weight_norm_idf": 0.76,
-    "unique": false
+    "unique": false,
+    "category": "geography"
   },
   {
     "name": "דוד בן גוריון",
@@ -2444,7 +2593,8 @@
     "weight_log": 0.167,
     "weight_sqrt": 0.127,
     "weight_norm_idf": 0.385,
-    "unique": false
+    "unique": false,
+    "category": "persons"
   },
   {
     "name": "עומר עבד אלעזיז",
@@ -2457,7 +2607,8 @@
     "weight_log": 1.0,
     "weight_sqrt": 1.0,
     "weight_norm_idf": 1.0,
-    "unique": true
+    "unique": true,
+    "category": "tradition"
   },
   {
     "name": "דוד בלוך בלומנפלד",
@@ -2470,7 +2621,8 @@
     "weight_log": 1.0,
     "weight_sqrt": 1.0,
     "weight_norm_idf": 1.0,
-    "unique": true
+    "unique": true,
+    "category": "persons"
   },
   {
     "name": "יהודה שפירא",
@@ -2483,7 +2635,8 @@
     "weight_log": 1.0,
     "weight_sqrt": 1.0,
     "weight_norm_idf": 1.0,
-    "unique": true
+    "unique": true,
+    "category": "persons"
   },
   {
     "name": "הדקל",
@@ -2507,7 +2660,8 @@
     "weight_log": 0.135,
     "weight_sqrt": 0.077,
     "weight_norm_idf": 0.236,
-    "unique": false
+    "unique": false,
+    "category": "nature"
   },
   {
     "name": "מומחים",
@@ -2523,7 +2677,8 @@
     "weight_log": 0.431,
     "weight_sqrt": 0.5,
     "weight_norm_idf": 0.793,
-    "unique": false
+    "unique": false,
+    "category": "work_agri"
   },
   {
     "name": "הורדוס",
@@ -2536,7 +2691,8 @@
     "weight_log": 1.0,
     "weight_sqrt": 1.0,
     "weight_norm_idf": 1.0,
-    "unique": true
+    "unique": true,
+    "category": "persons"
   },
   {
     "name": "אל חפאייר",
@@ -2550,7 +2706,8 @@
     "weight_log": 0.631,
     "weight_sqrt": 0.707,
     "weight_norm_idf": 0.897,
-    "unique": false
+    "unique": false,
+    "category": "geography"
   },
   {
     "name": "הדס",
@@ -2574,7 +2731,8 @@
     "weight_log": 0.141,
     "weight_sqrt": 0.086,
     "weight_norm_idf": 0.268,
-    "unique": false
+    "unique": false,
+    "category": "nature"
   },
   {
     "name": "מתתיהו שוהם",
@@ -2587,7 +2745,8 @@
     "weight_log": 1.0,
     "weight_sqrt": 1.0,
     "weight_norm_idf": 1.0,
-    "unique": true
+    "unique": true,
+    "category": "persons"
   },
   {
     "name": "האלה",
@@ -2611,7 +2770,8 @@
     "weight_log": 0.133,
     "weight_sqrt": 0.073,
     "weight_norm_idf": 0.222,
-    "unique": false
+    "unique": false,
+    "category": "nature"
   },
   {
     "name": "הורד",
@@ -2635,7 +2795,8 @@
     "weight_log": 0.155,
     "weight_sqrt": 0.108,
     "weight_norm_idf": 0.336,
-    "unique": false
+    "unique": false,
+    "category": "nature"
   },
   {
     "name": "הכרם",
@@ -2659,7 +2820,8 @@
     "weight_log": 0.175,
     "weight_sqrt": 0.139,
     "weight_norm_idf": 0.411,
-    "unique": false
+    "unique": false,
+    "category": "work_agri"
   },
   {
     "name": "הכוזרי",
@@ -2675,7 +2837,8 @@
     "weight_log": 0.431,
     "weight_sqrt": 0.5,
     "weight_norm_idf": 0.793,
-    "unique": false
+    "unique": false,
+    "category": "tradition"
   },
   {
     "name": "מרק אברהם",
@@ -2688,7 +2851,8 @@
     "weight_log": 1.0,
     "weight_sqrt": 1.0,
     "weight_norm_idf": 1.0,
-    "unique": true
+    "unique": true,
+    "category": "persons"
   },
   {
     "name": "אלהיל",
@@ -2701,7 +2865,8 @@
     "weight_log": 1.0,
     "weight_sqrt": 1.0,
     "weight_norm_idf": 1.0,
-    "unique": true
+    "unique": true,
+    "category": "nature"
   },
   {
     "name": "אורחות צדיקים",
@@ -2714,7 +2879,8 @@
     "weight_log": 1.0,
     "weight_sqrt": 1.0,
     "weight_norm_idf": 1.0,
-    "unique": true
+    "unique": true,
+    "category": "tradition"
   },
   {
     "name": "אלג׳נאנין",
@@ -2727,7 +2893,8 @@
     "weight_log": 1.0,
     "weight_sqrt": 1.0,
     "weight_norm_idf": 1.0,
-    "unique": true
+    "unique": true,
+    "category": "work_agri"
   },
   {
     "name": "הפור",
@@ -2740,7 +2907,8 @@
     "weight_log": 1.0,
     "weight_sqrt": 1.0,
     "weight_norm_idf": 1.0,
-    "unique": true
+    "unique": true,
+    "category": "work_agri"
   },
   {
     "name": "העמקים",
@@ -2759,7 +2927,8 @@
     "weight_log": 0.333,
     "weight_sqrt": 0.378,
     "weight_norm_idf": 0.71,
-    "unique": false
+    "unique": false,
+    "category": "geography"
   },
   {
     "name": "לילך",
@@ -2783,7 +2952,8 @@
     "weight_log": 0.162,
     "weight_sqrt": 0.119,
     "weight_norm_idf": 0.365,
-    "unique": false
+    "unique": false,
+    "category": "nature"
   },
   {
     "name": "אלנוזהה",
@@ -2796,7 +2966,8 @@
     "weight_log": 1.0,
     "weight_sqrt": 1.0,
     "weight_norm_idf": 1.0,
-    "unique": true
+    "unique": true,
+    "category": "culture"
   },
   {
     "name": "רמ״א",
@@ -2815,7 +2986,8 @@
     "weight_log": 0.333,
     "weight_sqrt": 0.378,
     "weight_norm_idf": 0.71,
-    "unique": false
+    "unique": false,
+    "category": "tradition"
   },
   {
     "name": "א נג׳ארין",
@@ -2828,7 +3000,8 @@
     "weight_log": 1.0,
     "weight_sqrt": 1.0,
     "weight_norm_idf": 1.0,
-    "unique": true
+    "unique": true,
+    "category": "work_agri"
   },
   {
     "name": "יפה רום",
@@ -2841,7 +3014,8 @@
     "weight_log": 1.0,
     "weight_sqrt": 1.0,
     "weight_norm_idf": 1.0,
-    "unique": true
+    "unique": true,
+    "category": "landmarks"
   },
   {
     "name": "מישור הנוף",
@@ -2854,7 +3028,8 @@
     "weight_log": 1.0,
     "weight_sqrt": 1.0,
     "weight_norm_idf": 1.0,
-    "unique": true
+    "unique": true,
+    "category": "landmarks"
   },
   {
     "name": "ד׳הר אלשעירה",
@@ -2867,7 +3042,8 @@
     "weight_log": 1.0,
     "weight_sqrt": 1.0,
     "weight_norm_idf": 1.0,
-    "unique": true
+    "unique": true,
+    "category": "geography"
   },
   {
     "name": "אל אקרוב",
@@ -2880,7 +3056,8 @@
     "weight_log": 1.0,
     "weight_sqrt": 1.0,
     "weight_norm_idf": 1.0,
-    "unique": true
+    "unique": true,
+    "category": "nature"
   },
   {
     "name": "יצחקי יצחק",
@@ -2893,7 +3070,8 @@
     "weight_log": 1.0,
     "weight_sqrt": 1.0,
     "weight_norm_idf": 1.0,
-    "unique": true
+    "unique": true,
+    "category": "persons"
   },
   {
     "name": "באב אלסיאקל",
@@ -2906,7 +3084,8 @@
     "weight_log": 1.0,
     "weight_sqrt": 1.0,
     "weight_norm_idf": 1.0,
-    "unique": true
+    "unique": true,
+    "category": "landmarks"
   },
   {
     "name": "דרור",
@@ -2930,6 +3109,7 @@
     "weight_log": 0.152,
     "weight_sqrt": 0.103,
     "weight_norm_idf": 0.322,
-    "unique": false
+    "unique": false,
+    "category": "nature"
   }
 ]
