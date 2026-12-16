@@ -16,7 +16,7 @@
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{font-family:system-ui,-apple-system,Segoe UI,Tahoma,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;padding-bottom:calc(3.5rem + env(safe-area-inset-bottom,0px))}
+body{font-family:system-ui,-apple-system,Segoe UI,Tahoma,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;padding-bottom:calc(3.5rem + env(safe-area-inset-bottom,0px));overflow-x:clip}
 a{color:#93c5fd}
 
 /* Header */
@@ -43,6 +43,7 @@ body.nav-locked{overflow:hidden}
 /* Layout */
 .container{max-width:1180px;margin:0 auto;padding:1.25rem 1.2rem 0}
 .grid-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.15rem;margin-bottom:1.15rem;scroll-margin-top:4.2rem}
+.grid-2 > *,.map-layout > *,.cat-overview-grid > *,.cmp-grid > *,.cmp-pies > *,.cat-subcard,.cmp-pie-card,.cmp-pies-wrap{min-width:0}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(175px,1fr));gap:.85rem;margin-bottom:1.15rem}
 .card{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:1rem .9rem;text-align:center}
 .card .num{font-size:1.55rem;font-weight:700;color:var(--accent);line-height:1.2}
@@ -87,11 +88,13 @@ code{background:#090e17;padding:.1rem .35rem;border-radius:4px;font-size:.84rem;
 .map-stage{position:relative;display:flex;flex-direction:column;gap:.5rem}
 #map{height:550px;width:100%;border-radius:12px;border:1px solid var(--border);background:#0c1421;z-index:1}
 .map-legend{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.6rem;font-size:.8rem;color:var(--muted);padding:.15rem .25rem}
+.map-cat-legend{display:inline-flex;flex-wrap:wrap;gap:.25rem .6rem;align-items:center}
 .grad-bar{display:inline-block;width:130px;height:10px;border-radius:999px;background:linear-gradient(to left,#10b981,#38bdf8,#f59e0b,#ef4444);vertical-align:middle;margin:0 .4rem;border:1px solid rgba(255,255,255,.15)}
 
 /* Map Side Inspector */
 .inspector{background:var(--surface2);border:1px solid var(--border);border-radius:12px;padding:1rem 1.05rem;height:550px;overflow:auto;display:flex;flex-direction:column}
-.insp-head{display:flex;align-items:flex-start;justify-content:space-between;gap:.5rem;padding-bottom:.65rem;border-bottom:1px solid var(--border)}
+.insp-head{display:flex;flex-wrap:wrap;align-items:flex-start;justify-content:space-between;gap:.5rem;padding-bottom:.65rem;border-bottom:1px solid var(--border)}
+.insp-head > div:first-child{min-width:0;flex:1 1 auto}
 .insp-head h3{margin:0;font-size:1.25rem;color:var(--text)}
 .insp-stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem;margin:.8rem 0}
 .insp-stat{background:var(--bg);border:1px solid var(--border);border-radius:9px;padding:.55rem .6rem;text-align:center}
@@ -100,7 +103,7 @@ code{background:#090e17;padding:.1rem .35rem;border-radius:4px;font-size:.84rem;
 .insp-block{margin-top:.75rem}
 .insp-block h4{font-size:.84rem;color:#cbd5e1;margin-bottom:.35rem}
 .quick-list{display:flex;flex-direction:column;gap:.35rem;margin-top:.3rem}
-.quick-item{display:flex;align-items:center;justify-content:space-between;gap:.5rem;padding:.4rem .6rem;background:var(--bg);border:1px solid var(--border);border-radius:8px;cursor:pointer;font-size:.84rem;transition:border-color .12s,background .12s;text-align:right;color:var(--text);font-family:inherit;width:100%}
+.quick-item{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.5rem;padding:.4rem .6rem;background:var(--bg);border:1px solid var(--border);border-radius:8px;cursor:pointer;font-size:.84rem;transition:border-color .12s,background .12s;text-align:right;color:var(--text);font-family:inherit;width:100%}
 .quick-item:hover{border-color:rgba(59,130,246,.55);background:rgba(59,130,246,.1)}
 @keyframes sheetUp{from{transform:translateY(100%)}to{transform:translateY(0)}}
 
@@ -198,7 +201,7 @@ tbody tr:hover{background:rgba(59,130,246,.1)}
 .st-sub strong{color:#cbd5e1}
 
 /* Methodology / Collapsible Details */
-.method-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1rem;margin-top:.5rem}
+.method-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:1rem;margin-top:.5rem}
 .method-box{background:var(--surface2);border:1px solid var(--border);border-radius:11px;padding:.95rem 1.05rem}
 .method-box h3{margin:0 0 .4rem;font-size:.95rem}
 .method-box ol,.method-box ul{margin:.3rem 1.15rem 0;font-size:.88rem;color:#cbd5e1}
@@ -232,8 +235,67 @@ details[open] summary::after{transform:rotate(180deg)}
 .error{color:#f87171;padding:1rem}
 footer{text-align:center;color:var(--muted);font-size:.82rem;margin-top:1.5rem}
 
+/* Categories, Pie Charts & Cross-City Comparison */
+.cat-badge{border:1px solid rgba(148,163,184,.28)}
+.cat-block-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.45rem .6rem;margin-bottom:.55rem}
+.cat-block-head h4{margin:0}
+.cat-controls-inline{display:flex;flex-wrap:wrap;align-items:center;gap:.35rem}
+.seg-btns.xs button{padding:.18rem .5rem;font-size:.73rem}
+.cat-panel{display:grid;grid-template-columns:minmax(175px,210px) minmax(0,1fr);gap:.85rem 1rem;align-items:center}
+.cat-panel.compact{grid-template-columns:1fr;gap:.6rem}
+.cat-pie-box{position:relative;height:195px;width:100%}
+.cat-pie-box.compact{height:165px;max-width:210px;margin:0 auto}
+.cat-pie-center{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;pointer-events:none;text-align:center;padding:0 21%}
+.cat-pie-center .pct{font-size:1.12rem;font-weight:700;line-height:1.1;color:var(--text)}
+.cat-pie-center .lbl{font-size:.72rem;color:var(--muted);margin-top:.12rem;line-height:1.15;max-width:100%;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;word-break:break-word}
+.cat-rows{display:flex;flex-direction:column;gap:.32rem}
+.cat-row{display:grid;grid-template-columns:minmax(96px,auto) minmax(42px,1fr) auto auto;align-items:center;gap:.42rem;font-size:.82rem}
+.cat-row.no-delta{grid-template-columns:minmax(96px,auto) minmax(42px,1fr) auto}
+.cat-panel.compact .cat-row{grid-template-columns:minmax(0,1fr) auto auto;row-gap:.22rem;column-gap:.4rem;padding:.18rem 0}
+.cat-panel.compact .cat-row.no-delta{grid-template-columns:minmax(0,1fr) auto}
+.cat-panel.compact .cat-name{grid-column:1;grid-row:1;min-width:0;overflow:hidden;text-overflow:ellipsis}
+.cat-panel.compact .cat-val{grid-column:2;grid-row:1}
+.cat-panel.compact .cat-delta{grid-column:3;grid-row:1;min-width:3.3rem}
+.cat-panel.compact .cat-bar-track{grid-column:1 / -1;grid-row:2;height:6px}
+.cat-name{display:inline-flex;align-items:center;gap:.34rem;white-space:nowrap;color:var(--text)}
+.cat-dot{width:9px;height:9px;border-radius:50%;flex:0 0 auto}
+.cat-bar-track{height:7px;border-radius:999px;background:rgba(148,163,184,.12);overflow:hidden}
+.cat-bar-fill{height:100%;border-radius:999px;transition:width .25s ease}
+.cat-val{font-variant-numeric:tabular-nums;white-space:nowrap;font-size:.8rem;color:var(--text)}
+.cat-val .cnt{color:var(--muted);font-size:.73rem;font-weight:400}
+.cat-delta{font-size:.71rem;font-weight:600;padding:.05rem .34rem;border-radius:5px;font-variant-numeric:tabular-nums;white-space:nowrap;min-width:3.6rem;text-align:center}
+.cat-delta.pos{background:rgba(16,185,129,.16);color:#34d399}
+.cat-delta.neg{background:rgba(248,113,113,.16);color:#fca5a5}
+.cat-delta.neu{background:rgba(148,163,184,.12);color:var(--muted)}
+.cat-overview-grid{display:grid;grid-template-columns:minmax(260px,.92fr) minmax(0,1.38fr);gap:1.05rem;align-items:stretch;margin-top:.7rem}
+.cat-subcard{background:var(--surface2);border:1px solid var(--border);border-radius:12px;padding:.95rem 1rem;display:flex;flex-direction:column}
+.cat-subcard h3{margin:0 0 .2rem;font-size:.96rem;color:#cbd5e1}
+.cat-pie-lg{position:relative;height:245px;margin:.45rem auto 0;width:100%;max-width:290px}
+.cat-stacked-wrap{position:relative;height:210px;margin-top:.45rem;flex:1}
+.cat-legend-list{display:flex;flex-wrap:wrap;gap:.35rem .75rem;justify-content:center;margin-top:.55rem;font-size:.78rem;color:#cbd5e1}
+.cat-legend-item{display:inline-flex;align-items:center;gap:.32rem}
+.cat-spec-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:.65rem;margin-top:.9rem}
+.cat-spec-card{background:var(--surface2);border:1px solid var(--border);border-radius:11px;padding:.72rem .8rem;cursor:pointer;text-align:right;font-family:inherit;color:var(--text);transition:border-color .15s,background .15s}
+.cat-spec-card:hover{border-color:rgba(59,130,246,.55);background:rgba(59,130,246,.08)}
+.cat-spec-card .top-lbl{display:flex;align-items:center;gap:.35rem;font-size:.76rem;color:var(--muted)}
+.cat-spec-card .city-nm{font-size:.96rem;font-weight:700;margin-top:.18rem}
+.cat-spec-card .city-val{font-size:.82rem;font-weight:600;margin-top:.08rem}
+.cmp-divider{border:0;border-top:1px solid var(--border);margin:1.25rem 0 1rem}
+.cmp-controls{display:flex;flex-wrap:wrap;align-items:center;gap:.55rem;margin:.6rem 0}
+.cmp-controls select{background:var(--bg);color:var(--text);border:1px solid var(--border);border-radius:8px;padding:.42rem .65rem;font-family:inherit;font-size:.87rem;min-width:170px;flex:1 1 180px;max-width:260px}
+.cmp-presets{display:flex;flex-wrap:wrap;gap:.35rem;align-items:center;margin-bottom:.8rem;font-size:.8rem;color:var(--muted)}
+.cmp-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:.95rem;align-items:stretch}
+.cmp-pies-wrap{display:flex;flex-direction:column;gap:.6rem;min-width:0}
+.cmp-pies{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem}
+.cmp-pie-card{background:var(--surface2);border:1px solid var(--border);border-radius:12px;padding:.85rem .9rem;text-align:center;display:flex;flex-direction:column}
+.cmp-pie-card .head{display:flex;align-items:center;justify-content:space-between;gap:.4rem;margin-bottom:.25rem;text-align:right}
+.cmp-pie-card .head strong{font-size:.95rem;line-height:1.25;overflow-wrap:anywhere}
+.cmp-meta{display:flex;flex-wrap:wrap;gap:.3rem;align-items:center}
+.cmp-pie-box{position:relative;height:200px;margin:.35rem auto 0;width:100%;max-width:230px}
+.cmp-diff-wrap{position:relative;height:265px;margin-top:.45rem;flex:1}
+
 @media(max-width:920px){
-  .grid-2,.map-layout{grid-template-columns:1fr}
+  .grid-2,.map-layout,.cat-overview-grid,.cmp-grid{grid-template-columns:minmax(0,1fr)}
   #sec-map.street-mode .st-list{max-height:420px;overflow:auto}
   #map{height:430px}
   .inspector{height:auto;max-height:460px}
@@ -245,7 +307,7 @@ footer{text-align:center;color:var(--muted);font-size:.82rem;margin-top:1.5rem}
   header p{font-size:.92rem}
   .header-meta{gap:.4rem}
   .pill{padding:.4rem .8rem}
-  .sticky-inner{gap:.5rem;padding:.4rem .75rem}
+  .sticky-inner{flex-wrap:nowrap;gap:.45rem;padding:.4rem .65rem}
   .nav-burger{display:inline-flex}
   .nav-links{display:none}
   .metric-ctrl{min-width:0;max-width:100%;justify-content:center;flex-wrap:nowrap}
@@ -279,6 +341,7 @@ footer{text-align:center;color:var(--muted);font-size:.82rem;margin-top:1.5rem}
   code{overflow-wrap:anywhere}
 
   /* Map: full-bleed, collapsible filters, bottom-sheet inspector */
+  #sec-map .map-search .st-search{flex:1 1 100%;min-width:0}
   .map-controls{padding:0;overflow:hidden}
   .map-controls-head{display:flex;align-items:center;gap:.6rem;width:100%;min-height:46px;padding:.65rem .85rem;background:transparent;border:0;color:#cbd5e1;font-family:inherit;font-size:.88rem;cursor:pointer;text-align:right}
   .map-controls-head>span:first-child{flex:0 0 auto;font-weight:600}
@@ -301,28 +364,72 @@ footer{text-align:center;color:var(--muted);font-size:.82rem;margin-top:1.5rem}
 
   /* City info as a bottom sheet over the map */
   .inspector{max-height:none;padding:.9rem .8rem}
-  .inspector.sheet-open{position:fixed;left:0;right:0;bottom:0;top:auto;height:auto;max-height:48vh;overflow:auto;border-radius:16px 16px 0 0;border-left:0;border-right:0;border-bottom:0;box-shadow:0 -14px 36px rgba(0,0,0,.55);z-index:650;animation:sheetUp .26s cubic-bezier(.32,.72,0,1);padding:.75rem 1rem calc(1rem + env(safe-area-inset-bottom,0px));-webkit-overflow-scrolling:touch;overscroll-behavior:contain}
+  .inspector.sheet-open{position:fixed;left:0;right:0;bottom:0;top:auto;height:auto;max-height:60vh;overflow:auto;border-radius:16px 16px 0 0;border-left:0;border-right:0;border-bottom:0;box-shadow:0 -14px 36px rgba(0,0,0,.55);z-index:650;animation:sheetUp .26s cubic-bezier(.32,.72,0,1);padding:.75rem 1rem calc(1rem + env(safe-area-inset-bottom,0px));-webkit-overflow-scrolling:touch;overscroll-behavior:contain}
   .inspector.sheet-open::before{content:'';display:block;flex:0 0 auto;width:44px;height:4px;border-radius:99px;background:#3b4a63;margin:0 auto .55rem}
+  .inspector.sheet-open .cat-pie-box.compact{height:145px;max-width:165px}
   .quick-item{padding:.55rem .65rem;min-height:44px}
 
-  /* Table: readable + horizontally scrollable with sticky name column */
+  /* Tables: scoped horizontally scrollable settlements table + beta tables */
   .filters{gap:.5rem}
   .filters select{flex:1 1 calc(50% - .25rem);min-width:0;font-size:16px}
+  .filters select#fc{flex:1 1 100%}
   .filters input{flex:1 1 100%;max-width:none;min-width:0;font-size:16px}
   .st-search input{font-size:16px}
   .st-head h3{font-size:1.2rem}
   .table-count{margin-right:0;flex-basis:100%;text-align:center}
   .table-wrap{max-height:70vh;-webkit-overflow-scrolling:touch}
-  table{min-width:560px;font-size:.82rem}
-  th,td{padding:.5rem .45rem}
-  thead th:nth-child(1),tbody td:nth-child(1),
-  thead th:nth-child(3),tbody td:nth-child(3),
-  thead th:nth-child(6),tbody td:nth-child(6),
-  thead th:nth-child(9),tbody td:nth-child(9){display:none}
-  thead th:nth-child(2),tbody td:nth-child(2){position:sticky;right:0;background:var(--surface2);z-index:1;min-width:6.5rem}
-  thead th:nth-child(2){z-index:3;background:var(--surface)}
-  tbody tr:hover td:nth-child(2){background:#16233a}
-  tbody td:nth-child(2) strong{white-space:nowrap}
+  #sec-table table{min-width:640px;font-size:.82rem}
+  #sec-table th,#sec-table td{padding:.5rem .45rem}
+  #sec-table thead th:nth-child(1),#sec-table tbody td:nth-child(1),
+  #sec-table thead th:nth-child(3),#sec-table tbody td:nth-child(3),
+  #sec-table thead th:nth-child(6),#sec-table tbody td:nth-child(6),
+  #sec-table thead th:nth-child(9),#sec-table tbody td:nth-child(9){display:none}
+  #sec-table thead th:nth-child(2),#sec-table tbody td:nth-child(2){position:sticky;right:0;background:var(--surface2);z-index:1;min-width:6.5rem}
+  #sec-table thead th:nth-child(2){z-index:3;background:var(--surface)}
+  #sec-table tbody tr:hover td:nth-child(2){background:#16233a}
+  #sec-table tbody td:nth-child(2) strong{white-space:nowrap}
+  #sec-beta .table-wrap{max-width:100%;overflow-x:auto}
+  #sec-beta table{min-width:460px;font-size:.78rem}
+  #sec-beta th,#sec-beta td{padding:.42rem .38rem;white-space:nowrap}
+  #sec-beta h2 > span:last-child{width:100%;max-width:100%}
+  #sec-beta h2 .seg-btns{max-width:100%}
+
+  /* Categories & city comparison on mobile */
+  .cat-block-head{flex-direction:column;align-items:stretch;gap:.45rem}
+  .cat-controls-inline{width:100%;flex-direction:column;align-items:stretch;gap:.4rem}
+  .cat-controls-inline .seg-btns,#cat-compare .cat-block-head .seg-btns{width:100%;display:flex}
+  .cat-controls-inline .seg-btns button,#cat-compare .cat-block-head .seg-btns button{flex:1 1 0;text-align:center;padding:.38rem .32rem;font-size:.77rem;min-height:36px}
+  .cat-subcard{padding:.8rem .75rem}
+  .cat-pie-lg{height:210px;max-width:230px}
+  .cat-stacked-wrap{height:195px}
+  .cat-legend-list{gap:.3rem .6rem;font-size:.75rem}
+  .cat-spec-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem}
+  .cat-spec-card{padding:.62rem .65rem}
+  .cat-spec-card .top-lbl{font-size:.72rem}
+  .cat-spec-card .city-nm{font-size:.9rem}
+  .cat-spec-card .city-val{font-size:.78rem}
+  .cat-panel{grid-template-columns:minmax(0,1fr)}
+  .cat-pie-box{height:185px;max-width:205px;margin:0 auto}
+  .cat-row{grid-template-columns:minmax(0,1fr) auto auto;row-gap:.22rem;column-gap:.4rem;padding:.2rem 0}
+  .cat-row.no-delta{grid-template-columns:minmax(0,1fr) auto}
+  .cat-name{grid-column:1;grid-row:1;min-width:0;overflow:hidden;text-overflow:ellipsis}
+  .cat-val{grid-column:2;grid-row:1}
+  .cat-delta{grid-column:3;grid-row:1;min-width:3.3rem}
+  .cat-bar-track{grid-column:1 / -1;grid-row:2;height:6px}
+  .cmp-controls{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.45rem .5rem;align-items:center}
+  .cmp-controls #cmp-city-a{grid-column:1;grid-row:1;width:100%;min-width:0;max-width:none;font-size:16px}
+  .cmp-controls #cmp-city-b{grid-column:1;grid-row:2;width:100%;min-width:0;max-width:none;font-size:16px}
+  .cmp-controls #cmp-swap{grid-column:2;grid-row:1 / 3;align-self:center;min-height:44px;padding:.45rem .65rem;white-space:nowrap}
+  .cmp-presets .place-chip{padding:.28rem .55rem;font-size:.77rem}
+  .cmp-pies{grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem}
+  .cmp-pie-card{padding:.65rem .5rem}
+  .cmp-pie-card .head{justify-content:center;text-align:center}
+  .cmp-pie-card .head strong{font-size:.88rem}
+  .cmp-meta{justify-content:center;font-size:.72rem;line-height:1.3}
+  .cmp-pie-box{height:136px;max-width:136px}
+  .cmp-pie-box .cat-pie-center .pct{font-size:.92rem}
+  .cmp-pie-box .cat-pie-center .lbl{font-size:.64rem}
+  .cmp-diff-wrap{height:245px}
 
   /* Segmented toggles inside section headers */
   section h2 .seg-btns button{padding:.42rem .7rem}
@@ -330,9 +437,12 @@ footer{text-align:center;color:var(--muted);font-size:.82rem;margin-top:1.5rem}
   /* Modal */
   .modal-backdrop{padding:.6rem}
   .modal{padding:1.1rem 1rem;max-height:92vh}
-  .modal-head{flex-wrap:wrap}
+  .modal-head{position:relative;flex-direction:column;align-items:stretch;gap:.55rem;padding-inline-end:46px}
+  .modal-head > div:first-child{min-width:0}
   .modal-head h3{font-size:1.2rem}
-  .modal-close{width:40px;height:40px}
+  .modal-close{position:absolute;top:0;inset-inline-end:0;width:38px;height:38px}
+  .modal-actions{display:flex;flex-wrap:wrap;gap:.4rem;margin-inline-end:-46px}
+  .modal-actions .btn{flex:1 1 auto;text-align:center;padding:.42rem .55rem;font-size:.8rem;min-height:38px}
   .modal-stats{grid-template-columns:repeat(auto-fit,minmax(105px,1fr))}
 }
 @media(max-width:400px){
@@ -344,6 +454,10 @@ footer{text-align:center;color:var(--muted);font-size:.82rem;margin-top:1.5rem}
   .chart-wrap.tall{height:420px}
   .seg-btns button{padding:.4rem .6rem;font-size:.79rem}
   .nav-links a{font-size:.84rem;padding:.45rem .65rem}
+}
+@media(max-width:355px){
+  .metric-ctrl > span{display:none}
+  .cmp-pies{grid-template-columns:minmax(0,1fr)}
 }
 </style>
 </head>
@@ -368,6 +482,7 @@ footer{text-align:center;color:var(--muted);font-size:.82rem;margin-top:1.5rem}
       <a href="#sec-map">מפה וחיפוש</a>
       <a href="#sec-rank">דירוג</a>
       <a href="#sec-sectors">מגזרים ופיזור</a>
+      <a href="#sec-categories">קטגוריות</a>
       <a href="#sec-table">טבלה</a>
       <a href="#sec-shared">הנפוצים ביותר</a>
       <a href="#sec-examples">דוגמאות</a>
@@ -394,6 +509,7 @@ footer{text-align:center;color:var(--muted);font-size:.82rem;margin-top:1.5rem}
     <a href="#sec-map">מפה וחיפוש</a>
     <a href="#sec-rank">דירוג</a>
     <a href="#sec-sectors">מגזרים ופיזור</a>
+    <a href="#sec-categories">קטגוריות</a>
     <a href="#sec-table">טבלה</a>
     <a href="#sec-shared">הנפוצים ביותר</a>
     <a href="#sec-examples">דוגמאות</a>
@@ -434,6 +550,14 @@ footer{text-align:center;color:var(--muted);font-size:.82rem;margin-top:1.5rem}
           <li><strong>מיקומים במפה:</strong> מומרים ישירות מקואורדינטות רשת ישראל החדשה (ITM / EPSG:2039) של הלמ״ס ל־WGS84.</li>
         </ul>
       </div>
+      <div class="method-box">
+        <h3>קטגוריות שמות הרחובות והשוואה</h3>
+        <ul>
+          <li>כל שם רחוב מנורמל משויך חד־ערכית לאחת מ־7 קטגוריות בעברית ובערבית (כולל גיבוי דו־לשוני בערים מעורבות ויישובים דו־לשוניים): <strong>אישים</strong>, <strong>טבע וצומח</strong>, <strong>גאוגרפיה ומקומות</strong>, <strong>דת ומסורת</strong>, <strong>ביטחון ומחתרות</strong>, <strong>ערכים ותרבות</strong> ו־<strong>אחר</strong>.</li>
+          <li><strong>כל הרחובות vs מסווגים בלבד:</strong> אפשר לעבור מתצוגת 100% הכוללת שמות לא מסווגים לתצוגת התפלגות פנימית בין 6 הקטגוריות המזוהות בלבד, ולהשוות <code>Δ%</code> מול הממוצע הארצי או המגזרי.</li>
+          <li><strong>מדד שוני הרכב (Total Variation):</strong> חצי סכום ההפרשים המוחלטים בין התפלגויות שתי ערים (<code>0%</code> = הרכב זהה, <code>100%</code> = אין חפיפה בקטגוריות).</li>
+        </ul>
+      </div>
     </div>
 
     <details>
@@ -461,6 +585,7 @@ footer{text-align:center;color:var(--muted);font-size:.82rem;margin-top:1.5rem}
         <div id="modal-badges" style="margin-top:.35rem;display:flex;flex-wrap:wrap;gap:.35rem"></div>
       </div>
       <div class="modal-actions">
+        <button type="button" class="btn subtle" id="modal-compare" style="display:none" title="השוואת התפלגות הקטגוריות מול עיר אחרת">השווה עיר</button>
         <button type="button" class="btn subtle" id="modal-share" style="display:none" title="העתקת קישור ישיר לתוצאה זו">🔗 קישור ישיר</button>
         <button type="button" class="btn" id="modal-locate" style="display:none">הצג במפה</button>
         <button type="button" class="modal-close" id="modal-close" aria-label="סגור">✕</button>
@@ -567,7 +692,7 @@ let DATA=[], EXAMPLES=[], PICKED=[], META={};
 let metric='sqrt';        // default formula: 1/√n ('log' | 'sqrt' | 'idf')
 let rankMode='top';       // 'top' | 'bottom' | 'sum'
 let scatterY='mean';      // 'mean' | 'exclusive'
-let mapColorMode='rarity';// 'rarity' | 'sector'
+let mapColorMode='rarity';// 'rarity' | 'sector' | 'category'
 let mapMinStreets=5;
 let mapSector='all';
 let selectedMapCity=null;
@@ -575,6 +700,247 @@ let modalCity=null;
 let mapObj=null, mapLayer=null;
 let charts={};
 let sortCol='rarity_mean_log', sortDir=-1;
+
+const DEFAULT_CAT_ORDER = ['persons','nature','geography','tradition','security','culture','other'];
+const DEFAULT_CAT_LABELS = {
+  persons:'אישים', nature:'טבע וצומח', geography:'גאוגרפיה ומקומות',
+  tradition:'דת ומסורת', security:'ביטחון ומחתרות', culture:'ערכים ותרבות', other:'אחר'
+};
+const DEFAULT_CAT_COLORS = {
+  persons:'#60a5fa', nature:'#34d399', geography:'#f59e0b',
+  tradition:'#a78bfa', security:'#f87171', culture:'#f472b6', other:'#64748b'
+};
+const DEFAULT_CAT_DESC = {
+  persons:'אנשי ציבור, תרבות, מדע, ספרות והיסטוריה',
+  nature:'עצים, פרחים, צמחייה ובעלי חיים',
+  geography:'חבלי ארץ, נחלים, הרים, יישובים ומקומות',
+  tradition:'רבנים, נביאים, כתבי קודש ומורשת דתית',
+  security:'צה״ל, מחתרות, מבצעים, חטיבות וזיכרון',
+  culture:'ערכים, מלאכות, אבני חן, חודשים, אמנות ותרבות',
+  other:'שמות שלא שויכו אוטומטית לאחת הקטגוריות'
+};
+let catOverviewSector='all';
+let catExcludeOther=false;
+let modalCatExcludeOther=false;
+let modalCatBaseline='national';
+let inspCatExcludeOther=false;
+let cmpCityA=null, cmpCityB=null;
+let cmpExcludeOther=false;
+
+function catOrder(){return META.categories?.order || DEFAULT_CAT_ORDER}
+function catNamed(){return catOrder().filter(k=>k!=='other')}
+function catLabel(k){return META.categories?.labels?.[k] || DEFAULT_CAT_LABELS[k] || k}
+function catColor(k){return META.categories?.colors?.[k] || DEFAULT_CAT_COLORS[k] || '#64748b'}
+function catDesc(k){return META.categories?.descriptions?.[k] || DEFAULT_CAT_DESC[k] || ''}
+function catBadge(k, pct=null){
+  const key=k||'other';
+  const c=catColor(key);
+  const txt=pct!=null?`${catLabel(key)} · ${Number(pct).toFixed(1)}%`:catLabel(key);
+  return `<span class="badge cat-badge" style="background:${c}24;color:${c};border-color:${c}55" title="${esc(catDesc(key))}">${esc(txt)}</span>`;
+}
+function catSharesOf(d, excludeOther=false){
+  if(!d||!d.categories) return null;
+  const order=catOrder();
+  const keys=excludeOther?order.filter(k=>k!=='other'):order;
+  const counts={};
+  order.forEach(k=>{counts[k]=Number(d.category_counts?.[k]??0)});
+  if(!excludeOther){
+    const pcts={};
+    keys.forEach(k=>{pcts[k]=Number(d.categories[k]??0)});
+    return {keys, pcts, counts, total:Number(d.streets||0)};
+  }
+  const clsTotal=keys.reduce((s,k)=>s+counts[k],0);
+  const pcts={};
+  keys.forEach(k=>{pcts[k]=clsTotal>0?+(counts[k]/clsTotal*100).toFixed(1):0});
+  return {keys, pcts, counts, total:clsTotal};
+}
+function catBaseline(scope='all', excludeOther=false){
+  const list=(scope==='all'?DATA:DATA.filter(d=>sectorOf(d)===scope)).filter(d=>d.categories);
+  const keys=excludeOther?catNamed():catOrder();
+  const res={};
+  keys.forEach(k=>{res[k]=0});
+  let valid=0;
+  list.forEach(d=>{
+    const sh=catSharesOf(d, excludeOther);
+    if(!sh || (excludeOther && sh.total<=0)) return;
+    valid++;
+    keys.forEach(k=>{res[k]+=sh.pcts[k]});
+  });
+  if(valid>0) keys.forEach(k=>{res[k]=+(res[k]/valid).toFixed(1)});
+  return res;
+}
+function catWeightedShares(list, excludeOther=false){
+  const order=catOrder();
+  const keys=excludeOther?catNamed():order;
+  const counts={};
+  order.forEach(k=>{counts[k]=0});
+  list.forEach(d=>{
+    if(!d.category_counts) return;
+    order.forEach(k=>{counts[k]+=Number(d.category_counts[k]||0)});
+  });
+  const total=keys.reduce((s,k)=>s+counts[k],0);
+  const pcts={};
+  keys.forEach(k=>{pcts[k]=total>0?+(counts[k]/total*100).toFixed(1):0});
+  return {keys, pcts, counts, total};
+}
+function destroyChart(key){
+  if(charts[key]){charts[key].destroy(); delete charts[key];}
+}
+function renderPieChart(chartKey, canvasId, sharesObj, opts={}){
+  destroyChart(chartKey);
+  const canvas=document.getElementById(canvasId);
+  if(!canvas||!sharesObj) return;
+  const keys=sharesObj.keys;
+  const hasData=sharesObj.total>0 && keys.some(k=>sharesObj.pcts[k]>0);
+  const dataVals=hasData?keys.map(k=>sharesObj.pcts[k]):[1];
+  const bgCols=hasData?keys.map(k=>catColor(k)):['rgba(100,116,139,.35)'];
+  charts[chartKey]=new Chart(canvas,{
+    type:'doughnut',
+    data:{
+      labels:hasData?keys.map(catLabel):['אין שמות מסווגים'],
+      datasets:[{
+        data:dataVals,
+        backgroundColor:bgCols,
+        borderColor:opts.borderColor||'#0f1724',
+        borderWidth:2,
+        hoverOffset:5
+      }]
+    },
+    options:{
+      responsive:true,
+      maintainAspectRatio:false,
+      cutout:opts.cutout||'56%',
+      plugins:{
+        legend:{display:false},
+        tooltip:{
+          callbacks:{
+            label:ctx=>{
+              if(!hasData) return ' אין שמות מסווגים בעיר זו';
+              const k=keys[ctx.dataIndex];
+              const pct=sharesObj.pcts[k];
+              const cnt=sharesObj.counts?.[k];
+              let msg=` ${catLabel(k)}: ${pct.toFixed(1)}%`;
+              if(cnt!=null) msg+=` (${fmt(cnt)} רח׳)`;
+              if(opts.baseline&&opts.baseline[k]!=null){
+                const diff=pct-opts.baseline[k];
+                const sign=diff>=0?'+':'';
+                msg+=` · ${sign}${diff.toFixed(1)}% מהממוצע`;
+              }
+              return msg;
+            }
+          }
+        }
+      }
+    }
+  });
+}
+function pickContrastCity(city){
+  const cur=DATA.find(x=>x.name===city.name) || city;
+  const others=DATA.filter(x=>x.name!==cur.name && x.streets>=30);
+  const pool=others.length?others:DATA.filter(x=>x.name!==cur.name);
+  if(!pool.length) return cur;
+  const diffSec=pool.find(x=>sectorOf(x)!==sectorOf(cur) && x.top_category!==cur.top_category)
+    || pool.find(x=>x.top_category!==cur.top_category)
+    || pool[0];
+  return diffSec;
+}
+function jumpToCityCompare(city){
+  if(!city) return;
+  cmpCityA=city.name;
+  if(!cmpCityB || cmpCityB===cmpCityA) cmpCityB=pickContrastCity(city).name;
+  const sa=document.getElementById('cmp-city-a');
+  const sb=document.getElementById('cmp-city-b');
+  if(sa) sa.value=cmpCityA;
+  if(sb) sb.value=cmpCityB;
+  rebuildCategoryCompare();
+  document.getElementById('cat-compare')?.scrollIntoView({behavior:'smooth',block:'start'});
+}
+function renderCityCategoryBlock(containerId, chartKey, canvasId, d, opts={}){
+  const box=document.getElementById(containerId);
+  if(!box) return;
+  if(!d||!d.categories){
+    destroyChart(chartKey);
+    box.innerHTML='<p class="muted">נתוני קטגוריות אינם זמינים עבור יישוב זה.</p>';
+    return;
+  }
+  const excludeOther=!!opts.excludeOther;
+  const baselineMode=opts.baselineMode||'national';
+  const showBaselineToggle=!!opts.showBaselineToggle;
+  const showDelta=opts.showDelta!==false;
+  const compact=!!opts.compact;
+
+  const shares=catSharesOf(d, excludeOther);
+  const baseScope=baselineMode==='sector'?sectorOf(d):'all';
+  const base=catBaseline(baseScope, excludeOther);
+  const baseLabel=baselineMode==='sector'?`מגזר ${sectorOf(d)}`:'ממוצע ארצי';
+
+  const namedSorted=[...catNamed()].sort((a,b)=>(shares.pcts[b]-shares.pcts[a])||(catOrder().indexOf(a)-catOrder().indexOf(b)));
+  const rowKeys=excludeOther?namedSorted:[...namedSorted,'other'];
+  const leadKey=namedSorted[0]||'other';
+  const leadPct=shares.pcts[leadKey]||0;
+  const topShownKey=(shares.total>0)?(leadPct>0?leadKey:'other'):'other';
+
+  const rowsHtml=rowKeys.map(k=>{
+    const pct=shares.pcts[k];
+    const cnt=shares.counts[k];
+    const col=catColor(k);
+    let deltaHtml='';
+    if(showDelta){
+      const diff=pct-(base[k]||0);
+      const cls=diff>=0.5?'pos':diff<=-0.5?'neg':'neu';
+      const sign=diff>0?'+':'';
+      deltaHtml=`<span class="cat-delta ${cls}" title="הפרש מול ${esc(baseLabel)} (${(base[k]||0).toFixed(1)}%)">${sign}${diff.toFixed(1)}%</span>`;
+    }
+    return `<div class="cat-row${showDelta?'':' no-delta'}" title="${esc(catDesc(k))}">
+      <span class="cat-name"><span class="cat-dot" style="background:${col}"></span>${esc(catLabel(k))}</span>
+      <span class="cat-bar-track"><span class="cat-bar-fill" style="width:${Math.min(100,pct).toFixed(1)}%;background:${col}"></span></span>
+      <span class="cat-val"><strong>${pct.toFixed(1)}%</strong> <span class="cnt">(${fmt(cnt)})</span></span>
+      ${deltaHtml}
+    </div>`;
+  }).join('');
+
+  box.innerHTML=`
+    <div class="cat-block-head">
+      <h4>התפלגות קטגוריות השמות <span class="muted">(${fmt(d.classified_pct??0)}% סווגו)</span></h4>
+      <div class="cat-controls-inline">
+        <div class="seg-btns xs" role="group" aria-label="סינון קטגוריות">
+          <button type="button" data-excl="0" class="${!excludeOther?'active':''}">כל הרחובות</button>
+          <button type="button" data-excl="1" class="${excludeOther?'active':''}">מסווגים בלבד</button>
+        </div>
+        ${showBaselineToggle?`
+        <div class="seg-btns xs" role="group" aria-label="בסיס השוואה">
+          <button type="button" data-base="national" class="${baselineMode==='national'?'active':''}">מול ארצי</button>
+          <button type="button" data-base="sector" class="${baselineMode==='sector'?'active':''}">מול מגזר</button>
+        </div>`:''}
+      </div>
+    </div>
+    <div class="cat-panel${compact?' compact':''}">
+      <div class="cat-pie-box${compact?' compact':''}">
+        <canvas id="${canvasId}"></canvas>
+        <div class="cat-pie-center">
+          <span class="pct">${shares.total>0?(shares.pcts[topShownKey]||0).toFixed(1)+'%':'—'}</span>
+          <span class="lbl">${shares.total>0?esc(catLabel(topShownKey)):'ללא סיווג'}</span>
+        </div>
+      </div>
+      <div class="cat-rows">${rowsHtml}</div>
+    </div>
+    ${showDelta?`<div class="muted" style="font-size:.73rem;margin-top:.45rem">עמודת Δ% מציגה הפרש ממוצע היישובים (${esc(baseLabel)}) · <button type="button" class="street-link" data-cmp-city="${esc(d.name)}" style="background:none;color:#93c5fd;padding:0;font-size:inherit">השוו מול עיר אחרת ←</button></div>`:''}`;
+
+  box.querySelectorAll('[data-excl]').forEach(btn=>{
+    btn.onclick=()=>opts.onChange?.({excludeOther:btn.dataset.excl==='1', baselineMode});
+  });
+  box.querySelectorAll('[data-base]').forEach(btn=>{
+    btn.onclick=()=>opts.onChange?.({excludeOther, baselineMode:btn.dataset.base});
+  });
+  const cmpLink=box.querySelector('[data-cmp-city]');
+  if(cmpLink){
+    cmpLink.onclick=()=>{
+      if(document.getElementById('city-modal')?.classList.contains('open')) closeCityModal();
+      jumpToCityCompare(d);
+    };
+  }
+  renderPieChart(chartKey, canvasId, shares, {baseline:showDelta?base:null, borderColor:opts.borderColor||'#0f1724'});
+}
 
 function meanKey(){return metric==='sqrt'?'rarity_mean_sqrt':metric==='idf'?'rarity_mean_norm_idf':'rarity_mean_log'}
 function sumKey(){return metric==='sqrt'?'rarity_sum_sqrt':metric==='idf'?'rarity_sum_norm_idf':'rarity_sum_log'}
@@ -597,6 +963,21 @@ function buildStreetBlocksHtml(d){
   return {uniqChips, commonChips};
 }
 
+function renderModalCategories(d){
+  renderCityCategoryBlock('modal-cat-block','modalPie','cModalPie',d,{
+    excludeOther:modalCatExcludeOther,
+    baselineMode:modalCatBaseline,
+    showBaselineToggle:true,
+    showDelta:true,
+    borderColor:'#131c2b',
+    onChange:st=>{
+      modalCatExcludeOther=st.excludeOther;
+      modalCatBaseline=st.baselineMode;
+      renderModalCategories(d);
+    }
+  });
+}
+
 function openCityModal(d){
   modalCity=d;
   // Keep the address bar in sync so the settlement result is directly linkable (#city=<name>)
@@ -607,6 +988,7 @@ function openCityModal(d){
   document.getElementById('modal-badges').innerHTML=`
     ${kindBadge(d)}
     ${sectorBadge(d)}
+    ${d.top_category?catBadge(d.top_category, d.top_category_pct):''}
     ${d.district?`<span class="badge other">מחוז ${esc(d.district)}</span>`:''}
     ${d.founded?`<span class="badge other">נוסד ${esc(d.founded)}</span>`:''}
     <span class="badge other">מקום #${rank} מתוך ${DATA.length}</span>`;
@@ -615,6 +997,8 @@ function openCityModal(d){
   if(locBtn) locBtn.style.display=(d.lat!=null&&d.lon!=null&&mapObj)?'inline-block':'none';
   const shareBtn=document.getElementById('modal-share');
   if(shareBtn) shareBtn.style.display='inline-block';
+  const cmpBtn=document.getElementById('modal-compare');
+  if(cmpBtn) cmpBtn.style.display=d.categories?'inline-block':'none';
 
   const {uniqChips, commonChips}=buildStreetBlocksHtml(d);
   document.getElementById('modal-body').innerHTML=`
@@ -626,6 +1010,7 @@ function openCityModal(d){
       <div class="modal-stat"><div class="v">${fmt(d.population)}</div><div class="k">אוכלוסייה (למ״ס)</div></div>
       ${d.arab_pct!=null?`<div class="modal-stat"><div class="v">${d.arab_pct}%</div><div class="k">אוכלוסייה ערבית (למ״ס)</div></div>`:''}
     </div>
+    <div class="modal-block" id="modal-cat-block"></div>
     <div class="modal-block">
       <h4>דוגמאות לרחובות ייחודיים (מופיעים רק ב־${esc(d.name)})</h4>
       <div>${uniqChips}</div>
@@ -635,10 +1020,13 @@ function openCityModal(d){
       <div>${commonChips}</div>
     </div>`;
 
+  // Show modal before creating the Chart.js doughnut so canvas dimensions are measured properly
   document.getElementById('city-modal').classList.add('open');
+  renderModalCategories(d);
 }
 
 function closeCityModal(){
+  destroyChart('modalPie');
   document.getElementById('city-modal').classList.remove('open');
   if(location.hash.startsWith('#city=')) history.replaceState(null,'',location.pathname+location.search);
 }
@@ -680,9 +1068,25 @@ function filteredMapCities(){
   });
 }
 
+function renderInspCategories(d){
+  renderCityCategoryBlock('insp-cat-block','inspPie','cInspPie',d,{
+    excludeOther:inspCatExcludeOther,
+    baselineMode:'national',
+    showBaselineToggle:false,
+    showDelta:true,
+    compact:true,
+    borderColor:'#0f1724',
+    onChange:st=>{
+      inspCatExcludeOther=st.excludeOther;
+      renderInspCategories(d);
+    }
+  });
+}
+
 function renderMapInspector(visible){
   const el=document.getElementById('map-inspector');
   if(!el) return;
+  destroyChart('inspPie');
 
   // Mobile: selected city opens as a bottom sheet over the map
   el.classList.toggle('sheet-open',!!selectedMapCity&&window.matchMedia('(max-width:640px)').matches);
@@ -700,12 +1104,16 @@ function renderMapInspector(visible){
           <div style="margin-top:.3rem;display:flex;flex-wrap:wrap;gap:.3rem">
             ${kindBadge(d)}
             ${sectorBadge(d)}
+            ${d.top_category?catBadge(d.top_category, d.top_category_pct):''}
             ${d.district?`<span class="badge other">מחוז ${esc(d.district)}</span>`:''}
             ${d.founded?`<span class="badge other">נוסד ${esc(d.founded)}</span>`:''}
             <span class="badge other">#${rank} מתוך ${DATA.length}</span>
           </div>
         </div>
-        <button type="button" class="btn subtle" id="insp-back">סיכום</button>
+        <div style="display:flex;gap:.35rem;flex:0 0 auto">
+          <button type="button" class="btn subtle" id="insp-modal" title="פתיחה בחלון מלא">פרטים</button>
+          <button type="button" class="btn subtle" id="insp-back">סיכום</button>
+        </div>
       </div>
       ${!stillVisible?`<p class="muted" style="margin-top:.5rem;color:#fbbf24">היישוב מוסתר כרגע תחת הסינון הנוכחי במפה.</p>`:''}
       <div class="insp-stats">
@@ -716,6 +1124,7 @@ function renderMapInspector(visible){
         <div class="insp-stat"><div class="v">${fmt(d.population)}</div><div class="k">אוכלוסייה (למ״ס)</div></div>
         <div class="insp-stat"><div class="v">${d.arab_pct!=null?d.arab_pct+'%':'—'}</div><div class="k">אוכלוסייה ערבית (למ״ס)</div></div>
       </div>
+      <div class="insp-block" id="insp-cat-block"></div>
       <div class="insp-block">
         <h4>דוגמאות לרחובות ייחודיים (רק ב־${esc(d.name)})</h4>
         <div>${uniqChips}</div>
@@ -725,6 +1134,8 @@ function renderMapInspector(visible){
         <div>${commonChips}</div>
       </div>`;
 
+    renderInspCategories(d);
+    document.getElementById('insp-modal').onclick=()=>openCityModal(d);
     document.getElementById('insp-back').onclick=()=>{
       selectedMapCity=null;
       updateMap();
@@ -779,12 +1190,16 @@ function updateMapLegend(){
     leg.innerHTML=`
       <span>שגרתי (22%) <span class="grad-bar"></span> ייחודי (90%+)</span>
       <span>גודל העיגול ∝ מספר הרחובות</span>`;
+  }else if(mapColorMode==='category'){
+    leg.innerHTML=`
+      <span class="map-cat-legend">${catOrder().map(k=>`<span class="cat-legend-item"><span class="legend-dot" style="background:${catColor(k)}"></span>${esc(catLabel(k))}</span>`).join('')}</span>
+      <span>גודל העיגול ∝ מספר הרחובות</span>`;
   }else{
     leg.innerHTML=`
-      <span>
-        <span class="legend-dot" style="background:var(--jew)"></span>יהודי
-        &nbsp; <span class="legend-dot" style="background:var(--arab)"></span>ערבי
-        &nbsp; <span class="legend-dot" style="background:var(--mixed)"></span>מעורב
+      <span class="map-cat-legend">
+        <span class="cat-legend-item"><span class="legend-dot" style="background:var(--jew)"></span>יהודי</span>
+        <span class="cat-legend-item"><span class="legend-dot" style="background:var(--arab)"></span>ערבי</span>
+        <span class="cat-legend-item"><span class="legend-dot" style="background:var(--mixed)"></span>מעורב</span>
       </span>
       <span>גודל העיגול ∝ מספר הרחובות</span>`;
   }
@@ -844,7 +1259,11 @@ function updateMap(){
 
   for(const d of ordered){
     const isSel=selectedMapCity&&selectedMapCity.name===d.name;
-    const fill=mapColorMode==='rarity'?rarityColor(meanOf(d)):(SECTOR_COLORS[sectorOf(d)]||SECTOR_COLORS['אחר']);
+    const fill=mapColorMode==='rarity'
+      ? rarityColor(meanOf(d))
+      : mapColorMode==='category'
+        ? catColor(d.top_category||'other')
+        : (SECTOR_COLORS[sectorOf(d)]||SECTOR_COLORS['אחר']);
     const r=cityRadius(d);
     const marker=L.circleMarker([d.lat,d.lon],{
       radius:isSel?r+2.5:r,
@@ -855,9 +1274,10 @@ function updateMap(){
       fillOpacity:isSel?0.98:0.84,
       bubblingMouseEvents:false
     });
+    const catLine=d.top_category?`<br>קטגוריה מובילה: ${esc(catLabel(d.top_category))} (${(d.top_category_pct||0).toFixed(1)}%)`:'';
     marker.bindTooltip(
       `<strong>${esc(d.name)}</strong> · ${meanOf(d).toFixed(1)}%<br>`+
-      `${fmt(d.pure_exclusive)} / ${fmt(d.streets)} ייחודיים · ${esc(sectorOf(d))}`,
+      `${fmt(d.pure_exclusive)} / ${fmt(d.streets)} ייחודיים · ${esc(sectorOf(d))}${catLine}`,
       {direction:'top',offset:[0,-r],className:'map-tip'}
     );
     marker.on('click',()=>{
@@ -1235,6 +1655,7 @@ function drawStreetLayer(){
 function renderStreetInspector(locs){
   const el=document.getElementById('map-inspector');
   if(!el) return;
+  destroyChart('inspPie');
   el.classList.remove('sheet-open');
   const s=STREETS.st[streetSel];
   const v=streetVerdict(s);
@@ -1580,6 +2001,201 @@ function rebuildCharts(){
   }
 
   rebuildScatter();
+  rebuildCategoriesSection();
+}
+
+function rebuildCategoriesSection(){
+  const secEl=document.getElementById('sec-categories');
+  if(!secEl || !DATA.some(d=>d.categories)) return;
+
+  const list=catOverviewSector==='all'?DATA:DATA.filter(d=>sectorOf(d)===catOverviewSector);
+  const sh=catWeightedShares(list, catExcludeOther);
+  const keys=sh.keys;
+  const namedTop=[...catNamed()].sort((a,b)=>sh.pcts[b]-sh.pcts[a])[0]||'other';
+  const centerKey=sh.total>0&&sh.pcts[namedTop]>0?namedTop:'other';
+
+  const ovPctEl=document.getElementById('cat-ov-center-pct');
+  const ovLblEl=document.getElementById('cat-ov-center-lbl');
+  if(ovPctEl) ovPctEl.textContent=sh.total>0?sh.pcts[centerKey].toFixed(1)+'%':'—';
+  if(ovLblEl) ovLblEl.textContent=catLabel(centerKey);
+
+  const ovSub=document.getElementById('cat-ov-sub');
+  if(ovSub){
+    const scopeTxt=catOverviewSector==='all'?'כל היישובים בדירוג':`מגזר ${catOverviewSector}`;
+    const modeTxt=catExcludeOther?'מתוך שמות מסווגים בלבד':'מתוך כלל הרחובות המנורמלים';
+    ovSub.textContent=`${scopeTxt} (${fmt(list.length)} יישובים, ${fmt(sh.total)} רחובות · ${modeTxt})`;
+  }
+
+  renderPieChart('catOverview','cCatOverviewPie',sh,{cutout:'58%',borderColor:'#0f1724'});
+  const legEl=document.getElementById('cat-ov-legend');
+  if(legEl){
+    legEl.innerHTML=keys.map(k=>`<span class="cat-legend-item"><span class="cat-dot" style="background:${catColor(k)}"></span>${esc(catLabel(k))} <strong>${sh.pcts[k].toFixed(1)}%</strong></span>`).join('');
+  }
+
+  // Sector 100% stacked horizontal bar
+  const sectorScopes=[
+    {label:'כלל הארץ', list:DATA},
+    {label:'יהודי', list:DATA.filter(d=>sectorOf(d)==='יהודי')},
+    {label:'מעורב', list:DATA.filter(d=>sectorOf(d)==='מעורב')},
+    {label:'ערבי', list:DATA.filter(d=>sectorOf(d)==='ערבי')}
+  ].filter(s=>s.list.length>0);
+  const secShares=sectorScopes.map(s=>catWeightedShares(s.list, catExcludeOther));
+  const narrow=window.innerWidth<=480;
+
+  destroyChart('catSectors');
+  const secCanvas=document.getElementById('cCatSectors');
+  if(secCanvas){
+    charts.catSectors=new Chart(secCanvas,{
+      type:'bar',
+      data:{
+        labels:sectorScopes.map(s=>`${s.label} (${s.list.length})`),
+        datasets:keys.map(k=>({
+          label:catLabel(k),
+          data:secShares.map(ss=>ss.pcts[k]),
+          backgroundColor:catColor(k),
+          borderWidth:0,
+          barPercentage:0.72
+        }))
+      },
+      options:{
+        indexAxis:'y',
+        responsive:true,
+        maintainAspectRatio:false,
+        plugins:{
+          legend:{display:false},
+          tooltip:{callbacks:{label:ctx=>` ${ctx.dataset.label}: ${Number(ctx.raw).toFixed(1)}%`}}
+        },
+        scales:{
+          x:{stacked:true,min:0,max:100,ticks:{color:'#8fa1bc',maxTicksLimit:narrow?5:6,callback:v=>v+'%'},grid:{color:'#243247'}},
+          y:{stacked:true,ticks:{color:'#e8eef6',font:{size:narrow?10:11}},grid:{display:false}}
+        }
+      }
+    });
+  }
+  const secLeg=document.getElementById('cat-sec-legend');
+  if(secLeg){
+    secLeg.innerHTML=keys.map(k=>`<span class="cat-legend-item"><span class="cat-dot" style="background:${catColor(k)}"></span>${esc(catLabel(k))}</span>`).join('');
+  }
+
+  // Specialist leader cards (>=30 streets)
+  const specEl=document.getElementById('cat-specialists');
+  if(specEl){
+    const eligible=DATA.filter(d=>d.categories && (d.streets||0)>=30);
+    const pool=eligible.length?eligible:DATA.filter(d=>d.categories);
+    specEl.innerHTML=catNamed().map(k=>{
+      const best=[...pool].sort((a,b)=>(b.categories[k]||0)-(a.categories[k]||0)||(b.streets||0)-(a.streets||0))[0];
+      if(!best) return '';
+      const c=catColor(k);
+      return `<button type="button" class="cat-spec-card" data-spec-city="${esc(best.name)}" title="${esc(catDesc(k))}">
+        <div class="top-lbl"><span class="cat-dot" style="background:${c}"></span>שיאנית ${esc(catLabel(k))}</div>
+        <div class="city-nm">${esc(best.name)}</div>
+        <div class="city-val" style="color:${c}">${best.categories[k].toFixed(1)}% <span class="muted" style="font-weight:400">(${fmt(best.category_counts?.[k]??0)}/${fmt(best.streets)})</span></div>
+      </button>`;
+    }).join('');
+    specEl.querySelectorAll('[data-spec-city]').forEach(btn=>{
+      btn.onclick=()=>{
+        const c=DATA.find(x=>x.name===btn.dataset.specCity);
+        if(c) openCityModal(c);
+      };
+    });
+  }
+
+  rebuildCategoryCompare();
+}
+
+function rebuildCategoryCompare(){
+  if(!DATA.some(d=>d.categories)) return;
+  const a=DATA.find(x=>x.name===cmpCityA) || DATA[0];
+  const b=DATA.find(x=>x.name===cmpCityB) || DATA[Math.min(1,DATA.length-1)];
+  if(!a || !b) return;
+
+  const shA=catSharesOf(a, cmpExcludeOther);
+  const shB=catSharesOf(b, cmpExcludeOther);
+  if(!shA || !shB) return;
+
+  const setPieHead=(idTitle, idMeta, idPct, idLbl, d, sh)=>{
+    const tEl=document.getElementById(idTitle);
+    const mEl=document.getElementById(idMeta);
+    const pEl=document.getElementById(idPct);
+    const lEl=document.getElementById(idLbl);
+    if(tEl) tEl.textContent=d.name;
+    if(mEl) mEl.innerHTML=`${sectorBadge(d)} <span class="muted">${fmt(d.streets)} רח׳ · ${fmt(d.classified_pct??0)}% סווגו</span>`;
+    const lead=[...catNamed()].sort((x,y)=>sh.pcts[y]-sh.pcts[x])[0]||'other';
+    const topK=sh.total>0&&sh.pcts[lead]>0?lead:'other';
+    if(pEl) pEl.textContent=sh.total>0?sh.pcts[topK].toFixed(1)+'%':'—';
+    if(lEl) lEl.textContent=sh.total>0?catLabel(topK):'ללא סיווג';
+  };
+  setPieHead('cmp-title-a','cmp-meta-a','cmp-center-pct-a','cmp-center-lbl-a',a,shA);
+  setPieHead('cmp-title-b','cmp-meta-b','cmp-center-pct-b','cmp-center-lbl-b',b,shB);
+
+  renderPieChart('cmpA','cCmpA',shA,{cutout:'56%',borderColor:'#0f1724'});
+  renderPieChart('cmpB','cCmpB',shB,{cutout:'56%',borderColor:'#0f1724'});
+
+  const keys=shA.keys;
+  const cmpLeg=document.getElementById('cmp-legend');
+  if(cmpLeg){
+    cmpLeg.innerHTML=keys.map(k=>`<span class="cat-legend-item"><span class="cat-dot" style="background:${catColor(k)}"></span>${esc(catLabel(k))}</span>`).join('');
+  }
+  const diffs=keys.map(k=>+(shA.pcts[k]-shB.pcts[k]).toFixed(1));
+  const tvd=+(0.5*keys.reduce((s,k)=>s+Math.abs(shA.pcts[k]-shB.pcts[k]),0)).toFixed(1);
+  const narrow=window.innerWidth<=480;
+
+  destroyChart('cmpDiff');
+  const diffCanvas=document.getElementById('cCmpDiff');
+  if(diffCanvas){
+    charts.cmpDiff=new Chart(diffCanvas,{
+      type:'bar',
+      data:{
+        labels:keys.map(catLabel),
+        datasets:[{
+          label:`${a.name} פחות ${b.name}`,
+          data:diffs,
+          backgroundColor:diffs.map(v=>v>=0?'rgba(59,130,246,.82)':'rgba(245,158,11,.82)'),
+          borderRadius:4
+        }]
+      },
+      options:{
+        indexAxis:'y',
+        responsive:true,
+        maintainAspectRatio:false,
+        plugins:{
+          legend:{display:false},
+          tooltip:{callbacks:{label:ctx=>{
+            const k=keys[ctx.dataIndex];
+            const v=diffs[ctx.dataIndex];
+            const sign=v>0?'+':'';
+            return ` ${a.name} ${shA.pcts[k].toFixed(1)}% מול ${b.name} ${shB.pcts[k].toFixed(1)}% (${sign}${v.toFixed(1)}%)`;
+          }}}
+        },
+        scales:{
+          x:{
+            ticks:{color:'#8fa1bc',maxTicksLimit:narrow?5:7,callback:v=>(v>0?'+':'')+v+'%'},
+            grid:{color:'#243247'}
+          },
+          y:{ticks:{color:'#e8eef6',font:{size:narrow?10:11}},grid:{display:false}}
+        }
+      }
+    });
+  }
+
+  const cmpSub=document.getElementById('cmp-diff-sub');
+  if(cmpSub) cmpSub.textContent=`כחול: גבוה יותר ב־${a.name} · כתום: גבוה יותר ב־${b.name}`;
+
+  const insightEl=document.getElementById('cmp-insight');
+  if(insightEl){
+    const maxA=keys.reduce((best,k)=>(shA.pcts[k]-shB.pcts[k])>(shA.pcts[best]-shB.pcts[best])?k:best, keys[0]);
+    const maxB=keys.reduce((best,k)=>(shB.pcts[k]-shA.pcts[k])>(shB.pcts[best]-shA.pcts[best])?k:best, keys[0]);
+    const dA=(shA.pcts[maxA]-shB.pcts[maxA]).toFixed(1);
+    const dB=(shB.pcts[maxB]-shA.pcts[maxB]).toFixed(1);
+    if(a.name===b.name){
+      insightEl.innerHTML=`נבחרה אותה עיר בשתי התיבות (<strong>${esc(a.name)}</strong>) — בחרו עיר שנייה כדי לראות את ההבדלים.`;
+    }else{
+      insightEl.innerHTML=
+        `מדד שוני הרכב (TVD): <strong>${tvd.toFixed(1)}%</strong>. `+
+        `ב־<strong>${esc(a.name)}</strong> שיעור גבוה יותר של <strong>${esc(catLabel(maxA))}</strong> (+${dA} נק׳ אחוז: ${shA.pcts[maxA].toFixed(1)}% מול ${shB.pcts[maxA].toFixed(1)}%), `+
+        `בעוד ב־<strong>${esc(b.name)}</strong> בולטת קטגוריית <strong>${esc(catLabel(maxB))}</strong> (+${dB} נק׳ אחוז: ${shB.pcts[maxB].toFixed(1)}% מול ${shA.pcts[maxB].toFixed(1)}%).`;
+    }
+  }
 }
 
 function updateSortHeaders(){
@@ -1600,6 +2216,7 @@ function renderTable(){
   const k=document.getElementById('fk').value;
   const g=document.getElementById('fg').value;
   const dist=document.getElementById('fd').value;
+  const catF=document.getElementById('fc')?.value || 'all';
   const q=document.getElementById('q').value.trim();
 
   const rankMap=new Map();
@@ -1609,6 +2226,7 @@ function renderTable(){
   if(k!=='all') rows=rows.filter(d=>kindOf(d)===k);
   if(g!=='all') rows=rows.filter(d=>sectorOf(d)===g);
   if(dist!=='all') rows=rows.filter(d=>(d.district||'')===dist);
+  if(catF!=='all') rows=rows.filter(d=>(d.top_category||'other')===catF);
   if(q) rows=rows.filter(d=>(d.name&&d.name.includes(q))||(d.district&&d.district.includes(q)));
 
   rows.sort((a,b)=>{
@@ -1617,6 +2235,12 @@ function renderTable(){
     else if(sortCol==='rarity_sum_log'){va=sumOf(a);vb=sumOf(b)}
     else if(sortCol==='exclusive_pct'){va=exclPctOf(a);vb=exclPctOf(b)}
     else if(sortCol==='rank'){va=rankMap.get(a.name);vb=rankMap.get(b.name)}
+    else if(sortCol==='top_category'){
+      va=catLabel(a.top_category||'other');
+      vb=catLabel(b.top_category||'other');
+      const cmp=sortDir*String(va).localeCompare(String(vb),'he');
+      return cmp!==0?cmp:((b.top_category_pct||0)-(a.top_category_pct||0));
+    }
     else if(sortCol==='name'||sortCol==='district'||sortCol==='sector'){
       va=sortCol==='sector'?sectorOf(a):(a[sortCol]||'');
       vb=sortCol==='sector'?sectorOf(b):(b[sortCol]||'');
@@ -1639,6 +2263,7 @@ function renderTable(){
     <td>${sumOf(d).toFixed(1)}</td>
     <td>${fmt(d.population)}</td>
     <td>${sectorBadge(d)}</td>
+    <td>${d.top_category?catBadge(d.top_category, d.top_category_pct):'—'}</td>
   </tr>`).join('');
 }
 
@@ -1739,6 +2364,7 @@ async function main(){
         <div class="seg-btns" id="map-color-toggle" role="group" aria-label="צביעת מפה">
           <button type="button" data-color="rarity" class="active">צבע לפי נדירות</button>
           <button type="button" data-color="sector">צבע לפי מגזר</button>
+          <button type="button" data-color="category">צבע לפי קטגוריה</button>
         </div>
       </div>
     </div>
@@ -1790,6 +2416,112 @@ async function main(){
     </section>
   </div>
 
+  ${DATA.some(d=>d.categories)?`
+  <section id="sec-categories">
+    <h2>
+      <span>קטגוריות שמות הרחובות — התפלגות והשוואה בין ערים</span>
+      <div class="cat-controls-inline">
+        <div class="seg-btns" id="cat-sector-toggle" role="group" aria-label="סינון מגזר לקטגוריות">
+          <button type="button" data-sec="all" class="active">כלל הארץ</button>
+          <button type="button" data-sec="יהודי">יהודי</button>
+          <button type="button" data-sec="ערבי">ערבי</button>
+          <button type="button" data-sec="מעורב">מעורב</button>
+        </div>
+        <div class="seg-btns" id="cat-excl-toggle" role="group" aria-label="כלול לא מסווגים">
+          <button type="button" data-excl="0" class="active">כל הרחובות</button>
+          <button type="button" data-excl="1">מסווגים בלבד</button>
+        </div>
+      </div>
+    </h2>
+    <p class="muted" id="cat-ov-sub"></p>
+
+    <div class="cat-overview-grid">
+      <div class="cat-subcard">
+        <h3>הרכב הקטגוריות (פאי)</h3>
+        <div class="cat-pie-lg">
+          <canvas id="cCatOverviewPie"></canvas>
+          <div class="cat-pie-center">
+            <span class="pct" id="cat-ov-center-pct">—</span>
+            <span class="lbl" id="cat-ov-center-lbl"></span>
+          </div>
+        </div>
+        <div class="cat-legend-list" id="cat-ov-legend"></div>
+      </div>
+      <div class="cat-subcard">
+        <h3>היחסים בין המגזרים (100% מוערם)</h3>
+        <p class="muted">חלקן של כל 7 הקטגוריות מתוך סך הרחובות בכל מגזר (למ״ס).</p>
+        <div class="cat-stacked-wrap"><canvas id="cCatSectors"></canvas></div>
+        <div class="cat-legend-list" id="cat-sec-legend"></div>
+      </div>
+    </div>
+
+    <div class="cat-spec-grid" id="cat-specialists"></div>
+
+    <hr class="cmp-divider">
+    <div id="cat-compare">
+      <div class="cat-block-head">
+        <div>
+          <h3 style="margin:0;color:var(--text)">השוואה והבדלים בין שתי ערים (פאי + Δ%)</h3>
+          <p class="muted" style="margin:.15rem 0 0">בחרו שתי ערים כדי לראות את עוגת הקטגוריות של כל אחת ואת ההפרש ביניהן.</p>
+        </div>
+        <div class="seg-btns xs" id="cmp-excl-toggle" role="group" aria-label="כלול אחר בהשוואה">
+          <button type="button" data-excl="0" class="active">כל הרחובות</button>
+          <button type="button" data-excl="1">מסווגים בלבד</button>
+        </div>
+      </div>
+
+      <div class="cmp-controls">
+        <select id="cmp-city-a" aria-label="בחירת עיר א להשוואה"></select>
+        <button type="button" class="btn subtle" id="cmp-swap" title="החלפת ערים">⇄ החלף</button>
+        <select id="cmp-city-b" aria-label="בחירת עיר ב להשוואה"></select>
+      </div>
+      <div class="cmp-presets" id="cmp-presets">
+        <span>השוואות מהירות:</span>
+        <button type="button" class="place-chip street-link" data-a="תל אביב - יפו" data-b="בני ברק">תל אביב ↔ בני ברק</button>
+        <button type="button" class="place-chip street-link" data-a="ירושלים" data-b="חיפה">ירושלים ↔ חיפה</button>
+        <button type="button" class="place-chip street-link" data-a="אלעד" data-b="אליכין">אלעד ↔ אליכין</button>
+        <button type="button" class="place-chip street-link" data-a="רעננה" data-b="אום אל-פחם">רעננה ↔ אום אל-פחם</button>
+      </div>
+
+      <div class="insight" id="cmp-insight"></div>
+
+      <div class="cmp-grid">
+        <div class="cmp-pies-wrap">
+          <div class="cmp-pies">
+            <div class="cmp-pie-card">
+              <div class="head"><strong id="cmp-title-a"></strong></div>
+              <div class="cmp-meta" id="cmp-meta-a"></div>
+              <div class="cmp-pie-box">
+                <canvas id="cCmpA"></canvas>
+                <div class="cat-pie-center">
+                  <span class="pct" id="cmp-center-pct-a">—</span>
+                  <span class="lbl" id="cmp-center-lbl-a"></span>
+                </div>
+              </div>
+            </div>
+            <div class="cmp-pie-card">
+              <div class="head"><strong id="cmp-title-b"></strong></div>
+              <div class="cmp-meta" id="cmp-meta-b"></div>
+              <div class="cmp-pie-box">
+                <canvas id="cCmpB"></canvas>
+                <div class="cat-pie-center">
+                  <span class="pct" id="cmp-center-pct-b">—</span>
+                  <span class="lbl" id="cmp-center-lbl-b"></span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="cat-legend-list" id="cmp-legend"></div>
+        </div>
+        <div class="cat-subcard">
+          <h3>הבדלים לפי קטגוריה (Δ% נקודות אחוז)</h3>
+          <p class="muted" id="cmp-diff-sub"></p>
+          <div class="cmp-diff-wrap"><canvas id="cCmpDiff"></canvas></div>
+        </div>
+      </div>
+    </div>
+  </section>`:''}
+
   <section id="sec-table">
     <h2>טבלת כל היישובים</h2>
     <div class="filters">
@@ -1808,6 +2540,10 @@ async function main(){
         <option value="all">כל המחוזות</option>
         ${districts.map(d=>`<option value="${esc(d)}">${esc(d)}</option>`).join('')}
       </select>
+      <select id="fc" aria-label="סינון לפי קטגוריה מובילה">
+        <option value="all">כל הקטגוריות</option>
+        ${catOrder().map(k=>`<option value="${esc(k)}">${esc(catLabel(k))}</option>`).join('')}
+      </select>
       <input id="q" type="search" placeholder="חיפוש יישוב או מחוז...">
       <span class="table-count" id="table-count"></span>
     </div>
@@ -1824,6 +2560,7 @@ async function main(){
         <th class="sortable" data-col="rarity_sum_log" data-label="סכום">סכום</th>
         <th class="sortable" data-col="population" data-label="אוכלוסייה">אוכלוסייה</th>
         <th class="sortable" data-col="sector" data-label="מגזר">מגזר</th>
+        <th class="sortable" data-col="top_category" data-label="קטגוריה מובילה">קטגוריה מובילה</th>
       </tr></thead>
       <tbody id="tb"></tbody>
     </table></div>
@@ -1891,7 +2628,62 @@ async function main(){
   document.getElementById('fk').onchange=renderTable;
   document.getElementById('fg').onchange=renderTable;
   document.getElementById('fd').onchange=renderTable;
+  document.getElementById('fc').onchange=renderTable;
   document.getElementById('q').oninput=renderTable;
+
+  // Categories overview & comparison controls
+  const cityOpts=[...DATA].filter(d=>d.categories).sort((a,b)=>a.name.localeCompare(b.name,'he'));
+  const selA=document.getElementById('cmp-city-a');
+  const selB=document.getElementById('cmp-city-b');
+  if(selA && selB && cityOpts.length){
+    const optsHtml=cityOpts.map(d=>`<option value="${esc(d.name)}">${esc(d.name)} (${esc(sectorOf(d))}, ${fmt(d.streets)})</option>`).join('');
+    selA.innerHTML=optsHtml;
+    selB.innerHTML=optsHtml;
+    const defA=cityOpts.find(d=>d.name==='תל אביב - יפו') || cityOpts[0];
+    const defB=cityOpts.find(d=>d.name==='בני ברק') || cityOpts[Math.min(1,cityOpts.length-1)];
+    cmpCityA=defA.name;
+    cmpCityB=defB.name;
+    selA.value=cmpCityA;
+    selB.value=cmpCityB;
+    selA.onchange=()=>{cmpCityA=selA.value; rebuildCategoryCompare()};
+    selB.onchange=()=>{cmpCityB=selB.value; rebuildCategoryCompare()};
+    const swapBtn=document.getElementById('cmp-swap');
+    if(swapBtn) swapBtn.onclick=()=>{
+      const t=cmpCityA; cmpCityA=cmpCityB; cmpCityB=t;
+      selA.value=cmpCityA; selB.value=cmpCityB;
+      rebuildCategoryCompare();
+    };
+    document.querySelectorAll('#cmp-presets [data-a]').forEach(btn=>{
+      btn.onclick=()=>{
+        const aName=btn.dataset.a, bName=btn.dataset.b;
+        if(cityOpts.some(d=>d.name===aName)) cmpCityA=aName;
+        if(cityOpts.some(d=>d.name===bName)) cmpCityB=bName;
+        selA.value=cmpCityA; selB.value=cmpCityB;
+        rebuildCategoryCompare();
+      };
+    });
+  }
+  document.querySelectorAll('#cat-sector-toggle button').forEach(btn=>{
+    btn.onclick=()=>{
+      catOverviewSector=btn.dataset.sec;
+      document.querySelectorAll('#cat-sector-toggle button').forEach(b=>b.classList.toggle('active',b===btn));
+      rebuildCategoriesSection();
+    };
+  });
+  document.querySelectorAll('#cat-excl-toggle button').forEach(btn=>{
+    btn.onclick=()=>{
+      catExcludeOther=btn.dataset.excl==='1';
+      document.querySelectorAll('#cat-excl-toggle button').forEach(b=>b.classList.toggle('active',b===btn));
+      rebuildCategoriesSection();
+    };
+  });
+  document.querySelectorAll('#cmp-excl-toggle button').forEach(btn=>{
+    btn.onclick=()=>{
+      cmpExcludeOther=btn.dataset.excl==='1';
+      document.querySelectorAll('#cmp-excl-toggle button').forEach(b=>b.classList.toggle('active',b===btn));
+      rebuildCategoryCompare();
+    };
+  });
 
   document.querySelectorAll('thead th.sortable').forEach(th=>{
     th.onclick=()=>{
@@ -1934,6 +2726,12 @@ async function main(){
     const c=modalCity;
     closeCityModal();
     if(c) focusCityOnMap(c, true);
+  };
+  const cmpModalBtn=document.getElementById('modal-compare');
+  if(cmpModalBtn) cmpModalBtn.onclick=()=>{
+    const c=modalCity;
+    closeCityModal();
+    if(c) jumpToCityCompare(c);
   };
   const shareBtn=document.getElementById('modal-share');
   if(shareBtn) shareBtn.onclick=async()=>{

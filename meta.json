@@ -199,5 +199,92 @@
       "weight_sqrt": 0.12,
       "weight_norm_idf": 0.366
     }
-  ]
+  ],
+  "categories": {
+    "order": [
+      "persons",
+      "nature",
+      "geography",
+      "tradition",
+      "security",
+      "culture",
+      "other"
+    ],
+    "labels": {
+      "persons": "אישים",
+      "nature": "טבע וצומח",
+      "geography": "גאוגרפיה ומקומות",
+      "tradition": "דת ומסורת",
+      "security": "ביטחון ומחתרות",
+      "culture": "ערכים ותרבות",
+      "other": "אחר"
+    },
+    "descriptions": {
+      "persons": "אנשי ציבור, תרבות, מדע, ספרות והיסטוריה",
+      "nature": "עצים, פרחים, צמחייה ובעלי חיים",
+      "geography": "חבלי ארץ, נחלים, הרים, יישובים ומקומות",
+      "tradition": "רבנים, נביאים, כתבי קודש ומורשת דתית",
+      "security": "צה״ל, מחתרות, מבצעים, חטיבות וזיכרון",
+      "culture": "ערכים, מלאכות, אבני חן, חודשים, אמנות ותרבות",
+      "other": "שמות שלא שויכו אוטומטית לאחת הקטגוריות"
+    },
+    "colors": {
+      "persons": "#60a5fa",
+      "nature": "#34d399",
+      "geography": "#f59e0b",
+      "tradition": "#a78bfa",
+      "security": "#f87171",
+      "culture": "#f472b6",
+      "other": "#64748b"
+    },
+    "national_pct": {
+      "persons": 19.8,
+      "nature": 15.4,
+      "geography": 13.8,
+      "tradition": 7.7,
+      "security": 3.7,
+      "culture": 6.8,
+      "other": 32.8
+    },
+    "city_avg_pct": {
+      "persons": 13.8,
+      "nature": 21.6,
+      "geography": 15.9,
+      "tradition": 6.5,
+      "security": 2.9,
+      "culture": 7.0,
+      "other": 32.3
+    },
+    "sector_avg_pct": {
+      "יהודי": {
+        "persons": 14.4,
+        "nature": 27.6,
+        "geography": 15.1,
+        "tradition": 8.2,
+        "security": 4.7,
+        "culture": 8.0,
+        "other": 21.9
+      },
+      "ערבי": {
+        "persons": 11.7,
+        "nature": 12.5,
+        "geography": 17.7,
+        "tradition": 3.5,
+        "security": 0.0,
+        "culture": 5.3,
+        "other": 49.2
+      },
+      "מעורב": {
+        "persons": 24.0,
+        "nature": 15.8,
+        "geography": 11.7,
+        "tradition": 7.2,
+        "security": 3.5,
+        "culture": 7.1,
+        "other": 30.6
+      }
+    },
+    "classified_pct": 67.2,
+    "total_ranked_streets": 48531
+  }
 }

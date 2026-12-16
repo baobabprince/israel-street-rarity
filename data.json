@@ -37,7 +37,28 @@
         "name": "זלפה",
         "n": 2
       }
-    ]
+    ],
+    "categories": {
+      "persons": 12.5,
+      "nature": 4.2,
+      "geography": 8.3,
+      "tradition": 0.0,
+      "security": 0.0,
+      "culture": 0.0,
+      "other": 75.0
+    },
+    "category_counts": {
+      "persons": 3,
+      "nature": 1,
+      "geography": 2,
+      "tradition": 0,
+      "security": 0,
+      "culture": 0,
+      "other": 18
+    },
+    "top_category": "persons",
+    "top_category_pct": 12.5,
+    "classified_pct": 25.0
   },
   {
     "code": 508,
@@ -105,7 +126,28 @@
         "name": "נאלמס",
         "n": 2
       }
-    ]
+    ],
+    "categories": {
+      "persons": 1.0,
+      "nature": 1.0,
+      "geography": 0.0,
+      "tradition": 0.0,
+      "security": 0.0,
+      "culture": 0.0,
+      "other": 98.0
+    },
+    "category_counts": {
+      "persons": 1,
+      "nature": 1,
+      "geography": 0,
+      "tradition": 0,
+      "security": 0,
+      "culture": 0,
+      "other": 99
+    },
+    "top_category": "persons",
+    "top_category_pct": 1.0,
+    "classified_pct": 2.0
   },
   {
     "code": 481,
@@ -153,7 +195,28 @@
         "name": "מערבית",
         "n": 4
       }
-    ]
+    ],
+    "categories": {
+      "persons": 8.7,
+      "nature": 8.7,
+      "geography": 21.7,
+      "tradition": 4.3,
+      "security": 0.0,
+      "culture": 0.0,
+      "other": 56.5
+    },
+    "category_counts": {
+      "persons": 2,
+      "nature": 2,
+      "geography": 5,
+      "tradition": 1,
+      "security": 0,
+      "culture": 0,
+      "other": 13
+    },
+    "top_category": "geography",
+    "top_category_pct": 21.7,
+    "classified_pct": 43.5
   },
   {
     "code": 2730,
@@ -205,7 +268,28 @@
         "name": "אלבאטן",
         "n": 2
       }
-    ]
+    ],
+    "categories": {
+      "persons": 5.0,
+      "nature": 10.0,
+      "geography": 35.0,
+      "tradition": 0.0,
+      "security": 0.0,
+      "culture": 0.0,
+      "other": 50.0
+    },
+    "category_counts": {
+      "persons": 1,
+      "nature": 2,
+      "geography": 7,
+      "tradition": 0,
+      "security": 0,
+      "culture": 0,
+      "other": 10
+    },
+    "top_category": "geography",
+    "top_category_pct": 35.0,
+    "classified_pct": 50.0
   },
   {
     "code": 1292,
@@ -253,7 +337,28 @@
         "name": "אל מרג׳",
         "n": 6
       }
-    ]
+    ],
+    "categories": {
+      "persons": 0.0,
+      "nature": 5.6,
+      "geography": 5.6,
+      "tradition": 0.0,
+      "security": 0.0,
+      "culture": 5.6,
+      "other": 83.3
+    },
+    "category_counts": {
+      "persons": 0,
+      "nature": 1,
+      "geography": 1,
+      "tradition": 0,
+      "security": 0,
+      "culture": 1,
+      "other": 15
+    },
+    "top_category": "nature",
+    "top_category_pct": 5.6,
+    "classified_pct": 16.7
   },
   {
     "code": 483,
@@ -305,7 +410,28 @@
         "name": "כרם אלדאר",
         "n": 2
       }
-    ]
+    ],
+    "categories": {
+      "persons": 6.7,
+      "nature": 20.0,
+      "geography": 13.3,
+      "tradition": 6.7,
+      "security": 0.0,
+      "culture": 0.0,
+      "other": 53.3
+    },
+    "category_counts": {
+      "persons": 1,
+      "nature": 3,
+      "geography": 2,
+      "tradition": 1,
+      "security": 0,
+      "culture": 0,
+      "other": 8
+    },
+    "top_category": "nature",
+    "top_category_pct": 20.0,
+    "classified_pct": 46.7
   },
   {
     "code": 8800,
@@ -373,7 +499,28 @@
         "name": "טבריה",
         "n": 20
       }
-    ]
+    ],
+    "categories": {
+      "persons": 12.1,
+      "nature": 7.0,
+      "geography": 14.6,
+      "tradition": 2.4,
+      "security": 0.0,
+      "culture": 1.9,
+      "other": 62.0
+    },
+    "category_counts": {
+      "persons": 96,
+      "nature": 56,
+      "geography": 116,
+      "tradition": 19,
+      "security": 0,
+      "culture": 15,
+      "other": 493
+    },
+    "top_category": "geography",
+    "top_category_pct": 14.6,
+    "classified_pct": 38.0
   },
   {
     "code": 534,
@@ -441,7 +588,28 @@
         "name": "אלבאבור",
         "n": 10
       }
-    ]
+    ],
+    "categories": {
+      "persons": 2.0,
+      "nature": 15.4,
+      "geography": 16.3,
+      "tradition": 1.6,
+      "security": 0.0,
+      "culture": 3.3,
+      "other": 61.4
+    },
+    "category_counts": {
+      "persons": 5,
+      "nature": 38,
+      "geography": 40,
+      "tradition": 4,
+      "security": 0,
+      "culture": 8,
+      "other": 151
+    },
+    "top_category": "geography",
+    "top_category_pct": 16.3,
+    "classified_pct": 38.6
   },
   {
     "code": 7300,
@@ -509,7 +677,28 @@
         "name": "המוסכים",
         "n": 5
       }
-    ]
+    ],
+    "categories": {
+      "persons": 7.4,
+      "nature": 7.4,
+      "geography": 24.1,
+      "tradition": 1.9,
+      "security": 0.0,
+      "culture": 3.7,
+      "other": 55.6
+    },
+    "category_counts": {
+      "persons": 4,
+      "nature": 4,
+      "geography": 13,
+      "tradition": 1,
+      "security": 0,
+      "culture": 2,
+      "other": 30
+    },
+    "top_category": "geography",
+    "top_category_pct": 24.1,
+    "classified_pct": 44.4
   },
   {
     "code": 510,
@@ -569,7 +758,28 @@
         "name": "זערורה",
         "n": 2
       }
-    ]
+    ],
+    "categories": {
+      "persons": 0.0,
+      "nature": 11.8,
+      "geography": 23.5,
+      "tradition": 0.0,
+      "security": 0.0,
+      "culture": 0.0,
+      "other": 64.7
+    },
+    "category_counts": {
+      "persons": 0,
+      "nature": 2,
+      "geography": 4,
+      "tradition": 0,
+      "security": 0,
+      "culture": 0,
+      "other": 11
+    },
+    "top_category": "geography",
+    "top_category_pct": 23.5,
+    "classified_pct": 35.3
   },
   {
     "code": 480,
@@ -637,7 +847,28 @@
         "name": "אלריחאן",
         "n": 19
       }
-    ]
+    ],
+    "categories": {
+      "persons": 1.7,
+      "nature": 16.5,
+      "geography": 6.6,
+      "tradition": 1.0,
+      "security": 0.0,
+      "culture": 2.6,
+      "other": 71.6
+    },
+    "category_counts": {
+      "persons": 5,
+      "nature": 50,
+      "geography": 20,
+      "tradition": 3,
+      "security": 0,
+      "culture": 8,
+      "other": 217
+    },
+    "top_category": "nature",
+    "top_category_pct": 16.5,
+    "classified_pct": 28.4
   },
   {
     "code": 628,
@@ -705,7 +936,28 @@
         "name": "אל ארז",
         "n": 13
       }
-    ]
+    ],
+    "categories": {
+      "persons": 25.4,
+      "nature": 7.1,
+      "geography": 11.7,
+      "tradition": 6.7,
+      "security": 0.0,
+      "culture": 2.1,
+      "other": 47.1
+    },
+    "category_counts": {
+      "persons": 61,
+      "nature": 17,
+      "geography": 28,
+      "tradition": 16,
+      "security": 0,
+      "culture": 5,
+      "other": 113
+    },
+    "top_category": "persons",
+    "top_category_pct": 25.4,
+    "classified_pct": 52.9
   },
   {
     "code": 509,
@@ -773,7 +1025,28 @@
         "name": "ג׳ובראן ח׳ליל ג׳ובראן",
         "n": 17
       }
-    ]
+    ],
+    "categories": {
+      "persons": 10.9,
+      "nature": 13.5,
+      "geography": 37.8,
+      "tradition": 5.1,
+      "security": 0.0,
+      "culture": 3.8,
+      "other": 28.8
+    },
+    "category_counts": {
+      "persons": 17,
+      "nature": 21,
+      "geography": 59,
+      "tradition": 8,
+      "security": 0,
+      "culture": 6,
+      "other": 45
+    },
+    "top_category": "geography",
+    "top_category_pct": 37.8,
+    "classified_pct": 71.2
   },
   {
     "code": 529,
@@ -841,7 +1114,28 @@
         "name": "אלשמאלי",
         "n": 2
       }
-    ]
+    ],
+    "categories": {
+      "persons": 9.5,
+      "nature": 9.5,
+      "geography": 23.8,
+      "tradition": 0.0,
+      "security": 0.0,
+      "culture": 0.0,
+      "other": 57.1
+    },
+    "category_counts": {
+      "persons": 2,
+      "nature": 2,
+      "geography": 5,
+      "tradition": 0,
+      "security": 0,
+      "culture": 0,
+      "other": 12
+    },
+    "top_category": "geography",
+    "top_category_pct": 23.8,
+    "classified_pct": 42.9
   },
   {
     "code": 913,
@@ -909,7 +1203,28 @@
         "name": "אלאנואר",
         "n": 11
       }
-    ]
+    ],
+    "categories": {
+      "persons": 1.3,
+      "nature": 12.7,
+      "geography": 24.1,
+      "tradition": 1.3,
+      "security": 0.0,
+      "culture": 3.8,
+      "other": 57.0
+    },
+    "category_counts": {
+      "persons": 1,
+      "nature": 10,
+      "geography": 19,
+      "tradition": 1,
+      "security": 0,
+      "culture": 3,
+      "other": 45
+    },
+    "top_category": "geography",
+    "top_category_pct": 24.1,
+    "classified_pct": 43.0
   },
   {
     "code": 522,
@@ -956,7 +1271,28 @@
         "name": "זוגות צעירים",
         "n": 8
       }
-    ]
+    ],
+    "categories": {
+      "persons": 0.0,
+      "nature": 10.0,
+      "geography": 10.0,
+      "tradition": 0.0,
+      "security": 0.0,
+      "culture": 0.0,
+      "other": 80.0
+    },
+    "category_counts": {
+      "persons": 0,
+      "nature": 1,
+      "geography": 1,
+      "tradition": 0,
+      "security": 0,
+      "culture": 0,
+      "other": 8
+    },
+    "top_category": "nature",
+    "top_category_pct": 10.0,
+    "classified_pct": 20.0
   },
   {
     "code": 3000,
@@ -1024,7 +1360,28 @@
         "name": "האורן",
         "n": 91
       }
-    ]
+    ],
+    "categories": {
+      "persons": 26.2,
+      "nature": 4.7,
+      "geography": 10.1,
+      "tradition": 8.2,
+      "security": 1.7,
+      "culture": 4.0,
+      "other": 45.2
+    },
+    "category_counts": {
+      "persons": 905,
+      "nature": 162,
+      "geography": 348,
+      "tradition": 283,
+      "security": 59,
+      "culture": 138,
+      "other": 1562
+    },
+    "top_category": "persons",
+    "top_category_pct": 26.2,
+    "classified_pct": 54.8
   },
   {
     "code": 8900,
@@ -1092,7 +1449,28 @@
         "name": "עות׳מאן בן עפאן",
         "n": 18
       }
-    ]
+    ],
+    "categories": {
+      "persons": 11.4,
+      "nature": 7.9,
+      "geography": 16.3,
+      "tradition": 2.4,
+      "security": 0.0,
+      "culture": 4.3,
+      "other": 57.6
+    },
+    "category_counts": {
+      "persons": 42,
+      "nature": 29,
+      "geography": 60,
+      "tradition": 9,
+      "security": 0,
+      "culture": 16,
+      "other": 212
+    },
+    "top_category": "geography",
+    "top_category_pct": 16.3,
+    "classified_pct": 42.4
   },
   {
     "code": 1295,
@@ -1160,7 +1538,28 @@
         "name": "אלכרום",
         "n": 17
       }
-    ]
+    ],
+    "categories": {
+      "persons": 7.1,
+      "nature": 21.9,
+      "geography": 24.5,
+      "tradition": 2.6,
+      "security": 0.0,
+      "culture": 3.2,
+      "other": 40.6
+    },
+    "category_counts": {
+      "persons": 11,
+      "nature": 34,
+      "geography": 38,
+      "tradition": 4,
+      "security": 0,
+      "culture": 5,
+      "other": 63
+    },
+    "top_category": "geography",
+    "top_category_pct": 24.5,
+    "classified_pct": 59.4
   },
   {
     "code": 537,
@@ -1220,7 +1619,28 @@
         "name": "צריפים",
         "n": 2
       }
-    ]
+    ],
+    "categories": {
+      "persons": 0.0,
+      "nature": 0.0,
+      "geography": 21.4,
+      "tradition": 0.0,
+      "security": 0.0,
+      "culture": 0.0,
+      "other": 78.6
+    },
+    "category_counts": {
+      "persons": 0,
+      "nature": 0,
+      "geography": 3,
+      "tradition": 0,
+      "security": 0,
+      "culture": 0,
+      "other": 11
+    },
+    "top_category": "geography",
+    "top_category_pct": 21.4,
+    "classified_pct": 21.4
   },
   {
     "code": 478,
@@ -1271,7 +1691,28 @@
         "name": "מערבית",
         "n": 4
       }
-    ]
+    ],
+    "categories": {
+      "persons": 0.0,
+      "nature": 18.2,
+      "geography": 27.3,
+      "tradition": 9.1,
+      "security": 0.0,
+      "culture": 0.0,
+      "other": 45.5
+    },
+    "category_counts": {
+      "persons": 0,
+      "nature": 2,
+      "geography": 3,
+      "tradition": 1,
+      "security": 0,
+      "culture": 0,
+      "other": 5
+    },
+    "top_category": "geography",
+    "top_category_pct": 27.3,
+    "classified_pct": 54.5
   },
   {
     "code": 637,
@@ -1339,7 +1780,28 @@
         "name": "טה חוסיין",
         "n": 17
       }
-    ]
+    ],
+    "categories": {
+      "persons": 8.4,
+      "nature": 12.7,
+      "geography": 12.4,
+      "tradition": 2.5,
+      "security": 0.0,
+      "culture": 3.3,
+      "other": 60.7
+    },
+    "category_counts": {
+      "persons": 23,
+      "nature": 35,
+      "geography": 34,
+      "tradition": 7,
+      "security": 0,
+      "culture": 9,
+      "other": 167
+    },
+    "top_category": "nature",
+    "top_category_pct": 12.7,
+    "classified_pct": 39.3
   },
   {
     "code": 499,
@@ -1403,7 +1865,28 @@
         "name": "אלשמאלי",
         "n": 2
       }
-    ]
+    ],
+    "categories": {
+      "persons": 0.0,
+      "nature": 5.6,
+      "geography": 33.3,
+      "tradition": 0.0,
+      "security": 0.0,
+      "culture": 11.1,
+      "other": 50.0
+    },
+    "category_counts": {
+      "persons": 0,
+      "nature": 1,
+      "geography": 6,
+      "tradition": 0,
+      "security": 0,
+      "culture": 2,
+      "other": 9
+    },
+    "top_category": "geography",
+    "top_category_pct": 33.3,
+    "classified_pct": 50.0
   },
   {
     "code": 502,
@@ -1471,7 +1954,28 @@
         "name": "אלנח׳יל",
         "n": 20
       }
-    ]
+    ],
+    "categories": {
+      "persons": 3.8,
+      "nature": 17.3,
+      "geography": 20.2,
+      "tradition": 5.8,
+      "security": 0.0,
+      "culture": 5.8,
+      "other": 47.1
+    },
+    "category_counts": {
+      "persons": 4,
+      "nature": 18,
+      "geography": 21,
+      "tradition": 6,
+      "security": 0,
+      "culture": 6,
+      "other": 49
+    },
+    "top_category": "geography",
+    "top_category_pct": 20.2,
+    "classified_pct": 52.9
   },
   {
     "code": 654,
@@ -1539,7 +2043,28 @@
         "name": "אלנרג׳ס",
         "n": 24
       }
-    ]
+    ],
+    "categories": {
+      "persons": 11.8,
+      "nature": 9.0,
+      "geography": 13.0,
+      "tradition": 3.8,
+      "security": 0.0,
+      "culture": 6.8,
+      "other": 55.7
+    },
+    "category_counts": {
+      "persons": 50,
+      "nature": 38,
+      "geography": 55,
+      "tradition": 16,
+      "security": 0,
+      "culture": 29,
+      "other": 236
+    },
+    "top_category": "geography",
+    "top_category_pct": 13.0,
+    "classified_pct": 44.3
   },
   {
     "code": 494,
@@ -1607,7 +2132,28 @@
         "name": "אלזיתון",
         "n": 37
       }
-    ]
+    ],
+    "categories": {
+      "persons": 6.7,
+      "nature": 10.4,
+      "geography": 15.2,
+      "tradition": 1.9,
+      "security": 0.3,
+      "culture": 4.0,
+      "other": 61.6
+    },
+    "category_counts": {
+      "persons": 25,
+      "nature": 39,
+      "geography": 57,
+      "tradition": 7,
+      "security": 1,
+      "culture": 15,
+      "other": 231
+    },
+    "top_category": "geography",
+    "top_category_pct": 15.2,
+    "classified_pct": 38.4
   },
   {
     "code": 2710,
@@ -1675,7 +2221,28 @@
         "name": "אלסלאם",
         "n": 23
       }
-    ]
+    ],
+    "categories": {
+      "persons": 21.1,
+      "nature": 5.2,
+      "geography": 15.9,
+      "tradition": 3.9,
+      "security": 0.0,
+      "culture": 4.8,
+      "other": 49.0
+    },
+    "category_counts": {
+      "persons": 97,
+      "nature": 24,
+      "geography": 73,
+      "tradition": 18,
+      "security": 0,
+      "culture": 22,
+      "other": 225
+    },
+    "top_category": "persons",
+    "top_category_pct": 21.1,
+    "classified_pct": 51.0
   },
   {
     "code": 1060,
@@ -1743,7 +2310,28 @@
         "name": "אל מנארה",
         "n": 12
       }
-    ]
+    ],
+    "categories": {
+      "persons": 38.1,
+      "nature": 7.6,
+      "geography": 10.2,
+      "tradition": 2.5,
+      "security": 0.0,
+      "culture": 1.7,
+      "other": 39.8
+    },
+    "category_counts": {
+      "persons": 45,
+      "nature": 9,
+      "geography": 12,
+      "tradition": 3,
+      "security": 0,
+      "culture": 2,
+      "other": 47
+    },
+    "top_category": "persons",
+    "top_category_pct": 38.1,
+    "classified_pct": 60.2
   },
   {
     "code": 525,
@@ -1811,7 +2399,28 @@
         "name": "אלסהל",
         "n": 7
       }
-    ]
+    ],
+    "categories": {
+      "persons": 7.9,
+      "nature": 13.2,
+      "geography": 18.4,
+      "tradition": 2.6,
+      "security": 0.0,
+      "culture": 2.6,
+      "other": 55.3
+    },
+    "category_counts": {
+      "persons": 3,
+      "nature": 5,
+      "geography": 7,
+      "tradition": 1,
+      "security": 0,
+      "culture": 1,
+      "other": 21
+    },
+    "top_category": "geography",
+    "top_category_pct": 18.4,
+    "classified_pct": 44.7
   },
   {
     "code": 473,
@@ -1879,7 +2488,28 @@
         "name": "אל אנדלוס",
         "n": 11
       }
-    ]
+    ],
+    "categories": {
+      "persons": 11.3,
+      "nature": 13.0,
+      "geography": 14.8,
+      "tradition": 2.6,
+      "security": 0.0,
+      "culture": 9.6,
+      "other": 48.7
+    },
+    "category_counts": {
+      "persons": 13,
+      "nature": 15,
+      "geography": 17,
+      "tradition": 3,
+      "security": 0,
+      "culture": 11,
+      "other": 56
+    },
+    "top_category": "geography",
+    "top_category_pct": 14.8,
+    "classified_pct": 51.3
   },
   {
     "code": 2720,
@@ -1947,7 +2577,28 @@
         "name": "ביסאן",
         "n": 17
       }
-    ]
+    ],
+    "categories": {
+      "persons": 19.5,
+      "nature": 10.2,
+      "geography": 13.7,
+      "tradition": 3.2,
+      "security": 0.0,
+      "culture": 5.2,
+      "other": 48.3
+    },
+    "category_counts": {
+      "persons": 67,
+      "nature": 35,
+      "geography": 47,
+      "tradition": 11,
+      "security": 0,
+      "culture": 18,
+      "other": 166
+    },
+    "top_category": "persons",
+    "top_category_pct": 19.5,
+    "classified_pct": 51.7
   },
   {
     "code": 3780,
@@ -2015,7 +2666,28 @@
         "name": "הבעל שם טוב",
         "n": 28
       }
-    ]
+    ],
+    "categories": {
+      "persons": 36.5,
+      "nature": 5.1,
+      "geography": 4.4,
+      "tradition": 28.5,
+      "security": 0.0,
+      "culture": 2.9,
+      "other": 22.6
+    },
+    "category_counts": {
+      "persons": 50,
+      "nature": 7,
+      "geography": 6,
+      "tradition": 39,
+      "security": 0,
+      "culture": 4,
+      "other": 31
+    },
+    "top_category": "persons",
+    "top_category_pct": 36.5,
+    "classified_pct": 77.4
   },
   {
     "code": 975,
@@ -2083,7 +2755,28 @@
         "name": "אירוס",
         "n": 35
       }
-    ]
+    ],
+    "categories": {
+      "persons": 11.3,
+      "nature": 7.4,
+      "geography": 10.5,
+      "tradition": 2.7,
+      "security": 0.4,
+      "culture": 4.7,
+      "other": 62.9
+    },
+    "category_counts": {
+      "persons": 29,
+      "nature": 19,
+      "geography": 27,
+      "tradition": 7,
+      "security": 1,
+      "culture": 12,
+      "other": 161
+    },
+    "top_category": "persons",
+    "top_category_pct": 11.3,
+    "classified_pct": 37.1
   },
   {
     "code": 520,
@@ -2151,7 +2844,28 @@
         "name": "אלוורוד",
         "n": 21
       }
-    ]
+    ],
+    "categories": {
+      "persons": 15.1,
+      "nature": 16.7,
+      "geography": 17.7,
+      "tradition": 4.3,
+      "security": 0.0,
+      "culture": 0.5,
+      "other": 45.7
+    },
+    "category_counts": {
+      "persons": 28,
+      "nature": 31,
+      "geography": 33,
+      "tradition": 8,
+      "security": 0,
+      "culture": 1,
+      "other": 85
+    },
+    "top_category": "geography",
+    "top_category_pct": 17.7,
+    "classified_pct": 54.3
   },
   {
     "code": 518,
@@ -2219,7 +2933,28 @@
         "name": "אלסנובר",
         "n": 12
       }
-    ]
+    ],
+    "categories": {
+      "persons": 0.0,
+      "nature": 23.6,
+      "geography": 20.0,
+      "tradition": 0.0,
+      "security": 0.0,
+      "culture": 1.8,
+      "other": 54.5
+    },
+    "category_counts": {
+      "persons": 0,
+      "nature": 13,
+      "geography": 11,
+      "tradition": 0,
+      "security": 0,
+      "culture": 1,
+      "other": 30
+    },
+    "top_category": "nature",
+    "top_category_pct": 23.6,
+    "classified_pct": 45.5
   },
   {
     "code": 5000,
@@ -2287,7 +3022,28 @@
         "name": "הערבה",
         "n": 89
       }
-    ]
+    ],
+    "categories": {
+      "persons": 30.7,
+      "nature": 3.8,
+      "geography": 8.7,
+      "tradition": 6.7,
+      "security": 2.1,
+      "culture": 4.1,
+      "other": 43.8
+    },
+    "category_counts": {
+      "persons": 706,
+      "nature": 88,
+      "geography": 200,
+      "tradition": 154,
+      "security": 49,
+      "culture": 94,
+      "other": 1007
+    },
+    "top_category": "persons",
+    "top_category_pct": 30.7,
+    "classified_pct": 56.2
   },
   {
     "code": 542,
@@ -2355,7 +3111,28 @@
         "name": "טה חוסיין",
         "n": 17
       }
-    ]
+    ],
+    "categories": {
+      "persons": 11.9,
+      "nature": 7.9,
+      "geography": 17.3,
+      "tradition": 3.5,
+      "security": 0.0,
+      "culture": 5.3,
+      "other": 54.1
+    },
+    "category_counts": {
+      "persons": 38,
+      "nature": 25,
+      "geography": 55,
+      "tradition": 11,
+      "security": 0,
+      "culture": 17,
+      "other": 172
+    },
+    "top_category": "geography",
+    "top_category_pct": 17.3,
+    "classified_pct": 45.9
   },
   {
     "code": 532,
@@ -2423,7 +3200,28 @@
         "name": "טה חוסיין",
         "n": 17
       }
-    ]
+    ],
+    "categories": {
+      "persons": 17.4,
+      "nature": 8.4,
+      "geography": 23.4,
+      "tradition": 3.6,
+      "security": 0.0,
+      "culture": 3.0,
+      "other": 44.3
+    },
+    "category_counts": {
+      "persons": 29,
+      "nature": 14,
+      "geography": 39,
+      "tradition": 6,
+      "security": 0,
+      "culture": 5,
+      "other": 74
+    },
+    "top_category": "geography",
+    "top_category_pct": 23.4,
+    "classified_pct": 55.7
   },
   {
     "code": 511,
@@ -2491,7 +3289,28 @@
         "name": "אלנור",
         "n": 22
       }
-    ]
+    ],
+    "categories": {
+      "persons": 25.5,
+      "nature": 6.9,
+      "geography": 19.7,
+      "tradition": 6.4,
+      "security": 0.0,
+      "culture": 2.7,
+      "other": 38.8
+    },
+    "category_counts": {
+      "persons": 48,
+      "nature": 13,
+      "geography": 37,
+      "tradition": 12,
+      "security": 0,
+      "culture": 5,
+      "other": 73
+    },
+    "top_category": "persons",
+    "top_category_pct": 25.5,
+    "classified_pct": 61.2
   },
   {
     "code": 485,
@@ -2559,7 +3378,28 @@
         "name": "אלכרום",
         "n": 17
       }
-    ]
+    ],
+    "categories": {
+      "persons": 1.7,
+      "nature": 19.5,
+      "geography": 18.6,
+      "tradition": 1.7,
+      "security": 0.0,
+      "culture": 4.2,
+      "other": 54.2
+    },
+    "category_counts": {
+      "persons": 2,
+      "nature": 23,
+      "geography": 22,
+      "tradition": 2,
+      "security": 0,
+      "culture": 5,
+      "other": 64
+    },
+    "top_category": "nature",
+    "top_category_pct": 19.5,
+    "classified_pct": 45.8
   },
   {
     "code": 1200,
@@ -2627,7 +3467,28 @@
         "name": "לשם",
         "n": 54
       }
-    ]
+    ],
+    "categories": {
+      "persons": 12.5,
+      "nature": 9.4,
+      "geography": 38.9,
+      "tradition": 8.6,
+      "security": 4.6,
+      "culture": 7.3,
+      "other": 18.8
+    },
+    "category_counts": {
+      "persons": 65,
+      "nature": 49,
+      "geography": 203,
+      "tradition": 45,
+      "security": 24,
+      "culture": 38,
+      "other": 98
+    },
+    "top_category": "geography",
+    "top_category_pct": 38.9,
+    "classified_pct": 81.2
   },
   {
     "code": 99,
@@ -2695,7 +3556,28 @@
         "name": "אזור התעשיה",
         "n": 41
       }
-    ]
+    ],
+    "categories": {
+      "persons": 3.7,
+      "nature": 8.5,
+      "geography": 64.6,
+      "tradition": 2.4,
+      "security": 0.0,
+      "culture": 2.4,
+      "other": 18.3
+    },
+    "category_counts": {
+      "persons": 3,
+      "nature": 7,
+      "geography": 53,
+      "tradition": 2,
+      "security": 0,
+      "culture": 2,
+      "other": 15
+    },
+    "top_category": "geography",
+    "top_category_pct": 64.6,
+    "classified_pct": 81.7
   },
   {
     "code": 1161,
@@ -2763,7 +3645,28 @@
         "name": "אלסלאם",
         "n": 23
       }
-    ]
+    ],
+    "categories": {
+      "persons": 11.8,
+      "nature": 4.4,
+      "geography": 14.8,
+      "tradition": 3.6,
+      "security": 0.0,
+      "culture": 8.6,
+      "other": 56.8
+    },
+    "category_counts": {
+      "persons": 40,
+      "nature": 15,
+      "geography": 50,
+      "tradition": 12,
+      "security": 0,
+      "culture": 29,
+      "other": 192
+    },
+    "top_category": "geography",
+    "top_category_pct": 14.8,
+    "classified_pct": 43.2
   },
   {
     "code": 536,
@@ -2831,7 +3734,28 @@
         "name": "אלנח׳יל",
         "n": 20
       }
-    ]
+    ],
+    "categories": {
+      "persons": 2.9,
+      "nature": 30.1,
+      "geography": 12.6,
+      "tradition": 1.0,
+      "security": 0.0,
+      "culture": 9.7,
+      "other": 43.7
+    },
+    "category_counts": {
+      "persons": 3,
+      "nature": 31,
+      "geography": 13,
+      "tradition": 1,
+      "security": 0,
+      "culture": 10,
+      "other": 45
+    },
+    "top_category": "nature",
+    "top_category_pct": 30.1,
+    "classified_pct": 56.3
   },
   {
     "code": 516,
@@ -2899,7 +3823,28 @@
         "name": "אלוורוד",
         "n": 21
       }
-    ]
+    ],
+    "categories": {
+      "persons": 21.0,
+      "nature": 12.5,
+      "geography": 15.7,
+      "tradition": 3.6,
+      "security": 0.0,
+      "culture": 3.0,
+      "other": 44.3
+    },
+    "category_counts": {
+      "persons": 64,
+      "nature": 38,
+      "geography": 48,
+      "tradition": 11,
+      "security": 0,
+      "culture": 9,
+      "other": 135
+    },
+    "top_category": "persons",
+    "top_category_pct": 21.0,
+    "classified_pct": 55.7
   },
   {
     "code": 489,
@@ -2967,7 +3912,28 @@
         "name": "אלאמל",
         "n": 21
       }
-    ]
+    ],
+    "categories": {
+      "persons": 16.5,
+      "nature": 7.0,
+      "geography": 10.4,
+      "tradition": 5.2,
+      "security": 0.0,
+      "culture": 7.8,
+      "other": 53.0
+    },
+    "category_counts": {
+      "persons": 19,
+      "nature": 8,
+      "geography": 12,
+      "tradition": 6,
+      "security": 0,
+      "culture": 9,
+      "other": 61
+    },
+    "top_category": "persons",
+    "top_category_pct": 16.5,
+    "classified_pct": 47.0
   },
   {
     "code": 2600,
@@ -3035,7 +4001,28 @@
         "name": "הדס",
         "n": 85
       }
-    ]
+    ],
+    "categories": {
+      "persons": 3.2,
+      "nature": 19.6,
+      "geography": 11.3,
+      "tradition": 4.0,
+      "security": 2.7,
+      "culture": 7.2,
+      "other": 51.9
+    },
+    "category_counts": {
+      "persons": 25,
+      "nature": 152,
+      "geography": 88,
+      "tradition": 31,
+      "security": 21,
+      "culture": 56,
+      "other": 403
+    },
+    "top_category": "nature",
+    "top_category_pct": 19.6,
+    "classified_pct": 48.1
   },
   {
     "code": 7500,
@@ -3103,7 +4090,28 @@
         "name": "אלעין",
         "n": 21
       }
-    ]
+    ],
+    "categories": {
+      "persons": 12.2,
+      "nature": 7.1,
+      "geography": 18.4,
+      "tradition": 4.1,
+      "security": 0.0,
+      "culture": 8.2,
+      "other": 50.0
+    },
+    "category_counts": {
+      "persons": 12,
+      "nature": 7,
+      "geography": 18,
+      "tradition": 4,
+      "security": 0,
+      "culture": 8,
+      "other": 49
+    },
+    "top_category": "geography",
+    "top_category_pct": 18.4,
+    "classified_pct": 50.0
   },
   {
     "code": 634,
@@ -3171,7 +4179,28 @@
         "name": "הדקלים",
         "n": 28
       }
-    ]
+    ],
+    "categories": {
+      "persons": 12.0,
+      "nature": 13.1,
+      "geography": 15.8,
+      "tradition": 1.6,
+      "security": 0.0,
+      "culture": 5.5,
+      "other": 51.9
+    },
+    "category_counts": {
+      "persons": 22,
+      "nature": 24,
+      "geography": 29,
+      "tradition": 3,
+      "security": 0,
+      "culture": 10,
+      "other": 95
+    },
+    "top_category": "geography",
+    "top_category_pct": 15.8,
+    "classified_pct": 48.1
   },
   {
     "code": 492,
@@ -3239,7 +4268,28 @@
         "name": "חטין",
         "n": 20
       }
-    ]
+    ],
+    "categories": {
+      "persons": 16.1,
+      "nature": 16.9,
+      "geography": 25.4,
+      "tradition": 2.5,
+      "security": 0.0,
+      "culture": 5.1,
+      "other": 33.9
+    },
+    "category_counts": {
+      "persons": 19,
+      "nature": 20,
+      "geography": 30,
+      "tradition": 3,
+      "security": 0,
+      "culture": 6,
+      "other": 40
+    },
+    "top_category": "geography",
+    "top_category_pct": 25.4,
+    "classified_pct": 66.1
   },
   {
     "code": 496,
@@ -3307,7 +4357,28 @@
         "name": "אלסנדיאן",
         "n": 17
       }
-    ]
+    ],
+    "categories": {
+      "persons": 2.8,
+      "nature": 23.9,
+      "geography": 12.8,
+      "tradition": 0.9,
+      "security": 0.0,
+      "culture": 11.0,
+      "other": 48.6
+    },
+    "category_counts": {
+      "persons": 3,
+      "nature": 26,
+      "geography": 14,
+      "tradition": 1,
+      "security": 0,
+      "culture": 12,
+      "other": 53
+    },
+    "top_category": "nature",
+    "top_category_pct": 23.9,
+    "classified_pct": 51.4
   },
   {
     "code": 1224,
@@ -3375,7 +4446,28 @@
         "name": "אלה",
         "n": 61
       }
-    ]
+    ],
+    "categories": {
+      "persons": 1.4,
+      "nature": 16.9,
+      "geography": 64.1,
+      "tradition": 2.1,
+      "security": 1.4,
+      "culture": 0.0,
+      "other": 14.1
+    },
+    "category_counts": {
+      "persons": 2,
+      "nature": 24,
+      "geography": 91,
+      "tradition": 3,
+      "security": 2,
+      "culture": 0,
+      "other": 20
+    },
+    "top_category": "geography",
+    "top_category_pct": 64.1,
+    "classified_pct": 85.9
   },
   {
     "code": 7900,
@@ -3443,7 +4535,28 @@
         "name": "החרוב",
         "n": 113
       }
-    ]
+    ],
+    "categories": {
+      "persons": 39.8,
+      "nature": 5.5,
+      "geography": 7.4,
+      "tradition": 10.0,
+      "security": 3.6,
+      "culture": 5.6,
+      "other": 28.1
+    },
+    "category_counts": {
+      "persons": 452,
+      "nature": 62,
+      "geography": 84,
+      "tradition": 113,
+      "security": 41,
+      "culture": 64,
+      "other": 319
+    },
+    "top_category": "persons",
+    "top_category_pct": 39.8,
+    "classified_pct": 71.9
   },
   {
     "code": 638,
@@ -3511,7 +4624,28 @@
         "name": "אל בירוני",
         "n": 16
       }
-    ]
+    ],
+    "categories": {
+      "persons": 15.9,
+      "nature": 11.9,
+      "geography": 20.6,
+      "tradition": 5.6,
+      "security": 0.0,
+      "culture": 4.0,
+      "other": 42.1
+    },
+    "category_counts": {
+      "persons": 20,
+      "nature": 15,
+      "geography": 26,
+      "tradition": 7,
+      "security": 0,
+      "culture": 5,
+      "other": 53
+    },
+    "top_category": "geography",
+    "top_category_pct": 20.6,
+    "classified_pct": 57.9
   },
   {
     "code": 3797,
@@ -3579,7 +4713,28 @@
         "name": "יחזקאל",
         "n": 21
       }
-    ]
+    ],
+    "categories": {
+      "persons": 27.5,
+      "nature": 0.0,
+      "geography": 7.2,
+      "tradition": 33.3,
+      "security": 0.0,
+      "culture": 5.8,
+      "other": 26.1
+    },
+    "category_counts": {
+      "persons": 19,
+      "nature": 0,
+      "geography": 5,
+      "tradition": 23,
+      "security": 0,
+      "culture": 4,
+      "other": 18
+    },
+    "top_category": "tradition",
+    "top_category_pct": 33.3,
+    "classified_pct": 73.9
   },
   {
     "code": 6000,
@@ -3647,7 +4802,28 @@
         "name": "אלנור",
         "n": 22
       }
-    ]
+    ],
+    "categories": {
+      "persons": 18.0,
+      "nature": 9.5,
+      "geography": 12.7,
+      "tradition": 3.7,
+      "security": 0.0,
+      "culture": 9.0,
+      "other": 47.1
+    },
+    "category_counts": {
+      "persons": 34,
+      "nature": 18,
+      "geography": 24,
+      "tradition": 7,
+      "security": 0,
+      "culture": 17,
+      "other": 89
+    },
+    "top_category": "persons",
+    "top_category_pct": 18.0,
+    "classified_pct": 52.9
   },
   {
     "code": 4501,
@@ -3715,7 +4891,28 @@
         "name": "אלופאא",
         "n": 9
       }
-    ]
+    ],
+    "categories": {
+      "persons": 3.1,
+      "nature": 12.5,
+      "geography": 15.6,
+      "tradition": 6.2,
+      "security": 0.0,
+      "culture": 12.5,
+      "other": 50.0
+    },
+    "category_counts": {
+      "persons": 1,
+      "nature": 4,
+      "geography": 5,
+      "tradition": 2,
+      "security": 0,
+      "culture": 4,
+      "other": 16
+    },
+    "top_category": "geography",
+    "top_category_pct": 15.6,
+    "classified_pct": 50.0
   },
   {
     "code": 3611,
@@ -3783,7 +4980,28 @@
         "name": "צבי יהודה קוק",
         "n": 7
       }
-    ]
+    ],
+    "categories": {
+      "persons": 32.0,
+      "nature": 0.0,
+      "geography": 28.0,
+      "tradition": 8.0,
+      "security": 0.0,
+      "culture": 4.0,
+      "other": 28.0
+    },
+    "category_counts": {
+      "persons": 8,
+      "nature": 0,
+      "geography": 7,
+      "tradition": 2,
+      "security": 0,
+      "culture": 1,
+      "other": 7
+    },
+    "top_category": "persons",
+    "top_category_pct": 32.0,
+    "classified_pct": 72.0
   },
   {
     "code": 504,
@@ -3851,7 +5069,28 @@
         "name": "אל ראזי",
         "n": 21
       }
-    ]
+    ],
+    "categories": {
+      "persons": 18.6,
+      "nature": 4.7,
+      "geography": 16.3,
+      "tradition": 4.7,
+      "security": 0.0,
+      "culture": 5.8,
+      "other": 50.0
+    },
+    "category_counts": {
+      "persons": 16,
+      "nature": 4,
+      "geography": 14,
+      "tradition": 4,
+      "security": 0,
+      "culture": 5,
+      "other": 43
+    },
+    "top_category": "persons",
+    "top_category_pct": 18.6,
+    "classified_pct": 50.0
   },
   {
     "code": 1286,
@@ -3919,7 +5158,28 @@
         "name": "טה חוסיין",
         "n": 17
       }
-    ]
+    ],
+    "categories": {
+      "persons": 47.1,
+      "nature": 2.9,
+      "geography": 15.7,
+      "tradition": 8.6,
+      "security": 0.0,
+      "culture": 2.9,
+      "other": 22.9
+    },
+    "category_counts": {
+      "persons": 33,
+      "nature": 2,
+      "geography": 11,
+      "tradition": 6,
+      "security": 0,
+      "culture": 2,
+      "other": 16
+    },
+    "top_category": "persons",
+    "top_category_pct": 47.1,
+    "classified_pct": 77.1
   },
   {
     "code": 4000,
@@ -3987,7 +5247,28 @@
         "name": "הערבה",
         "n": 89
       }
-    ]
+    ],
+    "categories": {
+      "persons": 29.2,
+      "nature": 6.5,
+      "geography": 11.1,
+      "tradition": 7.4,
+      "security": 3.2,
+      "culture": 5.5,
+      "other": 37.0
+    },
+    "category_counts": {
+      "persons": 406,
+      "nature": 90,
+      "geography": 155,
+      "tradition": 103,
+      "security": 45,
+      "culture": 77,
+      "other": 515
+    },
+    "top_category": "persons",
+    "top_category_pct": 29.2,
+    "classified_pct": 63.0
   },
   {
     "code": 498,
@@ -4055,7 +5336,28 @@
         "name": "אלריחאן",
         "n": 19
       }
-    ]
+    ],
+    "categories": {
+      "persons": 9.9,
+      "nature": 13.2,
+      "geography": 24.2,
+      "tradition": 5.5,
+      "security": 0.0,
+      "culture": 6.6,
+      "other": 40.7
+    },
+    "category_counts": {
+      "persons": 9,
+      "nature": 12,
+      "geography": 22,
+      "tradition": 5,
+      "security": 0,
+      "culture": 6,
+      "other": 37
+    },
+    "top_category": "geography",
+    "top_category_pct": 24.2,
+    "classified_pct": 59.3
   },
   {
     "code": 541,
@@ -4123,7 +5425,28 @@
         "name": "חטין",
         "n": 20
       }
-    ]
+    ],
+    "categories": {
+      "persons": 7.8,
+      "nature": 10.4,
+      "geography": 22.1,
+      "tradition": 5.2,
+      "security": 0.0,
+      "culture": 1.3,
+      "other": 53.2
+    },
+    "category_counts": {
+      "persons": 6,
+      "nature": 8,
+      "geography": 17,
+      "tradition": 4,
+      "security": 0,
+      "culture": 1,
+      "other": 41
+    },
+    "top_category": "geography",
+    "top_category_pct": 22.1,
+    "classified_pct": 46.8
   },
   {
     "code": 531,
@@ -4191,7 +5514,28 @@
         "name": "אלנרג׳ס",
         "n": 24
       }
-    ]
+    ],
+    "categories": {
+      "persons": 12.2,
+      "nature": 8.0,
+      "geography": 17.2,
+      "tradition": 2.7,
+      "security": 0.0,
+      "culture": 9.0,
+      "other": 50.9
+    },
+    "category_counts": {
+      "persons": 46,
+      "nature": 30,
+      "geography": 65,
+      "tradition": 10,
+      "security": 0,
+      "culture": 34,
+      "other": 192
+    },
+    "top_category": "geography",
+    "top_category_pct": 17.2,
+    "classified_pct": 49.1
   },
   {
     "code": 998,
@@ -4259,7 +5603,28 @@
         "name": "א זיתון",
         "n": 9
       }
-    ]
+    ],
+    "categories": {
+      "persons": 0.0,
+      "nature": 33.3,
+      "geography": 10.1,
+      "tradition": 0.0,
+      "security": 0.0,
+      "culture": 10.1,
+      "other": 46.4
+    },
+    "category_counts": {
+      "persons": 0,
+      "nature": 23,
+      "geography": 7,
+      "tradition": 0,
+      "security": 0,
+      "culture": 7,
+      "other": 32
+    },
+    "top_category": "nature",
+    "top_category_pct": 33.3,
+    "classified_pct": 53.6
   },
   {
     "code": 543,
@@ -4327,7 +5692,28 @@
         "name": "אלנח׳יל",
         "n": 20
       }
-    ]
+    ],
+    "categories": {
+      "persons": 3.5,
+      "nature": 15.9,
+      "geography": 16.8,
+      "tradition": 2.7,
+      "security": 0.0,
+      "culture": 8.0,
+      "other": 53.1
+    },
+    "category_counts": {
+      "persons": 4,
+      "nature": 18,
+      "geography": 19,
+      "tradition": 3,
+      "security": 0,
+      "culture": 9,
+      "other": 60
+    },
+    "top_category": "geography",
+    "top_category_pct": 16.8,
+    "classified_pct": 46.9
   },
   {
     "code": 8300,
@@ -4395,7 +5781,28 @@
         "name": "השקד",
         "n": 123
       }
-    ]
+    ],
+    "categories": {
+      "persons": 30.7,
+      "nature": 8.8,
+      "geography": 8.1,
+      "tradition": 8.7,
+      "security": 6.6,
+      "culture": 6.2,
+      "other": 30.9
+    },
+    "category_counts": {
+      "persons": 408,
+      "nature": 117,
+      "geography": 108,
+      "tradition": 116,
+      "security": 88,
+      "culture": 82,
+      "other": 410
+    },
+    "top_category": "persons",
+    "top_category_pct": 30.7,
+    "classified_pct": 69.1
   },
   {
     "code": 978,
@@ -4463,7 +5870,28 @@
         "name": "אלרחמה",
         "n": 12
       }
-    ]
+    ],
+    "categories": {
+      "persons": 7.1,
+      "nature": 25.0,
+      "geography": 10.7,
+      "tradition": 3.6,
+      "security": 0.0,
+      "culture": 3.6,
+      "other": 50.0
+    },
+    "category_counts": {
+      "persons": 2,
+      "nature": 7,
+      "geography": 3,
+      "tradition": 1,
+      "security": 0,
+      "culture": 1,
+      "other": 14
+    },
+    "top_category": "nature",
+    "top_category_pct": 25.0,
+    "classified_pct": 50.0
   },
   {
     "code": 1192,
@@ -4531,7 +5959,28 @@
         "name": "חטין",
         "n": 20
       }
-    ]
+    ],
+    "categories": {
+      "persons": 18.2,
+      "nature": 5.2,
+      "geography": 10.4,
+      "tradition": 6.5,
+      "security": 0.0,
+      "culture": 16.9,
+      "other": 42.9
+    },
+    "category_counts": {
+      "persons": 14,
+      "nature": 4,
+      "geography": 8,
+      "tradition": 5,
+      "security": 0,
+      "culture": 13,
+      "other": 33
+    },
+    "top_category": "persons",
+    "top_category_pct": 18.2,
+    "classified_pct": 57.1
   },
   {
     "code": 627,
@@ -4599,7 +6048,28 @@
         "name": "אל בירוני",
         "n": 16
       }
-    ]
+    ],
+    "categories": {
+      "persons": 13.8,
+      "nature": 10.0,
+      "geography": 30.0,
+      "tradition": 7.5,
+      "security": 0.0,
+      "culture": 13.8,
+      "other": 25.0
+    },
+    "category_counts": {
+      "persons": 11,
+      "nature": 8,
+      "geography": 24,
+      "tradition": 6,
+      "security": 0,
+      "culture": 11,
+      "other": 20
+    },
+    "top_category": "geography",
+    "top_category_pct": 30.0,
+    "classified_pct": 75.0
   },
   {
     "code": 9000,
@@ -4667,7 +6137,28 @@
         "name": "שקד",
         "n": 70
       }
-    ]
+    ],
+    "categories": {
+      "persons": 36.8,
+      "nature": 8.0,
+      "geography": 9.3,
+      "tradition": 10.4,
+      "security": 4.1,
+      "culture": 3.6,
+      "other": 27.9
+    },
+    "category_counts": {
+      "persons": 475,
+      "nature": 103,
+      "geography": 120,
+      "tradition": 134,
+      "security": 53,
+      "culture": 47,
+      "other": 360
+    },
+    "top_category": "persons",
+    "top_category_pct": 36.8,
+    "classified_pct": 72.1
   },
   {
     "code": 7400,
@@ -4735,7 +6226,28 @@
         "name": "השקד",
         "n": 123
       }
-    ]
+    ],
+    "categories": {
+      "persons": 38.1,
+      "nature": 8.3,
+      "geography": 8.0,
+      "tradition": 9.9,
+      "security": 3.1,
+      "culture": 5.4,
+      "other": 27.3
+    },
+    "category_counts": {
+      "persons": 397,
+      "nature": 87,
+      "geography": 83,
+      "tradition": 103,
+      "security": 32,
+      "culture": 56,
+      "other": 284
+    },
+    "top_category": "persons",
+    "top_category_pct": 38.1,
+    "classified_pct": 72.7
   },
   {
     "code": 8600,
@@ -4803,7 +6315,28 @@
         "name": "הארז",
         "n": 64
       }
-    ]
+    ],
+    "categories": {
+      "persons": 18.2,
+      "nature": 7.0,
+      "geography": 12.1,
+      "tradition": 10.6,
+      "security": 5.8,
+      "culture": 4.3,
+      "other": 41.9
+    },
+    "category_counts": {
+      "persons": 122,
+      "nature": 47,
+      "geography": 81,
+      "tradition": 71,
+      "security": 39,
+      "culture": 29,
+      "other": 281
+    },
+    "top_category": "persons",
+    "top_category_pct": 18.2,
+    "classified_pct": 58.1
   },
   {
     "code": 538,
@@ -4871,7 +6404,28 @@
         "name": "אל מותנבי",
         "n": 11
       }
-    ]
+    ],
+    "categories": {
+      "persons": 23.5,
+      "nature": 5.9,
+      "geography": 17.6,
+      "tradition": 9.8,
+      "security": 0.0,
+      "culture": 7.8,
+      "other": 35.3
+    },
+    "category_counts": {
+      "persons": 12,
+      "nature": 3,
+      "geography": 9,
+      "tradition": 5,
+      "security": 0,
+      "culture": 4,
+      "other": 18
+    },
+    "top_category": "persons",
+    "top_category_pct": 23.5,
+    "classified_pct": 64.7
   },
   {
     "code": 8400,
@@ -4939,7 +6493,28 @@
         "name": "החרוב",
         "n": 113
       }
-    ]
+    ],
+    "categories": {
+      "persons": 34.1,
+      "nature": 13.8,
+      "geography": 9.3,
+      "tradition": 8.2,
+      "security": 4.4,
+      "culture": 5.8,
+      "other": 24.5
+    },
+    "category_counts": {
+      "persons": 234,
+      "nature": 95,
+      "geography": 64,
+      "tradition": 56,
+      "security": 30,
+      "culture": 40,
+      "other": 168
+    },
+    "top_category": "persons",
+    "top_category_pct": 34.1,
+    "classified_pct": 75.5
   },
   {
     "code": 535,
@@ -5007,7 +6582,28 @@
         "name": "אלריחאן",
         "n": 19
       }
-    ]
+    ],
+    "categories": {
+      "persons": 6.0,
+      "nature": 20.0,
+      "geography": 22.0,
+      "tradition": 0.0,
+      "security": 0.0,
+      "culture": 4.0,
+      "other": 48.0
+    },
+    "category_counts": {
+      "persons": 3,
+      "nature": 10,
+      "geography": 11,
+      "tradition": 0,
+      "security": 0,
+      "culture": 2,
+      "other": 24
+    },
+    "top_category": "geography",
+    "top_category_pct": 22.0,
+    "classified_pct": 52.0
   },
   {
     "code": 517,
@@ -5075,7 +6671,28 @@
         "name": "אל ראזי",
         "n": 21
       }
-    ]
+    ],
+    "categories": {
+      "persons": 24.5,
+      "nature": 15.1,
+      "geography": 9.4,
+      "tradition": 3.8,
+      "security": 0.0,
+      "culture": 0.0,
+      "other": 47.2
+    },
+    "category_counts": {
+      "persons": 13,
+      "nature": 8,
+      "geography": 5,
+      "tradition": 2,
+      "security": 0,
+      "culture": 0,
+      "other": 25
+    },
+    "top_category": "persons",
+    "top_category_pct": 24.5,
+    "classified_pct": 52.8
   },
   {
     "code": 6100,
@@ -5143,7 +6760,28 @@
         "name": "בנימין זאב הרצל",
         "n": 58
       }
-    ]
+    ],
+    "categories": {
+      "persons": 24.6,
+      "nature": 1.2,
+      "geography": 10.1,
+      "tradition": 33.6,
+      "security": 4.0,
+      "culture": 2.8,
+      "other": 23.7
+    },
+    "category_counts": {
+      "persons": 105,
+      "nature": 5,
+      "geography": 43,
+      "tradition": 143,
+      "security": 17,
+      "culture": 12,
+      "other": 101
+    },
+    "top_category": "tradition",
+    "top_category_pct": 33.6,
+    "classified_pct": 76.3
   },
   {
     "code": 490,
@@ -5211,7 +6849,28 @@
         "name": "אלוורוד",
         "n": 21
       }
-    ]
+    ],
+    "categories": {
+      "persons": 23.1,
+      "nature": 21.5,
+      "geography": 12.3,
+      "tradition": 9.2,
+      "security": 0.0,
+      "culture": 1.5,
+      "other": 32.3
+    },
+    "category_counts": {
+      "persons": 15,
+      "nature": 14,
+      "geography": 8,
+      "tradition": 6,
+      "security": 0,
+      "culture": 1,
+      "other": 21
+    },
+    "top_category": "persons",
+    "top_category_pct": 23.1,
+    "classified_pct": 67.7
   },
   {
     "code": 7100,
@@ -5279,7 +6938,28 @@
         "name": "הברוש",
         "n": 110
       }
-    ]
+    ],
+    "categories": {
+      "persons": 19.6,
+      "nature": 10.5,
+      "geography": 13.0,
+      "tradition": 10.7,
+      "security": 5.2,
+      "culture": 9.0,
+      "other": 32.0
+    },
+    "category_counts": {
+      "persons": 214,
+      "nature": 115,
+      "geography": 142,
+      "tradition": 117,
+      "security": 57,
+      "culture": 99,
+      "other": 350
+    },
+    "top_category": "persons",
+    "top_category_pct": 19.6,
+    "classified_pct": 68.0
   },
   {
     "code": 8000,
@@ -5347,7 +7027,28 @@
         "name": "האלון",
         "n": 109
       }
-    ]
+    ],
+    "categories": {
+      "persons": 17.3,
+      "nature": 14.0,
+      "geography": 26.3,
+      "tradition": 4.7,
+      "security": 4.3,
+      "culture": 8.3,
+      "other": 25.2
+    },
+    "category_counts": {
+      "persons": 48,
+      "nature": 39,
+      "geography": 73,
+      "tradition": 13,
+      "security": 12,
+      "culture": 23,
+      "other": 70
+    },
+    "top_category": "geography",
+    "top_category_pct": 26.3,
+    "classified_pct": 74.8
   },
   {
     "code": 530,
@@ -5415,7 +7116,28 @@
         "name": "אלסלאם",
         "n": 23
       }
-    ]
+    ],
+    "categories": {
+      "persons": 10.6,
+      "nature": 14.1,
+      "geography": 24.7,
+      "tradition": 2.4,
+      "security": 0.0,
+      "culture": 10.6,
+      "other": 37.6
+    },
+    "category_counts": {
+      "persons": 9,
+      "nature": 12,
+      "geography": 21,
+      "tradition": 2,
+      "security": 0,
+      "culture": 9,
+      "other": 32
+    },
+    "top_category": "geography",
+    "top_category_pct": 24.7,
+    "classified_pct": 62.4
   },
   {
     "code": 2610,
@@ -5483,7 +7205,28 @@
         "name": "האורן",
         "n": 91
       }
-    ]
+    ],
+    "categories": {
+      "persons": 19.6,
+      "nature": 10.3,
+      "geography": 19.9,
+      "tradition": 25.0,
+      "security": 1.6,
+      "culture": 6.0,
+      "other": 17.6
+    },
+    "category_counts": {
+      "persons": 88,
+      "nature": 46,
+      "geography": 89,
+      "tradition": 112,
+      "security": 7,
+      "culture": 27,
+      "other": 79
+    },
+    "top_category": "tradition",
+    "top_category_pct": 25.0,
+    "classified_pct": 82.4
   },
   {
     "code": 7000,
@@ -5551,7 +7294,28 @@
         "name": "פלמ״ח",
         "n": 64
       }
-    ]
+    ],
+    "categories": {
+      "persons": 31.6,
+      "nature": 12.6,
+      "geography": 9.0,
+      "tradition": 7.9,
+      "security": 6.3,
+      "culture": 4.3,
+      "other": 28.3
+    },
+    "category_counts": {
+      "persons": 161,
+      "nature": 64,
+      "geography": 46,
+      "tradition": 40,
+      "security": 32,
+      "culture": 22,
+      "other": 144
+    },
+    "top_category": "persons",
+    "top_category_pct": 31.6,
+    "classified_pct": 71.7
   },
   {
     "code": 944,
@@ -5619,7 +7383,28 @@
         "name": "אלנח׳יל",
         "n": 20
       }
-    ]
+    ],
+    "categories": {
+      "persons": 19.0,
+      "nature": 26.2,
+      "geography": 11.9,
+      "tradition": 2.4,
+      "security": 0.0,
+      "culture": 11.9,
+      "other": 28.6
+    },
+    "category_counts": {
+      "persons": 8,
+      "nature": 11,
+      "geography": 5,
+      "tradition": 1,
+      "security": 0,
+      "culture": 5,
+      "other": 12
+    },
+    "top_category": "nature",
+    "top_category_pct": 26.2,
+    "classified_pct": 71.4
   },
   {
     "code": 1326,
@@ -5687,7 +7472,28 @@
         "name": "אל ראזי",
         "n": 21
       }
-    ]
+    ],
+    "categories": {
+      "persons": 21.8,
+      "nature": 5.9,
+      "geography": 23.8,
+      "tradition": 7.9,
+      "security": 0.0,
+      "culture": 6.9,
+      "other": 33.7
+    },
+    "category_counts": {
+      "persons": 22,
+      "nature": 6,
+      "geography": 24,
+      "tradition": 8,
+      "security": 0,
+      "culture": 7,
+      "other": 34
+    },
+    "top_category": "geography",
+    "top_category_pct": 23.8,
+    "classified_pct": 66.3
   },
   {
     "code": 482,
@@ -5755,7 +7561,28 @@
         "name": "חטין",
         "n": 20
       }
-    ]
+    ],
+    "categories": {
+      "persons": 6.0,
+      "nature": 14.3,
+      "geography": 20.2,
+      "tradition": 7.1,
+      "security": 0.0,
+      "culture": 17.9,
+      "other": 34.5
+    },
+    "category_counts": {
+      "persons": 5,
+      "nature": 12,
+      "geography": 17,
+      "tradition": 6,
+      "security": 0,
+      "culture": 15,
+      "other": 29
+    },
+    "top_category": "geography",
+    "top_category_pct": 20.2,
+    "classified_pct": 65.5
   },
   {
     "code": 1303,
@@ -5823,7 +7650,28 @@
         "name": "אלנור",
         "n": 22
       }
-    ]
+    ],
+    "categories": {
+      "persons": 15.5,
+      "nature": 9.3,
+      "geography": 17.8,
+      "tradition": 6.2,
+      "security": 0.0,
+      "culture": 12.4,
+      "other": 38.8
+    },
+    "category_counts": {
+      "persons": 20,
+      "nature": 12,
+      "geography": 23,
+      "tradition": 8,
+      "security": 0,
+      "culture": 16,
+      "other": 50
+    },
+    "top_category": "geography",
+    "top_category_pct": 17.8,
+    "classified_pct": 61.2
   },
   {
     "code": 3616,
@@ -5891,7 +7739,28 @@
         "name": "ספיר",
         "n": 67
       }
-    ]
+    ],
+    "categories": {
+      "persons": 1.2,
+      "nature": 20.1,
+      "geography": 18.9,
+      "tradition": 0.6,
+      "security": 0.6,
+      "culture": 14.2,
+      "other": 44.4
+    },
+    "category_counts": {
+      "persons": 2,
+      "nature": 34,
+      "geography": 32,
+      "tradition": 1,
+      "security": 1,
+      "culture": 24,
+      "other": 75
+    },
+    "top_category": "nature",
+    "top_category_pct": 20.1,
+    "classified_pct": 55.6
   },
   {
     "code": 246,
@@ -5959,7 +7828,28 @@
         "name": "תאנה",
         "n": 71
       }
-    ]
+    ],
+    "categories": {
+      "persons": 20.7,
+      "nature": 19.9,
+      "geography": 10.5,
+      "tradition": 9.1,
+      "security": 7.6,
+      "culture": 6.5,
+      "other": 25.7
+    },
+    "category_counts": {
+      "persons": 57,
+      "nature": 55,
+      "geography": 29,
+      "tradition": 25,
+      "security": 21,
+      "culture": 18,
+      "other": 71
+    },
+    "top_category": "persons",
+    "top_category_pct": 20.7,
+    "classified_pct": 74.3
   },
   {
     "code": 7600,
@@ -6027,7 +7917,28 @@
         "name": "הברוש",
         "n": 110
       }
-    ]
+    ],
+    "categories": {
+      "persons": 20.3,
+      "nature": 16.0,
+      "geography": 10.8,
+      "tradition": 6.9,
+      "security": 3.8,
+      "culture": 11.5,
+      "other": 30.6
+    },
+    "category_counts": {
+      "persons": 85,
+      "nature": 67,
+      "geography": 45,
+      "tradition": 29,
+      "security": 16,
+      "culture": 48,
+      "other": 128
+    },
+    "top_category": "persons",
+    "top_category_pct": 20.3,
+    "classified_pct": 69.4
   },
   {
     "code": 28,
@@ -6095,7 +8006,28 @@
         "name": "אורן",
         "n": 66
       }
-    ]
+    ],
+    "categories": {
+      "persons": 49.3,
+      "nature": 19.9,
+      "geography": 2.1,
+      "tradition": 1.4,
+      "security": 6.2,
+      "culture": 4.8,
+      "other": 16.4
+    },
+    "category_counts": {
+      "persons": 72,
+      "nature": 29,
+      "geography": 3,
+      "tradition": 2,
+      "security": 9,
+      "culture": 7,
+      "other": 24
+    },
+    "top_category": "persons",
+    "top_category_pct": 49.3,
+    "classified_pct": 83.6
   },
   {
     "code": 70,
@@ -6163,7 +8095,28 @@
         "name": "האורן",
         "n": 91
       }
-    ]
+    ],
+    "categories": {
+      "persons": 25.4,
+      "nature": 8.6,
+      "geography": 13.7,
+      "tradition": 14.8,
+      "security": 3.9,
+      "culture": 10.0,
+      "other": 23.7
+    },
+    "category_counts": {
+      "persons": 180,
+      "nature": 61,
+      "geography": 97,
+      "tradition": 105,
+      "security": 28,
+      "culture": 71,
+      "other": 168
+    },
+    "top_category": "persons",
+    "top_category_pct": 25.4,
+    "classified_pct": 76.3
   },
   {
     "code": 6500,
@@ -6231,7 +8184,28 @@
         "name": "האורן",
         "n": 91
       }
-    ]
+    ],
+    "categories": {
+      "persons": 16.2,
+      "nature": 15.5,
+      "geography": 17.8,
+      "tradition": 6.2,
+      "security": 7.3,
+      "culture": 6.8,
+      "other": 30.2
+    },
+    "category_counts": {
+      "persons": 107,
+      "nature": 102,
+      "geography": 117,
+      "tradition": 41,
+      "security": 48,
+      "culture": 45,
+      "other": 199
+    },
+    "top_category": "geography",
+    "top_category_pct": 17.8,
+    "classified_pct": 69.8
   },
   {
     "code": 1309,
@@ -6299,7 +8273,28 @@
         "name": "יוסף קארו",
         "n": 27
       }
-    ]
+    ],
+    "categories": {
+      "persons": 12.9,
+      "nature": 4.3,
+      "geography": 11.4,
+      "tradition": 57.1,
+      "security": 0.0,
+      "culture": 0.0,
+      "other": 14.3
+    },
+    "category_counts": {
+      "persons": 9,
+      "nature": 3,
+      "geography": 8,
+      "tradition": 40,
+      "security": 0,
+      "culture": 0,
+      "other": 10
+    },
+    "top_category": "tradition",
+    "top_category_pct": 57.1,
+    "classified_pct": 85.7
   },
   {
     "code": 1054,
@@ -6362,7 +8357,28 @@
         "name": "אלבוסתאן",
         "n": 13
       }
-    ]
+    ],
+    "categories": {
+      "persons": 21.4,
+      "nature": 10.7,
+      "geography": 21.4,
+      "tradition": 3.6,
+      "security": 0.0,
+      "culture": 3.6,
+      "other": 39.3
+    },
+    "category_counts": {
+      "persons": 6,
+      "nature": 3,
+      "geography": 6,
+      "tradition": 1,
+      "security": 0,
+      "culture": 1,
+      "other": 11
+    },
+    "top_category": "persons",
+    "top_category_pct": 21.4,
+    "classified_pct": 60.7
   },
   {
     "code": 9800,
@@ -6430,7 +8446,28 @@
         "name": "הדקל",
         "n": 121
       }
-    ]
+    ],
+    "categories": {
+      "persons": 0.9,
+      "nature": 35.6,
+      "geography": 6.4,
+      "tradition": 3.9,
+      "security": 3.0,
+      "culture": 12.0,
+      "other": 38.2
+    },
+    "category_counts": {
+      "persons": 2,
+      "nature": 83,
+      "geography": 15,
+      "tradition": 9,
+      "security": 7,
+      "culture": 28,
+      "other": 89
+    },
+    "top_category": "nature",
+    "top_category_pct": 35.6,
+    "classified_pct": 61.8
   },
   {
     "code": 472,
@@ -6498,7 +8535,28 @@
         "name": "הורד",
         "n": 53
       }
-    ]
+    ],
+    "categories": {
+      "persons": 14.7,
+      "nature": 36.8,
+      "geography": 2.9,
+      "tradition": 4.4,
+      "security": 1.5,
+      "culture": 2.9,
+      "other": 36.8
+    },
+    "category_counts": {
+      "persons": 10,
+      "nature": 25,
+      "geography": 2,
+      "tradition": 3,
+      "security": 1,
+      "culture": 2,
+      "other": 25
+    },
+    "top_category": "nature",
+    "top_category_pct": 36.8,
+    "classified_pct": 63.2
   },
   {
     "code": 6300,
@@ -6566,7 +8624,28 @@
         "name": "רותם",
         "n": 55
       }
-    ]
+    ],
+    "categories": {
+      "persons": 20.3,
+      "nature": 5.7,
+      "geography": 15.8,
+      "tradition": 6.3,
+      "security": 7.0,
+      "culture": 8.9,
+      "other": 36.1
+    },
+    "category_counts": {
+      "persons": 32,
+      "nature": 9,
+      "geography": 25,
+      "tradition": 10,
+      "security": 11,
+      "culture": 14,
+      "other": 57
+    },
+    "top_category": "persons",
+    "top_category_pct": 20.3,
+    "classified_pct": 63.9
   },
   {
     "code": 2200,
@@ -6634,7 +8713,28 @@
         "name": "האורן",
         "n": 91
       }
-    ]
+    ],
+    "categories": {
+      "persons": 14.6,
+      "nature": 17.0,
+      "geography": 19.2,
+      "tradition": 8.4,
+      "security": 7.4,
+      "culture": 7.0,
+      "other": 26.4
+    },
+    "category_counts": {
+      "persons": 61,
+      "nature": 71,
+      "geography": 80,
+      "tradition": 35,
+      "security": 31,
+      "culture": 29,
+      "other": 110
+    },
+    "top_category": "geography",
+    "top_category_pct": 19.2,
+    "classified_pct": 73.6
   },
   {
     "code": 812,
@@ -6702,7 +8802,28 @@
         "name": "זאב ז׳בוטינסקי",
         "n": 58
       }
-    ]
+    ],
+    "categories": {
+      "persons": 11.0,
+      "nature": 26.8,
+      "geography": 14.6,
+      "tradition": 2.4,
+      "security": 1.2,
+      "culture": 11.0,
+      "other": 32.9
+    },
+    "category_counts": {
+      "persons": 9,
+      "nature": 22,
+      "geography": 12,
+      "tradition": 2,
+      "security": 1,
+      "culture": 9,
+      "other": 27
+    },
+    "top_category": "nature",
+    "top_category_pct": 26.8,
+    "classified_pct": 67.1
   },
   {
     "code": 9400,
@@ -6770,7 +8891,28 @@
         "name": "הנרקיס",
         "n": 65
       }
-    ]
+    ],
+    "categories": {
+      "persons": 30.5,
+      "nature": 17.7,
+      "geography": 14.6,
+      "tradition": 4.3,
+      "security": 7.9,
+      "culture": 8.5,
+      "other": 16.5
+    },
+    "category_counts": {
+      "persons": 50,
+      "nature": 29,
+      "geography": 24,
+      "tradition": 7,
+      "security": 13,
+      "culture": 14,
+      "other": 27
+    },
+    "top_category": "persons",
+    "top_category_pct": 30.5,
+    "classified_pct": 83.5
   },
   {
     "code": 6400,
@@ -6838,7 +8980,28 @@
         "name": "הערבה",
         "n": 89
       }
-    ]
+    ],
+    "categories": {
+      "persons": 28.4,
+      "nature": 11.7,
+      "geography": 10.2,
+      "tradition": 10.7,
+      "security": 5.4,
+      "culture": 7.2,
+      "other": 26.3
+    },
+    "category_counts": {
+      "persons": 217,
+      "nature": 89,
+      "geography": 78,
+      "tradition": 82,
+      "security": 41,
+      "culture": 55,
+      "other": 201
+    },
+    "top_category": "persons",
+    "top_category_pct": 28.4,
+    "classified_pct": 73.7
   },
   {
     "code": 2550,
@@ -6906,7 +9069,28 @@
         "name": "ספיר",
         "n": 67
       }
-    ]
+    ],
+    "categories": {
+      "persons": 21.3,
+      "nature": 17.2,
+      "geography": 16.6,
+      "tradition": 9.6,
+      "security": 8.3,
+      "culture": 6.1,
+      "other": 21.0
+    },
+    "category_counts": {
+      "persons": 67,
+      "nature": 54,
+      "geography": 52,
+      "tradition": 30,
+      "security": 26,
+      "culture": 19,
+      "other": 66
+    },
+    "top_category": "persons",
+    "top_category_pct": 21.3,
+    "classified_pct": 79.0
   },
   {
     "code": 3560,
@@ -6974,7 +9158,28 @@
         "name": "כרמל",
         "n": 37
       }
-    ]
+    ],
+    "categories": {
+      "persons": 6.5,
+      "nature": 19.4,
+      "geography": 19.4,
+      "tradition": 3.2,
+      "security": 3.2,
+      "culture": 8.1,
+      "other": 40.3
+    },
+    "category_counts": {
+      "persons": 4,
+      "nature": 12,
+      "geography": 12,
+      "tradition": 2,
+      "security": 2,
+      "culture": 5,
+      "other": 25
+    },
+    "top_category": "nature",
+    "top_category_pct": 19.4,
+    "classified_pct": 59.7
   },
   {
     "code": 3640,
@@ -7042,7 +9247,28 @@
         "name": "הברוש",
         "n": 110
       }
-    ]
+    ],
+    "categories": {
+      "persons": 2.8,
+      "nature": 27.1,
+      "geography": 10.3,
+      "tradition": 1.9,
+      "security": 6.5,
+      "culture": 14.0,
+      "other": 37.4
+    },
+    "category_counts": {
+      "persons": 3,
+      "nature": 29,
+      "geography": 11,
+      "tradition": 2,
+      "security": 7,
+      "culture": 15,
+      "other": 40
+    },
+    "top_category": "nature",
+    "top_category_pct": 27.1,
+    "classified_pct": 62.6
   },
   {
     "code": 1271,
@@ -7110,7 +9336,28 @@
         "name": "זית",
         "n": 63
       }
-    ]
+    ],
+    "categories": {
+      "persons": 0.0,
+      "nature": 36.6,
+      "geography": 37.4,
+      "tradition": 0.8,
+      "security": 0.8,
+      "culture": 4.6,
+      "other": 19.8
+    },
+    "category_counts": {
+      "persons": 0,
+      "nature": 48,
+      "geography": 49,
+      "tradition": 1,
+      "security": 1,
+      "culture": 6,
+      "other": 26
+    },
+    "top_category": "geography",
+    "top_category_pct": 37.4,
+    "classified_pct": 80.2
   },
   {
     "code": 2630,
@@ -7178,7 +9425,28 @@
         "name": "הברוש",
         "n": 110
       }
-    ]
+    ],
+    "categories": {
+      "persons": 10.4,
+      "nature": 12.3,
+      "geography": 20.9,
+      "tradition": 14.6,
+      "security": 7.9,
+      "culture": 10.2,
+      "other": 23.7
+    },
+    "category_counts": {
+      "persons": 45,
+      "nature": 53,
+      "geography": 90,
+      "tradition": 63,
+      "security": 34,
+      "culture": 44,
+      "other": 102
+    },
+    "top_category": "geography",
+    "top_category_pct": 20.9,
+    "classified_pct": 76.3
   },
   {
     "code": 587,
@@ -7246,7 +9514,28 @@
         "name": "דוכיפת",
         "n": 58
       }
-    ]
+    ],
+    "categories": {
+      "persons": 1.3,
+      "nature": 43.6,
+      "geography": 5.1,
+      "tradition": 0.0,
+      "security": 1.3,
+      "culture": 9.0,
+      "other": 39.7
+    },
+    "category_counts": {
+      "persons": 1,
+      "nature": 34,
+      "geography": 4,
+      "tradition": 0,
+      "security": 1,
+      "culture": 7,
+      "other": 31
+    },
+    "top_category": "nature",
+    "top_category_pct": 43.6,
+    "classified_pct": 60.3
   },
   {
     "code": 2560,
@@ -7314,7 +9603,28 @@
         "name": "שקד",
         "n": 70
       }
-    ]
+    ],
+    "categories": {
+      "persons": 0.4,
+      "nature": 25.7,
+      "geography": 18.0,
+      "tradition": 6.9,
+      "security": 1.9,
+      "culture": 14.6,
+      "other": 32.6
+    },
+    "category_counts": {
+      "persons": 1,
+      "nature": 67,
+      "geography": 47,
+      "tradition": 18,
+      "security": 5,
+      "culture": 38,
+      "other": 85
+    },
+    "top_category": "nature",
+    "top_category_pct": 25.7,
+    "classified_pct": 67.4
   },
   {
     "code": 3608,
@@ -7373,7 +9683,28 @@
         "name": "בי״ס שדה",
         "n": 2
       }
-    ]
+    ],
+    "categories": {
+      "persons": 0.0,
+      "nature": 0.0,
+      "geography": 22.2,
+      "tradition": 11.1,
+      "security": 0.0,
+      "culture": 0.0,
+      "other": 66.7
+    },
+    "category_counts": {
+      "persons": 0,
+      "nature": 0,
+      "geography": 2,
+      "tradition": 1,
+      "security": 0,
+      "culture": 0,
+      "other": 6
+    },
+    "top_category": "geography",
+    "top_category_pct": 22.2,
+    "classified_pct": 33.3
   },
   {
     "code": 2800,
@@ -7441,7 +9772,28 @@
         "name": "חצב",
         "n": 57
       }
-    ]
+    ],
+    "categories": {
+      "persons": 18.7,
+      "nature": 9.3,
+      "geography": 35.7,
+      "tradition": 7.7,
+      "security": 6.0,
+      "culture": 7.1,
+      "other": 15.4
+    },
+    "category_counts": {
+      "persons": 34,
+      "nature": 17,
+      "geography": 65,
+      "tradition": 14,
+      "security": 11,
+      "culture": 13,
+      "other": 28
+    },
+    "top_category": "geography",
+    "top_category_pct": 35.7,
+    "classified_pct": 84.6
   },
   {
     "code": 6600,
@@ -7509,7 +9861,28 @@
         "name": "הערבה",
         "n": 89
       }
-    ]
+    ],
+    "categories": {
+      "persons": 27.4,
+      "nature": 9.7,
+      "geography": 12.2,
+      "tradition": 11.3,
+      "security": 5.8,
+      "culture": 7.8,
+      "other": 25.8
+    },
+    "category_counts": {
+      "persons": 175,
+      "nature": 62,
+      "geography": 78,
+      "tradition": 72,
+      "security": 37,
+      "culture": 50,
+      "other": 165
+    },
+    "top_category": "persons",
+    "top_category_pct": 27.4,
+    "classified_pct": 74.2
   },
   {
     "code": 6700,
@@ -7577,7 +9950,28 @@
         "name": "הבנים",
         "n": 73
       }
-    ]
+    ],
+    "categories": {
+      "persons": 18.9,
+      "nature": 14.7,
+      "geography": 16.7,
+      "tradition": 11.5,
+      "security": 10.9,
+      "culture": 6.1,
+      "other": 21.2
+    },
+    "category_counts": {
+      "persons": 59,
+      "nature": 46,
+      "geography": 52,
+      "tradition": 36,
+      "security": 34,
+      "culture": 19,
+      "other": 66
+    },
+    "top_category": "persons",
+    "top_category_pct": 18.9,
+    "classified_pct": 78.8
   },
   {
     "code": 8500,
@@ -7645,7 +10039,28 @@
         "name": "הדס",
         "n": 85
       }
-    ]
+    ],
+    "categories": {
+      "persons": 35.5,
+      "nature": 12.5,
+      "geography": 11.2,
+      "tradition": 12.7,
+      "security": 5.6,
+      "culture": 6.8,
+      "other": 15.6
+    },
+    "category_counts": {
+      "persons": 145,
+      "nature": 51,
+      "geography": 46,
+      "tradition": 52,
+      "security": 23,
+      "culture": 28,
+      "other": 64
+    },
+    "top_category": "persons",
+    "top_category_pct": 35.5,
+    "classified_pct": 84.4
   },
   {
     "code": 6200,
@@ -7713,7 +10128,28 @@
         "name": "פלמ״ח",
         "n": 64
       }
-    ]
+    ],
+    "categories": {
+      "persons": 28.5,
+      "nature": 7.4,
+      "geography": 14.1,
+      "tradition": 9.5,
+      "security": 9.9,
+      "culture": 6.7,
+      "other": 23.9
+    },
+    "category_counts": {
+      "persons": 81,
+      "nature": 21,
+      "geography": 40,
+      "tradition": 27,
+      "security": 28,
+      "culture": 19,
+      "other": 68
+    },
+    "top_category": "persons",
+    "top_category_pct": 28.5,
+    "classified_pct": 76.1
   },
   {
     "code": 831,
@@ -7781,7 +10217,28 @@
         "name": "החצב",
         "n": 64
       }
-    ]
+    ],
+    "categories": {
+      "persons": 18.6,
+      "nature": 15.8,
+      "geography": 19.1,
+      "tradition": 21.3,
+      "security": 2.2,
+      "culture": 4.4,
+      "other": 18.6
+    },
+    "category_counts": {
+      "persons": 34,
+      "nature": 29,
+      "geography": 35,
+      "tradition": 39,
+      "security": 4,
+      "culture": 8,
+      "other": 34
+    },
+    "top_category": "tradition",
+    "top_category_pct": 21.3,
+    "classified_pct": 81.4
   },
   {
     "code": 3660,
@@ -7846,7 +10303,28 @@
         "name": "חבקוק",
         "n": 24
       }
-    ]
+    ],
+    "categories": {
+      "persons": 31.1,
+      "nature": 8.9,
+      "geography": 4.4,
+      "tradition": 35.6,
+      "security": 0.0,
+      "culture": 8.9,
+      "other": 11.1
+    },
+    "category_counts": {
+      "persons": 14,
+      "nature": 4,
+      "geography": 2,
+      "tradition": 16,
+      "security": 0,
+      "culture": 4,
+      "other": 5
+    },
+    "top_category": "tradition",
+    "top_category_pct": 35.6,
+    "classified_pct": 88.9
   },
   {
     "code": 4100,
@@ -7914,7 +10392,28 @@
         "name": "ברקת",
         "n": 70
       }
-    ]
+    ],
+    "categories": {
+      "persons": 0.0,
+      "nature": 27.3,
+      "geography": 21.1,
+      "tradition": 1.0,
+      "security": 2.4,
+      "culture": 11.0,
+      "other": 37.3
+    },
+    "category_counts": {
+      "persons": 0,
+      "nature": 57,
+      "geography": 44,
+      "tradition": 2,
+      "security": 5,
+      "culture": 23,
+      "other": 78
+    },
+    "top_category": "nature",
+    "top_category_pct": 27.3,
+    "classified_pct": 62.7
   },
   {
     "code": 31,
@@ -7982,7 +10481,28 @@
         "name": "החרוב",
         "n": 113
       }
-    ]
+    ],
+    "categories": {
+      "persons": 12.6,
+      "nature": 23.0,
+      "geography": 25.8,
+      "tradition": 11.3,
+      "security": 5.5,
+      "culture": 7.7,
+      "other": 14.1
+    },
+    "category_counts": {
+      "persons": 59,
+      "nature": 108,
+      "geography": 121,
+      "tradition": 53,
+      "security": 26,
+      "culture": 36,
+      "other": 66
+    },
+    "top_category": "geography",
+    "top_category_pct": 25.8,
+    "classified_pct": 85.9
   },
   {
     "code": 195,
@@ -8050,7 +10570,28 @@
         "name": "הכלנית",
         "n": 84
       }
-    ]
+    ],
+    "categories": {
+      "persons": 14.5,
+      "nature": 46.6,
+      "geography": 11.2,
+      "tradition": 1.6,
+      "security": 3.2,
+      "culture": 8.0,
+      "other": 14.9
+    },
+    "category_counts": {
+      "persons": 36,
+      "nature": 116,
+      "geography": 28,
+      "tradition": 4,
+      "security": 8,
+      "culture": 20,
+      "other": 37
+    },
+    "top_category": "nature",
+    "top_category_pct": 46.6,
+    "classified_pct": 85.1
   },
   {
     "code": 6800,
@@ -8118,7 +10659,28 @@
         "name": "האורן",
         "n": 91
       }
-    ]
+    ],
+    "categories": {
+      "persons": 23.3,
+      "nature": 17.5,
+      "geography": 11.5,
+      "tradition": 11.5,
+      "security": 4.3,
+      "culture": 5.2,
+      "other": 26.7
+    },
+    "category_counts": {
+      "persons": 81,
+      "nature": 61,
+      "geography": 40,
+      "tradition": 40,
+      "security": 15,
+      "culture": 18,
+      "other": 93
+    },
+    "top_category": "persons",
+    "top_category_pct": 23.3,
+    "classified_pct": 73.3
   },
   {
     "code": 7800,
@@ -8186,7 +10748,28 @@
         "name": "השיטה",
         "n": 77
       }
-    ]
+    ],
+    "categories": {
+      "persons": 2.9,
+      "nature": 22.7,
+      "geography": 14.8,
+      "tradition": 6.8,
+      "security": 6.0,
+      "culture": 13.9,
+      "other": 32.9
+    },
+    "category_counts": {
+      "persons": 13,
+      "nature": 103,
+      "geography": 67,
+      "tradition": 31,
+      "security": 27,
+      "culture": 63,
+      "other": 149
+    },
+    "top_category": "nature",
+    "top_category_pct": 22.7,
+    "classified_pct": 67.1
   },
   {
     "code": 2640,
@@ -8254,7 +10837,28 @@
         "name": "ברקת",
         "n": 70
       }
-    ]
+    ],
+    "categories": {
+      "persons": 19.6,
+      "nature": 19.9,
+      "geography": 11.7,
+      "tradition": 13.8,
+      "security": 6.5,
+      "culture": 9.0,
+      "other": 19.4
+    },
+    "category_counts": {
+      "persons": 87,
+      "nature": 88,
+      "geography": 52,
+      "tradition": 61,
+      "security": 29,
+      "culture": 40,
+      "other": 86
+    },
+    "top_category": "nature",
+    "top_category_pct": 19.9,
+    "classified_pct": 80.6
   },
   {
     "code": 9700,
@@ -8322,7 +10926,28 @@
         "name": "הערבה",
         "n": 89
       }
-    ]
+    ],
+    "categories": {
+      "persons": 15.1,
+      "nature": 15.9,
+      "geography": 13.5,
+      "tradition": 5.6,
+      "security": 6.5,
+      "culture": 16.1,
+      "other": 27.3
+    },
+    "category_counts": {
+      "persons": 70,
+      "nature": 74,
+      "geography": 63,
+      "tradition": 26,
+      "security": 30,
+      "culture": 75,
+      "other": 127
+    },
+    "top_category": "culture",
+    "top_category_pct": 16.1,
+    "classified_pct": 72.7
   },
   {
     "code": 3826,
@@ -8390,7 +11015,28 @@
         "name": "הערבה",
         "n": 89
       }
-    ]
+    ],
+    "categories": {
+      "persons": 0.0,
+      "nature": 38.1,
+      "geography": 12.7,
+      "tradition": 3.2,
+      "security": 3.2,
+      "culture": 19.0,
+      "other": 23.8
+    },
+    "category_counts": {
+      "persons": 0,
+      "nature": 24,
+      "geography": 8,
+      "tradition": 2,
+      "security": 2,
+      "culture": 12,
+      "other": 15
+    },
+    "top_category": "nature",
+    "top_category_pct": 38.1,
+    "classified_pct": 76.2
   },
   {
     "code": 6900,
@@ -8458,7 +11104,28 @@
         "name": "החרוב",
         "n": 113
       }
-    ]
+    ],
+    "categories": {
+      "persons": 23.4,
+      "nature": 12.2,
+      "geography": 15.0,
+      "tradition": 11.6,
+      "security": 6.4,
+      "culture": 7.9,
+      "other": 23.4
+    },
+    "category_counts": {
+      "persons": 136,
+      "nature": 71,
+      "geography": 87,
+      "tradition": 67,
+      "security": 37,
+      "culture": 46,
+      "other": 136
+    },
+    "top_category": "persons",
+    "top_category_pct": 23.4,
+    "classified_pct": 76.6
   },
   {
     "code": 962,
@@ -8524,7 +11191,28 @@
         "name": "אלנור",
         "n": 22
       }
-    ]
+    ],
+    "categories": {
+      "persons": 19.0,
+      "nature": 19.0,
+      "geography": 24.1,
+      "tradition": 8.6,
+      "security": 0.0,
+      "culture": 12.1,
+      "other": 17.2
+    },
+    "category_counts": {
+      "persons": 11,
+      "nature": 11,
+      "geography": 14,
+      "tradition": 5,
+      "security": 0,
+      "culture": 7,
+      "other": 10
+    },
+    "top_category": "geography",
+    "top_category_pct": 24.1,
+    "classified_pct": 82.8
   },
   {
     "code": 2500,
@@ -8592,7 +11280,28 @@
         "name": "הברוש",
         "n": 110
       }
-    ]
+    ],
+    "categories": {
+      "persons": 4.0,
+      "nature": 30.0,
+      "geography": 13.3,
+      "tradition": 5.3,
+      "security": 6.7,
+      "culture": 13.3,
+      "other": 27.3
+    },
+    "category_counts": {
+      "persons": 6,
+      "nature": 45,
+      "geography": 20,
+      "tradition": 8,
+      "security": 10,
+      "culture": 20,
+      "other": 41
+    },
+    "top_category": "nature",
+    "top_category_pct": 30.0,
+    "classified_pct": 72.7
   },
   {
     "code": 7200,
@@ -8660,7 +11369,28 @@
         "name": "הדקל",
         "n": 121
       }
-    ]
+    ],
+    "categories": {
+      "persons": 21.8,
+      "nature": 23.1,
+      "geography": 15.2,
+      "tradition": 5.4,
+      "security": 7.9,
+      "culture": 10.4,
+      "other": 16.1
+    },
+    "category_counts": {
+      "persons": 69,
+      "nature": 73,
+      "geography": 48,
+      "tradition": 17,
+      "security": 25,
+      "culture": 33,
+      "other": 51
+    },
+    "top_category": "nature",
+    "top_category_pct": 23.1,
+    "classified_pct": 83.9
   },
   {
     "code": 3574,
@@ -8728,7 +11458,28 @@
         "name": "גפן",
         "n": 69
       }
-    ]
+    ],
+    "categories": {
+      "persons": 4.0,
+      "nature": 17.7,
+      "geography": 10.5,
+      "tradition": 20.2,
+      "security": 5.6,
+      "culture": 11.3,
+      "other": 30.6
+    },
+    "category_counts": {
+      "persons": 5,
+      "nature": 22,
+      "geography": 13,
+      "tradition": 25,
+      "security": 7,
+      "culture": 14,
+      "other": 38
+    },
+    "top_category": "tradition",
+    "top_category_pct": 20.2,
+    "classified_pct": 69.4
   },
   {
     "code": 1137,
@@ -8794,7 +11545,28 @@
         "name": "רש״י",
         "n": 40
       }
-    ]
+    ],
+    "categories": {
+      "persons": 9.4,
+      "nature": 18.8,
+      "geography": 9.4,
+      "tradition": 40.6,
+      "security": 0.0,
+      "culture": 0.0,
+      "other": 21.9
+    },
+    "category_counts": {
+      "persons": 3,
+      "nature": 6,
+      "geography": 3,
+      "tradition": 13,
+      "security": 0,
+      "culture": 0,
+      "other": 7
+    },
+    "top_category": "tradition",
+    "top_category_pct": 40.6,
+    "classified_pct": 78.1
   },
   {
     "code": 2650,
@@ -8862,7 +11634,28 @@
         "name": "האורן",
         "n": 91
       }
-    ]
+    ],
+    "categories": {
+      "persons": 16.7,
+      "nature": 17.9,
+      "geography": 14.8,
+      "tradition": 11.3,
+      "security": 5.4,
+      "culture": 7.8,
+      "other": 26.1
+    },
+    "category_counts": {
+      "persons": 71,
+      "nature": 76,
+      "geography": 63,
+      "tradition": 48,
+      "security": 23,
+      "culture": 33,
+      "other": 111
+    },
+    "top_category": "nature",
+    "top_category_pct": 17.9,
+    "classified_pct": 73.9
   },
   {
     "code": 9100,
@@ -8930,7 +11723,28 @@
         "name": "הברוש",
         "n": 110
       }
-    ]
+    ],
+    "categories": {
+      "persons": 23.6,
+      "nature": 22.4,
+      "geography": 15.0,
+      "tradition": 8.0,
+      "security": 7.7,
+      "culture": 4.8,
+      "other": 18.5
+    },
+    "category_counts": {
+      "persons": 74,
+      "nature": 70,
+      "geography": 47,
+      "tradition": 25,
+      "security": 24,
+      "culture": 15,
+      "other": 58
+    },
+    "top_category": "persons",
+    "top_category_pct": 23.6,
+    "classified_pct": 81.5
   },
   {
     "code": 922,
@@ -8998,7 +11812,28 @@
         "name": "נורית",
         "n": 56
       }
-    ]
+    ],
+    "categories": {
+      "persons": 7.5,
+      "nature": 50.9,
+      "geography": 7.5,
+      "tradition": 17.0,
+      "security": 0.0,
+      "culture": 3.8,
+      "other": 13.2
+    },
+    "category_counts": {
+      "persons": 4,
+      "nature": 27,
+      "geography": 4,
+      "tradition": 9,
+      "security": 0,
+      "culture": 2,
+      "other": 7
+    },
+    "top_category": "nature",
+    "top_category_pct": 50.9,
+    "classified_pct": 86.8
   },
   {
     "code": 1020,
@@ -9066,7 +11901,28 @@
         "name": "החרוב",
         "n": 113
       }
-    ]
+    ],
+    "categories": {
+      "persons": 24.8,
+      "nature": 24.8,
+      "geography": 16.3,
+      "tradition": 8.5,
+      "security": 5.7,
+      "culture": 3.5,
+      "other": 16.3
+    },
+    "category_counts": {
+      "persons": 35,
+      "nature": 35,
+      "geography": 23,
+      "tradition": 12,
+      "security": 8,
+      "culture": 5,
+      "other": 23
+    },
+    "top_category": "persons",
+    "top_category_pct": 24.8,
+    "classified_pct": 83.7
   },
   {
     "code": 2100,
@@ -9134,7 +11990,28 @@
         "name": "הארז",
         "n": 64
       }
-    ]
+    ],
+    "categories": {
+      "persons": 22.2,
+      "nature": 24.8,
+      "geography": 12.8,
+      "tradition": 5.1,
+      "security": 10.3,
+      "culture": 6.8,
+      "other": 17.9
+    },
+    "category_counts": {
+      "persons": 26,
+      "nature": 29,
+      "geography": 15,
+      "tradition": 6,
+      "security": 12,
+      "culture": 8,
+      "other": 21
+    },
+    "top_category": "nature",
+    "top_category_pct": 24.8,
+    "classified_pct": 82.1
   },
   {
     "code": 1061,
@@ -9202,7 +12079,28 @@
         "name": "הראשונים",
         "n": 76
       }
-    ]
+    ],
+    "categories": {
+      "persons": 5.2,
+      "nature": 36.8,
+      "geography": 21.2,
+      "tradition": 4.1,
+      "security": 1.0,
+      "culture": 9.3,
+      "other": 22.3
+    },
+    "category_counts": {
+      "persons": 10,
+      "nature": 71,
+      "geography": 41,
+      "tradition": 8,
+      "security": 2,
+      "culture": 18,
+      "other": 43
+    },
+    "top_category": "nature",
+    "top_category_pct": 36.8,
+    "classified_pct": 77.7
   },
   {
     "code": 469,
@@ -9270,7 +12168,28 @@
         "name": "הברוש",
         "n": 110
       }
-    ]
+    ],
+    "categories": {
+      "persons": 15.6,
+      "nature": 33.0,
+      "geography": 5.5,
+      "tradition": 5.5,
+      "security": 6.4,
+      "culture": 13.8,
+      "other": 20.2
+    },
+    "category_counts": {
+      "persons": 17,
+      "nature": 36,
+      "geography": 6,
+      "tradition": 6,
+      "security": 7,
+      "culture": 15,
+      "other": 22
+    },
+    "top_category": "nature",
+    "top_category_pct": 33.0,
+    "classified_pct": 79.8
   },
   {
     "code": 3650,
@@ -9338,7 +12257,28 @@
         "name": "רימון",
         "n": 82
       }
-    ]
+    ],
+    "categories": {
+      "persons": 4.8,
+      "nature": 27.9,
+      "geography": 9.6,
+      "tradition": 20.2,
+      "security": 1.9,
+      "culture": 4.8,
+      "other": 30.8
+    },
+    "category_counts": {
+      "persons": 5,
+      "nature": 29,
+      "geography": 10,
+      "tradition": 21,
+      "security": 2,
+      "culture": 5,
+      "other": 32
+    },
+    "top_category": "nature",
+    "top_category_pct": 27.9,
+    "classified_pct": 69.2
   },
   {
     "code": 3557,
@@ -9406,7 +12346,28 @@
         "name": "אלון",
         "n": 85
       }
-    ]
+    ],
+    "categories": {
+      "persons": 4.9,
+      "nature": 22.2,
+      "geography": 14.8,
+      "tradition": 3.7,
+      "security": 0.0,
+      "culture": 23.5,
+      "other": 30.9
+    },
+    "category_counts": {
+      "persons": 4,
+      "nature": 18,
+      "geography": 12,
+      "tradition": 3,
+      "security": 0,
+      "culture": 19,
+      "other": 25
+    },
+    "top_category": "culture",
+    "top_category_pct": 23.5,
+    "classified_pct": 69.1
   },
   {
     "code": 1031,
@@ -9474,7 +12435,28 @@
         "name": "האלון",
         "n": 109
       }
-    ]
+    ],
+    "categories": {
+      "persons": 23.8,
+      "nature": 17.3,
+      "geography": 10.1,
+      "tradition": 13.4,
+      "security": 9.9,
+      "culture": 7.4,
+      "other": 18.1
+    },
+    "category_counts": {
+      "persons": 96,
+      "nature": 70,
+      "geography": 41,
+      "tradition": 54,
+      "security": 40,
+      "culture": 30,
+      "other": 73
+    },
+    "top_category": "persons",
+    "top_category_pct": 23.8,
+    "classified_pct": 81.9
   },
   {
     "code": 3730,
@@ -9542,7 +12524,28 @@
         "name": "ברקת",
         "n": 70
       }
-    ]
+    ],
+    "categories": {
+      "persons": 1.8,
+      "nature": 46.8,
+      "geography": 11.7,
+      "tradition": 2.7,
+      "security": 0.9,
+      "culture": 13.5,
+      "other": 22.5
+    },
+    "category_counts": {
+      "persons": 2,
+      "nature": 52,
+      "geography": 13,
+      "tradition": 3,
+      "security": 1,
+      "culture": 15,
+      "other": 25
+    },
+    "top_category": "nature",
+    "top_category_pct": 46.8,
+    "classified_pct": 77.5
   },
   {
     "code": 9200,
@@ -9610,7 +12613,28 @@
         "name": "שקד",
         "n": 70
       }
-    ]
+    ],
+    "categories": {
+      "persons": 31.8,
+      "nature": 16.5,
+      "geography": 12.7,
+      "tradition": 8.9,
+      "security": 9.7,
+      "culture": 6.8,
+      "other": 13.6
+    },
+    "category_counts": {
+      "persons": 75,
+      "nature": 39,
+      "geography": 30,
+      "tradition": 21,
+      "security": 23,
+      "culture": 16,
+      "other": 32
+    },
+    "top_category": "persons",
+    "top_category_pct": 31.8,
+    "classified_pct": 86.4
   },
   {
     "code": 2530,
@@ -9678,7 +12702,28 @@
         "name": "השקד",
         "n": 123
       }
-    ]
+    ],
+    "categories": {
+      "persons": 13.2,
+      "nature": 33.5,
+      "geography": 12.0,
+      "tradition": 8.4,
+      "security": 2.4,
+      "culture": 11.4,
+      "other": 19.2
+    },
+    "category_counts": {
+      "persons": 22,
+      "nature": 56,
+      "geography": 20,
+      "tradition": 14,
+      "security": 4,
+      "culture": 19,
+      "other": 32
+    },
+    "top_category": "nature",
+    "top_category_pct": 33.5,
+    "classified_pct": 80.8
   },
   {
     "code": 2620,
@@ -9746,7 +12791,28 @@
         "name": "הברוש",
         "n": 110
       }
-    ]
+    ],
+    "categories": {
+      "persons": 28.5,
+      "nature": 14.9,
+      "geography": 14.5,
+      "tradition": 10.5,
+      "security": 6.6,
+      "culture": 4.8,
+      "other": 20.2
+    },
+    "category_counts": {
+      "persons": 65,
+      "nature": 34,
+      "geography": 33,
+      "tradition": 24,
+      "security": 15,
+      "culture": 11,
+      "other": 46
+    },
+    "top_category": "persons",
+    "top_category_pct": 28.5,
+    "classified_pct": 79.8
   },
   {
     "code": 1034,
@@ -9814,7 +12880,28 @@
         "name": "הבנים",
         "n": 73
       }
-    ]
+    ],
+    "categories": {
+      "persons": 27.8,
+      "nature": 25.6,
+      "geography": 13.1,
+      "tradition": 6.2,
+      "security": 4.5,
+      "culture": 5.7,
+      "other": 17.0
+    },
+    "category_counts": {
+      "persons": 49,
+      "nature": 45,
+      "geography": 23,
+      "tradition": 11,
+      "security": 8,
+      "culture": 10,
+      "other": 30
+    },
+    "top_category": "persons",
+    "top_category_pct": 27.8,
+    "classified_pct": 83.0
   },
   {
     "code": 43,
@@ -9882,7 +12969,28 @@
         "name": "הרקפת",
         "n": 68
       }
-    ]
+    ],
+    "categories": {
+      "persons": 2.1,
+      "nature": 38.3,
+      "geography": 17.0,
+      "tradition": 0.0,
+      "security": 2.1,
+      "culture": 8.5,
+      "other": 31.9
+    },
+    "category_counts": {
+      "persons": 1,
+      "nature": 18,
+      "geography": 8,
+      "tradition": 0,
+      "security": 1,
+      "culture": 4,
+      "other": 15
+    },
+    "top_category": "nature",
+    "top_category_pct": 38.3,
+    "classified_pct": 68.1
   },
   {
     "code": 7700,
@@ -9950,7 +13058,28 @@
         "name": "הדס",
         "n": 85
       }
-    ]
+    ],
+    "categories": {
+      "persons": 21.2,
+      "nature": 22.9,
+      "geography": 8.5,
+      "tradition": 8.5,
+      "security": 5.8,
+      "culture": 11.8,
+      "other": 21.4
+    },
+    "category_counts": {
+      "persons": 95,
+      "nature": 103,
+      "geography": 38,
+      "tradition": 38,
+      "security": 26,
+      "culture": 53,
+      "other": 96
+    },
+    "top_category": "nature",
+    "top_category_pct": 22.9,
+    "classified_pct": 78.6
   },
   {
     "code": 2400,
@@ -10018,7 +13147,28 @@
         "name": "הבנים",
         "n": 73
       }
-    ]
+    ],
+    "categories": {
+      "persons": 28.5,
+      "nature": 19.7,
+      "geography": 16.3,
+      "tradition": 6.7,
+      "security": 5.9,
+      "culture": 9.6,
+      "other": 13.4
+    },
+    "category_counts": {
+      "persons": 68,
+      "nature": 47,
+      "geography": 39,
+      "tradition": 16,
+      "security": 14,
+      "culture": 23,
+      "other": 32
+    },
+    "top_category": "persons",
+    "top_category_pct": 28.5,
+    "classified_pct": 86.6
   },
   {
     "code": 9300,
@@ -10086,7 +13236,28 @@
         "name": "החרוב",
         "n": 113
       }
-    ]
+    ],
+    "categories": {
+      "persons": 10.0,
+      "nature": 22.5,
+      "geography": 8.2,
+      "tradition": 8.2,
+      "security": 12.1,
+      "culture": 16.0,
+      "other": 22.9
+    },
+    "category_counts": {
+      "persons": 23,
+      "nature": 52,
+      "geography": 19,
+      "tradition": 19,
+      "security": 28,
+      "culture": 37,
+      "other": 53
+    },
+    "top_category": "nature",
+    "top_category_pct": 22.5,
+    "classified_pct": 77.1
   },
   {
     "code": 1268,
@@ -10154,7 +13325,28 @@
         "name": "גפן",
         "n": 69
       }
-    ]
+    ],
+    "categories": {
+      "persons": 0.6,
+      "nature": 37.9,
+      "geography": 19.3,
+      "tradition": 3.7,
+      "security": 3.7,
+      "culture": 1.9,
+      "other": 32.9
+    },
+    "category_counts": {
+      "persons": 1,
+      "nature": 61,
+      "geography": 31,
+      "tradition": 6,
+      "security": 6,
+      "culture": 3,
+      "other": 53
+    },
+    "top_category": "nature",
+    "top_category_pct": 37.9,
+    "classified_pct": 67.1
   },
   {
     "code": 1066,
@@ -10222,7 +13414,28 @@
         "name": "הדקל",
         "n": 121
       }
-    ]
+    ],
+    "categories": {
+      "persons": 18.1,
+      "nature": 38.9,
+      "geography": 2.8,
+      "tradition": 4.2,
+      "security": 20.8,
+      "culture": 2.8,
+      "other": 12.5
+    },
+    "category_counts": {
+      "persons": 13,
+      "nature": 28,
+      "geography": 2,
+      "tradition": 3,
+      "security": 15,
+      "culture": 2,
+      "other": 9
+    },
+    "top_category": "nature",
+    "top_category_pct": 38.9,
+    "classified_pct": 87.5
   },
   {
     "code": 1063,
@@ -10290,7 +13503,28 @@
         "name": "החרוב",
         "n": 113
       }
-    ]
+    ],
+    "categories": {
+      "persons": 13.3,
+      "nature": 33.9,
+      "geography": 11.2,
+      "tradition": 3.5,
+      "security": 4.5,
+      "culture": 11.5,
+      "other": 22.0
+    },
+    "category_counts": {
+      "persons": 38,
+      "nature": 97,
+      "geography": 32,
+      "tradition": 10,
+      "security": 13,
+      "culture": 33,
+      "other": 63
+    },
+    "top_category": "nature",
+    "top_category_pct": 33.9,
+    "classified_pct": 78.0
   },
   {
     "code": 2300,
@@ -10358,7 +13592,28 @@
         "name": "האלון",
         "n": 109
       }
-    ]
+    ],
+    "categories": {
+      "persons": 24.3,
+      "nature": 37.1,
+      "geography": 9.3,
+      "tradition": 3.6,
+      "security": 2.9,
+      "culture": 5.0,
+      "other": 17.9
+    },
+    "category_counts": {
+      "persons": 34,
+      "nature": 52,
+      "geography": 13,
+      "tradition": 5,
+      "security": 4,
+      "culture": 7,
+      "other": 25
+    },
+    "top_category": "nature",
+    "top_category_pct": 37.1,
+    "classified_pct": 82.1
   },
   {
     "code": 229,
@@ -10426,7 +13681,28 @@
         "name": "דולב",
         "n": 77
       }
-    ]
+    ],
+    "categories": {
+      "persons": 5.1,
+      "nature": 20.3,
+      "geography": 48.1,
+      "tradition": 2.5,
+      "security": 1.3,
+      "culture": 2.5,
+      "other": 20.3
+    },
+    "category_counts": {
+      "persons": 4,
+      "nature": 16,
+      "geography": 38,
+      "tradition": 2,
+      "security": 1,
+      "culture": 2,
+      "other": 16
+    },
+    "top_category": "geography",
+    "top_category_pct": 48.1,
+    "classified_pct": 79.7
   },
   {
     "code": 874,
@@ -10494,7 +13770,28 @@
         "name": "הכלנית",
         "n": 84
       }
-    ]
+    ],
+    "categories": {
+      "persons": 13.7,
+      "nature": 31.9,
+      "geography": 16.8,
+      "tradition": 2.2,
+      "security": 7.5,
+      "culture": 12.4,
+      "other": 15.5
+    },
+    "category_counts": {
+      "persons": 31,
+      "nature": 72,
+      "geography": 38,
+      "tradition": 5,
+      "security": 17,
+      "culture": 28,
+      "other": 35
+    },
+    "top_category": "nature",
+    "top_category_pct": 31.9,
+    "classified_pct": 84.5
   },
   {
     "code": 2034,
@@ -10562,7 +13859,28 @@
         "name": "הדקל",
         "n": 121
       }
-    ]
+    ],
+    "categories": {
+      "persons": 17.1,
+      "nature": 41.0,
+      "geography": 10.3,
+      "tradition": 9.4,
+      "security": 2.6,
+      "culture": 9.4,
+      "other": 10.3
+    },
+    "category_counts": {
+      "persons": 20,
+      "nature": 48,
+      "geography": 12,
+      "tradition": 11,
+      "security": 3,
+      "culture": 11,
+      "other": 12
+    },
+    "top_category": "nature",
+    "top_category_pct": 41.0,
+    "classified_pct": 89.7
   },
   {
     "code": 633,
@@ -10624,7 +13942,28 @@
         "name": "חטין",
         "n": 20
       }
-    ]
+    ],
+    "categories": {
+      "persons": 20.5,
+      "nature": 7.7,
+      "geography": 41.0,
+      "tradition": 5.1,
+      "security": 0.0,
+      "culture": 12.8,
+      "other": 12.8
+    },
+    "category_counts": {
+      "persons": 8,
+      "nature": 3,
+      "geography": 16,
+      "tradition": 2,
+      "security": 0,
+      "culture": 5,
+      "other": 5
+    },
+    "top_category": "geography",
+    "top_category_pct": 41.0,
+    "classified_pct": 87.2
   },
   {
     "code": 166,
@@ -10692,7 +14031,28 @@
         "name": "אלון",
         "n": 85
       }
-    ]
+    ],
+    "categories": {
+      "persons": 9.1,
+      "nature": 24.5,
+      "geography": 14.2,
+      "tradition": 11.5,
+      "security": 7.9,
+      "culture": 9.5,
+      "other": 23.3
+    },
+    "category_counts": {
+      "persons": 23,
+      "nature": 62,
+      "geography": 36,
+      "tradition": 29,
+      "security": 20,
+      "culture": 24,
+      "other": 59
+    },
+    "top_category": "nature",
+    "top_category_pct": 24.5,
+    "classified_pct": 76.7
   },
   {
     "code": 681,
@@ -10760,7 +14120,28 @@
         "name": "אורן",
         "n": 66
       }
-    ]
+    ],
+    "categories": {
+      "persons": 36.8,
+      "nature": 15.8,
+      "geography": 11.4,
+      "tradition": 13.2,
+      "security": 5.3,
+      "culture": 4.4,
+      "other": 13.2
+    },
+    "category_counts": {
+      "persons": 42,
+      "nature": 18,
+      "geography": 13,
+      "tradition": 15,
+      "security": 6,
+      "culture": 5,
+      "other": 15
+    },
+    "top_category": "persons",
+    "top_category_pct": 36.8,
+    "classified_pct": 86.8
   },
   {
     "code": 666,
@@ -10828,7 +14209,28 @@
         "name": "דולב",
         "n": 77
       }
-    ]
+    ],
+    "categories": {
+      "persons": 0.7,
+      "nature": 69.8,
+      "geography": 10.1,
+      "tradition": 0.0,
+      "security": 2.7,
+      "culture": 2.0,
+      "other": 14.8
+    },
+    "category_counts": {
+      "persons": 1,
+      "nature": 104,
+      "geography": 15,
+      "tradition": 0,
+      "security": 4,
+      "culture": 3,
+      "other": 22
+    },
+    "top_category": "nature",
+    "top_category_pct": 69.8,
+    "classified_pct": 85.2
   },
   {
     "code": 2660,
@@ -10896,7 +14298,28 @@
         "name": "האורן",
         "n": 91
       }
-    ]
+    ],
+    "categories": {
+      "persons": 5.6,
+      "nature": 40.3,
+      "geography": 15.7,
+      "tradition": 5.6,
+      "security": 5.6,
+      "culture": 9.0,
+      "other": 18.3
+    },
+    "category_counts": {
+      "persons": 15,
+      "nature": 108,
+      "geography": 42,
+      "tradition": 15,
+      "security": 15,
+      "culture": 24,
+      "other": 49
+    },
+    "top_category": "nature",
+    "top_category_pct": 40.3,
+    "classified_pct": 81.7
   },
   {
     "code": 8200,
@@ -10964,7 +14387,28 @@
         "name": "תמר",
         "n": 80
       }
-    ]
+    ],
+    "categories": {
+      "persons": 37.3,
+      "nature": 15.5,
+      "geography": 8.5,
+      "tradition": 9.9,
+      "security": 8.5,
+      "culture": 2.1,
+      "other": 18.3
+    },
+    "category_counts": {
+      "persons": 53,
+      "nature": 22,
+      "geography": 12,
+      "tradition": 14,
+      "security": 12,
+      "culture": 3,
+      "other": 26
+    },
+    "top_category": "persons",
+    "top_category_pct": 37.3,
+    "classified_pct": 81.7
   },
   {
     "code": 240,
@@ -11032,7 +14476,28 @@
         "name": "השקד",
         "n": 123
       }
-    ]
+    ],
+    "categories": {
+      "persons": 1.5,
+      "nature": 39.1,
+      "geography": 30.1,
+      "tradition": 0.8,
+      "security": 1.5,
+      "culture": 8.3,
+      "other": 18.8
+    },
+    "category_counts": {
+      "persons": 2,
+      "nature": 52,
+      "geography": 40,
+      "tradition": 1,
+      "security": 2,
+      "culture": 11,
+      "other": 25
+    },
+    "top_category": "nature",
+    "top_category_pct": 39.1,
+    "classified_pct": 81.2
   },
   {
     "code": 1247,
@@ -11100,7 +14565,28 @@
         "name": "גפן",
         "n": 69
       }
-    ]
+    ],
+    "categories": {
+      "persons": 0.0,
+      "nature": 44.4,
+      "geography": 7.9,
+      "tradition": 1.6,
+      "security": 0.0,
+      "culture": 25.4,
+      "other": 20.6
+    },
+    "category_counts": {
+      "persons": 0,
+      "nature": 28,
+      "geography": 5,
+      "tradition": 1,
+      "security": 0,
+      "culture": 16,
+      "other": 13
+    },
+    "top_category": "nature",
+    "top_category_pct": 44.4,
+    "classified_pct": 79.4
   },
   {
     "code": 8700,
@@ -11168,7 +14654,28 @@
         "name": "הדקל",
         "n": 121
       }
-    ]
+    ],
+    "categories": {
+      "persons": 31.8,
+      "nature": 15.8,
+      "geography": 9.8,
+      "tradition": 8.8,
+      "security": 7.2,
+      "culture": 9.8,
+      "other": 17.0
+    },
+    "category_counts": {
+      "persons": 127,
+      "nature": 63,
+      "geography": 39,
+      "tradition": 35,
+      "security": 29,
+      "culture": 39,
+      "other": 68
+    },
+    "top_category": "persons",
+    "top_category_pct": 31.8,
+    "classified_pct": 83.0
   },
   {
     "code": 1015,
@@ -11236,7 +14743,28 @@
         "name": "הברוש",
         "n": 110
       }
-    ]
+    ],
+    "categories": {
+      "persons": 2.9,
+      "nature": 35.3,
+      "geography": 13.5,
+      "tradition": 4.7,
+      "security": 7.1,
+      "culture": 14.7,
+      "other": 21.8
+    },
+    "category_counts": {
+      "persons": 5,
+      "nature": 60,
+      "geography": 23,
+      "tradition": 8,
+      "security": 12,
+      "culture": 25,
+      "other": 37
+    },
+    "top_category": "nature",
+    "top_category_pct": 35.3,
+    "classified_pct": 78.2
   },
   {
     "code": 46,
@@ -11304,7 +14832,28 @@
         "name": "הדס",
         "n": 85
       }
-    ]
+    ],
+    "categories": {
+      "persons": 6.0,
+      "nature": 50.7,
+      "geography": 6.0,
+      "tradition": 3.0,
+      "security": 9.0,
+      "culture": 6.0,
+      "other": 19.4
+    },
+    "category_counts": {
+      "persons": 4,
+      "nature": 34,
+      "geography": 4,
+      "tradition": 2,
+      "security": 6,
+      "culture": 4,
+      "other": 13
+    },
+    "top_category": "nature",
+    "top_category_pct": 50.7,
+    "classified_pct": 80.6
   },
   {
     "code": 1139,
@@ -11372,7 +14921,28 @@
         "name": "החרוב",
         "n": 113
       }
-    ]
+    ],
+    "categories": {
+      "persons": 2.0,
+      "nature": 33.6,
+      "geography": 20.2,
+      "tradition": 0.4,
+      "security": 8.9,
+      "culture": 16.2,
+      "other": 18.6
+    },
+    "category_counts": {
+      "persons": 5,
+      "nature": 83,
+      "geography": 50,
+      "tradition": 1,
+      "security": 22,
+      "culture": 40,
+      "other": 46
+    },
+    "top_category": "nature",
+    "top_category_pct": 33.6,
+    "classified_pct": 81.4
   },
   {
     "code": 565,
@@ -11440,7 +15010,28 @@
         "name": "רמב״ם",
         "n": 60
       }
-    ]
+    ],
+    "categories": {
+      "persons": 46.6,
+      "nature": 11.0,
+      "geography": 4.1,
+      "tradition": 5.5,
+      "security": 6.8,
+      "culture": 9.6,
+      "other": 16.4
+    },
+    "category_counts": {
+      "persons": 34,
+      "nature": 8,
+      "geography": 3,
+      "tradition": 4,
+      "security": 5,
+      "culture": 7,
+      "other": 12
+    },
+    "top_category": "persons",
+    "top_category_pct": 46.6,
+    "classified_pct": 83.6
   },
   {
     "code": 26,
@@ -11508,7 +15099,28 @@
         "name": "הכלנית",
         "n": 84
       }
-    ]
+    ],
+    "categories": {
+      "persons": 4.7,
+      "nature": 40.7,
+      "geography": 12.8,
+      "tradition": 1.2,
+      "security": 1.2,
+      "culture": 17.4,
+      "other": 22.1
+    },
+    "category_counts": {
+      "persons": 4,
+      "nature": 35,
+      "geography": 11,
+      "tradition": 1,
+      "security": 1,
+      "culture": 15,
+      "other": 19
+    },
+    "top_category": "nature",
+    "top_category_pct": 40.7,
+    "classified_pct": 77.9
   },
   {
     "code": 182,
@@ -11576,7 +15188,28 @@
         "name": "החרוב",
         "n": 113
       }
-    ]
+    ],
+    "categories": {
+      "persons": 0.4,
+      "nature": 47.1,
+      "geography": 12.9,
+      "tradition": 2.2,
+      "security": 5.8,
+      "culture": 8.0,
+      "other": 23.6
+    },
+    "category_counts": {
+      "persons": 1,
+      "nature": 106,
+      "geography": 29,
+      "tradition": 5,
+      "security": 13,
+      "culture": 18,
+      "other": 53
+    },
+    "top_category": "nature",
+    "top_category_pct": 47.1,
+    "classified_pct": 76.4
   },
   {
     "code": 154,
@@ -11644,7 +15277,28 @@
         "name": "החרוב",
         "n": 113
       }
-    ]
+    ],
+    "categories": {
+      "persons": 1.5,
+      "nature": 44.4,
+      "geography": 25.9,
+      "tradition": 2.2,
+      "security": 0.7,
+      "culture": 14.8,
+      "other": 10.4
+    },
+    "category_counts": {
+      "persons": 2,
+      "nature": 60,
+      "geography": 35,
+      "tradition": 3,
+      "security": 1,
+      "culture": 20,
+      "other": 14
+    },
+    "top_category": "nature",
+    "top_category_pct": 44.4,
+    "classified_pct": 89.6
   },
   {
     "code": 168,
@@ -11712,7 +15366,28 @@
         "name": "השקד",
         "n": 123
       }
-    ]
+    ],
+    "categories": {
+      "persons": 12.6,
+      "nature": 27.4,
+      "geography": 23.7,
+      "tradition": 5.8,
+      "security": 6.3,
+      "culture": 10.5,
+      "other": 13.7
+    },
+    "category_counts": {
+      "persons": 24,
+      "nature": 52,
+      "geography": 45,
+      "tradition": 11,
+      "security": 12,
+      "culture": 20,
+      "other": 26
+    },
+    "top_category": "nature",
+    "top_category_pct": 27.4,
+    "classified_pct": 86.3
   },
   {
     "code": 9500,
@@ -11780,7 +15455,28 @@
         "name": "דוד בן גוריון",
         "n": 62
       }
-    ]
+    ],
+    "categories": {
+      "persons": 22.6,
+      "nature": 31.2,
+      "geography": 13.4,
+      "tradition": 8.1,
+      "security": 7.5,
+      "culture": 5.4,
+      "other": 11.8
+    },
+    "category_counts": {
+      "persons": 42,
+      "nature": 58,
+      "geography": 25,
+      "tradition": 15,
+      "security": 14,
+      "culture": 10,
+      "other": 22
+    },
+    "top_category": "nature",
+    "top_category_pct": 31.2,
+    "classified_pct": 88.2
   },
   {
     "code": 1304,
@@ -11848,7 +15544,28 @@
         "name": "ספיר",
         "n": 67
       }
-    ]
+    ],
+    "categories": {
+      "persons": 0.7,
+      "nature": 50.4,
+      "geography": 14.2,
+      "tradition": 2.1,
+      "security": 2.1,
+      "culture": 10.6,
+      "other": 19.9
+    },
+    "category_counts": {
+      "persons": 1,
+      "nature": 71,
+      "geography": 20,
+      "tradition": 3,
+      "security": 3,
+      "culture": 15,
+      "other": 28
+    },
+    "top_category": "nature",
+    "top_category_pct": 50.4,
+    "classified_pct": 80.1
   },
   {
     "code": 3652,
@@ -11914,7 +15631,28 @@
         "name": "הברוש",
         "n": 110
       }
-    ]
+    ],
+    "categories": {
+      "persons": 14.1,
+      "nature": 57.7,
+      "geography": 5.6,
+      "tradition": 4.2,
+      "security": 1.4,
+      "culture": 0.0,
+      "other": 16.9
+    },
+    "category_counts": {
+      "persons": 10,
+      "nature": 41,
+      "geography": 4,
+      "tradition": 3,
+      "security": 1,
+      "culture": 0,
+      "other": 12
+    },
+    "top_category": "nature",
+    "top_category_pct": 57.7,
+    "classified_pct": 83.1
   },
   {
     "code": 47,
@@ -11982,7 +15720,28 @@
         "name": "ברקת",
         "n": 70
       }
-    ]
+    ],
+    "categories": {
+      "persons": 6.2,
+      "nature": 49.2,
+      "geography": 5.5,
+      "tradition": 0.8,
+      "security": 9.4,
+      "culture": 16.4,
+      "other": 12.5
+    },
+    "category_counts": {
+      "persons": 8,
+      "nature": 63,
+      "geography": 7,
+      "tradition": 1,
+      "security": 12,
+      "culture": 21,
+      "other": 16
+    },
+    "top_category": "nature",
+    "top_category_pct": 49.2,
+    "classified_pct": 87.5
   },
   {
     "code": 65,
@@ -12048,7 +15807,28 @@
         "name": "החרוב",
         "n": 113
       }
-    ]
+    ],
+    "categories": {
+      "persons": 0.0,
+      "nature": 69.8,
+      "geography": 11.6,
+      "tradition": 0.0,
+      "security": 2.3,
+      "culture": 4.7,
+      "other": 11.6
+    },
+    "category_counts": {
+      "persons": 0,
+      "nature": 30,
+      "geography": 5,
+      "tradition": 0,
+      "security": 1,
+      "culture": 2,
+      "other": 5
+    },
+    "top_category": "nature",
+    "top_category_pct": 69.8,
+    "classified_pct": 88.4
   },
   {
     "code": 3570,
@@ -12115,7 +15895,28 @@
         "name": "תמר",
         "n": 80
       }
-    ]
+    ],
+    "categories": {
+      "persons": 2.6,
+      "nature": 23.3,
+      "geography": 25.9,
+      "tradition": 8.6,
+      "security": 9.5,
+      "culture": 14.7,
+      "other": 15.5
+    },
+    "category_counts": {
+      "persons": 3,
+      "nature": 27,
+      "geography": 30,
+      "tradition": 10,
+      "security": 11,
+      "culture": 17,
+      "other": 18
+    },
+    "top_category": "geography",
+    "top_category_pct": 25.9,
+    "classified_pct": 84.5
   },
   {
     "code": 9600,
@@ -12183,7 +15984,28 @@
         "name": "רימון",
         "n": 82
       }
-    ]
+    ],
+    "categories": {
+      "persons": 28.1,
+      "nature": 23.6,
+      "geography": 14.6,
+      "tradition": 12.9,
+      "security": 6.7,
+      "culture": 4.5,
+      "other": 9.6
+    },
+    "category_counts": {
+      "persons": 50,
+      "nature": 42,
+      "geography": 26,
+      "tradition": 23,
+      "security": 12,
+      "culture": 8,
+      "other": 17
+    },
+    "top_category": "persons",
+    "top_category_pct": 28.1,
+    "classified_pct": 90.4
   },
   {
     "code": 122,
@@ -12249,7 +16071,28 @@
         "name": "הדקל",
         "n": 121
       }
-    ]
+    ],
+    "categories": {
+      "persons": 0.0,
+      "nature": 82.4,
+      "geography": 2.9,
+      "tradition": 0.0,
+      "security": 2.9,
+      "culture": 1.0,
+      "other": 10.8
+    },
+    "category_counts": {
+      "persons": 0,
+      "nature": 84,
+      "geography": 3,
+      "tradition": 0,
+      "security": 3,
+      "culture": 1,
+      "other": 11
+    },
+    "top_category": "nature",
+    "top_category_pct": 82.4,
+    "classified_pct": 89.2
   },
   {
     "code": 171,
@@ -12317,7 +16160,28 @@
         "name": "השקד",
         "n": 123
       }
-    ]
+    ],
+    "categories": {
+      "persons": 4.1,
+      "nature": 59.8,
+      "geography": 12.4,
+      "tradition": 2.1,
+      "security": 3.1,
+      "culture": 7.2,
+      "other": 11.3
+    },
+    "category_counts": {
+      "persons": 4,
+      "nature": 58,
+      "geography": 12,
+      "tradition": 2,
+      "security": 3,
+      "culture": 7,
+      "other": 11
+    },
+    "top_category": "nature",
+    "top_category_pct": 59.8,
+    "classified_pct": 88.7
   },
   {
     "code": 3769,
@@ -12380,7 +16244,28 @@
         "name": "הברוש",
         "n": 110
       }
-    ]
+    ],
+    "categories": {
+      "persons": 0.0,
+      "nature": 56.2,
+      "geography": 9.4,
+      "tradition": 0.0,
+      "security": 9.4,
+      "culture": 6.2,
+      "other": 18.8
+    },
+    "category_counts": {
+      "persons": 0,
+      "nature": 18,
+      "geography": 3,
+      "tradition": 0,
+      "security": 3,
+      "culture": 2,
+      "other": 6
+    },
+    "top_category": "nature",
+    "top_category_pct": 56.2,
+    "classified_pct": 81.2
   },
   {
     "code": 3750,
@@ -12443,7 +16328,28 @@
         "name": "יסמין",
         "n": 62
       }
-    ]
+    ],
+    "categories": {
+      "persons": 2.5,
+      "nature": 38.3,
+      "geography": 33.3,
+      "tradition": 4.9,
+      "security": 1.2,
+      "culture": 11.1,
+      "other": 8.6
+    },
+    "category_counts": {
+      "persons": 2,
+      "nature": 31,
+      "geography": 27,
+      "tradition": 4,
+      "security": 1,
+      "culture": 9,
+      "other": 7
+    },
+    "top_category": "nature",
+    "top_category_pct": 38.3,
+    "classified_pct": 91.4
   },
   {
     "code": 41,
@@ -12504,7 +16410,28 @@
         "name": "הנרקיס",
         "n": 65
       }
-    ]
+    ],
+    "categories": {
+      "persons": 0.0,
+      "nature": 84.8,
+      "geography": 2.2,
+      "tradition": 4.3,
+      "security": 4.3,
+      "culture": 0.0,
+      "other": 4.3
+    },
+    "category_counts": {
+      "persons": 0,
+      "nature": 39,
+      "geography": 1,
+      "tradition": 2,
+      "security": 2,
+      "culture": 0,
+      "other": 2
+    },
+    "top_category": "nature",
+    "top_category_pct": 84.8,
+    "classified_pct": 95.7
   },
   {
     "code": 1113,
@@ -12566,7 +16493,28 @@
         "name": "דולב",
         "n": 77
       }
-    ]
+    ],
+    "categories": {
+      "persons": 0.0,
+      "nature": 78.9,
+      "geography": 3.9,
+      "tradition": 0.0,
+      "security": 2.6,
+      "culture": 0.0,
+      "other": 14.5
+    },
+    "category_counts": {
+      "persons": 0,
+      "nature": 60,
+      "geography": 3,
+      "tradition": 0,
+      "security": 2,
+      "culture": 0,
+      "other": 11
+    },
+    "top_category": "nature",
+    "top_category_pct": 78.9,
+    "classified_pct": 85.5
   },
   {
     "code": 3760,
@@ -12627,7 +16575,28 @@
         "name": "הדקל",
         "n": 121
       }
-    ]
+    ],
+    "categories": {
+      "persons": 0.0,
+      "nature": 63.7,
+      "geography": 20.6,
+      "tradition": 1.0,
+      "security": 2.9,
+      "culture": 2.9,
+      "other": 8.8
+    },
+    "category_counts": {
+      "persons": 0,
+      "nature": 65,
+      "geography": 21,
+      "tradition": 1,
+      "security": 3,
+      "culture": 3,
+      "other": 9
+    },
+    "top_category": "nature",
+    "top_category_pct": 63.7,
+    "classified_pct": 91.2
   },
   {
     "code": 267,
@@ -12686,7 +16655,28 @@
         "name": "הראשונים",
         "n": 76
       }
-    ]
+    ],
+    "categories": {
+      "persons": 1.8,
+      "nature": 64.3,
+      "geography": 5.4,
+      "tradition": 0.0,
+      "security": 5.4,
+      "culture": 10.7,
+      "other": 12.5
+    },
+    "category_counts": {
+      "persons": 1,
+      "nature": 36,
+      "geography": 3,
+      "tradition": 0,
+      "security": 3,
+      "culture": 6,
+      "other": 7
+    },
+    "top_category": "nature",
+    "top_category_pct": 64.3,
+    "classified_pct": 87.5
   },
   {
     "code": 1263,
@@ -12747,7 +16737,28 @@
         "name": "תמר",
         "n": 80
       }
-    ]
+    ],
+    "categories": {
+      "persons": 1.1,
+      "nature": 57.3,
+      "geography": 18.0,
+      "tradition": 0.0,
+      "security": 2.2,
+      "culture": 10.1,
+      "other": 11.2
+    },
+    "category_counts": {
+      "persons": 1,
+      "nature": 51,
+      "geography": 16,
+      "tradition": 0,
+      "security": 2,
+      "culture": 9,
+      "other": 10
+    },
+    "top_category": "nature",
+    "top_category_pct": 57.3,
+    "classified_pct": 88.8
   },
   {
     "code": 466,
@@ -12809,7 +16820,28 @@
         "name": "הדס",
         "n": 85
       }
-    ]
+    ],
+    "categories": {
+      "persons": 12.1,
+      "nature": 43.1,
+      "geography": 19.0,
+      "tradition": 6.9,
+      "security": 5.2,
+      "culture": 5.2,
+      "other": 8.6
+    },
+    "category_counts": {
+      "persons": 7,
+      "nature": 25,
+      "geography": 11,
+      "tradition": 4,
+      "security": 3,
+      "culture": 3,
+      "other": 5
+    },
+    "top_category": "nature",
+    "top_category_pct": 43.1,
+    "classified_pct": 91.4
   },
   {
     "code": 29,
@@ -12868,6 +16900,27 @@
         "name": "הורדים",
         "n": 39
       }
-    ]
+    ],
+    "categories": {
+      "persons": 0.0,
+      "nature": 59.1,
+      "geography": 9.1,
+      "tradition": 0.0,
+      "security": 0.0,
+      "culture": 13.6,
+      "other": 18.2
+    },
+    "category_counts": {
+      "persons": 0,
+      "nature": 13,
+      "geography": 2,
+      "tradition": 0,
+      "security": 0,
+      "culture": 3,
+      "other": 4
+    },
+    "top_category": "nature",
+    "top_category_pct": 59.1,
+    "classified_pct": 81.8
   }
 ]
