@@ -40,20 +40,24 @@
     ],
     "categories": {
       "persons": 12.5,
-      "nature": 4.2,
-      "geography": 8.3,
       "tradition": 0.0,
+      "nature": 4.2,
+      "geography": 4.2,
       "security": 0.0,
+      "work_agri": 0.0,
       "culture": 0.0,
+      "landmarks": 4.2,
       "other": 75.0
     },
     "category_counts": {
       "persons": 3,
-      "nature": 1,
-      "geography": 2,
       "tradition": 0,
+      "nature": 1,
+      "geography": 1,
       "security": 0,
+      "work_agri": 0,
       "culture": 0,
+      "landmarks": 1,
       "other": 18
     },
     "top_category": "persons",
@@ -129,20 +133,24 @@
     ],
     "categories": {
       "persons": 1.0,
+      "tradition": 0.0,
       "nature": 1.0,
       "geography": 0.0,
-      "tradition": 0.0,
       "security": 0.0,
+      "work_agri": 0.0,
       "culture": 0.0,
+      "landmarks": 0.0,
       "other": 98.0
     },
     "category_counts": {
       "persons": 1,
+      "tradition": 0,
       "nature": 1,
       "geography": 0,
-      "tradition": 0,
       "security": 0,
+      "work_agri": 0,
       "culture": 0,
+      "landmarks": 0,
       "other": 99
     },
     "top_category": "persons",
@@ -198,24 +206,28 @@
     ],
     "categories": {
       "persons": 8.7,
-      "nature": 8.7,
-      "geography": 21.7,
       "tradition": 4.3,
+      "nature": 8.7,
+      "geography": 17.4,
       "security": 0.0,
+      "work_agri": 0.0,
       "culture": 0.0,
+      "landmarks": 4.3,
       "other": 56.5
     },
     "category_counts": {
       "persons": 2,
-      "nature": 2,
-      "geography": 5,
       "tradition": 1,
+      "nature": 2,
+      "geography": 4,
       "security": 0,
+      "work_agri": 0,
       "culture": 0,
+      "landmarks": 1,
       "other": 13
     },
     "top_category": "geography",
-    "top_category_pct": 21.7,
+    "top_category_pct": 17.4,
     "classified_pct": 43.5
   },
   {
@@ -271,24 +283,28 @@
     ],
     "categories": {
       "persons": 5.0,
-      "nature": 10.0,
-      "geography": 35.0,
       "tradition": 0.0,
+      "nature": 10.0,
+      "geography": 20.0,
       "security": 0.0,
+      "work_agri": 0.0,
       "culture": 0.0,
+      "landmarks": 15.0,
       "other": 50.0
     },
     "category_counts": {
       "persons": 1,
-      "nature": 2,
-      "geography": 7,
       "tradition": 0,
+      "nature": 2,
+      "geography": 4,
       "security": 0,
+      "work_agri": 0,
       "culture": 0,
+      "landmarks": 3,
       "other": 10
     },
     "top_category": "geography",
-    "top_category_pct": 35.0,
+    "top_category_pct": 20.0,
     "classified_pct": 50.0
   },
   {
@@ -340,20 +356,24 @@
     ],
     "categories": {
       "persons": 0.0,
+      "tradition": 0.0,
       "nature": 5.6,
       "geography": 5.6,
-      "tradition": 0.0,
       "security": 0.0,
-      "culture": 5.6,
+      "work_agri": 5.6,
+      "culture": 0.0,
+      "landmarks": 0.0,
       "other": 83.3
     },
     "category_counts": {
       "persons": 0,
+      "tradition": 0,
       "nature": 1,
       "geography": 1,
-      "tradition": 0,
       "security": 0,
-      "culture": 1,
+      "work_agri": 1,
+      "culture": 0,
+      "landmarks": 0,
       "other": 15
     },
     "top_category": "nature",
@@ -417,20 +437,24 @@
     ],
     "categories": {
       "persons": 6.7,
-      "nature": 20.0,
-      "geography": 13.3,
       "tradition": 6.7,
+      "nature": 20.0,
+      "geography": 6.7,
       "security": 0.0,
+      "work_agri": 6.7,
       "culture": 0.0,
+      "landmarks": 0.0,
       "other": 53.3
     },
     "category_counts": {
       "persons": 1,
-      "nature": 3,
-      "geography": 2,
       "tradition": 1,
+      "nature": 3,
+      "geography": 1,
       "security": 0,
+      "work_agri": 1,
       "culture": 0,
+      "landmarks": 0,
       "other": 8
     },
     "top_category": "nature",
@@ -506,25 +530,29 @@
     ],
     "categories": {
       "persons": 12.1,
-      "nature": 7.0,
-      "geography": 14.6,
-      "tradition": 2.4,
+      "tradition": 2.5,
+      "nature": 7.4,
+      "geography": 12.1,
       "security": 0.0,
-      "culture": 1.9,
-      "other": 62.0
+      "work_agri": 0.6,
+      "culture": 1.6,
+      "landmarks": 1.9,
+      "other": 61.8
     },
     "category_counts": {
       "persons": 96,
-      "nature": 56,
-      "geography": 116,
-      "tradition": 19,
+      "tradition": 20,
+      "nature": 59,
+      "geography": 96,
       "security": 0,
-      "culture": 15,
-      "other": 493
+      "work_agri": 5,
+      "culture": 13,
+      "landmarks": 15,
+      "other": 491
     },
-    "top_category": "geography",
-    "top_category_pct": 14.6,
-    "classified_pct": 38.0
+    "top_category": "persons",
+    "top_category_pct": 12.1,
+    "classified_pct": 38.2
   },
   {
     "code": 7300,
@@ -594,26 +622,30 @@
       }
     ],
     "categories": {
-      "persons": 7.4,
-      "nature": 7.4,
-      "geography": 24.1,
+      "persons": 5.6,
       "tradition": 1.9,
+      "nature": 7.4,
+      "geography": 20.4,
       "security": 0.0,
+      "work_agri": 0.0,
       "culture": 3.7,
-      "other": 55.6
+      "landmarks": 7.4,
+      "other": 53.7
     },
     "category_counts": {
-      "persons": 4,
-      "nature": 4,
-      "geography": 13,
+      "persons": 3,
       "tradition": 1,
+      "nature": 4,
+      "geography": 11,
       "security": 0,
+      "work_agri": 0,
       "culture": 2,
-      "other": 30
+      "landmarks": 4,
+      "other": 29
     },
     "top_category": "geography",
-    "top_category_pct": 24.1,
-    "classified_pct": 44.4
+    "top_category_pct": 20.4,
+    "classified_pct": 46.3
   },
   {
     "code": 534,
@@ -684,25 +716,29 @@
     ],
     "categories": {
       "persons": 2.0,
-      "nature": 15.4,
-      "geography": 16.3,
       "tradition": 1.6,
+      "nature": 15.9,
+      "geography": 11.8,
       "security": 0.0,
-      "culture": 3.3,
-      "other": 61.4
+      "work_agri": 1.6,
+      "culture": 2.4,
+      "landmarks": 4.5,
+      "other": 60.2
     },
     "category_counts": {
       "persons": 5,
-      "nature": 38,
-      "geography": 40,
       "tradition": 4,
+      "nature": 39,
+      "geography": 29,
       "security": 0,
-      "culture": 8,
-      "other": 151
+      "work_agri": 4,
+      "culture": 6,
+      "landmarks": 11,
+      "other": 148
     },
-    "top_category": "geography",
-    "top_category_pct": 16.3,
-    "classified_pct": 38.6
+    "top_category": "nature",
+    "top_category_pct": 15.9,
+    "classified_pct": 39.8
   },
   {
     "code": 510,
@@ -765,24 +801,28 @@
     ],
     "categories": {
       "persons": 0.0,
-      "nature": 11.8,
-      "geography": 23.5,
       "tradition": 0.0,
+      "nature": 11.8,
+      "geography": 17.6,
       "security": 0.0,
+      "work_agri": 5.9,
       "culture": 0.0,
+      "landmarks": 0.0,
       "other": 64.7
     },
     "category_counts": {
       "persons": 0,
-      "nature": 2,
-      "geography": 4,
       "tradition": 0,
+      "nature": 2,
+      "geography": 3,
       "security": 0,
+      "work_agri": 1,
       "culture": 0,
+      "landmarks": 0,
       "other": 11
     },
     "top_category": "geography",
-    "top_category_pct": 23.5,
+    "top_category_pct": 17.6,
     "classified_pct": 35.3
   },
   {
@@ -854,24 +894,28 @@
     ],
     "categories": {
       "persons": 1.7,
-      "nature": 16.5,
-      "geography": 6.6,
       "tradition": 1.0,
+      "nature": 15.8,
+      "geography": 5.3,
       "security": 0.0,
-      "culture": 2.6,
+      "work_agri": 1.7,
+      "culture": 2.3,
+      "landmarks": 0.7,
       "other": 71.6
     },
     "category_counts": {
       "persons": 5,
-      "nature": 50,
-      "geography": 20,
       "tradition": 3,
+      "nature": 48,
+      "geography": 16,
       "security": 0,
-      "culture": 8,
+      "work_agri": 5,
+      "culture": 7,
+      "landmarks": 2,
       "other": 217
     },
     "top_category": "nature",
-    "top_category_pct": 16.5,
+    "top_category_pct": 15.8,
     "classified_pct": 28.4
   },
   {
@@ -943,25 +987,29 @@
     ],
     "categories": {
       "persons": 25.4,
-      "nature": 7.1,
-      "geography": 11.7,
       "tradition": 6.7,
+      "nature": 6.7,
+      "geography": 10.4,
       "security": 0.0,
+      "work_agri": 0.8,
       "culture": 2.1,
-      "other": 47.1
+      "landmarks": 2.5,
+      "other": 45.4
     },
     "category_counts": {
       "persons": 61,
-      "nature": 17,
-      "geography": 28,
       "tradition": 16,
+      "nature": 16,
+      "geography": 25,
       "security": 0,
+      "work_agri": 2,
       "culture": 5,
-      "other": 113
+      "landmarks": 6,
+      "other": 109
     },
     "top_category": "persons",
     "top_category_pct": 25.4,
-    "classified_pct": 52.9
+    "classified_pct": 54.6
   },
   {
     "code": 509,
@@ -1031,25 +1079,29 @@
       }
     ],
     "categories": {
-      "persons": 10.9,
-      "nature": 13.5,
-      "geography": 37.8,
-      "tradition": 5.1,
+      "persons": 10.3,
+      "tradition": 5.8,
+      "nature": 14.1,
+      "geography": 34.6,
       "security": 0.0,
-      "culture": 3.8,
+      "work_agri": 0.6,
+      "culture": 2.6,
+      "landmarks": 3.2,
       "other": 28.8
     },
     "category_counts": {
-      "persons": 17,
-      "nature": 21,
-      "geography": 59,
-      "tradition": 8,
+      "persons": 16,
+      "tradition": 9,
+      "nature": 22,
+      "geography": 54,
       "security": 0,
-      "culture": 6,
+      "work_agri": 1,
+      "culture": 4,
+      "landmarks": 5,
       "other": 45
     },
     "top_category": "geography",
-    "top_category_pct": 37.8,
+    "top_category_pct": 34.6,
     "classified_pct": 71.2
   },
   {
@@ -1121,20 +1173,24 @@
     ],
     "categories": {
       "persons": 9.5,
-      "nature": 9.5,
-      "geography": 23.8,
       "tradition": 0.0,
+      "nature": 4.8,
+      "geography": 23.8,
       "security": 0.0,
+      "work_agri": 4.8,
       "culture": 0.0,
+      "landmarks": 0.0,
       "other": 57.1
     },
     "category_counts": {
       "persons": 2,
-      "nature": 2,
-      "geography": 5,
       "tradition": 0,
+      "nature": 1,
+      "geography": 5,
       "security": 0,
+      "work_agri": 1,
       "culture": 0,
+      "landmarks": 0,
       "other": 12
     },
     "top_category": "geography",
@@ -1210,24 +1266,28 @@
     ],
     "categories": {
       "persons": 1.3,
-      "nature": 12.7,
-      "geography": 24.1,
       "tradition": 1.3,
+      "nature": 11.4,
+      "geography": 19.0,
       "security": 0.0,
+      "work_agri": 2.5,
       "culture": 3.8,
+      "landmarks": 3.8,
       "other": 57.0
     },
     "category_counts": {
       "persons": 1,
-      "nature": 10,
-      "geography": 19,
       "tradition": 1,
+      "nature": 9,
+      "geography": 15,
       "security": 0,
+      "work_agri": 2,
       "culture": 3,
+      "landmarks": 3,
       "other": 45
     },
     "top_category": "geography",
-    "top_category_pct": 24.1,
+    "top_category_pct": 19.0,
     "classified_pct": 43.0
   },
   {
@@ -1278,23 +1338,27 @@
     ],
     "categories": {
       "persons": 0.0,
-      "nature": 10.0,
-      "geography": 10.0,
       "tradition": 0.0,
+      "nature": 0.0,
+      "geography": 10.0,
       "security": 0.0,
+      "work_agri": 10.0,
       "culture": 0.0,
+      "landmarks": 0.0,
       "other": 80.0
     },
     "category_counts": {
       "persons": 0,
-      "nature": 1,
-      "geography": 1,
       "tradition": 0,
+      "nature": 0,
+      "geography": 1,
       "security": 0,
+      "work_agri": 1,
       "culture": 0,
+      "landmarks": 0,
       "other": 8
     },
-    "top_category": "nature",
+    "top_category": "geography",
     "top_category_pct": 10.0,
     "classified_pct": 20.0
   },
@@ -1366,25 +1430,29 @@
       }
     ],
     "categories": {
-      "persons": 11.4,
-      "nature": 7.9,
-      "geography": 16.3,
-      "tradition": 2.4,
+      "persons": 11.1,
+      "tradition": 3.0,
+      "nature": 8.2,
+      "geography": 13.3,
       "security": 0.0,
+      "work_agri": 0.5,
       "culture": 4.3,
+      "landmarks": 1.9,
       "other": 57.6
     },
     "category_counts": {
-      "persons": 42,
-      "nature": 29,
-      "geography": 60,
-      "tradition": 9,
+      "persons": 41,
+      "tradition": 11,
+      "nature": 30,
+      "geography": 49,
       "security": 0,
+      "work_agri": 2,
       "culture": 16,
+      "landmarks": 7,
       "other": 212
     },
     "top_category": "geography",
-    "top_category_pct": 16.3,
+    "top_category_pct": 13.3,
     "classified_pct": 42.4
   },
   {
@@ -1456,25 +1524,29 @@
     ],
     "categories": {
       "persons": 7.1,
-      "nature": 21.9,
-      "geography": 24.5,
       "tradition": 2.6,
+      "nature": 22.6,
+      "geography": 7.7,
       "security": 0.0,
-      "culture": 3.2,
-      "other": 40.6
+      "work_agri": 1.9,
+      "culture": 1.9,
+      "landmarks": 14.2,
+      "other": 41.9
     },
     "category_counts": {
       "persons": 11,
-      "nature": 34,
-      "geography": 38,
       "tradition": 4,
+      "nature": 35,
+      "geography": 12,
       "security": 0,
-      "culture": 5,
-      "other": 63
+      "work_agri": 3,
+      "culture": 3,
+      "landmarks": 22,
+      "other": 65
     },
-    "top_category": "geography",
-    "top_category_pct": 24.5,
-    "classified_pct": 59.4
+    "top_category": "nature",
+    "top_category_pct": 22.6,
+    "classified_pct": 58.1
   },
   {
     "code": 3000,
@@ -1545,25 +1617,29 @@
     ],
     "categories": {
       "persons": 26.2,
-      "nature": 4.5,
-      "geography": 10.1,
-      "tradition": 8.2,
+      "tradition": 8.3,
+      "nature": 4.7,
+      "geography": 9.2,
       "security": 1.7,
-      "culture": 4.0,
-      "other": 45.2
+      "work_agri": 0.7,
+      "culture": 3.2,
+      "landmarks": 1.3,
+      "other": 44.9
     },
     "category_counts": {
-      "persons": 906,
-      "nature": 156,
-      "geography": 350,
-      "tradition": 283,
+      "persons": 903,
+      "tradition": 285,
+      "nature": 161,
+      "geography": 316,
       "security": 59,
-      "culture": 137,
-      "other": 1561
+      "work_agri": 23,
+      "culture": 110,
+      "landmarks": 44,
+      "other": 1551
     },
     "top_category": "persons",
     "top_category_pct": 26.2,
-    "classified_pct": 54.8
+    "classified_pct": 55.1
   },
   {
     "code": 478,
@@ -1617,23 +1693,27 @@
     ],
     "categories": {
       "persons": 0.0,
-      "nature": 18.2,
-      "geography": 27.3,
       "tradition": 9.1,
+      "nature": 18.2,
+      "geography": 0.0,
       "security": 0.0,
+      "work_agri": 0.0,
       "culture": 0.0,
+      "landmarks": 27.3,
       "other": 45.5
     },
     "category_counts": {
       "persons": 0,
-      "nature": 2,
-      "geography": 3,
       "tradition": 1,
+      "nature": 2,
+      "geography": 0,
       "security": 0,
+      "work_agri": 0,
       "culture": 0,
+      "landmarks": 3,
       "other": 5
     },
-    "top_category": "geography",
+    "top_category": "landmarks",
     "top_category_pct": 27.3,
     "classified_pct": 54.5
   },
@@ -1705,25 +1785,29 @@
       }
     ],
     "categories": {
-      "persons": 8.4,
-      "nature": 12.7,
-      "geography": 12.4,
-      "tradition": 2.5,
+      "persons": 8.0,
+      "tradition": 2.9,
+      "nature": 12.4,
+      "geography": 10.5,
       "security": 0.0,
+      "work_agri": 1.1,
       "culture": 3.3,
+      "landmarks": 1.1,
       "other": 60.7
     },
     "category_counts": {
-      "persons": 23,
-      "nature": 35,
-      "geography": 34,
-      "tradition": 7,
+      "persons": 22,
+      "tradition": 8,
+      "nature": 34,
+      "geography": 29,
       "security": 0,
+      "work_agri": 3,
       "culture": 9,
+      "landmarks": 3,
       "other": 167
     },
     "top_category": "nature",
-    "top_category_pct": 12.7,
+    "top_category_pct": 12.4,
     "classified_pct": 39.3
   },
   {
@@ -1791,25 +1875,29 @@
     ],
     "categories": {
       "persons": 0.0,
-      "nature": 5.6,
-      "geography": 33.3,
       "tradition": 0.0,
+      "nature": 0.0,
+      "geography": 27.8,
       "security": 0.0,
+      "work_agri": 5.6,
       "culture": 11.1,
-      "other": 50.0
+      "landmarks": 0.0,
+      "other": 55.6
     },
     "category_counts": {
       "persons": 0,
-      "nature": 1,
-      "geography": 6,
       "tradition": 0,
+      "nature": 0,
+      "geography": 5,
       "security": 0,
+      "work_agri": 1,
       "culture": 2,
-      "other": 9
+      "landmarks": 0,
+      "other": 10
     },
     "top_category": "geography",
-    "top_category_pct": 33.3,
-    "classified_pct": 50.0
+    "top_category_pct": 27.8,
+    "classified_pct": 44.4
   },
   {
     "code": 537,
@@ -1872,24 +1960,28 @@
     ],
     "categories": {
       "persons": 0.0,
-      "nature": 0.0,
-      "geography": 21.4,
       "tradition": 0.0,
+      "nature": 0.0,
+      "geography": 7.1,
       "security": 0.0,
+      "work_agri": 0.0,
       "culture": 0.0,
+      "landmarks": 14.3,
       "other": 78.6
     },
     "category_counts": {
       "persons": 0,
-      "nature": 0,
-      "geography": 3,
       "tradition": 0,
+      "nature": 0,
+      "geography": 1,
       "security": 0,
+      "work_agri": 0,
       "culture": 0,
+      "landmarks": 2,
       "other": 11
     },
-    "top_category": "geography",
-    "top_category_pct": 21.4,
+    "top_category": "landmarks",
+    "top_category_pct": 14.3,
     "classified_pct": 21.4
   },
   {
@@ -1961,25 +2053,29 @@
     ],
     "categories": {
       "persons": 3.8,
-      "nature": 17.3,
-      "geography": 20.2,
       "tradition": 5.8,
+      "nature": 17.3,
+      "geography": 14.4,
       "security": 0.0,
-      "culture": 5.8,
-      "other": 47.1
+      "work_agri": 2.9,
+      "culture": 3.8,
+      "landmarks": 3.8,
+      "other": 48.1
     },
     "category_counts": {
       "persons": 4,
-      "nature": 18,
-      "geography": 21,
       "tradition": 6,
+      "nature": 18,
+      "geography": 15,
       "security": 0,
-      "culture": 6,
-      "other": 49
+      "work_agri": 3,
+      "culture": 4,
+      "landmarks": 4,
+      "other": 50
     },
-    "top_category": "geography",
-    "top_category_pct": 20.2,
-    "classified_pct": 52.9
+    "top_category": "nature",
+    "top_category_pct": 17.3,
+    "classified_pct": 51.9
   },
   {
     "code": 4001,
@@ -2050,25 +2146,29 @@
     ],
     "categories": {
       "persons": 1.6,
-      "nature": 25.8,
-      "geography": 12.9,
       "tradition": 8.1,
+      "nature": 27.4,
+      "geography": 9.7,
       "security": 0.0,
-      "culture": 9.7,
-      "other": 41.9
+      "work_agri": 1.6,
+      "culture": 8.1,
+      "landmarks": 3.2,
+      "other": 40.3
     },
     "category_counts": {
       "persons": 1,
-      "nature": 16,
-      "geography": 8,
       "tradition": 5,
+      "nature": 17,
+      "geography": 6,
       "security": 0,
-      "culture": 6,
-      "other": 26
+      "work_agri": 1,
+      "culture": 5,
+      "landmarks": 2,
+      "other": 25
     },
     "top_category": "nature",
-    "top_category_pct": 25.8,
-    "classified_pct": 58.1
+    "top_category_pct": 27.4,
+    "classified_pct": 59.7
   },
   {
     "code": 654,
@@ -2138,26 +2238,30 @@
       }
     ],
     "categories": {
-      "persons": 11.8,
-      "nature": 9.0,
-      "geography": 13.0,
-      "tradition": 3.8,
+      "persons": 11.6,
+      "tradition": 4.2,
+      "nature": 10.1,
+      "geography": 12.3,
       "security": 0.0,
-      "culture": 6.8,
-      "other": 55.7
+      "work_agri": 0.7,
+      "culture": 5.4,
+      "landmarks": 0.2,
+      "other": 55.4
     },
     "category_counts": {
-      "persons": 50,
-      "nature": 38,
-      "geography": 55,
-      "tradition": 16,
+      "persons": 49,
+      "tradition": 18,
+      "nature": 43,
+      "geography": 52,
       "security": 0,
-      "culture": 29,
-      "other": 236
+      "work_agri": 3,
+      "culture": 23,
+      "landmarks": 1,
+      "other": 235
     },
     "top_category": "geography",
-    "top_category_pct": 13.0,
-    "classified_pct": 44.3
+    "top_category_pct": 12.3,
+    "classified_pct": 44.6
   },
   {
     "code": 494,
@@ -2228,25 +2332,29 @@
     ],
     "categories": {
       "persons": 6.7,
-      "nature": 10.4,
-      "geography": 15.2,
       "tradition": 1.9,
+      "nature": 10.9,
+      "geography": 13.3,
       "security": 0.3,
-      "culture": 4.0,
-      "other": 61.6
+      "work_agri": 0.8,
+      "culture": 3.2,
+      "landmarks": 1.6,
+      "other": 61.3
     },
     "category_counts": {
       "persons": 25,
-      "nature": 39,
-      "geography": 57,
       "tradition": 7,
+      "nature": 41,
+      "geography": 50,
       "security": 1,
-      "culture": 15,
-      "other": 231
+      "work_agri": 3,
+      "culture": 12,
+      "landmarks": 6,
+      "other": 230
     },
     "top_category": "geography",
-    "top_category_pct": 15.2,
-    "classified_pct": 38.4
+    "top_category_pct": 13.3,
+    "classified_pct": 38.7
   },
   {
     "code": 1060,
@@ -2317,25 +2425,29 @@
     ],
     "categories": {
       "persons": 38.1,
+      "tradition": 3.4,
       "nature": 7.6,
       "geography": 10.2,
-      "tradition": 2.5,
       "security": 0.0,
+      "work_agri": 0.0,
       "culture": 1.7,
-      "other": 39.8
+      "landmarks": 0.0,
+      "other": 39.0
     },
     "category_counts": {
       "persons": 45,
+      "tradition": 4,
       "nature": 9,
       "geography": 12,
-      "tradition": 3,
       "security": 0,
+      "work_agri": 0,
       "culture": 2,
-      "other": 47
+      "landmarks": 0,
+      "other": 46
     },
     "top_category": "persons",
     "top_category_pct": 38.1,
-    "classified_pct": 60.2
+    "classified_pct": 61.0
   },
   {
     "code": 2710,
@@ -2405,26 +2517,30 @@
       }
     ],
     "categories": {
-      "persons": 21.0,
+      "persons": 20.7,
+      "tradition": 4.1,
       "nature": 5.2,
-      "geography": 15.9,
-      "tradition": 3.9,
+      "geography": 14.6,
       "security": 0.0,
-      "culture": 4.8,
-      "other": 49.1
+      "work_agri": 0.7,
+      "culture": 4.6,
+      "landmarks": 1.1,
+      "other": 48.9
     },
     "category_counts": {
-      "persons": 96,
+      "persons": 95,
+      "tradition": 19,
       "nature": 24,
-      "geography": 73,
-      "tradition": 18,
+      "geography": 67,
       "security": 0,
-      "culture": 22,
-      "other": 225
+      "work_agri": 3,
+      "culture": 21,
+      "landmarks": 5,
+      "other": 224
     },
     "top_category": "persons",
-    "top_category_pct": 21.0,
-    "classified_pct": 50.9
+    "top_category_pct": 20.7,
+    "classified_pct": 51.1
   },
   {
     "code": 525,
@@ -2495,24 +2611,28 @@
     ],
     "categories": {
       "persons": 7.9,
-      "nature": 13.2,
-      "geography": 18.4,
       "tradition": 2.6,
+      "nature": 10.5,
+      "geography": 15.8,
       "security": 0.0,
+      "work_agri": 5.3,
       "culture": 2.6,
+      "landmarks": 0.0,
       "other": 55.3
     },
     "category_counts": {
       "persons": 3,
-      "nature": 5,
-      "geography": 7,
       "tradition": 1,
+      "nature": 4,
+      "geography": 6,
       "security": 0,
+      "work_agri": 2,
       "culture": 1,
+      "landmarks": 0,
       "other": 21
     },
     "top_category": "geography",
-    "top_category_pct": 18.4,
+    "top_category_pct": 15.8,
     "classified_pct": 44.7
   },
   {
@@ -2584,25 +2704,29 @@
     ],
     "categories": {
       "persons": 11.3,
-      "nature": 13.0,
-      "geography": 14.8,
       "tradition": 2.6,
+      "nature": 14.8,
+      "geography": 12.2,
       "security": 0.0,
-      "culture": 9.6,
-      "other": 48.7
+      "work_agri": 2.6,
+      "culture": 7.0,
+      "landmarks": 4.3,
+      "other": 45.2
     },
     "category_counts": {
       "persons": 13,
-      "nature": 15,
-      "geography": 17,
       "tradition": 3,
+      "nature": 17,
+      "geography": 14,
       "security": 0,
-      "culture": 11,
-      "other": 56
+      "work_agri": 3,
+      "culture": 8,
+      "landmarks": 5,
+      "other": 52
     },
-    "top_category": "geography",
+    "top_category": "nature",
     "top_category_pct": 14.8,
-    "classified_pct": 51.3
+    "classified_pct": 54.8
   },
   {
     "code": 2720,
@@ -2672,26 +2796,30 @@
       }
     ],
     "categories": {
-      "persons": 19.5,
-      "nature": 10.2,
-      "geography": 13.7,
-      "tradition": 3.2,
+      "persons": 19.2,
+      "tradition": 3.5,
+      "nature": 10.8,
+      "geography": 10.8,
       "security": 0.0,
-      "culture": 5.2,
-      "other": 48.3
+      "work_agri": 0.3,
+      "culture": 4.9,
+      "landmarks": 2.9,
+      "other": 47.7
     },
     "category_counts": {
-      "persons": 67,
-      "nature": 35,
-      "geography": 47,
-      "tradition": 11,
+      "persons": 66,
+      "tradition": 12,
+      "nature": 37,
+      "geography": 37,
       "security": 0,
-      "culture": 18,
-      "other": 166
+      "work_agri": 1,
+      "culture": 17,
+      "landmarks": 10,
+      "other": 164
     },
     "top_category": "persons",
-    "top_category_pct": 19.5,
-    "classified_pct": 51.7
+    "top_category_pct": 19.2,
+    "classified_pct": 52.3
   },
   {
     "code": 3780,
@@ -2762,20 +2890,24 @@
     ],
     "categories": {
       "persons": 36.5,
-      "nature": 5.1,
-      "geography": 4.4,
       "tradition": 28.5,
+      "nature": 5.1,
+      "geography": 3.6,
       "security": 0.0,
+      "work_agri": 0.0,
       "culture": 2.9,
+      "landmarks": 0.7,
       "other": 22.6
     },
     "category_counts": {
       "persons": 50,
-      "nature": 7,
-      "geography": 6,
       "tradition": 39,
+      "nature": 7,
+      "geography": 5,
       "security": 0,
+      "work_agri": 0,
       "culture": 4,
+      "landmarks": 1,
       "other": 31
     },
     "top_category": "persons",
@@ -2850,25 +2982,29 @@
       }
     ],
     "categories": {
-      "persons": 11.3,
+      "persons": 10.9,
+      "tradition": 3.1,
       "nature": 7.4,
-      "geography": 10.5,
-      "tradition": 2.7,
+      "geography": 10.2,
       "security": 0.4,
-      "culture": 4.7,
+      "work_agri": 0.4,
+      "culture": 4.3,
+      "landmarks": 0.4,
       "other": 62.9
     },
     "category_counts": {
-      "persons": 29,
+      "persons": 28,
+      "tradition": 8,
       "nature": 19,
-      "geography": 27,
-      "tradition": 7,
+      "geography": 26,
       "security": 1,
-      "culture": 12,
+      "work_agri": 1,
+      "culture": 11,
+      "landmarks": 1,
       "other": 161
     },
     "top_category": "persons",
-    "top_category_pct": 11.3,
+    "top_category_pct": 10.9,
     "classified_pct": 37.1
   },
   {
@@ -2940,24 +3076,28 @@
     ],
     "categories": {
       "persons": 0.0,
-      "nature": 23.6,
-      "geography": 20.0,
-      "tradition": 0.0,
+      "tradition": 1.8,
+      "nature": 21.8,
+      "geography": 10.9,
       "security": 0.0,
+      "work_agri": 1.8,
       "culture": 1.8,
+      "landmarks": 7.3,
       "other": 54.5
     },
     "category_counts": {
       "persons": 0,
-      "nature": 13,
-      "geography": 11,
-      "tradition": 0,
+      "tradition": 1,
+      "nature": 12,
+      "geography": 6,
       "security": 0,
+      "work_agri": 1,
       "culture": 1,
+      "landmarks": 4,
       "other": 30
     },
     "top_category": "nature",
-    "top_category_pct": 23.6,
+    "top_category_pct": 21.8,
     "classified_pct": 45.5
   },
   {
@@ -3029,25 +3169,29 @@
     ],
     "categories": {
       "persons": 11.9,
+      "tradition": 3.8,
       "nature": 7.9,
-      "geography": 17.3,
-      "tradition": 3.5,
+      "geography": 15.1,
       "security": 0.0,
-      "culture": 5.3,
-      "other": 54.1
+      "work_agri": 1.9,
+      "culture": 4.4,
+      "landmarks": 1.6,
+      "other": 53.5
     },
     "category_counts": {
       "persons": 38,
+      "tradition": 12,
       "nature": 25,
-      "geography": 55,
-      "tradition": 11,
+      "geography": 48,
       "security": 0,
-      "culture": 17,
-      "other": 172
+      "work_agri": 6,
+      "culture": 14,
+      "landmarks": 5,
+      "other": 170
     },
     "top_category": "geography",
-    "top_category_pct": 17.3,
-    "classified_pct": 45.9
+    "top_category_pct": 15.1,
+    "classified_pct": 46.5
   },
   {
     "code": 520,
@@ -3118,25 +3262,29 @@
     ],
     "categories": {
       "persons": 15.1,
-      "nature": 16.1,
-      "geography": 17.7,
       "tradition": 4.3,
+      "nature": 15.6,
+      "geography": 16.7,
       "security": 0.5,
+      "work_agri": 1.1,
       "culture": 0.5,
-      "other": 45.7
+      "landmarks": 1.1,
+      "other": 45.2
     },
     "category_counts": {
       "persons": 28,
-      "nature": 30,
-      "geography": 33,
       "tradition": 8,
+      "nature": 29,
+      "geography": 31,
       "security": 1,
+      "work_agri": 2,
       "culture": 1,
-      "other": 85
+      "landmarks": 2,
+      "other": 84
     },
     "top_category": "geography",
-    "top_category_pct": 17.7,
-    "classified_pct": 54.3
+    "top_category_pct": 16.7,
+    "classified_pct": 54.8
   },
   {
     "code": 532,
@@ -3206,26 +3354,30 @@
       }
     ],
     "categories": {
-      "persons": 17.4,
-      "nature": 8.4,
-      "geography": 23.4,
-      "tradition": 3.6,
+      "persons": 16.8,
+      "tradition": 4.2,
+      "nature": 7.8,
+      "geography": 19.2,
       "security": 0.0,
-      "culture": 3.0,
-      "other": 44.3
+      "work_agri": 2.4,
+      "culture": 2.4,
+      "landmarks": 1.8,
+      "other": 45.5
     },
     "category_counts": {
-      "persons": 29,
-      "nature": 14,
-      "geography": 39,
-      "tradition": 6,
+      "persons": 28,
+      "tradition": 7,
+      "nature": 13,
+      "geography": 32,
       "security": 0,
-      "culture": 5,
-      "other": 74
+      "work_agri": 4,
+      "culture": 4,
+      "landmarks": 3,
+      "other": 76
     },
     "top_category": "geography",
-    "top_category_pct": 23.4,
-    "classified_pct": 55.7
+    "top_category_pct": 19.2,
+    "classified_pct": 54.5
   },
   {
     "code": 5000,
@@ -3296,25 +3448,29 @@
     ],
     "categories": {
       "persons": 30.8,
-      "nature": 3.8,
-      "geography": 8.7,
       "tradition": 6.7,
+      "nature": 4.1,
+      "geography": 8.1,
       "security": 2.1,
-      "culture": 4.1,
-      "other": 43.8
+      "work_agri": 1.0,
+      "culture": 3.1,
+      "landmarks": 0.7,
+      "other": 43.2
     },
     "category_counts": {
-      "persons": 707,
-      "nature": 88,
-      "geography": 199,
-      "tradition": 154,
+      "persons": 708,
+      "tradition": 155,
+      "nature": 94,
+      "geography": 186,
       "security": 49,
-      "culture": 94,
-      "other": 1007
+      "work_agri": 24,
+      "culture": 72,
+      "landmarks": 17,
+      "other": 993
     },
     "top_category": "persons",
     "top_category_pct": 30.8,
-    "classified_pct": 56.2
+    "classified_pct": 56.8
   },
   {
     "code": 511,
@@ -3384,26 +3540,30 @@
       }
     ],
     "categories": {
-      "persons": 25.5,
+      "persons": 25.0,
+      "tradition": 6.9,
       "nature": 6.9,
-      "geography": 19.7,
-      "tradition": 6.4,
+      "geography": 17.0,
       "security": 0.0,
-      "culture": 2.7,
-      "other": 38.8
+      "work_agri": 0.5,
+      "culture": 2.1,
+      "landmarks": 2.1,
+      "other": 39.4
     },
     "category_counts": {
-      "persons": 48,
+      "persons": 47,
+      "tradition": 13,
       "nature": 13,
-      "geography": 37,
-      "tradition": 12,
+      "geography": 32,
       "security": 0,
-      "culture": 5,
-      "other": 73
+      "work_agri": 1,
+      "culture": 4,
+      "landmarks": 4,
+      "other": 74
     },
     "top_category": "persons",
-    "top_category_pct": 25.5,
-    "classified_pct": 61.2
+    "top_category_pct": 25.0,
+    "classified_pct": 60.6
   },
   {
     "code": 485,
@@ -3474,20 +3634,24 @@
     ],
     "categories": {
       "persons": 1.7,
-      "nature": 19.5,
-      "geography": 18.6,
       "tradition": 1.7,
+      "nature": 19.5,
+      "geography": 13.6,
       "security": 0.0,
+      "work_agri": 2.5,
       "culture": 4.2,
+      "landmarks": 2.5,
       "other": 54.2
     },
     "category_counts": {
       "persons": 2,
-      "nature": 23,
-      "geography": 22,
       "tradition": 2,
+      "nature": 23,
+      "geography": 16,
       "security": 0,
+      "work_agri": 3,
       "culture": 5,
+      "landmarks": 3,
       "other": 64
     },
     "top_category": "nature",
@@ -3562,26 +3726,30 @@
       }
     ],
     "categories": {
-      "persons": 12.6,
-      "nature": 9.3,
-      "geography": 38.7,
+      "persons": 12.4,
       "tradition": 8.6,
+      "nature": 9.9,
+      "geography": 38.9,
       "security": 4.6,
-      "culture": 7.2,
-      "other": 19.0
+      "work_agri": 2.1,
+      "culture": 5.3,
+      "landmarks": 1.1,
+      "other": 17.1
     },
     "category_counts": {
-      "persons": 66,
-      "nature": 49,
-      "geography": 203,
+      "persons": 65,
       "tradition": 45,
+      "nature": 52,
+      "geography": 204,
       "security": 24,
-      "culture": 38,
-      "other": 100
+      "work_agri": 11,
+      "culture": 28,
+      "landmarks": 6,
+      "other": 90
     },
     "top_category": "geography",
-    "top_category_pct": 38.7,
-    "classified_pct": 81.0
+    "top_category_pct": 38.9,
+    "classified_pct": 82.9
   },
   {
     "code": 1161,
@@ -3651,26 +3819,30 @@
       }
     ],
     "categories": {
-      "persons": 11.8,
-      "nature": 4.4,
-      "geography": 14.8,
-      "tradition": 3.6,
+      "persons": 11.5,
+      "tradition": 3.8,
+      "nature": 5.6,
+      "geography": 14.2,
       "security": 0.0,
-      "culture": 8.6,
-      "other": 56.8
+      "work_agri": 1.2,
+      "culture": 7.1,
+      "landmarks": 0.9,
+      "other": 55.6
     },
     "category_counts": {
-      "persons": 40,
-      "nature": 15,
-      "geography": 50,
-      "tradition": 12,
+      "persons": 39,
+      "tradition": 13,
+      "nature": 19,
+      "geography": 48,
       "security": 0,
-      "culture": 29,
-      "other": 192
+      "work_agri": 4,
+      "culture": 24,
+      "landmarks": 3,
+      "other": 188
     },
     "top_category": "geography",
-    "top_category_pct": 14.8,
-    "classified_pct": 43.2
+    "top_category_pct": 14.2,
+    "classified_pct": 44.4
   },
   {
     "code": 536,
@@ -3741,20 +3913,24 @@
     ],
     "categories": {
       "persons": 2.9,
-      "nature": 30.1,
-      "geography": 12.6,
       "tradition": 1.0,
+      "nature": 30.1,
+      "geography": 9.7,
       "security": 0.0,
+      "work_agri": 1.0,
       "culture": 9.7,
+      "landmarks": 1.9,
       "other": 43.7
     },
     "category_counts": {
       "persons": 3,
-      "nature": 31,
-      "geography": 13,
       "tradition": 1,
+      "nature": 31,
+      "geography": 10,
       "security": 0,
+      "work_agri": 1,
       "culture": 10,
+      "landmarks": 2,
       "other": 45
     },
     "top_category": "nature",
@@ -3830,25 +4006,29 @@
     ],
     "categories": {
       "persons": 3.7,
-      "nature": 8.5,
-      "geography": 64.6,
       "tradition": 2.4,
+      "nature": 9.8,
+      "geography": 63.4,
       "security": 0.0,
-      "culture": 2.4,
-      "other": 18.3
+      "work_agri": 2.4,
+      "culture": 1.2,
+      "landmarks": 1.2,
+      "other": 15.9
     },
     "category_counts": {
       "persons": 3,
-      "nature": 7,
-      "geography": 53,
       "tradition": 2,
+      "nature": 8,
+      "geography": 52,
       "security": 0,
-      "culture": 2,
-      "other": 15
+      "work_agri": 2,
+      "culture": 1,
+      "landmarks": 1,
+      "other": 13
     },
     "top_category": "geography",
-    "top_category_pct": 64.6,
-    "classified_pct": 81.7
+    "top_category_pct": 63.4,
+    "classified_pct": 84.1
   },
   {
     "code": 516,
@@ -3918,25 +4098,29 @@
       }
     ],
     "categories": {
-      "persons": 21.0,
+      "persons": 20.7,
+      "tradition": 3.9,
       "nature": 12.5,
-      "geography": 15.7,
-      "tradition": 3.6,
+      "geography": 13.8,
       "security": 0.0,
+      "work_agri": 0.7,
       "culture": 3.0,
+      "landmarks": 1.3,
       "other": 44.3
     },
     "category_counts": {
-      "persons": 64,
+      "persons": 63,
+      "tradition": 12,
       "nature": 38,
-      "geography": 48,
-      "tradition": 11,
+      "geography": 42,
       "security": 0,
+      "work_agri": 2,
       "culture": 9,
+      "landmarks": 4,
       "other": 135
     },
     "top_category": "persons",
-    "top_category_pct": 21.0,
+    "top_category_pct": 20.7,
     "classified_pct": 55.7
   },
   {
@@ -4007,26 +4191,30 @@
       }
     ],
     "categories": {
-      "persons": 16.5,
+      "persons": 15.7,
+      "tradition": 6.1,
       "nature": 7.0,
-      "geography": 10.4,
-      "tradition": 5.2,
+      "geography": 7.8,
       "security": 0.0,
+      "work_agri": 1.7,
       "culture": 7.8,
-      "other": 53.0
+      "landmarks": 0.0,
+      "other": 53.9
     },
     "category_counts": {
-      "persons": 19,
+      "persons": 18,
+      "tradition": 7,
       "nature": 8,
-      "geography": 12,
-      "tradition": 6,
+      "geography": 9,
       "security": 0,
+      "work_agri": 2,
       "culture": 9,
-      "other": 61
+      "landmarks": 0,
+      "other": 62
     },
     "top_category": "persons",
-    "top_category_pct": 16.5,
-    "classified_pct": 47.0
+    "top_category_pct": 15.7,
+    "classified_pct": 46.1
   },
   {
     "code": 7500,
@@ -4097,25 +4285,29 @@
     ],
     "categories": {
       "persons": 12.2,
-      "nature": 7.1,
-      "geography": 18.4,
       "tradition": 4.1,
+      "nature": 6.1,
+      "geography": 16.3,
       "security": 0.0,
-      "culture": 8.2,
-      "other": 50.0
+      "work_agri": 2.0,
+      "culture": 7.1,
+      "landmarks": 1.0,
+      "other": 51.0
     },
     "category_counts": {
       "persons": 12,
-      "nature": 7,
-      "geography": 18,
       "tradition": 4,
+      "nature": 6,
+      "geography": 16,
       "security": 0,
-      "culture": 8,
-      "other": 49
+      "work_agri": 2,
+      "culture": 7,
+      "landmarks": 1,
+      "other": 50
     },
     "top_category": "geography",
-    "top_category_pct": 18.4,
-    "classified_pct": 50.0
+    "top_category_pct": 16.3,
+    "classified_pct": 49.0
   },
   {
     "code": 634,
@@ -4185,26 +4377,30 @@
       }
     ],
     "categories": {
-      "persons": 12.0,
-      "nature": 13.1,
-      "geography": 15.8,
-      "tradition": 1.6,
+      "persons": 11.5,
+      "tradition": 2.7,
+      "nature": 12.6,
+      "geography": 14.8,
       "security": 0.0,
+      "work_agri": 1.1,
       "culture": 5.5,
-      "other": 51.9
+      "landmarks": 0.5,
+      "other": 51.4
     },
     "category_counts": {
-      "persons": 22,
-      "nature": 24,
-      "geography": 29,
-      "tradition": 3,
+      "persons": 21,
+      "tradition": 5,
+      "nature": 23,
+      "geography": 27,
       "security": 0,
+      "work_agri": 2,
       "culture": 10,
-      "other": 95
+      "landmarks": 1,
+      "other": 94
     },
     "top_category": "geography",
-    "top_category_pct": 15.8,
-    "classified_pct": 48.1
+    "top_category_pct": 14.8,
+    "classified_pct": 48.6
   },
   {
     "code": 492,
@@ -4274,25 +4470,29 @@
       }
     ],
     "categories": {
-      "persons": 16.1,
+      "persons": 15.3,
+      "tradition": 3.4,
       "nature": 16.9,
-      "geography": 25.4,
-      "tradition": 2.5,
+      "geography": 22.9,
       "security": 0.0,
-      "culture": 5.1,
+      "work_agri": 0.8,
+      "culture": 4.2,
+      "landmarks": 2.5,
       "other": 33.9
     },
     "category_counts": {
-      "persons": 19,
+      "persons": 18,
+      "tradition": 4,
       "nature": 20,
-      "geography": 30,
-      "tradition": 3,
+      "geography": 27,
       "security": 0,
-      "culture": 6,
+      "work_agri": 1,
+      "culture": 5,
+      "landmarks": 3,
       "other": 40
     },
     "top_category": "geography",
-    "top_category_pct": 25.4,
+    "top_category_pct": 22.9,
     "classified_pct": 66.1
   },
   {
@@ -4364,24 +4564,28 @@
     ],
     "categories": {
       "persons": 2.8,
-      "nature": 23.9,
-      "geography": 12.8,
       "tradition": 0.9,
+      "nature": 26.6,
+      "geography": 9.2,
       "security": 0.0,
-      "culture": 11.0,
+      "work_agri": 1.8,
+      "culture": 7.3,
+      "landmarks": 2.8,
       "other": 48.6
     },
     "category_counts": {
       "persons": 3,
-      "nature": 26,
-      "geography": 14,
       "tradition": 1,
+      "nature": 29,
+      "geography": 10,
       "security": 0,
-      "culture": 12,
+      "work_agri": 2,
+      "culture": 8,
+      "landmarks": 3,
       "other": 53
     },
     "top_category": "nature",
-    "top_category_pct": 23.9,
+    "top_category_pct": 26.6,
     "classified_pct": 51.4
   },
   {
@@ -4452,26 +4656,30 @@
       }
     ],
     "categories": {
-      "persons": 39.7,
-      "nature": 5.2,
-      "geography": 8.0,
-      "tradition": 9.9,
+      "persons": 39.8,
+      "tradition": 10.0,
+      "nature": 5.4,
+      "geography": 7.3,
       "security": 3.6,
-      "culture": 5.6,
-      "other": 28.0
+      "work_agri": 1.1,
+      "culture": 4.7,
+      "landmarks": 0.9,
+      "other": 27.3
     },
     "category_counts": {
-      "persons": 452,
-      "nature": 59,
-      "geography": 91,
-      "tradition": 113,
+      "persons": 453,
+      "tradition": 114,
+      "nature": 61,
+      "geography": 83,
       "security": 41,
-      "culture": 64,
-      "other": 319
+      "work_agri": 12,
+      "culture": 54,
+      "landmarks": 10,
+      "other": 311
     },
     "top_category": "persons",
-    "top_category_pct": 39.7,
-    "classified_pct": 72.0
+    "top_category_pct": 39.8,
+    "classified_pct": 72.7
   },
   {
     "code": 638,
@@ -4541,25 +4749,29 @@
       }
     ],
     "categories": {
-      "persons": 15.9,
-      "nature": 11.9,
-      "geography": 20.6,
-      "tradition": 5.6,
+      "persons": 15.1,
+      "tradition": 6.3,
+      "nature": 11.1,
+      "geography": 11.9,
       "security": 0.0,
+      "work_agri": 0.8,
       "culture": 4.0,
+      "landmarks": 8.7,
       "other": 42.1
     },
     "category_counts": {
-      "persons": 20,
-      "nature": 15,
-      "geography": 26,
-      "tradition": 7,
+      "persons": 19,
+      "tradition": 8,
+      "nature": 14,
+      "geography": 15,
       "security": 0,
+      "work_agri": 1,
       "culture": 5,
+      "landmarks": 11,
       "other": 53
     },
-    "top_category": "geography",
-    "top_category_pct": 20.6,
+    "top_category": "persons",
+    "top_category_pct": 15.1,
     "classified_pct": 57.9
   },
   {
@@ -4630,25 +4842,29 @@
       }
     ],
     "categories": {
-      "persons": 18.0,
-      "nature": 9.5,
-      "geography": 12.7,
-      "tradition": 3.7,
+      "persons": 17.5,
+      "tradition": 4.2,
+      "nature": 11.1,
+      "geography": 11.1,
       "security": 0.0,
-      "culture": 9.0,
+      "work_agri": 1.1,
+      "culture": 6.9,
+      "landmarks": 1.1,
       "other": 47.1
     },
     "category_counts": {
-      "persons": 34,
-      "nature": 18,
-      "geography": 24,
-      "tradition": 7,
+      "persons": 33,
+      "tradition": 8,
+      "nature": 21,
+      "geography": 21,
       "security": 0,
-      "culture": 17,
+      "work_agri": 2,
+      "culture": 13,
+      "landmarks": 2,
       "other": 89
     },
     "top_category": "persons",
-    "top_category_pct": 18.0,
+    "top_category_pct": 17.5,
     "classified_pct": 52.9
   },
   {
@@ -4720,20 +4936,24 @@
     ],
     "categories": {
       "persons": 27.5,
-      "nature": 0.0,
-      "geography": 7.2,
       "tradition": 33.3,
+      "nature": 0.0,
+      "geography": 5.8,
       "security": 0.0,
+      "work_agri": 0.0,
       "culture": 5.8,
+      "landmarks": 1.4,
       "other": 26.1
     },
     "category_counts": {
       "persons": 19,
-      "nature": 0,
-      "geography": 5,
       "tradition": 23,
+      "nature": 0,
+      "geography": 4,
       "security": 0,
+      "work_agri": 0,
       "culture": 4,
+      "landmarks": 1,
       "other": 18
     },
     "top_category": "tradition",
@@ -4809,24 +5029,28 @@
     ],
     "categories": {
       "persons": 3.1,
-      "nature": 12.5,
-      "geography": 15.6,
       "tradition": 6.2,
+      "nature": 12.5,
+      "geography": 9.4,
       "security": 0.0,
+      "work_agri": 0.0,
       "culture": 12.5,
+      "landmarks": 6.2,
       "other": 50.0
     },
     "category_counts": {
       "persons": 1,
-      "nature": 4,
-      "geography": 5,
       "tradition": 2,
+      "nature": 4,
+      "geography": 3,
       "security": 0,
+      "work_agri": 0,
       "culture": 4,
+      "landmarks": 2,
       "other": 16
     },
-    "top_category": "geography",
-    "top_category_pct": 15.6,
+    "top_category": "nature",
+    "top_category_pct": 12.5,
     "classified_pct": 50.0
   },
   {
@@ -4897,25 +5121,29 @@
       }
     ],
     "categories": {
-      "persons": 18.6,
-      "nature": 4.7,
-      "geography": 16.3,
-      "tradition": 4.7,
+      "persons": 17.4,
+      "tradition": 5.8,
+      "nature": 5.8,
+      "geography": 12.8,
       "security": 0.0,
-      "culture": 5.8,
+      "work_agri": 2.3,
+      "culture": 4.7,
+      "landmarks": 1.2,
       "other": 50.0
     },
     "category_counts": {
-      "persons": 16,
-      "nature": 4,
-      "geography": 14,
-      "tradition": 4,
+      "persons": 15,
+      "tradition": 5,
+      "nature": 5,
+      "geography": 11,
       "security": 0,
-      "culture": 5,
+      "work_agri": 2,
+      "culture": 4,
+      "landmarks": 1,
       "other": 43
     },
     "top_category": "persons",
-    "top_category_pct": 18.6,
+    "top_category_pct": 17.4,
     "classified_pct": 50.0
   },
   {
@@ -4987,25 +5215,29 @@
     ],
     "categories": {
       "persons": 1.4,
-      "nature": 16.9,
-      "geography": 64.8,
       "tradition": 2.1,
+      "nature": 17.6,
+      "geography": 64.8,
       "security": 1.4,
+      "work_agri": 0.0,
       "culture": 0.0,
-      "other": 13.4
+      "landmarks": 0.0,
+      "other": 12.7
     },
     "category_counts": {
       "persons": 2,
-      "nature": 24,
-      "geography": 92,
       "tradition": 3,
+      "nature": 25,
+      "geography": 92,
       "security": 2,
+      "work_agri": 0,
       "culture": 0,
-      "other": 19
+      "landmarks": 0,
+      "other": 18
     },
     "top_category": "geography",
     "top_category_pct": 64.8,
-    "classified_pct": 86.6
+    "classified_pct": 87.3
   },
   {
     "code": 2600,
@@ -5076,25 +5308,29 @@
     ],
     "categories": {
       "persons": 3.2,
-      "nature": 19.5,
-      "geography": 11.4,
-      "tradition": 4.0,
+      "tradition": 4.1,
+      "nature": 20.4,
+      "geography": 9.3,
       "security": 2.7,
-      "culture": 7.2,
-      "other": 51.9
+      "work_agri": 2.2,
+      "culture": 4.9,
+      "landmarks": 3.6,
+      "other": 49.4
     },
     "category_counts": {
       "persons": 25,
-      "nature": 151,
-      "geography": 88,
-      "tradition": 31,
+      "tradition": 32,
+      "nature": 158,
+      "geography": 72,
       "security": 21,
-      "culture": 56,
-      "other": 401
+      "work_agri": 17,
+      "culture": 38,
+      "landmarks": 28,
+      "other": 382
     },
     "top_category": "nature",
-    "top_category_pct": 19.5,
-    "classified_pct": 48.1
+    "top_category_pct": 20.4,
+    "classified_pct": 50.6
   },
   {
     "code": 1286,
@@ -5164,26 +5400,30 @@
       }
     ],
     "categories": {
-      "persons": 47.1,
+      "persons": 45.7,
+      "tradition": 10.0,
       "nature": 2.9,
-      "geography": 15.7,
-      "tradition": 8.6,
+      "geography": 17.1,
       "security": 0.0,
+      "work_agri": 0.0,
       "culture": 2.9,
-      "other": 22.9
+      "landmarks": 0.0,
+      "other": 21.4
     },
     "category_counts": {
-      "persons": 33,
+      "persons": 32,
+      "tradition": 7,
       "nature": 2,
-      "geography": 11,
-      "tradition": 6,
+      "geography": 12,
       "security": 0,
+      "work_agri": 0,
       "culture": 2,
-      "other": 16
+      "landmarks": 0,
+      "other": 15
     },
     "top_category": "persons",
-    "top_category_pct": 47.1,
-    "classified_pct": 77.1
+    "top_category_pct": 45.7,
+    "classified_pct": 78.6
   },
   {
     "code": 498,
@@ -5254,25 +5494,29 @@
     ],
     "categories": {
       "persons": 9.9,
-      "nature": 13.2,
-      "geography": 24.2,
       "tradition": 5.5,
+      "nature": 14.3,
+      "geography": 19.8,
       "security": 0.0,
-      "culture": 6.6,
-      "other": 40.7
+      "work_agri": 2.2,
+      "culture": 5.5,
+      "landmarks": 3.3,
+      "other": 39.6
     },
     "category_counts": {
       "persons": 9,
-      "nature": 12,
-      "geography": 22,
       "tradition": 5,
+      "nature": 13,
+      "geography": 18,
       "security": 0,
-      "culture": 6,
-      "other": 37
+      "work_agri": 2,
+      "culture": 5,
+      "landmarks": 3,
+      "other": 36
     },
     "top_category": "geography",
-    "top_category_pct": 24.2,
-    "classified_pct": 59.3
+    "top_category_pct": 19.8,
+    "classified_pct": 60.4
   },
   {
     "code": 3611,
@@ -5343,25 +5587,29 @@
     ],
     "categories": {
       "persons": 32.0,
-      "nature": 0.0,
-      "geography": 28.0,
       "tradition": 8.0,
+      "nature": 0.0,
+      "geography": 24.0,
       "security": 0.0,
+      "work_agri": 4.0,
       "culture": 4.0,
-      "other": 28.0
+      "landmarks": 8.0,
+      "other": 20.0
     },
     "category_counts": {
       "persons": 8,
-      "nature": 0,
-      "geography": 7,
       "tradition": 2,
+      "nature": 0,
+      "geography": 6,
       "security": 0,
+      "work_agri": 1,
       "culture": 1,
-      "other": 7
+      "landmarks": 2,
+      "other": 5
     },
     "top_category": "persons",
     "top_category_pct": 32.0,
-    "classified_pct": 72.0
+    "classified_pct": 80.0
   },
   {
     "code": 541,
@@ -5431,25 +5679,29 @@
       }
     ],
     "categories": {
-      "persons": 7.8,
-      "nature": 10.4,
-      "geography": 22.1,
-      "tradition": 5.2,
+      "persons": 6.5,
+      "tradition": 6.5,
+      "nature": 9.1,
+      "geography": 15.6,
       "security": 0.0,
+      "work_agri": 1.3,
       "culture": 1.3,
+      "landmarks": 6.5,
       "other": 53.2
     },
     "category_counts": {
-      "persons": 6,
-      "nature": 8,
-      "geography": 17,
-      "tradition": 4,
+      "persons": 5,
+      "tradition": 5,
+      "nature": 7,
+      "geography": 12,
       "security": 0,
+      "work_agri": 1,
       "culture": 1,
+      "landmarks": 5,
       "other": 41
     },
     "top_category": "geography",
-    "top_category_pct": 22.1,
+    "top_category_pct": 15.6,
     "classified_pct": 46.8
   },
   {
@@ -5520,26 +5772,30 @@
       }
     ],
     "categories": {
-      "persons": 12.2,
-      "nature": 8.0,
-      "geography": 17.2,
-      "tradition": 2.7,
+      "persons": 11.9,
+      "tradition": 2.9,
+      "nature": 8.8,
+      "geography": 15.6,
       "security": 0.0,
-      "culture": 9.0,
-      "other": 50.9
+      "work_agri": 1.1,
+      "culture": 8.0,
+      "landmarks": 1.1,
+      "other": 50.7
     },
     "category_counts": {
-      "persons": 46,
-      "nature": 30,
-      "geography": 65,
-      "tradition": 10,
+      "persons": 45,
+      "tradition": 11,
+      "nature": 33,
+      "geography": 59,
       "security": 0,
-      "culture": 34,
-      "other": 192
+      "work_agri": 4,
+      "culture": 30,
+      "landmarks": 4,
+      "other": 191
     },
     "top_category": "geography",
-    "top_category_pct": 17.2,
-    "classified_pct": 49.1
+    "top_category_pct": 15.6,
+    "classified_pct": 49.3
   },
   {
     "code": 4000,
@@ -5610,25 +5866,29 @@
     ],
     "categories": {
       "persons": 29.2,
-      "nature": 6.5,
-      "geography": 11.1,
-      "tradition": 7.4,
+      "tradition": 7.5,
+      "nature": 6.7,
+      "geography": 10.3,
       "security": 3.2,
-      "culture": 5.5,
-      "other": 37.1
+      "work_agri": 1.4,
+      "culture": 4.3,
+      "landmarks": 1.4,
+      "other": 36.0
     },
     "category_counts": {
-      "persons": 407,
-      "nature": 90,
-      "geography": 155,
-      "tradition": 103,
+      "persons": 408,
+      "tradition": 104,
+      "nature": 94,
+      "geography": 143,
       "security": 45,
-      "culture": 77,
-      "other": 518
+      "work_agri": 20,
+      "culture": 60,
+      "landmarks": 19,
+      "other": 502
     },
     "top_category": "persons",
     "top_category_pct": 29.2,
-    "classified_pct": 62.9
+    "classified_pct": 64.0
   },
   {
     "code": 998,
@@ -5699,24 +5959,28 @@
     ],
     "categories": {
       "persons": 0.0,
-      "nature": 33.3,
-      "geography": 10.1,
       "tradition": 0.0,
+      "nature": 34.8,
+      "geography": 8.7,
       "security": 0.0,
-      "culture": 10.1,
+      "work_agri": 0.0,
+      "culture": 8.7,
+      "landmarks": 1.4,
       "other": 46.4
     },
     "category_counts": {
       "persons": 0,
-      "nature": 23,
-      "geography": 7,
       "tradition": 0,
+      "nature": 24,
+      "geography": 6,
       "security": 0,
-      "culture": 7,
+      "work_agri": 0,
+      "culture": 6,
+      "landmarks": 1,
       "other": 32
     },
     "top_category": "nature",
-    "top_category_pct": 33.3,
+    "top_category_pct": 34.8,
     "classified_pct": 53.6
   },
   {
@@ -5788,25 +6052,29 @@
     ],
     "categories": {
       "persons": 3.5,
-      "nature": 15.9,
-      "geography": 16.8,
       "tradition": 2.7,
+      "nature": 15.9,
+      "geography": 10.6,
       "security": 0.0,
+      "work_agri": 1.8,
       "culture": 8.0,
-      "other": 53.1
+      "landmarks": 3.5,
+      "other": 54.0
     },
     "category_counts": {
       "persons": 4,
-      "nature": 18,
-      "geography": 19,
       "tradition": 3,
+      "nature": 18,
+      "geography": 12,
       "security": 0,
+      "work_agri": 2,
       "culture": 9,
-      "other": 60
+      "landmarks": 4,
+      "other": 61
     },
-    "top_category": "geography",
-    "top_category_pct": 16.8,
-    "classified_pct": 46.9
+    "top_category": "nature",
+    "top_category_pct": 15.9,
+    "classified_pct": 46.0
   },
   {
     "code": 978,
@@ -5877,20 +6145,24 @@
     ],
     "categories": {
       "persons": 7.1,
+      "tradition": 3.6,
       "nature": 25.0,
       "geography": 10.7,
-      "tradition": 3.6,
       "security": 0.0,
+      "work_agri": 0.0,
       "culture": 3.6,
+      "landmarks": 0.0,
       "other": 50.0
     },
     "category_counts": {
       "persons": 2,
+      "tradition": 1,
       "nature": 7,
       "geography": 3,
-      "tradition": 1,
       "security": 0,
+      "work_agri": 0,
       "culture": 1,
+      "landmarks": 0,
       "other": 14
     },
     "top_category": "nature",
@@ -5965,21 +6237,25 @@
       }
     ],
     "categories": {
-      "persons": 13.8,
-      "nature": 10.0,
+      "persons": 12.5,
+      "tradition": 8.8,
+      "nature": 11.2,
       "geography": 30.0,
-      "tradition": 7.5,
       "security": 0.0,
-      "culture": 13.8,
+      "work_agri": 0.0,
+      "culture": 12.5,
+      "landmarks": 0.0,
       "other": 25.0
     },
     "category_counts": {
-      "persons": 11,
-      "nature": 8,
+      "persons": 10,
+      "tradition": 7,
+      "nature": 9,
       "geography": 24,
-      "tradition": 6,
       "security": 0,
-      "culture": 11,
+      "work_agri": 0,
+      "culture": 10,
+      "landmarks": 0,
       "other": 20
     },
     "top_category": "geography",
@@ -6054,26 +6330,30 @@
       }
     ],
     "categories": {
-      "persons": 38.3,
-      "nature": 8.1,
-      "geography": 7.7,
+      "persons": 38.2,
       "tradition": 9.6,
+      "nature": 8.4,
+      "geography": 7.3,
       "security": 3.0,
-      "culture": 5.2,
-      "other": 28.2
+      "work_agri": 1.2,
+      "culture": 3.9,
+      "landmarks": 0.7,
+      "other": 27.6
     },
     "category_counts": {
-      "persons": 413,
-      "nature": 87,
-      "geography": 83,
+      "persons": 412,
       "tradition": 103,
+      "nature": 91,
+      "geography": 79,
       "security": 32,
-      "culture": 56,
-      "other": 304
+      "work_agri": 13,
+      "culture": 42,
+      "landmarks": 8,
+      "other": 298
     },
     "top_category": "persons",
-    "top_category_pct": 38.3,
-    "classified_pct": 71.8
+    "top_category_pct": 38.2,
+    "classified_pct": 72.4
   },
   {
     "code": 1192,
@@ -6143,25 +6423,29 @@
       }
     ],
     "categories": {
-      "persons": 18.2,
-      "nature": 5.2,
-      "geography": 10.4,
-      "tradition": 6.5,
+      "persons": 16.9,
+      "tradition": 7.8,
+      "nature": 6.5,
+      "geography": 9.1,
       "security": 0.0,
-      "culture": 16.9,
+      "work_agri": 1.3,
+      "culture": 14.3,
+      "landmarks": 1.3,
       "other": 42.9
     },
     "category_counts": {
-      "persons": 14,
-      "nature": 4,
-      "geography": 8,
-      "tradition": 5,
+      "persons": 13,
+      "tradition": 6,
+      "nature": 5,
+      "geography": 7,
       "security": 0,
-      "culture": 13,
+      "work_agri": 1,
+      "culture": 11,
+      "landmarks": 1,
       "other": 33
     },
     "top_category": "persons",
-    "top_category_pct": 18.2,
+    "top_category_pct": 16.9,
     "classified_pct": 57.1
   },
   {
@@ -6233,25 +6517,29 @@
     ],
     "categories": {
       "persons": 23.5,
-      "nature": 5.9,
-      "geography": 17.6,
       "tradition": 9.8,
+      "nature": 5.9,
+      "geography": 13.7,
       "security": 0.0,
-      "culture": 7.8,
-      "other": 35.3
+      "work_agri": 3.9,
+      "culture": 5.9,
+      "landmarks": 0.0,
+      "other": 37.3
     },
     "category_counts": {
       "persons": 12,
-      "nature": 3,
-      "geography": 9,
       "tradition": 5,
+      "nature": 3,
+      "geography": 7,
       "security": 0,
-      "culture": 4,
-      "other": 18
+      "work_agri": 2,
+      "culture": 3,
+      "landmarks": 0,
+      "other": 19
     },
     "top_category": "persons",
     "top_category_pct": 23.5,
-    "classified_pct": 64.7
+    "classified_pct": 62.7
   },
   {
     "code": 8300,
@@ -6321,26 +6609,30 @@
       }
     ],
     "categories": {
-      "persons": 30.7,
-      "nature": 8.7,
-      "geography": 8.0,
-      "tradition": 8.7,
+      "persons": 30.9,
+      "tradition": 8.8,
+      "nature": 9.3,
+      "geography": 7.4,
       "security": 6.6,
-      "culture": 6.1,
-      "other": 31.1
+      "work_agri": 1.0,
+      "culture": 5.3,
+      "landmarks": 1.1,
+      "other": 29.7
     },
     "category_counts": {
-      "persons": 408,
-      "nature": 116,
-      "geography": 106,
-      "tradition": 116,
+      "persons": 411,
+      "tradition": 117,
+      "nature": 123,
+      "geography": 98,
       "security": 88,
-      "culture": 81,
-      "other": 413
+      "work_agri": 13,
+      "culture": 70,
+      "landmarks": 14,
+      "other": 394
     },
     "top_category": "persons",
-    "top_category_pct": 30.7,
-    "classified_pct": 68.9
+    "top_category_pct": 30.9,
+    "classified_pct": 70.3
   },
   {
     "code": 9000,
@@ -6411,25 +6703,29 @@
     ],
     "categories": {
       "persons": 36.8,
-      "nature": 8.0,
-      "geography": 9.3,
       "tradition": 10.4,
+      "nature": 8.4,
+      "geography": 8.5,
       "security": 4.2,
-      "culture": 3.6,
-      "other": 27.8
+      "work_agri": 1.2,
+      "culture": 2.4,
+      "landmarks": 1.0,
+      "other": 27.1
     },
     "category_counts": {
-      "persons": 475,
-      "nature": 103,
-      "geography": 120,
-      "tradition": 134,
+      "persons": 476,
+      "tradition": 135,
+      "nature": 108,
+      "geography": 110,
       "security": 54,
-      "culture": 47,
-      "other": 359
+      "work_agri": 15,
+      "culture": 31,
+      "landmarks": 13,
+      "other": 350
     },
     "top_category": "persons",
     "top_category_pct": 36.8,
-    "classified_pct": 72.2
+    "classified_pct": 72.9
   },
   {
     "code": 8600,
@@ -6500,25 +6796,29 @@
     ],
     "categories": {
       "persons": 18.2,
-      "nature": 6.8,
-      "geography": 12.0,
       "tradition": 10.7,
+      "nature": 7.1,
+      "geography": 11.0,
       "security": 5.7,
-      "culture": 4.4,
-      "other": 42.3
+      "work_agri": 1.1,
+      "culture": 3.2,
+      "landmarks": 1.7,
+      "other": 41.5
     },
     "category_counts": {
       "persons": 121,
-      "nature": 45,
-      "geography": 80,
       "tradition": 71,
+      "nature": 47,
+      "geography": 73,
       "security": 38,
-      "culture": 29,
-      "other": 281
+      "work_agri": 7,
+      "culture": 21,
+      "landmarks": 11,
+      "other": 276
     },
     "top_category": "persons",
     "top_category_pct": 18.2,
-    "classified_pct": 57.7
+    "classified_pct": 58.5
   },
   {
     "code": 8400,
@@ -6589,25 +6889,29 @@
     ],
     "categories": {
       "persons": 34.2,
-      "nature": 13.8,
-      "geography": 9.3,
-      "tradition": 8.1,
+      "tradition": 8.3,
+      "nature": 14.0,
+      "geography": 8.6,
       "security": 4.4,
-      "culture": 5.8,
-      "other": 24.4
+      "work_agri": 1.0,
+      "culture": 5.1,
+      "landmarks": 1.2,
+      "other": 23.4
     },
     "category_counts": {
       "persons": 235,
-      "nature": 95,
-      "geography": 64,
-      "tradition": 56,
+      "tradition": 57,
+      "nature": 96,
+      "geography": 59,
       "security": 30,
-      "culture": 40,
-      "other": 168
+      "work_agri": 7,
+      "culture": 35,
+      "landmarks": 8,
+      "other": 161
     },
     "top_category": "persons",
     "top_category_pct": 34.2,
-    "classified_pct": 75.6
+    "classified_pct": 76.6
   },
   {
     "code": 535,
@@ -6678,25 +6982,29 @@
     ],
     "categories": {
       "persons": 6.0,
-      "nature": 20.0,
-      "geography": 22.0,
       "tradition": 0.0,
+      "nature": 20.0,
+      "geography": 10.0,
       "security": 0.0,
-      "culture": 4.0,
-      "other": 48.0
+      "work_agri": 6.0,
+      "culture": 2.0,
+      "landmarks": 6.0,
+      "other": 50.0
     },
     "category_counts": {
       "persons": 3,
-      "nature": 10,
-      "geography": 11,
       "tradition": 0,
+      "nature": 10,
+      "geography": 5,
       "security": 0,
-      "culture": 2,
-      "other": 24
+      "work_agri": 3,
+      "culture": 1,
+      "landmarks": 3,
+      "other": 25
     },
-    "top_category": "geography",
-    "top_category_pct": 22.0,
-    "classified_pct": 52.0
+    "top_category": "nature",
+    "top_category_pct": 20.0,
+    "classified_pct": 50.0
   },
   {
     "code": 517,
@@ -6766,25 +7074,29 @@
       }
     ],
     "categories": {
-      "persons": 24.5,
+      "persons": 22.6,
+      "tradition": 5.7,
       "nature": 15.1,
-      "geography": 9.4,
-      "tradition": 3.8,
+      "geography": 5.7,
       "security": 0.0,
+      "work_agri": 1.9,
       "culture": 0.0,
+      "landmarks": 1.9,
       "other": 47.2
     },
     "category_counts": {
-      "persons": 13,
+      "persons": 12,
+      "tradition": 3,
       "nature": 8,
-      "geography": 5,
-      "tradition": 2,
+      "geography": 3,
       "security": 0,
+      "work_agri": 1,
       "culture": 0,
+      "landmarks": 1,
       "other": 25
     },
     "top_category": "persons",
-    "top_category_pct": 24.5,
+    "top_category_pct": 22.6,
     "classified_pct": 52.8
   },
   {
@@ -6855,26 +7167,30 @@
       }
     ],
     "categories": {
-      "persons": 24.6,
+      "persons": 24.9,
+      "tradition": 33.8,
       "nature": 1.2,
-      "geography": 10.1,
-      "tradition": 33.6,
+      "geography": 9.2,
       "security": 4.0,
-      "culture": 2.8,
-      "other": 23.7
+      "work_agri": 0.7,
+      "culture": 1.9,
+      "landmarks": 1.4,
+      "other": 23.0
     },
     "category_counts": {
-      "persons": 105,
+      "persons": 106,
+      "tradition": 144,
       "nature": 5,
-      "geography": 43,
-      "tradition": 143,
+      "geography": 39,
       "security": 17,
-      "culture": 12,
-      "other": 101
+      "work_agri": 3,
+      "culture": 8,
+      "landmarks": 6,
+      "other": 98
     },
     "top_category": "tradition",
-    "top_category_pct": 33.6,
-    "classified_pct": 76.3
+    "top_category_pct": 33.8,
+    "classified_pct": 77.0
   },
   {
     "code": 530,
@@ -6944,21 +7260,25 @@
       }
     ],
     "categories": {
-      "persons": 10.5,
+      "persons": 9.3,
+      "tradition": 3.5,
       "nature": 14.0,
       "geography": 24.4,
-      "tradition": 2.3,
       "security": 0.0,
-      "culture": 10.5,
+      "work_agri": 1.2,
+      "culture": 9.3,
+      "landmarks": 0.0,
       "other": 38.4
     },
     "category_counts": {
-      "persons": 9,
+      "persons": 8,
+      "tradition": 3,
       "nature": 12,
       "geography": 21,
-      "tradition": 2,
       "security": 0,
-      "culture": 9,
+      "work_agri": 1,
+      "culture": 8,
+      "landmarks": 0,
       "other": 33
     },
     "top_category": "geography",
@@ -7033,26 +7353,30 @@
       }
     ],
     "categories": {
-      "persons": 23.1,
-      "nature": 21.5,
-      "geography": 12.3,
-      "tradition": 9.2,
+      "persons": 21.5,
+      "tradition": 10.8,
+      "nature": 20.0,
+      "geography": 9.2,
       "security": 0.0,
+      "work_agri": 3.1,
       "culture": 1.5,
-      "other": 32.3
+      "landmarks": 0.0,
+      "other": 33.8
     },
     "category_counts": {
-      "persons": 15,
-      "nature": 14,
-      "geography": 8,
-      "tradition": 6,
+      "persons": 14,
+      "tradition": 7,
+      "nature": 13,
+      "geography": 6,
       "security": 0,
+      "work_agri": 2,
       "culture": 1,
-      "other": 21
+      "landmarks": 0,
+      "other": 22
     },
     "top_category": "persons",
-    "top_category_pct": 23.1,
-    "classified_pct": 67.7
+    "top_category_pct": 21.5,
+    "classified_pct": 66.2
   },
   {
     "code": 8000,
@@ -7123,25 +7447,29 @@
     ],
     "categories": {
       "persons": 17.1,
-      "nature": 13.9,
-      "geography": 26.1,
       "tradition": 4.6,
+      "nature": 14.3,
+      "geography": 22.5,
       "security": 4.3,
-      "culture": 8.2,
-      "other": 25.7
+      "work_agri": 1.4,
+      "culture": 6.8,
+      "landmarks": 3.9,
+      "other": 25.0
     },
     "category_counts": {
       "persons": 48,
-      "nature": 39,
-      "geography": 73,
       "tradition": 13,
+      "nature": 40,
+      "geography": 63,
       "security": 12,
-      "culture": 23,
-      "other": 72
+      "work_agri": 4,
+      "culture": 19,
+      "landmarks": 11,
+      "other": 70
     },
     "top_category": "geography",
-    "top_category_pct": 26.1,
-    "classified_pct": 74.3
+    "top_category_pct": 22.5,
+    "classified_pct": 75.0
   },
   {
     "code": 7100,
@@ -7212,25 +7540,29 @@
     ],
     "categories": {
       "persons": 19.7,
-      "nature": 10.5,
-      "geography": 12.7,
       "tradition": 10.6,
+      "nature": 11.2,
+      "geography": 12.0,
       "security": 5.3,
-      "culture": 9.0,
-      "other": 32.1
+      "work_agri": 2.5,
+      "culture": 6.6,
+      "landmarks": 1.3,
+      "other": 30.8
     },
     "category_counts": {
-      "persons": 220,
-      "nature": 117,
-      "geography": 142,
+      "persons": 219,
       "tradition": 118,
+      "nature": 125,
+      "geography": 134,
       "security": 59,
-      "culture": 100,
-      "other": 358
+      "work_agri": 28,
+      "culture": 74,
+      "landmarks": 14,
+      "other": 343
     },
     "top_category": "persons",
     "top_category_pct": 19.7,
-    "classified_pct": 67.9
+    "classified_pct": 69.2
   },
   {
     "code": 944,
@@ -7300,21 +7632,25 @@
       }
     ],
     "categories": {
-      "persons": 19.0,
+      "persons": 16.7,
+      "tradition": 4.8,
       "nature": 26.2,
       "geography": 11.9,
-      "tradition": 2.4,
       "security": 0.0,
-      "culture": 11.9,
+      "work_agri": 2.4,
+      "culture": 9.5,
+      "landmarks": 0.0,
       "other": 28.6
     },
     "category_counts": {
-      "persons": 8,
+      "persons": 7,
+      "tradition": 2,
       "nature": 11,
       "geography": 5,
-      "tradition": 1,
       "security": 0,
-      "culture": 5,
+      "work_agri": 1,
+      "culture": 4,
+      "landmarks": 0,
       "other": 12
     },
     "top_category": "nature",
@@ -7389,26 +7725,30 @@
       }
     ],
     "categories": {
-      "persons": 19.7,
-      "nature": 10.3,
-      "geography": 19.9,
+      "persons": 19.5,
       "tradition": 25.3,
+      "nature": 11.0,
+      "geography": 19.0,
       "security": 1.6,
-      "culture": 6.0,
-      "other": 17.2
+      "work_agri": 1.6,
+      "culture": 4.0,
+      "landmarks": 1.1,
+      "other": 17.0
     },
     "category_counts": {
-      "persons": 88,
-      "nature": 46,
-      "geography": 89,
+      "persons": 87,
       "tradition": 113,
+      "nature": 49,
+      "geography": 85,
       "security": 7,
-      "culture": 27,
-      "other": 77
+      "work_agri": 7,
+      "culture": 18,
+      "landmarks": 5,
+      "other": 76
     },
     "top_category": "tradition",
     "top_category_pct": 25.3,
-    "classified_pct": 82.8
+    "classified_pct": 83.0
   },
   {
     "code": 482,
@@ -7479,25 +7819,29 @@
     ],
     "categories": {
       "persons": 6.0,
-      "nature": 14.3,
-      "geography": 20.2,
       "tradition": 7.1,
+      "nature": 14.3,
+      "geography": 15.5,
       "security": 0.0,
-      "culture": 17.9,
-      "other": 34.5
+      "work_agri": 2.4,
+      "culture": 16.7,
+      "landmarks": 2.4,
+      "other": 35.7
     },
     "category_counts": {
       "persons": 5,
-      "nature": 12,
-      "geography": 17,
       "tradition": 6,
+      "nature": 12,
+      "geography": 13,
       "security": 0,
-      "culture": 15,
-      "other": 29
+      "work_agri": 2,
+      "culture": 14,
+      "landmarks": 2,
+      "other": 30
     },
-    "top_category": "geography",
-    "top_category_pct": 20.2,
-    "classified_pct": 65.5
+    "top_category": "culture",
+    "top_category_pct": 16.7,
+    "classified_pct": 64.3
   },
   {
     "code": 7000,
@@ -7568,25 +7912,29 @@
     ],
     "categories": {
       "persons": 31.8,
-      "nature": 12.5,
-      "geography": 9.0,
-      "tradition": 8.0,
+      "tradition": 8.2,
+      "nature": 12.7,
+      "geography": 8.6,
       "security": 6.3,
-      "culture": 4.3,
-      "other": 28.0
+      "work_agri": 0.4,
+      "culture": 3.7,
+      "landmarks": 0.6,
+      "other": 27.6
     },
     "category_counts": {
       "persons": 162,
-      "nature": 64,
-      "geography": 46,
-      "tradition": 41,
+      "tradition": 42,
+      "nature": 65,
+      "geography": 44,
       "security": 32,
-      "culture": 22,
-      "other": 143
+      "work_agri": 2,
+      "culture": 19,
+      "landmarks": 3,
+      "other": 141
     },
     "top_category": "persons",
     "top_category_pct": 31.8,
-    "classified_pct": 72.0
+    "classified_pct": 72.4
   },
   {
     "code": 1326,
@@ -7656,26 +8004,30 @@
       }
     ],
     "categories": {
-      "persons": 21.8,
-      "nature": 5.9,
+      "persons": 20.8,
+      "tradition": 8.9,
+      "nature": 5.0,
       "geography": 23.8,
-      "tradition": 7.9,
       "security": 0.0,
+      "work_agri": 2.0,
       "culture": 6.9,
-      "other": 33.7
+      "landmarks": 0.0,
+      "other": 32.7
     },
     "category_counts": {
-      "persons": 22,
-      "nature": 6,
+      "persons": 21,
+      "tradition": 9,
+      "nature": 5,
       "geography": 24,
-      "tradition": 8,
       "security": 0,
+      "work_agri": 2,
       "culture": 7,
-      "other": 34
+      "landmarks": 0,
+      "other": 33
     },
     "top_category": "geography",
     "top_category_pct": 23.8,
-    "classified_pct": 66.3
+    "classified_pct": 67.3
   },
   {
     "code": 1303,
@@ -7745,26 +8097,30 @@
       }
     ],
     "categories": {
-      "persons": 15.5,
+      "persons": 14.7,
+      "tradition": 7.0,
       "nature": 9.3,
       "geography": 17.8,
-      "tradition": 6.2,
       "security": 0.0,
-      "culture": 12.4,
-      "other": 38.8
+      "work_agri": 1.6,
+      "culture": 11.6,
+      "landmarks": 0.0,
+      "other": 38.0
     },
     "category_counts": {
-      "persons": 20,
+      "persons": 19,
+      "tradition": 9,
       "nature": 12,
       "geography": 23,
-      "tradition": 8,
       "security": 0,
-      "culture": 16,
-      "other": 50
+      "work_agri": 2,
+      "culture": 15,
+      "landmarks": 0,
+      "other": 49
     },
     "top_category": "geography",
     "top_category_pct": 17.8,
-    "classified_pct": 61.2
+    "classified_pct": 62.0
   },
   {
     "code": 1309,
@@ -7835,20 +8191,24 @@
     ],
     "categories": {
       "persons": 14.1,
-      "nature": 4.2,
-      "geography": 11.3,
       "tradition": 56.3,
+      "nature": 4.2,
+      "geography": 0.0,
       "security": 0.0,
+      "work_agri": 0.0,
       "culture": 0.0,
+      "landmarks": 11.3,
       "other": 14.1
     },
     "category_counts": {
       "persons": 10,
-      "nature": 3,
-      "geography": 8,
       "tradition": 40,
+      "nature": 3,
+      "geography": 0,
       "security": 0,
+      "work_agri": 0,
       "culture": 0,
+      "landmarks": 8,
       "other": 10
     },
     "top_category": "tradition",
@@ -7919,20 +8279,24 @@
     ],
     "categories": {
       "persons": 21.4,
-      "nature": 10.7,
-      "geography": 21.4,
       "tradition": 3.6,
+      "nature": 10.7,
+      "geography": 17.9,
       "security": 0.0,
+      "work_agri": 3.6,
       "culture": 3.6,
+      "landmarks": 0.0,
       "other": 39.3
     },
     "category_counts": {
       "persons": 6,
-      "nature": 3,
-      "geography": 6,
       "tradition": 1,
+      "nature": 3,
+      "geography": 5,
       "security": 0,
+      "work_agri": 1,
       "culture": 1,
+      "landmarks": 0,
       "other": 11
     },
     "top_category": "persons",
@@ -8007,26 +8371,30 @@
       }
     ],
     "categories": {
-      "persons": 25.4,
-      "nature": 8.6,
-      "geography": 13.7,
+      "persons": 25.2,
       "tradition": 14.8,
+      "nature": 8.9,
+      "geography": 10.0,
       "security": 3.9,
-      "culture": 10.0,
-      "other": 23.7
+      "work_agri": 2.5,
+      "culture": 8.0,
+      "landmarks": 3.7,
+      "other": 23.0
     },
     "category_counts": {
-      "persons": 180,
-      "nature": 61,
-      "geography": 97,
+      "persons": 179,
       "tradition": 105,
+      "nature": 63,
+      "geography": 71,
       "security": 28,
-      "culture": 71,
-      "other": 168
+      "work_agri": 18,
+      "culture": 57,
+      "landmarks": 26,
+      "other": 163
     },
     "top_category": "persons",
-    "top_category_pct": 25.4,
-    "classified_pct": 76.3
+    "top_category_pct": 25.2,
+    "classified_pct": 77.0
   },
   {
     "code": 28,
@@ -8096,26 +8464,30 @@
       }
     ],
     "categories": {
-      "persons": 49.3,
+      "persons": 48.6,
+      "tradition": 1.4,
       "nature": 19.9,
       "geography": 2.1,
-      "tradition": 1.4,
       "security": 6.2,
-      "culture": 4.8,
-      "other": 16.4
+      "work_agri": 4.8,
+      "culture": 2.1,
+      "landmarks": 0.0,
+      "other": 15.1
     },
     "category_counts": {
-      "persons": 72,
+      "persons": 71,
+      "tradition": 2,
       "nature": 29,
       "geography": 3,
-      "tradition": 2,
       "security": 9,
-      "culture": 7,
-      "other": 24
+      "work_agri": 7,
+      "culture": 3,
+      "landmarks": 0,
+      "other": 22
     },
     "top_category": "persons",
-    "top_category_pct": 49.3,
-    "classified_pct": 83.6
+    "top_category_pct": 48.6,
+    "classified_pct": 84.9
   },
   {
     "code": 246,
@@ -8185,26 +8557,30 @@
       }
     ],
     "categories": {
-      "persons": 20.7,
-      "nature": 19.9,
-      "geography": 10.5,
-      "tradition": 9.1,
+      "persons": 21.0,
+      "tradition": 9.4,
+      "nature": 20.3,
+      "geography": 8.3,
       "security": 7.6,
-      "culture": 6.5,
-      "other": 25.7
+      "work_agri": 3.6,
+      "culture": 5.1,
+      "landmarks": 2.5,
+      "other": 22.1
     },
     "category_counts": {
-      "persons": 57,
-      "nature": 55,
-      "geography": 29,
-      "tradition": 25,
+      "persons": 58,
+      "tradition": 26,
+      "nature": 56,
+      "geography": 23,
       "security": 21,
-      "culture": 18,
-      "other": 71
+      "work_agri": 10,
+      "culture": 14,
+      "landmarks": 7,
+      "other": 61
     },
     "top_category": "persons",
-    "top_category_pct": 20.7,
-    "classified_pct": 74.3
+    "top_category_pct": 21.0,
+    "classified_pct": 77.9
   },
   {
     "code": 6500,
@@ -8275,25 +8651,29 @@
     ],
     "categories": {
       "persons": 16.3,
-      "nature": 15.5,
-      "geography": 17.8,
-      "tradition": 6.4,
+      "tradition": 6.5,
+      "nature": 15.7,
+      "geography": 17.2,
       "security": 7.3,
-      "culture": 6.7,
-      "other": 30.1
+      "work_agri": 2.1,
+      "culture": 4.7,
+      "landmarks": 1.7,
+      "other": 28.6
     },
     "category_counts": {
       "persons": 107,
-      "nature": 102,
-      "geography": 117,
-      "tradition": 42,
+      "tradition": 43,
+      "nature": 103,
+      "geography": 113,
       "security": 48,
-      "culture": 44,
-      "other": 198
+      "work_agri": 14,
+      "culture": 31,
+      "landmarks": 11,
+      "other": 188
     },
     "top_category": "geography",
-    "top_category_pct": 17.8,
-    "classified_pct": 69.9
+    "top_category_pct": 17.2,
+    "classified_pct": 71.4
   },
   {
     "code": 3560,
@@ -8363,26 +8743,30 @@
       }
     ],
     "categories": {
-      "persons": 6.3,
+      "persons": 4.8,
+      "tradition": 3.2,
       "nature": 19.0,
       "geography": 19.0,
-      "tradition": 3.2,
       "security": 3.2,
-      "culture": 7.9,
-      "other": 41.3
+      "work_agri": 1.6,
+      "culture": 4.8,
+      "landmarks": 4.8,
+      "other": 39.7
     },
     "category_counts": {
-      "persons": 4,
+      "persons": 3,
+      "tradition": 2,
       "nature": 12,
       "geography": 12,
-      "tradition": 2,
       "security": 2,
-      "culture": 5,
-      "other": 26
+      "work_agri": 1,
+      "culture": 3,
+      "landmarks": 3,
+      "other": 25
     },
     "top_category": "nature",
     "top_category_pct": 19.0,
-    "classified_pct": 58.7
+    "classified_pct": 60.3
   },
   {
     "code": 6300,
@@ -8453,25 +8837,29 @@
     ],
     "categories": {
       "persons": 20.3,
+      "tradition": 6.3,
       "nature": 5.7,
       "geography": 15.8,
-      "tradition": 6.3,
       "security": 7.0,
-      "culture": 8.9,
-      "other": 36.1
+      "work_agri": 1.9,
+      "culture": 7.0,
+      "landmarks": 1.9,
+      "other": 34.2
     },
     "category_counts": {
       "persons": 32,
+      "tradition": 10,
       "nature": 9,
       "geography": 25,
-      "tradition": 10,
       "security": 11,
-      "culture": 14,
-      "other": 57
+      "work_agri": 3,
+      "culture": 11,
+      "landmarks": 3,
+      "other": 54
     },
     "top_category": "persons",
     "top_category_pct": 20.3,
-    "classified_pct": 63.9
+    "classified_pct": 65.8
   },
   {
     "code": 9400,
@@ -8542,25 +8930,29 @@
     ],
     "categories": {
       "persons": 32.1,
-      "nature": 17.3,
-      "geography": 14.3,
       "tradition": 4.2,
+      "nature": 17.9,
+      "geography": 13.1,
       "security": 7.7,
-      "culture": 8.3,
-      "other": 16.1
+      "work_agri": 1.8,
+      "culture": 5.4,
+      "landmarks": 1.2,
+      "other": 16.7
     },
     "category_counts": {
       "persons": 54,
-      "nature": 29,
-      "geography": 24,
       "tradition": 7,
+      "nature": 30,
+      "geography": 22,
       "security": 13,
-      "culture": 14,
-      "other": 27
+      "work_agri": 3,
+      "culture": 9,
+      "landmarks": 2,
+      "other": 28
     },
     "top_category": "persons",
     "top_category_pct": 32.1,
-    "classified_pct": 83.9
+    "classified_pct": 83.3
   },
   {
     "code": 7600,
@@ -8631,25 +9023,29 @@
     ],
     "categories": {
       "persons": 20.3,
-      "nature": 16.0,
-      "geography": 10.8,
-      "tradition": 6.9,
+      "tradition": 7.4,
+      "nature": 16.7,
+      "geography": 9.1,
       "security": 3.8,
-      "culture": 11.5,
-      "other": 30.6
+      "work_agri": 3.8,
+      "culture": 8.4,
+      "landmarks": 2.6,
+      "other": 27.8
     },
     "category_counts": {
       "persons": 85,
-      "nature": 67,
-      "geography": 45,
-      "tradition": 29,
+      "tradition": 31,
+      "nature": 70,
+      "geography": 38,
       "security": 16,
-      "culture": 48,
-      "other": 128
+      "work_agri": 16,
+      "culture": 35,
+      "landmarks": 11,
+      "other": 116
     },
     "top_category": "persons",
     "top_category_pct": 20.3,
-    "classified_pct": 69.4
+    "classified_pct": 72.2
   },
   {
     "code": 9800,
@@ -8720,25 +9116,29 @@
     ],
     "categories": {
       "persons": 0.9,
-      "nature": 35.6,
-      "geography": 6.9,
       "tradition": 3.9,
+      "nature": 36.5,
+      "geography": 6.9,
       "security": 3.0,
-      "culture": 12.0,
-      "other": 37.8
+      "work_agri": 8.6,
+      "culture": 3.9,
+      "landmarks": 1.7,
+      "other": 34.8
     },
     "category_counts": {
       "persons": 2,
-      "nature": 83,
-      "geography": 16,
       "tradition": 9,
+      "nature": 85,
+      "geography": 16,
       "security": 7,
-      "culture": 28,
-      "other": 88
+      "work_agri": 20,
+      "culture": 9,
+      "landmarks": 4,
+      "other": 81
     },
     "top_category": "nature",
-    "top_category_pct": 35.6,
-    "classified_pct": 62.2
+    "top_category_pct": 36.5,
+    "classified_pct": 65.2
   },
   {
     "code": 831,
@@ -8809,25 +9209,29 @@
     ],
     "categories": {
       "persons": 21.9,
-      "nature": 14.4,
-      "geography": 17.4,
       "tradition": 19.9,
+      "nature": 14.9,
+      "geography": 15.4,
       "security": 2.0,
-      "culture": 4.5,
-      "other": 19.9
+      "work_agri": 0.0,
+      "culture": 3.5,
+      "landmarks": 2.0,
+      "other": 20.4
     },
     "category_counts": {
       "persons": 44,
-      "nature": 29,
-      "geography": 35,
       "tradition": 40,
+      "nature": 30,
+      "geography": 31,
       "security": 4,
-      "culture": 9,
-      "other": 40
+      "work_agri": 0,
+      "culture": 7,
+      "landmarks": 4,
+      "other": 41
     },
     "top_category": "persons",
     "top_category_pct": 21.9,
-    "classified_pct": 80.1
+    "classified_pct": 79.6
   },
   {
     "code": 2200,
@@ -8898,25 +9302,29 @@
     ],
     "categories": {
       "persons": 14.6,
-      "nature": 17.0,
-      "geography": 19.2,
       "tradition": 8.4,
+      "nature": 17.7,
+      "geography": 18.0,
       "security": 7.4,
-      "culture": 7.0,
-      "other": 26.4
+      "work_agri": 4.1,
+      "culture": 4.3,
+      "landmarks": 1.4,
+      "other": 24.0
     },
     "category_counts": {
       "persons": 61,
-      "nature": 71,
-      "geography": 80,
       "tradition": 35,
+      "nature": 74,
+      "geography": 75,
       "security": 31,
-      "culture": 29,
-      "other": 110
+      "work_agri": 17,
+      "culture": 18,
+      "landmarks": 6,
+      "other": 100
     },
     "top_category": "geography",
-    "top_category_pct": 19.2,
-    "classified_pct": 73.6
+    "top_category_pct": 18.0,
+    "classified_pct": 76.0
   },
   {
     "code": 6400,
@@ -8986,26 +9394,30 @@
       }
     ],
     "categories": {
-      "persons": 28.4,
-      "nature": 11.7,
-      "geography": 10.2,
-      "tradition": 10.7,
+      "persons": 28.7,
+      "tradition": 10.9,
+      "nature": 11.9,
+      "geography": 9.7,
       "security": 5.4,
-      "culture": 7.2,
-      "other": 26.3
+      "work_agri": 1.4,
+      "culture": 5.9,
+      "landmarks": 1.3,
+      "other": 24.8
     },
     "category_counts": {
-      "persons": 217,
-      "nature": 89,
-      "geography": 78,
-      "tradition": 82,
+      "persons": 219,
+      "tradition": 83,
+      "nature": 91,
+      "geography": 74,
       "security": 41,
-      "culture": 55,
-      "other": 201
+      "work_agri": 11,
+      "culture": 45,
+      "landmarks": 10,
+      "other": 189
     },
     "top_category": "persons",
-    "top_category_pct": 28.4,
-    "classified_pct": 73.7
+    "top_category_pct": 28.7,
+    "classified_pct": 75.2
   },
   {
     "code": 2550,
@@ -9076,25 +9488,29 @@
     ],
     "categories": {
       "persons": 21.3,
-      "nature": 17.2,
-      "geography": 16.6,
       "tradition": 9.6,
+      "nature": 17.5,
+      "geography": 16.9,
       "security": 8.6,
-      "culture": 6.1,
-      "other": 20.7
+      "work_agri": 1.0,
+      "culture": 4.8,
+      "landmarks": 0.3,
+      "other": 20.1
     },
     "category_counts": {
       "persons": 67,
-      "nature": 54,
-      "geography": 52,
       "tradition": 30,
+      "nature": 55,
+      "geography": 53,
       "security": 27,
-      "culture": 19,
-      "other": 65
+      "work_agri": 3,
+      "culture": 15,
+      "landmarks": 1,
+      "other": 63
     },
     "top_category": "persons",
     "top_category_pct": 21.3,
-    "classified_pct": 79.3
+    "classified_pct": 79.9
   },
   {
     "code": 472,
@@ -9165,25 +9581,29 @@
     ],
     "categories": {
       "persons": 14.7,
+      "tradition": 5.9,
       "nature": 36.8,
-      "geography": 4.4,
-      "tradition": 4.4,
+      "geography": 5.9,
       "security": 1.5,
-      "culture": 2.9,
-      "other": 35.3
+      "work_agri": 1.5,
+      "culture": 1.5,
+      "landmarks": 2.9,
+      "other": 29.4
     },
     "category_counts": {
       "persons": 10,
+      "tradition": 4,
       "nature": 25,
-      "geography": 3,
-      "tradition": 3,
+      "geography": 4,
       "security": 1,
-      "culture": 2,
-      "other": 24
+      "work_agri": 1,
+      "culture": 1,
+      "landmarks": 2,
+      "other": 20
     },
     "top_category": "nature",
     "top_category_pct": 36.8,
-    "classified_pct": 64.7
+    "classified_pct": 70.6
   },
   {
     "code": 3616,
@@ -9254,25 +9674,29 @@
     ],
     "categories": {
       "persons": 1.8,
-      "nature": 20.1,
-      "geography": 18.3,
       "tradition": 0.6,
+      "nature": 20.7,
+      "geography": 18.9,
       "security": 0.6,
-      "culture": 14.2,
-      "other": 44.4
+      "work_agri": 2.4,
+      "culture": 13.6,
+      "landmarks": 0.6,
+      "other": 40.8
     },
     "category_counts": {
       "persons": 3,
-      "nature": 34,
-      "geography": 31,
       "tradition": 1,
+      "nature": 35,
+      "geography": 32,
       "security": 1,
-      "culture": 24,
-      "other": 75
+      "work_agri": 4,
+      "culture": 23,
+      "landmarks": 1,
+      "other": 69
     },
     "top_category": "nature",
-    "top_category_pct": 20.1,
-    "classified_pct": 55.6
+    "top_category_pct": 20.7,
+    "classified_pct": 59.2
   },
   {
     "code": 812,
@@ -9343,25 +9767,29 @@
     ],
     "categories": {
       "persons": 11.0,
-      "nature": 26.8,
-      "geography": 14.6,
       "tradition": 2.4,
+      "nature": 28.0,
+      "geography": 11.0,
       "security": 1.2,
-      "culture": 11.0,
-      "other": 32.9
+      "work_agri": 2.4,
+      "culture": 9.8,
+      "landmarks": 2.4,
+      "other": 31.7
     },
     "category_counts": {
       "persons": 9,
-      "nature": 22,
-      "geography": 12,
       "tradition": 2,
+      "nature": 23,
+      "geography": 9,
       "security": 1,
-      "culture": 9,
-      "other": 27
+      "work_agri": 2,
+      "culture": 8,
+      "landmarks": 2,
+      "other": 26
     },
     "top_category": "nature",
-    "top_category_pct": 26.8,
-    "classified_pct": 67.1
+    "top_category_pct": 28.0,
+    "classified_pct": 68.3
   },
   {
     "code": 3608,
@@ -9423,24 +9851,28 @@
     ],
     "categories": {
       "persons": 0.0,
-      "nature": 0.0,
-      "geography": 22.2,
       "tradition": 11.1,
+      "nature": 0.0,
+      "geography": 11.1,
       "security": 0.0,
+      "work_agri": 11.1,
       "culture": 0.0,
+      "landmarks": 0.0,
       "other": 66.7
     },
     "category_counts": {
       "persons": 0,
-      "nature": 0,
-      "geography": 2,
       "tradition": 1,
+      "nature": 0,
+      "geography": 1,
       "security": 0,
+      "work_agri": 1,
       "culture": 0,
+      "landmarks": 0,
       "other": 6
     },
-    "top_category": "geography",
-    "top_category_pct": 22.2,
+    "top_category": "tradition",
+    "top_category_pct": 11.1,
     "classified_pct": 33.3
   },
   {
@@ -9512,25 +9944,29 @@
     ],
     "categories": {
       "persons": 0.0,
-      "nature": 36.6,
-      "geography": 37.4,
       "tradition": 0.8,
+      "nature": 38.9,
+      "geography": 36.6,
       "security": 0.8,
+      "work_agri": 0.0,
       "culture": 4.6,
-      "other": 19.8
+      "landmarks": 0.8,
+      "other": 17.6
     },
     "category_counts": {
       "persons": 0,
-      "nature": 48,
-      "geography": 49,
       "tradition": 1,
+      "nature": 51,
+      "geography": 48,
       "security": 1,
+      "work_agri": 0,
       "culture": 6,
-      "other": 26
+      "landmarks": 1,
+      "other": 23
     },
-    "top_category": "geography",
-    "top_category_pct": 37.4,
-    "classified_pct": 80.2
+    "top_category": "nature",
+    "top_category_pct": 38.9,
+    "classified_pct": 82.4
   },
   {
     "code": 2630,
@@ -9601,25 +10037,29 @@
     ],
     "categories": {
       "persons": 10.5,
-      "nature": 12.6,
-      "geography": 20.9,
       "tradition": 14.7,
+      "nature": 13.0,
+      "geography": 16.5,
       "security": 7.9,
-      "culture": 10.2,
-      "other": 23.3
+      "work_agri": 2.8,
+      "culture": 7.4,
+      "landmarks": 4.4,
+      "other": 22.8
     },
     "category_counts": {
       "persons": 45,
-      "nature": 54,
-      "geography": 90,
       "tradition": 63,
+      "nature": 56,
+      "geography": 71,
       "security": 34,
-      "culture": 44,
-      "other": 100
+      "work_agri": 12,
+      "culture": 32,
+      "landmarks": 19,
+      "other": 98
     },
     "top_category": "geography",
-    "top_category_pct": 20.9,
-    "classified_pct": 76.7
+    "top_category_pct": 16.5,
+    "classified_pct": 77.2
   },
   {
     "code": 2800,
@@ -9690,25 +10130,29 @@
     ],
     "categories": {
       "persons": 18.7,
-      "nature": 9.3,
-      "geography": 35.7,
       "tradition": 7.7,
+      "nature": 9.9,
+      "geography": 34.6,
       "security": 6.6,
-      "culture": 7.1,
-      "other": 14.8
+      "work_agri": 2.7,
+      "culture": 3.8,
+      "landmarks": 4.9,
+      "other": 11.0
     },
     "category_counts": {
       "persons": 34,
-      "nature": 17,
-      "geography": 65,
       "tradition": 14,
+      "nature": 18,
+      "geography": 63,
       "security": 12,
-      "culture": 13,
-      "other": 27
+      "work_agri": 5,
+      "culture": 7,
+      "landmarks": 9,
+      "other": 20
     },
     "top_category": "geography",
-    "top_category_pct": 35.7,
-    "classified_pct": 85.2
+    "top_category_pct": 34.6,
+    "classified_pct": 89.0
   },
   {
     "code": 8500,
@@ -9778,26 +10222,30 @@
       }
     ],
     "categories": {
-      "persons": 35.5,
-      "nature": 12.5,
-      "geography": 11.2,
+      "persons": 35.9,
       "tradition": 12.7,
+      "nature": 12.7,
+      "geography": 10.5,
       "security": 5.6,
-      "culture": 6.8,
-      "other": 15.6
+      "work_agri": 2.0,
+      "culture": 5.1,
+      "landmarks": 1.2,
+      "other": 14.2
     },
     "category_counts": {
-      "persons": 145,
-      "nature": 51,
-      "geography": 46,
+      "persons": 147,
       "tradition": 52,
+      "nature": 52,
+      "geography": 43,
       "security": 23,
-      "culture": 28,
-      "other": 64
+      "work_agri": 8,
+      "culture": 21,
+      "landmarks": 5,
+      "other": 58
     },
     "top_category": "persons",
-    "top_category_pct": 35.5,
-    "classified_pct": 84.4
+    "top_category_pct": 35.9,
+    "classified_pct": 85.8
   },
   {
     "code": 6700,
@@ -9867,26 +10315,30 @@
       }
     ],
     "categories": {
-      "persons": 20.1,
-      "nature": 14.5,
-      "geography": 16.4,
-      "tradition": 11.3,
+      "persons": 20.4,
+      "tradition": 11.6,
+      "nature": 15.1,
+      "geography": 14.2,
       "security": 11.0,
-      "culture": 6.0,
-      "other": 20.8
+      "work_agri": 1.6,
+      "culture": 3.8,
+      "landmarks": 3.1,
+      "other": 19.2
     },
     "category_counts": {
-      "persons": 64,
-      "nature": 46,
-      "geography": 52,
-      "tradition": 36,
+      "persons": 65,
+      "tradition": 37,
+      "nature": 48,
+      "geography": 45,
       "security": 35,
-      "culture": 19,
-      "other": 66
+      "work_agri": 5,
+      "culture": 12,
+      "landmarks": 10,
+      "other": 61
     },
     "top_category": "persons",
-    "top_category_pct": 20.1,
-    "classified_pct": 79.2
+    "top_category_pct": 20.4,
+    "classified_pct": 80.8
   },
   {
     "code": 6200,
@@ -9956,26 +10408,30 @@
       }
     ],
     "categories": {
-      "persons": 28.5,
-      "nature": 7.4,
-      "geography": 14.1,
+      "persons": 30.3,
       "tradition": 9.5,
+      "nature": 7.4,
+      "geography": 12.7,
       "security": 9.9,
-      "culture": 6.7,
-      "other": 23.9
+      "work_agri": 2.8,
+      "culture": 4.9,
+      "landmarks": 1.4,
+      "other": 21.1
     },
     "category_counts": {
-      "persons": 81,
-      "nature": 21,
-      "geography": 40,
+      "persons": 86,
       "tradition": 27,
+      "nature": 21,
+      "geography": 36,
       "security": 28,
-      "culture": 19,
-      "other": 68
+      "work_agri": 8,
+      "culture": 14,
+      "landmarks": 4,
+      "other": 60
     },
     "top_category": "persons",
-    "top_category_pct": 28.5,
-    "classified_pct": 76.1
+    "top_category_pct": 30.3,
+    "classified_pct": 78.9
   },
   {
     "code": 3640,
@@ -10046,25 +10502,29 @@
     ],
     "categories": {
       "persons": 2.8,
+      "tradition": 1.9,
       "nature": 27.1,
       "geography": 10.3,
-      "tradition": 1.9,
       "security": 6.5,
-      "culture": 15.0,
-      "other": 36.4
+      "work_agri": 3.7,
+      "culture": 12.1,
+      "landmarks": 0.0,
+      "other": 35.5
     },
     "category_counts": {
       "persons": 3,
+      "tradition": 2,
       "nature": 29,
       "geography": 11,
-      "tradition": 2,
       "security": 7,
-      "culture": 16,
-      "other": 39
+      "work_agri": 4,
+      "culture": 13,
+      "landmarks": 0,
+      "other": 38
     },
     "top_category": "nature",
     "top_category_pct": 27.1,
-    "classified_pct": 63.6
+    "classified_pct": 64.5
   },
   {
     "code": 6600,
@@ -10135,25 +10595,29 @@
     ],
     "categories": {
       "persons": 27.4,
-      "nature": 9.7,
-      "geography": 12.2,
-      "tradition": 11.3,
+      "tradition": 11.4,
+      "nature": 10.5,
+      "geography": 11.0,
       "security": 5.8,
-      "culture": 7.8,
-      "other": 25.7
+      "work_agri": 2.5,
+      "culture": 5.5,
+      "landmarks": 2.0,
+      "other": 23.8
     },
     "category_counts": {
       "persons": 175,
-      "nature": 62,
-      "geography": 78,
-      "tradition": 72,
+      "tradition": 73,
+      "nature": 67,
+      "geography": 70,
       "security": 37,
-      "culture": 50,
-      "other": 164
+      "work_agri": 16,
+      "culture": 35,
+      "landmarks": 13,
+      "other": 152
     },
     "top_category": "persons",
     "top_category_pct": 27.4,
-    "classified_pct": 74.3
+    "classified_pct": 76.2
   },
   {
     "code": 587,
@@ -10224,25 +10688,29 @@
     ],
     "categories": {
       "persons": 1.3,
-      "nature": 43.6,
-      "geography": 5.1,
       "tradition": 0.0,
+      "nature": 44.9,
+      "geography": 5.1,
       "security": 1.3,
-      "culture": 9.0,
-      "other": 39.7
+      "work_agri": 2.6,
+      "culture": 6.4,
+      "landmarks": 0.0,
+      "other": 38.5
     },
     "category_counts": {
       "persons": 1,
-      "nature": 34,
-      "geography": 4,
       "tradition": 0,
+      "nature": 35,
+      "geography": 4,
       "security": 1,
-      "culture": 7,
-      "other": 31
+      "work_agri": 2,
+      "culture": 5,
+      "landmarks": 0,
+      "other": 30
     },
     "top_category": "nature",
-    "top_category_pct": 43.6,
-    "classified_pct": 60.3
+    "top_category_pct": 44.9,
+    "classified_pct": 61.5
   },
   {
     "code": 31,
@@ -10313,25 +10781,29 @@
     ],
     "categories": {
       "persons": 12.6,
-      "nature": 23.0,
-      "geography": 25.8,
       "tradition": 11.3,
+      "nature": 23.5,
+      "geography": 25.4,
       "security": 5.5,
-      "culture": 7.7,
-      "other": 14.1
+      "work_agri": 2.8,
+      "culture": 4.9,
+      "landmarks": 0.4,
+      "other": 13.6
     },
     "category_counts": {
       "persons": 59,
-      "nature": 108,
-      "geography": 121,
       "tradition": 53,
+      "nature": 110,
+      "geography": 119,
       "security": 26,
-      "culture": 36,
-      "other": 66
+      "work_agri": 13,
+      "culture": 23,
+      "landmarks": 2,
+      "other": 64
     },
     "top_category": "geography",
-    "top_category_pct": 25.8,
-    "classified_pct": 85.9
+    "top_category_pct": 25.4,
+    "classified_pct": 86.4
   },
   {
     "code": 3660,
@@ -10399,20 +10871,24 @@
     ],
     "categories": {
       "persons": 31.1,
+      "tradition": 35.6,
       "nature": 8.9,
       "geography": 4.4,
-      "tradition": 35.6,
       "security": 0.0,
-      "culture": 8.9,
+      "work_agri": 4.4,
+      "culture": 4.4,
+      "landmarks": 0.0,
       "other": 11.1
     },
     "category_counts": {
       "persons": 14,
+      "tradition": 16,
       "nature": 4,
       "geography": 2,
-      "tradition": 16,
       "security": 0,
-      "culture": 4,
+      "work_agri": 2,
+      "culture": 2,
+      "landmarks": 0,
       "other": 5
     },
     "top_category": "tradition",
@@ -10487,26 +10963,30 @@
       }
     ],
     "categories": {
-      "persons": 23.3,
-      "nature": 17.2,
-      "geography": 11.5,
-      "tradition": 11.5,
+      "persons": 23.6,
+      "tradition": 11.8,
+      "nature": 17.8,
+      "geography": 10.9,
       "security": 4.6,
-      "culture": 5.2,
-      "other": 26.7
+      "work_agri": 2.0,
+      "culture": 3.7,
+      "landmarks": 0.9,
+      "other": 24.7
     },
     "category_counts": {
-      "persons": 81,
-      "nature": 60,
-      "geography": 40,
-      "tradition": 40,
+      "persons": 82,
+      "tradition": 41,
+      "nature": 62,
+      "geography": 38,
       "security": 16,
-      "culture": 18,
-      "other": 93
+      "work_agri": 7,
+      "culture": 13,
+      "landmarks": 3,
+      "other": 86
     },
     "top_category": "persons",
-    "top_category_pct": 23.3,
-    "classified_pct": 73.3
+    "top_category_pct": 23.6,
+    "classified_pct": 75.3
   },
   {
     "code": 962,
@@ -10575,20 +11055,24 @@
     ],
     "categories": {
       "persons": 19.0,
+      "tradition": 8.6,
       "nature": 19.0,
       "geography": 24.1,
-      "tradition": 8.6,
       "security": 0.0,
-      "culture": 12.1,
+      "work_agri": 1.7,
+      "culture": 10.3,
+      "landmarks": 0.0,
       "other": 17.2
     },
     "category_counts": {
       "persons": 11,
+      "tradition": 5,
       "nature": 11,
       "geography": 14,
-      "tradition": 5,
       "security": 0,
-      "culture": 7,
+      "work_agri": 1,
+      "culture": 6,
+      "landmarks": 0,
       "other": 10
     },
     "top_category": "geography",
@@ -10663,26 +11147,30 @@
       }
     ],
     "categories": {
-      "persons": 19.7,
-      "nature": 19.9,
-      "geography": 12.0,
+      "persons": 19.5,
       "tradition": 13.8,
+      "nature": 21.3,
+      "geography": 11.8,
       "security": 6.6,
-      "culture": 9.3,
-      "other": 18.8
+      "work_agri": 2.0,
+      "culture": 7.2,
+      "landmarks": 2.0,
+      "other": 15.8
     },
     "category_counts": {
-      "persons": 87,
-      "nature": 88,
-      "geography": 53,
+      "persons": 86,
       "tradition": 61,
+      "nature": 94,
+      "geography": 52,
       "security": 29,
-      "culture": 41,
-      "other": 83
+      "work_agri": 9,
+      "culture": 32,
+      "landmarks": 9,
+      "other": 70
     },
     "top_category": "nature",
-    "top_category_pct": 19.9,
-    "classified_pct": 81.2
+    "top_category_pct": 21.3,
+    "classified_pct": 84.2
   },
   {
     "code": 1137,
@@ -10751,20 +11239,24 @@
     ],
     "categories": {
       "persons": 9.4,
+      "tradition": 40.6,
       "nature": 18.8,
       "geography": 9.4,
-      "tradition": 40.6,
       "security": 0.0,
+      "work_agri": 0.0,
       "culture": 0.0,
+      "landmarks": 0.0,
       "other": 21.9
     },
     "category_counts": {
       "persons": 3,
+      "tradition": 13,
       "nature": 6,
       "geography": 3,
-      "tradition": 13,
       "security": 0,
+      "work_agri": 0,
       "culture": 0,
+      "landmarks": 0,
       "other": 7
     },
     "top_category": "tradition",
@@ -10839,26 +11331,30 @@
       }
     ],
     "categories": {
-      "persons": 23.5,
-      "nature": 12.3,
-      "geography": 15.0,
-      "tradition": 11.6,
+      "persons": 23.7,
+      "tradition": 11.7,
+      "nature": 12.8,
+      "geography": 13.8,
       "security": 6.4,
-      "culture": 7.9,
-      "other": 23.3
+      "work_agri": 1.2,
+      "culture": 6.6,
+      "landmarks": 1.4,
+      "other": 22.5
     },
     "category_counts": {
-      "persons": 136,
-      "nature": 71,
-      "geography": 87,
-      "tradition": 67,
+      "persons": 137,
+      "tradition": 68,
+      "nature": 74,
+      "geography": 80,
       "security": 37,
-      "culture": 46,
-      "other": 135
+      "work_agri": 7,
+      "culture": 38,
+      "landmarks": 8,
+      "other": 130
     },
     "top_category": "persons",
-    "top_category_pct": 23.5,
-    "classified_pct": 76.7
+    "top_category_pct": 23.7,
+    "classified_pct": 77.5
   },
   {
     "code": 195,
@@ -10929,25 +11425,29 @@
     ],
     "categories": {
       "persons": 14.5,
-      "nature": 46.6,
-      "geography": 10.8,
       "tradition": 1.6,
+      "nature": 46.6,
+      "geography": 10.4,
       "security": 3.2,
-      "culture": 8.0,
-      "other": 15.3
+      "work_agri": 1.6,
+      "culture": 7.2,
+      "landmarks": 1.2,
+      "other": 13.7
     },
     "category_counts": {
       "persons": 36,
-      "nature": 116,
-      "geography": 27,
       "tradition": 4,
+      "nature": 116,
+      "geography": 26,
       "security": 8,
-      "culture": 20,
-      "other": 38
+      "work_agri": 4,
+      "culture": 18,
+      "landmarks": 3,
+      "other": 34
     },
     "top_category": "nature",
     "top_category_pct": 46.6,
-    "classified_pct": 84.7
+    "classified_pct": 86.3
   },
   {
     "code": 9200,
@@ -11018,25 +11518,29 @@
     ],
     "categories": {
       "persons": 31.1,
-      "nature": 15.5,
-      "geography": 12.0,
       "tradition": 8.4,
+      "nature": 15.9,
+      "geography": 10.8,
       "security": 10.4,
-      "culture": 6.8,
-      "other": 15.9
+      "work_agri": 3.6,
+      "culture": 4.0,
+      "landmarks": 1.6,
+      "other": 14.3
     },
     "category_counts": {
       "persons": 78,
-      "nature": 39,
-      "geography": 30,
       "tradition": 21,
+      "nature": 40,
+      "geography": 27,
       "security": 26,
-      "culture": 17,
-      "other": 40
+      "work_agri": 9,
+      "culture": 10,
+      "landmarks": 4,
+      "other": 36
     },
     "top_category": "persons",
     "top_category_pct": 31.1,
-    "classified_pct": 84.1
+    "classified_pct": 85.7
   },
   {
     "code": 2500,
@@ -11107,25 +11611,29 @@
     ],
     "categories": {
       "persons": 4.1,
-      "nature": 30.4,
-      "geography": 14.2,
       "tradition": 5.4,
+      "nature": 30.4,
+      "geography": 11.5,
       "security": 6.8,
-      "culture": 13.5,
-      "other": 25.7
+      "work_agri": 4.7,
+      "culture": 9.5,
+      "landmarks": 4.1,
+      "other": 23.6
     },
     "category_counts": {
       "persons": 6,
-      "nature": 45,
-      "geography": 21,
       "tradition": 8,
+      "nature": 45,
+      "geography": 17,
       "security": 10,
-      "culture": 20,
-      "other": 38
+      "work_agri": 7,
+      "culture": 14,
+      "landmarks": 6,
+      "other": 35
     },
     "top_category": "nature",
     "top_category_pct": 30.4,
-    "classified_pct": 74.3
+    "classified_pct": 76.4
   },
   {
     "code": 9700,
@@ -11196,25 +11704,29 @@
     ],
     "categories": {
       "persons": 15.1,
-      "nature": 15.9,
+      "tradition": 5.8,
+      "nature": 16.8,
       "geography": 13.5,
-      "tradition": 5.6,
       "security": 6.5,
-      "culture": 16.1,
-      "other": 27.3
+      "work_agri": 2.2,
+      "culture": 14.0,
+      "landmarks": 0.9,
+      "other": 25.4
     },
     "category_counts": {
       "persons": 70,
-      "nature": 74,
+      "tradition": 27,
+      "nature": 78,
       "geography": 63,
-      "tradition": 26,
       "security": 30,
-      "culture": 75,
-      "other": 127
+      "work_agri": 10,
+      "culture": 65,
+      "landmarks": 4,
+      "other": 118
     },
-    "top_category": "culture",
-    "top_category_pct": 16.1,
-    "classified_pct": 72.7
+    "top_category": "nature",
+    "top_category_pct": 16.8,
+    "classified_pct": 74.6
   },
   {
     "code": 922,
@@ -11285,20 +11797,24 @@
     ],
     "categories": {
       "persons": 7.5,
-      "nature": 50.9,
-      "geography": 7.5,
       "tradition": 17.0,
+      "nature": 50.9,
+      "geography": 3.8,
       "security": 0.0,
-      "culture": 3.8,
+      "work_agri": 0.0,
+      "culture": 1.9,
+      "landmarks": 5.7,
       "other": 13.2
     },
     "category_counts": {
       "persons": 4,
-      "nature": 27,
-      "geography": 4,
       "tradition": 9,
+      "nature": 27,
+      "geography": 2,
       "security": 0,
-      "culture": 2,
+      "work_agri": 0,
+      "culture": 1,
+      "landmarks": 3,
       "other": 7
     },
     "top_category": "nature",
@@ -11374,25 +11890,29 @@
     ],
     "categories": {
       "persons": 17.0,
-      "nature": 17.7,
-      "geography": 14.9,
       "tradition": 11.6,
+      "nature": 17.9,
+      "geography": 13.9,
       "security": 5.4,
-      "culture": 7.8,
-      "other": 25.7
+      "work_agri": 2.8,
+      "culture": 4.7,
+      "landmarks": 1.9,
+      "other": 24.8
     },
     "category_counts": {
       "persons": 72,
-      "nature": 75,
-      "geography": 63,
       "tradition": 49,
+      "nature": 76,
+      "geography": 59,
       "security": 23,
-      "culture": 33,
-      "other": 109
+      "work_agri": 12,
+      "culture": 20,
+      "landmarks": 8,
+      "other": 105
     },
     "top_category": "nature",
-    "top_category_pct": 17.7,
-    "classified_pct": 74.3
+    "top_category_pct": 17.9,
+    "classified_pct": 75.2
   },
   {
     "code": 7200,
@@ -11463,25 +11983,29 @@
     ],
     "categories": {
       "persons": 21.8,
-      "nature": 23.1,
-      "geography": 14.9,
       "tradition": 5.4,
+      "nature": 24.1,
+      "geography": 13.9,
       "security": 7.9,
-      "culture": 10.4,
-      "other": 16.5
+      "work_agri": 2.8,
+      "culture": 7.0,
+      "landmarks": 2.2,
+      "other": 14.9
     },
     "category_counts": {
       "persons": 69,
-      "nature": 73,
-      "geography": 47,
       "tradition": 17,
+      "nature": 76,
+      "geography": 44,
       "security": 25,
-      "culture": 33,
-      "other": 52
+      "work_agri": 9,
+      "culture": 22,
+      "landmarks": 7,
+      "other": 47
     },
     "top_category": "nature",
-    "top_category_pct": 23.1,
-    "classified_pct": 83.5
+    "top_category_pct": 24.1,
+    "classified_pct": 85.1
   },
   {
     "code": 3574,
@@ -11552,25 +12076,29 @@
     ],
     "categories": {
       "persons": 4.0,
-      "nature": 17.7,
-      "geography": 9.7,
       "tradition": 20.2,
+      "nature": 18.5,
+      "geography": 11.3,
       "security": 5.6,
+      "work_agri": 0.0,
       "culture": 11.3,
-      "other": 31.5
+      "landmarks": 0.0,
+      "other": 29.0
     },
     "category_counts": {
       "persons": 5,
-      "nature": 22,
-      "geography": 12,
       "tradition": 25,
+      "nature": 23,
+      "geography": 14,
       "security": 7,
+      "work_agri": 0,
       "culture": 14,
-      "other": 39
+      "landmarks": 0,
+      "other": 36
     },
     "top_category": "tradition",
     "top_category_pct": 20.2,
-    "classified_pct": 68.5
+    "classified_pct": 71.0
   },
   {
     "code": 9100,
@@ -11641,25 +12169,29 @@
     ],
     "categories": {
       "persons": 23.6,
-      "nature": 22.4,
-      "geography": 15.0,
       "tradition": 8.0,
+      "nature": 23.3,
+      "geography": 13.7,
       "security": 7.7,
-      "culture": 4.8,
-      "other": 18.5
+      "work_agri": 1.0,
+      "culture": 4.5,
+      "landmarks": 1.9,
+      "other": 16.3
     },
     "category_counts": {
       "persons": 74,
-      "nature": 70,
-      "geography": 47,
       "tradition": 25,
+      "nature": 73,
+      "geography": 43,
       "security": 24,
-      "culture": 15,
-      "other": 58
+      "work_agri": 3,
+      "culture": 14,
+      "landmarks": 6,
+      "other": 51
     },
     "top_category": "persons",
     "top_category_pct": 23.6,
-    "classified_pct": 81.5
+    "classified_pct": 83.7
   },
   {
     "code": 2560,
@@ -11730,25 +12262,29 @@
     ],
     "categories": {
       "persons": 0.8,
-      "nature": 25.5,
-      "geography": 16.7,
       "tradition": 6.8,
+      "nature": 26.2,
+      "geography": 12.5,
       "security": 2.3,
-      "culture": 14.4,
-      "other": 33.5
+      "work_agri": 3.8,
+      "culture": 10.6,
+      "landmarks": 5.3,
+      "other": 31.6
     },
     "category_counts": {
       "persons": 2,
-      "nature": 67,
-      "geography": 44,
       "tradition": 18,
+      "nature": 69,
+      "geography": 33,
       "security": 6,
-      "culture": 38,
-      "other": 88
+      "work_agri": 10,
+      "culture": 28,
+      "landmarks": 14,
+      "other": 83
     },
     "top_category": "nature",
-    "top_category_pct": 25.5,
-    "classified_pct": 66.5
+    "top_category_pct": 26.2,
+    "classified_pct": 68.4
   },
   {
     "code": 7800,
@@ -11819,25 +12355,29 @@
     ],
     "categories": {
       "persons": 2.9,
-      "nature": 22.7,
-      "geography": 14.9,
       "tradition": 6.7,
+      "nature": 23.6,
+      "geography": 14.7,
       "security": 6.7,
-      "culture": 14.0,
-      "other": 32.1
+      "work_agri": 3.6,
+      "culture": 10.9,
+      "landmarks": 2.0,
+      "other": 29.0
     },
     "category_counts": {
       "persons": 13,
-      "nature": 102,
-      "geography": 67,
       "tradition": 30,
+      "nature": 106,
+      "geography": 66,
       "security": 30,
-      "culture": 63,
-      "other": 144
+      "work_agri": 16,
+      "culture": 49,
+      "landmarks": 9,
+      "other": 130
     },
     "top_category": "nature",
-    "top_category_pct": 22.7,
-    "classified_pct": 67.9
+    "top_category_pct": 23.6,
+    "classified_pct": 71.0
   },
   {
     "code": 1020,
@@ -11908,25 +12448,29 @@
     ],
     "categories": {
       "persons": 24.8,
-      "nature": 24.8,
-      "geography": 16.3,
       "tradition": 8.5,
+      "nature": 24.8,
+      "geography": 12.8,
       "security": 5.7,
-      "culture": 3.5,
-      "other": 16.3
+      "work_agri": 0.7,
+      "culture": 2.8,
+      "landmarks": 4.3,
+      "other": 15.6
     },
     "category_counts": {
       "persons": 35,
-      "nature": 35,
-      "geography": 23,
       "tradition": 12,
+      "nature": 35,
+      "geography": 18,
       "security": 8,
-      "culture": 5,
-      "other": 23
+      "work_agri": 1,
+      "culture": 4,
+      "landmarks": 6,
+      "other": 22
     },
     "top_category": "persons",
     "top_category_pct": 24.8,
-    "classified_pct": 83.7
+    "classified_pct": 84.4
   },
   {
     "code": 469,
@@ -11997,20 +12541,24 @@
     ],
     "categories": {
       "persons": 15.6,
+      "tradition": 5.5,
       "nature": 33.0,
       "geography": 5.5,
-      "tradition": 5.5,
       "security": 6.4,
+      "work_agri": 0.0,
       "culture": 13.8,
+      "landmarks": 0.0,
       "other": 20.2
     },
     "category_counts": {
       "persons": 17,
+      "tradition": 6,
       "nature": 36,
       "geography": 6,
-      "tradition": 6,
       "security": 7,
+      "work_agri": 0,
       "culture": 15,
+      "landmarks": 0,
       "other": 22
     },
     "top_category": "nature",
@@ -12086,25 +12634,29 @@
     ],
     "categories": {
       "persons": 0.5,
-      "nature": 28.4,
-      "geography": 18.3,
       "tradition": 1.4,
+      "nature": 29.3,
+      "geography": 16.3,
       "security": 7.7,
-      "culture": 10.1,
-      "other": 33.7
+      "work_agri": 3.4,
+      "culture": 8.2,
+      "landmarks": 3.8,
+      "other": 29.3
     },
     "category_counts": {
       "persons": 1,
-      "nature": 59,
-      "geography": 38,
       "tradition": 3,
+      "nature": 61,
+      "geography": 34,
       "security": 16,
-      "culture": 21,
-      "other": 70
+      "work_agri": 7,
+      "culture": 17,
+      "landmarks": 8,
+      "other": 61
     },
     "top_category": "nature",
-    "top_category_pct": 28.4,
-    "classified_pct": 66.3
+    "top_category_pct": 29.3,
+    "classified_pct": 70.7
   },
   {
     "code": 3557,
@@ -12175,25 +12727,29 @@
     ],
     "categories": {
       "persons": 4.9,
-      "nature": 22.2,
-      "geography": 14.8,
       "tradition": 3.7,
+      "nature": 22.2,
+      "geography": 13.6,
       "security": 0.0,
-      "culture": 23.5,
-      "other": 30.9
+      "work_agri": 1.2,
+      "culture": 24.7,
+      "landmarks": 1.2,
+      "other": 28.4
     },
     "category_counts": {
       "persons": 4,
-      "nature": 18,
-      "geography": 12,
       "tradition": 3,
+      "nature": 18,
+      "geography": 11,
       "security": 0,
-      "culture": 19,
-      "other": 25
+      "work_agri": 1,
+      "culture": 20,
+      "landmarks": 1,
+      "other": 23
     },
     "top_category": "culture",
-    "top_category_pct": 23.5,
-    "classified_pct": 69.1
+    "top_category_pct": 24.7,
+    "classified_pct": 71.6
   },
   {
     "code": 3826,
@@ -12264,25 +12820,29 @@
     ],
     "categories": {
       "persons": 0.0,
-      "nature": 38.1,
-      "geography": 12.7,
       "tradition": 3.2,
+      "nature": 39.7,
+      "geography": 12.7,
       "security": 3.2,
-      "culture": 19.0,
-      "other": 23.8
+      "work_agri": 1.6,
+      "culture": 17.5,
+      "landmarks": 0.0,
+      "other": 22.2
     },
     "category_counts": {
       "persons": 0,
-      "nature": 24,
-      "geography": 8,
       "tradition": 2,
+      "nature": 25,
+      "geography": 8,
       "security": 2,
-      "culture": 12,
-      "other": 15
+      "work_agri": 1,
+      "culture": 11,
+      "landmarks": 0,
+      "other": 14
     },
     "top_category": "nature",
-    "top_category_pct": 38.1,
-    "classified_pct": 76.2
+    "top_category_pct": 39.7,
+    "classified_pct": 77.8
   },
   {
     "code": 1031,
@@ -12353,25 +12913,29 @@
     ],
     "categories": {
       "persons": 24.0,
-      "nature": 17.5,
-      "geography": 10.0,
       "tradition": 13.5,
+      "nature": 18.0,
+      "geography": 9.8,
       "security": 10.0,
-      "culture": 6.8,
-      "other": 18.2
+      "work_agri": 2.5,
+      "culture": 4.8,
+      "landmarks": 0.2,
+      "other": 17.2
     },
     "category_counts": {
       "persons": 96,
-      "nature": 70,
-      "geography": 40,
       "tradition": 54,
+      "nature": 72,
+      "geography": 39,
       "security": 40,
-      "culture": 27,
-      "other": 73
+      "work_agri": 10,
+      "culture": 19,
+      "landmarks": 1,
+      "other": 69
     },
     "top_category": "persons",
     "top_category_pct": 24.0,
-    "classified_pct": 81.8
+    "classified_pct": 82.8
   },
   {
     "code": 2620,
@@ -12441,26 +13005,30 @@
       }
     ],
     "categories": {
-      "persons": 28.6,
-      "nature": 14.5,
-      "geography": 14.5,
+      "persons": 29.1,
       "tradition": 10.6,
+      "nature": 14.5,
+      "geography": 15.0,
       "security": 6.6,
-      "culture": 4.8,
-      "other": 20.3
+      "work_agri": 1.3,
+      "culture": 3.5,
+      "landmarks": 0.4,
+      "other": 18.9
     },
     "category_counts": {
-      "persons": 65,
-      "nature": 33,
-      "geography": 33,
+      "persons": 66,
       "tradition": 24,
+      "nature": 33,
+      "geography": 34,
       "security": 15,
-      "culture": 11,
-      "other": 46
+      "work_agri": 3,
+      "culture": 8,
+      "landmarks": 1,
+      "other": 43
     },
     "top_category": "persons",
-    "top_category_pct": 28.6,
-    "classified_pct": 79.7
+    "top_category_pct": 29.1,
+    "classified_pct": 81.1
   },
   {
     "code": 3650,
@@ -12531,25 +13099,29 @@
     ],
     "categories": {
       "persons": 5.9,
-      "nature": 26.5,
-      "geography": 10.8,
-      "tradition": 20.6,
+      "tradition": 21.6,
+      "nature": 27.5,
+      "geography": 11.8,
       "security": 2.0,
-      "culture": 4.9,
-      "other": 29.4
+      "work_agri": 4.9,
+      "culture": 1.0,
+      "landmarks": 1.0,
+      "other": 24.5
     },
     "category_counts": {
       "persons": 6,
-      "nature": 27,
-      "geography": 11,
-      "tradition": 21,
+      "tradition": 22,
+      "nature": 28,
+      "geography": 12,
       "security": 2,
-      "culture": 5,
-      "other": 30
+      "work_agri": 5,
+      "culture": 1,
+      "landmarks": 1,
+      "other": 25
     },
     "top_category": "nature",
-    "top_category_pct": 26.5,
-    "classified_pct": 70.6
+    "top_category_pct": 27.5,
+    "classified_pct": 75.5
   },
   {
     "code": 1061,
@@ -12619,21 +13191,25 @@
       }
     ],
     "categories": {
-      "persons": 5.2,
-      "nature": 36.5,
-      "geography": 21.4,
+      "persons": 4.7,
       "tradition": 4.2,
+      "nature": 36.5,
+      "geography": 17.2,
       "security": 1.0,
-      "culture": 9.4,
+      "work_agri": 2.6,
+      "culture": 6.8,
+      "landmarks": 4.7,
       "other": 22.4
     },
     "category_counts": {
-      "persons": 10,
-      "nature": 70,
-      "geography": 41,
+      "persons": 9,
       "tradition": 8,
+      "nature": 70,
+      "geography": 33,
       "security": 2,
-      "culture": 18,
+      "work_agri": 5,
+      "culture": 13,
+      "landmarks": 9,
       "other": 43
     },
     "top_category": "nature",
@@ -12709,25 +13285,29 @@
     ],
     "categories": {
       "persons": 28.5,
-      "nature": 19.7,
-      "geography": 16.3,
       "tradition": 6.7,
+      "nature": 20.1,
+      "geography": 13.0,
       "security": 5.9,
-      "culture": 9.6,
-      "other": 13.4
+      "work_agri": 2.5,
+      "culture": 6.7,
+      "landmarks": 4.2,
+      "other": 12.6
     },
     "category_counts": {
       "persons": 68,
-      "nature": 47,
-      "geography": 39,
       "tradition": 16,
+      "nature": 48,
+      "geography": 31,
       "security": 14,
-      "culture": 23,
-      "other": 32
+      "work_agri": 6,
+      "culture": 16,
+      "landmarks": 10,
+      "other": 30
     },
     "top_category": "persons",
     "top_category_pct": 28.5,
-    "classified_pct": 86.6
+    "classified_pct": 87.4
   },
   {
     "code": 633,
@@ -12792,20 +13372,24 @@
     ],
     "categories": {
       "persons": 20.5,
+      "tradition": 5.1,
       "nature": 7.7,
       "geography": 41.0,
-      "tradition": 5.1,
       "security": 0.0,
+      "work_agri": 0.0,
       "culture": 12.8,
+      "landmarks": 0.0,
       "other": 12.8
     },
     "category_counts": {
       "persons": 8,
+      "tradition": 2,
       "nature": 3,
       "geography": 16,
-      "tradition": 2,
       "security": 0,
+      "work_agri": 0,
       "culture": 5,
+      "landmarks": 0,
       "other": 5
     },
     "top_category": "geography",
@@ -12881,25 +13465,29 @@
     ],
     "categories": {
       "persons": 27.8,
-      "nature": 25.6,
-      "geography": 13.1,
       "tradition": 6.2,
+      "nature": 26.1,
+      "geography": 12.5,
       "security": 4.5,
-      "culture": 5.7,
-      "other": 17.0
+      "work_agri": 2.3,
+      "culture": 4.5,
+      "landmarks": 0.6,
+      "other": 15.3
     },
     "category_counts": {
       "persons": 49,
-      "nature": 45,
-      "geography": 23,
       "tradition": 11,
+      "nature": 46,
+      "geography": 22,
       "security": 8,
-      "culture": 10,
-      "other": 30
+      "work_agri": 4,
+      "culture": 8,
+      "landmarks": 1,
+      "other": 27
     },
     "top_category": "persons",
     "top_category_pct": 27.8,
-    "classified_pct": 83.0
+    "classified_pct": 84.7
   },
   {
     "code": 1066,
@@ -12970,25 +13558,29 @@
     ],
     "categories": {
       "persons": 18.1,
-      "nature": 38.9,
-      "geography": 2.8,
       "tradition": 4.2,
+      "nature": 40.3,
+      "geography": 2.8,
       "security": 20.8,
+      "work_agri": 0.0,
       "culture": 2.8,
-      "other": 12.5
+      "landmarks": 0.0,
+      "other": 11.1
     },
     "category_counts": {
       "persons": 13,
-      "nature": 28,
-      "geography": 2,
       "tradition": 3,
+      "nature": 29,
+      "geography": 2,
       "security": 15,
+      "work_agri": 0,
       "culture": 2,
-      "other": 9
+      "landmarks": 0,
+      "other": 8
     },
     "top_category": "nature",
-    "top_category_pct": 38.9,
-    "classified_pct": 87.5
+    "top_category_pct": 40.3,
+    "classified_pct": 88.9
   },
   {
     "code": 43,
@@ -13059,25 +13651,29 @@
     ],
     "categories": {
       "persons": 2.1,
+      "tradition": 0.0,
       "nature": 38.3,
       "geography": 17.0,
-      "tradition": 0.0,
       "security": 2.1,
-      "culture": 8.5,
-      "other": 31.9
+      "work_agri": 6.4,
+      "culture": 4.3,
+      "landmarks": 4.3,
+      "other": 25.5
     },
     "category_counts": {
       "persons": 1,
+      "tradition": 0,
       "nature": 18,
       "geography": 8,
-      "tradition": 0,
       "security": 1,
-      "culture": 4,
-      "other": 15
+      "work_agri": 3,
+      "culture": 2,
+      "landmarks": 2,
+      "other": 12
     },
     "top_category": "nature",
     "top_category_pct": 38.3,
-    "classified_pct": 68.1
+    "classified_pct": 74.5
   },
   {
     "code": 2100,
@@ -13148,25 +13744,29 @@
     ],
     "categories": {
       "persons": 22.2,
-      "nature": 24.8,
-      "geography": 13.7,
       "tradition": 5.1,
+      "nature": 25.6,
+      "geography": 11.1,
       "security": 10.3,
-      "culture": 6.8,
-      "other": 17.1
+      "work_agri": 4.3,
+      "culture": 4.3,
+      "landmarks": 1.7,
+      "other": 15.4
     },
     "category_counts": {
       "persons": 26,
-      "nature": 29,
-      "geography": 16,
       "tradition": 6,
+      "nature": 30,
+      "geography": 13,
       "security": 12,
-      "culture": 8,
-      "other": 20
+      "work_agri": 5,
+      "culture": 5,
+      "landmarks": 2,
+      "other": 18
     },
     "top_category": "nature",
-    "top_category_pct": 24.8,
-    "classified_pct": 82.9
+    "top_category_pct": 25.6,
+    "classified_pct": 84.6
   },
   {
     "code": 7700,
@@ -13236,26 +13836,30 @@
       }
     ],
     "categories": {
-      "persons": 21.3,
-      "nature": 22.9,
-      "geography": 8.4,
+      "persons": 21.6,
       "tradition": 8.4,
+      "nature": 23.6,
+      "geography": 6.9,
       "security": 5.8,
-      "culture": 11.8,
-      "other": 21.3
+      "work_agri": 5.3,
+      "culture": 7.3,
+      "landmarks": 2.0,
+      "other": 19.1
     },
     "category_counts": {
-      "persons": 96,
-      "nature": 103,
-      "geography": 38,
+      "persons": 97,
       "tradition": 38,
+      "nature": 106,
+      "geography": 31,
       "security": 26,
-      "culture": 53,
-      "other": 96
+      "work_agri": 24,
+      "culture": 33,
+      "landmarks": 9,
+      "other": 86
     },
     "top_category": "nature",
-    "top_category_pct": 22.9,
-    "classified_pct": 78.7
+    "top_category_pct": 23.6,
+    "classified_pct": 80.9
   },
   {
     "code": 3730,
@@ -13326,24 +13930,28 @@
     ],
     "categories": {
       "persons": 1.8,
-      "nature": 46.8,
-      "geography": 11.7,
       "tradition": 2.7,
+      "nature": 47.7,
+      "geography": 9.0,
       "security": 0.9,
-      "culture": 13.5,
+      "work_agri": 0.0,
+      "culture": 12.6,
+      "landmarks": 2.7,
       "other": 22.5
     },
     "category_counts": {
       "persons": 2,
-      "nature": 52,
-      "geography": 13,
       "tradition": 3,
+      "nature": 53,
+      "geography": 10,
       "security": 1,
-      "culture": 15,
+      "work_agri": 0,
+      "culture": 14,
+      "landmarks": 3,
       "other": 25
     },
     "top_category": "nature",
-    "top_category_pct": 46.8,
+    "top_category_pct": 47.7,
     "classified_pct": 77.5
   },
   {
@@ -13415,25 +14023,29 @@
     ],
     "categories": {
       "persons": 13.4,
-      "nature": 33.6,
+      "tradition": 3.9,
+      "nature": 33.9,
       "geography": 11.3,
-      "tradition": 3.5,
       "security": 4.6,
-      "culture": 11.3,
-      "other": 22.3
+      "work_agri": 4.6,
+      "culture": 7.8,
+      "landmarks": 1.1,
+      "other": 19.4
     },
     "category_counts": {
       "persons": 38,
-      "nature": 95,
+      "tradition": 11,
+      "nature": 96,
       "geography": 32,
-      "tradition": 10,
       "security": 13,
-      "culture": 32,
-      "other": 63
+      "work_agri": 13,
+      "culture": 22,
+      "landmarks": 3,
+      "other": 55
     },
     "top_category": "nature",
-    "top_category_pct": 33.6,
-    "classified_pct": 77.7
+    "top_category_pct": 33.9,
+    "classified_pct": 80.6
   },
   {
     "code": 9300,
@@ -13503,26 +14115,30 @@
       }
     ],
     "categories": {
-      "persons": 10.0,
+      "persons": 10.4,
+      "tradition": 8.7,
       "nature": 22.5,
       "geography": 8.2,
-      "tradition": 8.2,
       "security": 12.1,
-      "culture": 16.0,
-      "other": 22.9
+      "work_agri": 4.8,
+      "culture": 12.6,
+      "landmarks": 0.9,
+      "other": 19.9
     },
     "category_counts": {
-      "persons": 23,
+      "persons": 24,
+      "tradition": 20,
       "nature": 52,
       "geography": 19,
-      "tradition": 19,
       "security": 28,
-      "culture": 37,
-      "other": 53
+      "work_agri": 11,
+      "culture": 29,
+      "landmarks": 2,
+      "other": 46
     },
     "top_category": "nature",
     "top_category_pct": 22.5,
-    "classified_pct": 77.1
+    "classified_pct": 80.1
   },
   {
     "code": 229,
@@ -13593,25 +14209,29 @@
     ],
     "categories": {
       "persons": 5.1,
-      "nature": 20.3,
-      "geography": 49.4,
       "tradition": 2.5,
+      "nature": 20.3,
+      "geography": 50.6,
       "security": 1.3,
+      "work_agri": 0.0,
       "culture": 2.5,
-      "other": 19.0
+      "landmarks": 0.0,
+      "other": 17.7
     },
     "category_counts": {
       "persons": 4,
-      "nature": 16,
-      "geography": 39,
       "tradition": 2,
+      "nature": 16,
+      "geography": 40,
       "security": 1,
+      "work_agri": 0,
       "culture": 2,
-      "other": 15
+      "landmarks": 0,
+      "other": 14
     },
     "top_category": "geography",
-    "top_category_pct": 49.4,
-    "classified_pct": 81.0
+    "top_category_pct": 50.6,
+    "classified_pct": 82.3
   },
   {
     "code": 1268,
@@ -13682,25 +14302,29 @@
     ],
     "categories": {
       "persons": 0.6,
-      "nature": 36.1,
-      "geography": 23.1,
       "tradition": 3.6,
+      "nature": 37.9,
+      "geography": 23.1,
       "security": 3.6,
-      "culture": 1.8,
-      "other": 31.4
+      "work_agri": 0.6,
+      "culture": 2.4,
+      "landmarks": 0.0,
+      "other": 28.4
     },
     "category_counts": {
       "persons": 1,
-      "nature": 61,
-      "geography": 39,
       "tradition": 6,
+      "nature": 64,
+      "geography": 39,
       "security": 6,
-      "culture": 3,
-      "other": 53
+      "work_agri": 1,
+      "culture": 4,
+      "landmarks": 0,
+      "other": 48
     },
     "top_category": "nature",
-    "top_category_pct": 36.1,
-    "classified_pct": 68.6
+    "top_category_pct": 37.9,
+    "classified_pct": 71.6
   },
   {
     "code": 2530,
@@ -13771,25 +14395,29 @@
     ],
     "categories": {
       "persons": 13.2,
-      "nature": 33.5,
-      "geography": 11.4,
       "tradition": 8.4,
+      "nature": 35.3,
+      "geography": 10.8,
       "security": 2.4,
-      "culture": 11.4,
-      "other": 19.8
+      "work_agri": 0.6,
+      "culture": 10.2,
+      "landmarks": 1.8,
+      "other": 17.4
     },
     "category_counts": {
       "persons": 22,
-      "nature": 56,
-      "geography": 19,
       "tradition": 14,
+      "nature": 59,
+      "geography": 18,
       "security": 4,
-      "culture": 19,
-      "other": 33
+      "work_agri": 1,
+      "culture": 17,
+      "landmarks": 3,
+      "other": 29
     },
     "top_category": "nature",
-    "top_category_pct": 33.5,
-    "classified_pct": 80.2
+    "top_category_pct": 35.3,
+    "classified_pct": 82.6
   },
   {
     "code": 681,
@@ -13860,20 +14488,24 @@
     ],
     "categories": {
       "persons": 36.8,
-      "nature": 15.8,
-      "geography": 11.4,
       "tradition": 13.2,
+      "nature": 16.7,
+      "geography": 10.5,
       "security": 5.3,
-      "culture": 4.4,
+      "work_agri": 0.9,
+      "culture": 2.6,
+      "landmarks": 0.9,
       "other": 13.2
     },
     "category_counts": {
       "persons": 42,
-      "nature": 18,
-      "geography": 13,
       "tradition": 15,
+      "nature": 19,
+      "geography": 12,
       "security": 6,
-      "culture": 5,
+      "work_agri": 1,
+      "culture": 3,
+      "landmarks": 1,
       "other": 15
     },
     "top_category": "persons",
@@ -13949,25 +14581,29 @@
     ],
     "categories": {
       "persons": 37.3,
-      "nature": 15.5,
-      "geography": 8.5,
       "tradition": 9.9,
+      "nature": 16.2,
+      "geography": 7.7,
       "security": 8.5,
+      "work_agri": 0.0,
       "culture": 2.1,
-      "other": 18.3
+      "landmarks": 0.7,
+      "other": 17.6
     },
     "category_counts": {
       "persons": 53,
-      "nature": 22,
-      "geography": 12,
       "tradition": 14,
+      "nature": 23,
+      "geography": 11,
       "security": 12,
+      "work_agri": 0,
       "culture": 3,
-      "other": 26
+      "landmarks": 1,
+      "other": 25
     },
     "top_category": "persons",
     "top_category_pct": 37.3,
-    "classified_pct": 81.7
+    "classified_pct": 82.4
   },
   {
     "code": 2034,
@@ -14038,20 +14674,24 @@
     ],
     "categories": {
       "persons": 17.1,
-      "nature": 41.0,
-      "geography": 10.3,
       "tradition": 9.4,
+      "nature": 41.0,
+      "geography": 6.0,
       "security": 2.6,
-      "culture": 9.4,
+      "work_agri": 6.0,
+      "culture": 4.3,
+      "landmarks": 3.4,
       "other": 10.3
     },
     "category_counts": {
       "persons": 20,
-      "nature": 48,
-      "geography": 12,
       "tradition": 11,
+      "nature": 48,
+      "geography": 7,
       "security": 3,
-      "culture": 11,
+      "work_agri": 7,
+      "culture": 5,
+      "landmarks": 4,
       "other": 12
     },
     "top_category": "nature",
@@ -14127,25 +14767,29 @@
     ],
     "categories": {
       "persons": 24.3,
-      "nature": 37.1,
-      "geography": 9.3,
       "tradition": 3.6,
+      "nature": 37.1,
+      "geography": 7.1,
       "security": 2.9,
+      "work_agri": 0.0,
       "culture": 5.0,
-      "other": 17.9
+      "landmarks": 4.3,
+      "other": 15.7
     },
     "category_counts": {
       "persons": 34,
-      "nature": 52,
-      "geography": 13,
       "tradition": 5,
+      "nature": 52,
+      "geography": 10,
       "security": 4,
+      "work_agri": 0,
       "culture": 7,
-      "other": 25
+      "landmarks": 6,
+      "other": 22
     },
     "top_category": "nature",
     "top_category_pct": 37.1,
-    "classified_pct": 82.1
+    "classified_pct": 84.3
   },
   {
     "code": 565,
@@ -14216,25 +14860,29 @@
     ],
     "categories": {
       "persons": 46.6,
-      "nature": 11.0,
-      "geography": 4.1,
       "tradition": 6.8,
+      "nature": 11.0,
+      "geography": 1.4,
       "security": 6.8,
-      "culture": 9.6,
-      "other": 15.1
+      "work_agri": 4.1,
+      "culture": 8.2,
+      "landmarks": 1.4,
+      "other": 13.7
     },
     "category_counts": {
       "persons": 34,
-      "nature": 8,
-      "geography": 3,
       "tradition": 5,
+      "nature": 8,
+      "geography": 1,
       "security": 5,
-      "culture": 7,
-      "other": 11
+      "work_agri": 3,
+      "culture": 6,
+      "landmarks": 1,
+      "other": 10
     },
     "top_category": "persons",
     "top_category_pct": 46.6,
-    "classified_pct": 84.9
+    "classified_pct": 86.3
   },
   {
     "code": 8700,
@@ -14304,26 +14952,30 @@
       }
     ],
     "categories": {
-      "persons": 31.8,
-      "nature": 15.5,
-      "geography": 10.0,
-      "tradition": 8.8,
+      "persons": 32.1,
+      "tradition": 9.0,
+      "nature": 16.3,
+      "geography": 9.5,
       "security": 7.3,
-      "culture": 10.0,
-      "other": 16.5
+      "work_agri": 2.5,
+      "culture": 7.8,
+      "landmarks": 2.0,
+      "other": 13.5
     },
     "category_counts": {
-      "persons": 127,
-      "nature": 62,
-      "geography": 40,
-      "tradition": 35,
+      "persons": 128,
+      "tradition": 36,
+      "nature": 65,
+      "geography": 38,
       "security": 29,
-      "culture": 40,
-      "other": 66
+      "work_agri": 10,
+      "culture": 31,
+      "landmarks": 8,
+      "other": 54
     },
     "top_category": "persons",
-    "top_category_pct": 31.8,
-    "classified_pct": 83.5
+    "top_category_pct": 32.1,
+    "classified_pct": 86.5
   },
   {
     "code": 26,
@@ -14394,25 +15046,29 @@
     ],
     "categories": {
       "persons": 4.7,
-      "nature": 40.7,
-      "geography": 14.0,
       "tradition": 1.2,
+      "nature": 40.7,
+      "geography": 9.3,
       "security": 1.2,
-      "culture": 17.4,
-      "other": 20.9
+      "work_agri": 2.3,
+      "culture": 15.1,
+      "landmarks": 7.0,
+      "other": 18.6
     },
     "category_counts": {
       "persons": 4,
-      "nature": 35,
-      "geography": 12,
       "tradition": 1,
+      "nature": 35,
+      "geography": 8,
       "security": 1,
-      "culture": 15,
-      "other": 18
+      "work_agri": 2,
+      "culture": 13,
+      "landmarks": 6,
+      "other": 16
     },
     "top_category": "nature",
     "top_category_pct": 40.7,
-    "classified_pct": 79.1
+    "classified_pct": 81.4
   },
   {
     "code": 240,
@@ -14483,25 +15139,29 @@
     ],
     "categories": {
       "persons": 1.5,
+      "tradition": 0.8,
       "nature": 39.1,
       "geography": 29.3,
-      "tradition": 0.8,
       "security": 1.5,
-      "culture": 8.3,
-      "other": 19.5
+      "work_agri": 1.5,
+      "culture": 6.8,
+      "landmarks": 4.5,
+      "other": 15.0
     },
     "category_counts": {
       "persons": 2,
+      "tradition": 1,
       "nature": 52,
       "geography": 39,
-      "tradition": 1,
       "security": 2,
-      "culture": 11,
-      "other": 26
+      "work_agri": 2,
+      "culture": 9,
+      "landmarks": 6,
+      "other": 20
     },
     "top_category": "nature",
     "top_category_pct": 39.1,
-    "classified_pct": 80.5
+    "classified_pct": 85.0
   },
   {
     "code": 46,
@@ -14572,25 +15232,29 @@
     ],
     "categories": {
       "persons": 6.1,
-      "nature": 50.0,
-      "geography": 6.1,
       "tradition": 3.0,
+      "nature": 50.0,
+      "geography": 7.6,
       "security": 9.1,
-      "culture": 6.1,
-      "other": 19.7
+      "work_agri": 4.5,
+      "culture": 3.0,
+      "landmarks": 3.0,
+      "other": 13.6
     },
     "category_counts": {
       "persons": 4,
-      "nature": 33,
-      "geography": 4,
       "tradition": 2,
+      "nature": 33,
+      "geography": 5,
       "security": 6,
-      "culture": 4,
-      "other": 13
+      "work_agri": 3,
+      "culture": 2,
+      "landmarks": 2,
+      "other": 9
     },
     "top_category": "nature",
     "top_category_pct": 50.0,
-    "classified_pct": 80.3
+    "classified_pct": 86.4
   },
   {
     "code": 166,
@@ -14661,25 +15325,29 @@
     ],
     "categories": {
       "persons": 9.1,
-      "nature": 24.6,
-      "geography": 14.3,
       "tradition": 11.9,
+      "nature": 25.0,
+      "geography": 13.5,
       "security": 7.9,
-      "culture": 9.9,
-      "other": 22.2
+      "work_agri": 4.8,
+      "culture": 6.7,
+      "landmarks": 0.8,
+      "other": 20.2
     },
     "category_counts": {
       "persons": 23,
-      "nature": 62,
-      "geography": 36,
       "tradition": 30,
+      "nature": 63,
+      "geography": 34,
       "security": 20,
-      "culture": 25,
-      "other": 56
+      "work_agri": 12,
+      "culture": 17,
+      "landmarks": 2,
+      "other": 51
     },
     "top_category": "nature",
-    "top_category_pct": 24.6,
-    "classified_pct": 77.8
+    "top_category_pct": 25.0,
+    "classified_pct": 79.8
   },
   {
     "code": 874,
@@ -14750,25 +15418,29 @@
     ],
     "categories": {
       "persons": 13.8,
-      "nature": 31.7,
-      "geography": 17.4,
       "tradition": 2.2,
+      "nature": 32.1,
+      "geography": 17.0,
       "security": 7.6,
-      "culture": 12.5,
-      "other": 14.7
+      "work_agri": 5.8,
+      "culture": 6.7,
+      "landmarks": 1.8,
+      "other": 12.9
     },
     "category_counts": {
       "persons": 31,
-      "nature": 71,
-      "geography": 39,
       "tradition": 5,
+      "nature": 72,
+      "geography": 38,
       "security": 17,
-      "culture": 28,
-      "other": 33
+      "work_agri": 13,
+      "culture": 15,
+      "landmarks": 4,
+      "other": 29
     },
     "top_category": "nature",
-    "top_category_pct": 31.7,
-    "classified_pct": 85.3
+    "top_category_pct": 32.1,
+    "classified_pct": 87.1
   },
   {
     "code": 1139,
@@ -14839,25 +15511,29 @@
     ],
     "categories": {
       "persons": 2.0,
-      "nature": 33.3,
-      "geography": 20.3,
-      "tradition": 0.4,
+      "tradition": 0.8,
+      "nature": 34.1,
+      "geography": 18.7,
       "security": 8.9,
-      "culture": 16.3,
-      "other": 18.7
+      "work_agri": 10.6,
+      "culture": 8.1,
+      "landmarks": 1.6,
+      "other": 15.0
     },
     "category_counts": {
       "persons": 5,
-      "nature": 82,
-      "geography": 50,
-      "tradition": 1,
+      "tradition": 2,
+      "nature": 84,
+      "geography": 46,
       "security": 22,
-      "culture": 40,
-      "other": 46
+      "work_agri": 26,
+      "culture": 20,
+      "landmarks": 4,
+      "other": 37
     },
     "top_category": "nature",
-    "top_category_pct": 33.3,
-    "classified_pct": 81.3
+    "top_category_pct": 34.1,
+    "classified_pct": 85.0
   },
   {
     "code": 2660,
@@ -14928,25 +15604,29 @@
     ],
     "categories": {
       "persons": 5.6,
-      "nature": 40.3,
-      "geography": 15.7,
       "tradition": 5.6,
+      "nature": 41.0,
+      "geography": 14.6,
       "security": 5.6,
-      "culture": 9.0,
-      "other": 18.3
+      "work_agri": 5.6,
+      "culture": 4.9,
+      "landmarks": 0.7,
+      "other": 16.4
     },
     "category_counts": {
       "persons": 15,
-      "nature": 108,
-      "geography": 42,
       "tradition": 15,
+      "nature": 110,
+      "geography": 39,
       "security": 15,
-      "culture": 24,
-      "other": 49
+      "work_agri": 15,
+      "culture": 13,
+      "landmarks": 2,
+      "other": 44
     },
     "top_category": "nature",
-    "top_category_pct": 40.3,
-    "classified_pct": 81.7
+    "top_category_pct": 41.0,
+    "classified_pct": 83.6
   },
   {
     "code": 1015,
@@ -15017,25 +15697,29 @@
     ],
     "categories": {
       "persons": 3.0,
-      "nature": 35.5,
-      "geography": 13.6,
       "tradition": 4.7,
+      "nature": 35.5,
+      "geography": 11.8,
       "security": 7.1,
-      "culture": 14.8,
-      "other": 21.3
+      "work_agri": 0.0,
+      "culture": 15.4,
+      "landmarks": 1.8,
+      "other": 20.7
     },
     "category_counts": {
       "persons": 5,
-      "nature": 60,
-      "geography": 23,
       "tradition": 8,
+      "nature": 60,
+      "geography": 20,
       "security": 12,
-      "culture": 25,
-      "other": 36
+      "work_agri": 0,
+      "culture": 26,
+      "landmarks": 3,
+      "other": 35
     },
     "top_category": "nature",
     "top_category_pct": 35.5,
-    "classified_pct": 78.7
+    "classified_pct": 79.3
   },
   {
     "code": 168,
@@ -15106,25 +15790,29 @@
     ],
     "categories": {
       "persons": 12.6,
-      "nature": 27.4,
-      "geography": 23.7,
       "tradition": 5.8,
+      "nature": 27.4,
+      "geography": 24.2,
       "security": 6.3,
-      "culture": 10.5,
-      "other": 13.7
+      "work_agri": 1.6,
+      "culture": 8.9,
+      "landmarks": 2.6,
+      "other": 10.5
     },
     "category_counts": {
       "persons": 24,
-      "nature": 52,
-      "geography": 45,
       "tradition": 11,
+      "nature": 52,
+      "geography": 46,
       "security": 12,
-      "culture": 20,
-      "other": 26
+      "work_agri": 3,
+      "culture": 17,
+      "landmarks": 5,
+      "other": 20
     },
     "top_category": "nature",
     "top_category_pct": 27.4,
-    "classified_pct": 86.3
+    "classified_pct": 89.5
   },
   {
     "code": 9500,
@@ -15195,25 +15883,29 @@
     ],
     "categories": {
       "persons": 22.6,
-      "nature": 31.2,
-      "geography": 13.4,
       "tradition": 8.1,
+      "nature": 31.2,
+      "geography": 12.9,
       "security": 7.5,
-      "culture": 5.4,
-      "other": 11.8
+      "work_agri": 2.7,
+      "culture": 4.3,
+      "landmarks": 1.1,
+      "other": 9.7
     },
     "category_counts": {
       "persons": 42,
-      "nature": 58,
-      "geography": 25,
       "tradition": 15,
+      "nature": 58,
+      "geography": 24,
       "security": 14,
-      "culture": 10,
-      "other": 22
+      "work_agri": 5,
+      "culture": 8,
+      "landmarks": 2,
+      "other": 18
     },
     "top_category": "nature",
     "top_category_pct": 31.2,
-    "classified_pct": 88.2
+    "classified_pct": 90.3
   },
   {
     "code": 182,
@@ -15284,25 +15976,29 @@
     ],
     "categories": {
       "persons": 0.4,
-      "nature": 47.3,
-      "geography": 12.1,
       "tradition": 2.2,
+      "nature": 48.7,
+      "geography": 12.9,
       "security": 5.8,
-      "culture": 8.0,
-      "other": 24.1
+      "work_agri": 1.8,
+      "culture": 7.6,
+      "landmarks": 0.9,
+      "other": 19.6
     },
     "category_counts": {
       "persons": 1,
-      "nature": 106,
-      "geography": 27,
       "tradition": 5,
+      "nature": 109,
+      "geography": 29,
       "security": 13,
-      "culture": 18,
-      "other": 54
+      "work_agri": 4,
+      "culture": 17,
+      "landmarks": 2,
+      "other": 44
     },
     "top_category": "nature",
-    "top_category_pct": 47.3,
-    "classified_pct": 75.9
+    "top_category_pct": 48.7,
+    "classified_pct": 80.4
   },
   {
     "code": 154,
@@ -15373,25 +16069,29 @@
     ],
     "categories": {
       "persons": 1.5,
+      "tradition": 2.2,
       "nature": 44.4,
       "geography": 25.9,
-      "tradition": 2.2,
       "security": 0.7,
-      "culture": 14.8,
-      "other": 10.4
+      "work_agri": 2.2,
+      "culture": 13.3,
+      "landmarks": 0.7,
+      "other": 8.9
     },
     "category_counts": {
       "persons": 2,
+      "tradition": 3,
       "nature": 60,
       "geography": 35,
-      "tradition": 3,
       "security": 1,
-      "culture": 20,
-      "other": 14
+      "work_agri": 3,
+      "culture": 18,
+      "landmarks": 1,
+      "other": 12
     },
     "top_category": "nature",
     "top_category_pct": 44.4,
-    "classified_pct": 89.6
+    "classified_pct": 91.1
   },
   {
     "code": 1247,
@@ -15461,20 +16161,24 @@
     ],
     "categories": {
       "persons": 0.0,
+      "tradition": 1.6,
       "nature": 44.4,
       "geography": 7.9,
-      "tradition": 1.6,
       "security": 0.0,
+      "work_agri": 0.0,
       "culture": 25.4,
+      "landmarks": 0.0,
       "other": 20.6
     },
     "category_counts": {
       "persons": 0,
+      "tradition": 1,
       "nature": 28,
       "geography": 5,
-      "tradition": 1,
       "security": 0,
+      "work_agri": 0,
       "culture": 16,
+      "landmarks": 0,
       "other": 13
     },
     "top_category": "nature",
@@ -15547,25 +16251,29 @@
     ],
     "categories": {
       "persons": 14.1,
-      "nature": 57.7,
-      "geography": 5.6,
       "tradition": 4.2,
+      "nature": 59.2,
+      "geography": 5.6,
       "security": 1.4,
+      "work_agri": 0.0,
       "culture": 0.0,
-      "other": 16.9
+      "landmarks": 0.0,
+      "other": 15.5
     },
     "category_counts": {
       "persons": 10,
-      "nature": 41,
-      "geography": 4,
       "tradition": 3,
+      "nature": 42,
+      "geography": 4,
       "security": 1,
+      "work_agri": 0,
       "culture": 0,
-      "other": 12
+      "landmarks": 0,
+      "other": 11
     },
     "top_category": "nature",
-    "top_category_pct": 57.7,
-    "classified_pct": 83.1
+    "top_category_pct": 59.2,
+    "classified_pct": 84.5
   },
   {
     "code": 3570,
@@ -15634,25 +16342,29 @@
     ],
     "categories": {
       "persons": 2.6,
+      "tradition": 8.6,
       "nature": 23.3,
       "geography": 25.9,
-      "tradition": 8.6,
       "security": 9.5,
-      "culture": 14.7,
-      "other": 15.5
+      "work_agri": 4.3,
+      "culture": 10.3,
+      "landmarks": 2.6,
+      "other": 12.9
     },
     "category_counts": {
       "persons": 3,
+      "tradition": 10,
       "nature": 27,
       "geography": 30,
-      "tradition": 10,
       "security": 11,
-      "culture": 17,
-      "other": 18
+      "work_agri": 5,
+      "culture": 12,
+      "landmarks": 3,
+      "other": 15
     },
     "top_category": "geography",
     "top_category_pct": 25.9,
-    "classified_pct": 84.5
+    "classified_pct": 87.1
   },
   {
     "code": 666,
@@ -15723,25 +16435,29 @@
     ],
     "categories": {
       "persons": 0.7,
-      "nature": 69.8,
-      "geography": 10.1,
       "tradition": 0.0,
+      "nature": 71.1,
+      "geography": 10.1,
       "security": 2.7,
-      "culture": 2.0,
-      "other": 14.8
+      "work_agri": 2.0,
+      "culture": 0.0,
+      "landmarks": 0.7,
+      "other": 12.8
     },
     "category_counts": {
       "persons": 1,
-      "nature": 104,
-      "geography": 15,
       "tradition": 0,
+      "nature": 106,
+      "geography": 15,
       "security": 4,
-      "culture": 3,
-      "other": 22
+      "work_agri": 3,
+      "culture": 0,
+      "landmarks": 1,
+      "other": 19
     },
     "top_category": "nature",
-    "top_category_pct": 69.8,
-    "classified_pct": 85.2
+    "top_category_pct": 71.1,
+    "classified_pct": 87.2
   },
   {
     "code": 1304,
@@ -15810,25 +16526,29 @@
     ],
     "categories": {
       "persons": 0.7,
-      "nature": 50.0,
-      "geography": 15.0,
       "tradition": 2.1,
+      "nature": 50.7,
+      "geography": 15.0,
       "security": 2.1,
-      "culture": 10.7,
-      "other": 19.3
+      "work_agri": 2.1,
+      "culture": 9.3,
+      "landmarks": 0.0,
+      "other": 17.9
     },
     "category_counts": {
       "persons": 1,
-      "nature": 70,
-      "geography": 21,
       "tradition": 3,
+      "nature": 71,
+      "geography": 21,
       "security": 3,
-      "culture": 15,
-      "other": 27
+      "work_agri": 3,
+      "culture": 13,
+      "landmarks": 0,
+      "other": 25
     },
     "top_category": "nature",
-    "top_category_pct": 50.0,
-    "classified_pct": 80.7
+    "top_category_pct": 50.7,
+    "classified_pct": 82.1
   },
   {
     "code": 9600,
@@ -15899,20 +16619,24 @@
     ],
     "categories": {
       "persons": 28.1,
-      "nature": 23.6,
-      "geography": 14.6,
       "tradition": 12.9,
+      "nature": 23.6,
+      "geography": 12.4,
       "security": 6.7,
+      "work_agri": 0.0,
       "culture": 4.5,
+      "landmarks": 2.2,
       "other": 9.6
     },
     "category_counts": {
       "persons": 50,
-      "nature": 42,
-      "geography": 26,
       "tradition": 23,
+      "nature": 42,
+      "geography": 22,
       "security": 12,
+      "work_agri": 0,
       "culture": 8,
+      "landmarks": 4,
       "other": 17
     },
     "top_category": "persons",
@@ -15988,25 +16712,29 @@
     ],
     "categories": {
       "persons": 6.3,
-      "nature": 49.6,
-      "geography": 4.7,
       "tradition": 0.8,
+      "nature": 49.6,
+      "geography": 5.5,
       "security": 9.4,
-      "culture": 16.5,
-      "other": 12.6
+      "work_agri": 3.9,
+      "culture": 14.2,
+      "landmarks": 0.8,
+      "other": 9.4
     },
     "category_counts": {
       "persons": 8,
-      "nature": 63,
-      "geography": 6,
       "tradition": 1,
+      "nature": 63,
+      "geography": 7,
       "security": 12,
-      "culture": 21,
-      "other": 16
+      "work_agri": 5,
+      "culture": 18,
+      "landmarks": 1,
+      "other": 12
     },
     "top_category": "nature",
     "top_category_pct": 49.6,
-    "classified_pct": 87.4
+    "classified_pct": 90.6
   },
   {
     "code": 65,
@@ -16076,25 +16804,29 @@
     ],
     "categories": {
       "persons": 0.0,
-      "nature": 76.7,
-      "geography": 8.3,
       "tradition": 0.0,
+      "nature": 76.7,
+      "geography": 10.0,
       "security": 1.7,
+      "work_agri": 0.0,
       "culture": 3.3,
-      "other": 10.0
+      "landmarks": 0.0,
+      "other": 8.3
     },
     "category_counts": {
       "persons": 0,
-      "nature": 46,
-      "geography": 5,
       "tradition": 0,
+      "nature": 46,
+      "geography": 6,
       "security": 1,
+      "work_agri": 0,
       "culture": 2,
-      "other": 6
+      "landmarks": 0,
+      "other": 5
     },
     "top_category": "nature",
     "top_category_pct": 76.7,
-    "classified_pct": 90.0
+    "classified_pct": 91.7
   },
   {
     "code": 171,
@@ -16165,20 +16897,24 @@
     ],
     "categories": {
       "persons": 4.1,
+      "tradition": 2.1,
       "nature": 59.8,
       "geography": 12.4,
-      "tradition": 2.1,
       "security": 3.1,
+      "work_agri": 0.0,
       "culture": 7.2,
+      "landmarks": 0.0,
       "other": 11.3
     },
     "category_counts": {
       "persons": 4,
+      "tradition": 2,
       "nature": 58,
       "geography": 12,
-      "tradition": 2,
       "security": 3,
+      "work_agri": 0,
       "culture": 7,
+      "landmarks": 0,
       "other": 11
     },
     "top_category": "nature",
@@ -16251,25 +16987,29 @@
     ],
     "categories": {
       "persons": 0.0,
-      "nature": 82.5,
-      "geography": 2.9,
       "tradition": 0.0,
+      "nature": 82.5,
+      "geography": 1.0,
       "security": 2.9,
-      "culture": 1.0,
-      "other": 10.7
+      "work_agri": 1.9,
+      "culture": 0.0,
+      "landmarks": 3.9,
+      "other": 7.8
     },
     "category_counts": {
       "persons": 0,
-      "nature": 85,
-      "geography": 3,
       "tradition": 0,
+      "nature": 85,
+      "geography": 1,
       "security": 3,
-      "culture": 1,
-      "other": 11
+      "work_agri": 2,
+      "culture": 0,
+      "landmarks": 4,
+      "other": 8
     },
     "top_category": "nature",
     "top_category_pct": 82.5,
-    "classified_pct": 89.3
+    "classified_pct": 92.2
   },
   {
     "code": 3750,
@@ -16335,24 +17075,28 @@
     ],
     "categories": {
       "persons": 2.5,
-      "nature": 38.3,
-      "geography": 33.3,
       "tradition": 4.9,
+      "nature": 39.5,
+      "geography": 32.1,
       "security": 1.2,
-      "culture": 11.1,
+      "work_agri": 1.2,
+      "culture": 8.6,
+      "landmarks": 1.2,
       "other": 8.6
     },
     "category_counts": {
       "persons": 2,
-      "nature": 31,
-      "geography": 27,
       "tradition": 4,
+      "nature": 32,
+      "geography": 26,
       "security": 1,
-      "culture": 9,
+      "work_agri": 1,
+      "culture": 7,
+      "landmarks": 1,
       "other": 7
     },
     "top_category": "nature",
-    "top_category_pct": 38.3,
+    "top_category_pct": 39.5,
     "classified_pct": 91.4
   },
   {
@@ -16415,25 +17159,29 @@
     ],
     "categories": {
       "persons": 1.8,
-      "nature": 64.3,
-      "geography": 5.4,
       "tradition": 0.0,
+      "nature": 66.1,
+      "geography": 8.9,
       "security": 5.4,
-      "culture": 10.7,
-      "other": 12.5
+      "work_agri": 7.1,
+      "culture": 3.6,
+      "landmarks": 0.0,
+      "other": 7.1
     },
     "category_counts": {
       "persons": 1,
-      "nature": 36,
-      "geography": 3,
       "tradition": 0,
+      "nature": 37,
+      "geography": 5,
       "security": 3,
-      "culture": 6,
-      "other": 7
+      "work_agri": 4,
+      "culture": 2,
+      "landmarks": 0,
+      "other": 4
     },
     "top_category": "nature",
-    "top_category_pct": 64.3,
-    "classified_pct": 87.5
+    "top_category_pct": 66.1,
+    "classified_pct": 92.9
   },
   {
     "code": 1113,
@@ -16497,25 +17245,29 @@
     ],
     "categories": {
       "persons": 0.0,
-      "nature": 78.9,
-      "geography": 3.9,
       "tradition": 0.0,
+      "nature": 81.6,
+      "geography": 3.9,
       "security": 2.6,
+      "work_agri": 0.0,
       "culture": 0.0,
-      "other": 14.5
+      "landmarks": 0.0,
+      "other": 11.8
     },
     "category_counts": {
       "persons": 0,
-      "nature": 60,
-      "geography": 3,
       "tradition": 0,
+      "nature": 62,
+      "geography": 3,
       "security": 2,
+      "work_agri": 0,
       "culture": 0,
-      "other": 11
+      "landmarks": 0,
+      "other": 9
     },
     "top_category": "nature",
-    "top_category_pct": 78.9,
-    "classified_pct": 85.5
+    "top_category_pct": 81.6,
+    "classified_pct": 88.2
   },
   {
     "code": 3769,
@@ -16577,25 +17329,29 @@
     ],
     "categories": {
       "persons": 0.0,
-      "nature": 56.2,
-      "geography": 9.4,
       "tradition": 0.0,
+      "nature": 56.2,
+      "geography": 12.5,
       "security": 9.4,
+      "work_agri": 3.1,
       "culture": 6.2,
-      "other": 18.8
+      "landmarks": 0.0,
+      "other": 12.5
     },
     "category_counts": {
       "persons": 0,
-      "nature": 18,
-      "geography": 3,
       "tradition": 0,
+      "nature": 18,
+      "geography": 4,
       "security": 3,
+      "work_agri": 1,
       "culture": 2,
-      "other": 6
+      "landmarks": 0,
+      "other": 4
     },
     "top_category": "nature",
     "top_category_pct": 56.2,
-    "classified_pct": 81.2
+    "classified_pct": 87.5
   },
   {
     "code": 466,
@@ -16660,25 +17416,29 @@
     ],
     "categories": {
       "persons": 12.1,
-      "nature": 43.1,
-      "geography": 19.0,
       "tradition": 6.9,
+      "nature": 44.8,
+      "geography": 17.2,
       "security": 5.2,
+      "work_agri": 0.0,
       "culture": 5.2,
-      "other": 8.6
+      "landmarks": 1.7,
+      "other": 6.9
     },
     "category_counts": {
       "persons": 7,
-      "nature": 25,
-      "geography": 11,
       "tradition": 4,
+      "nature": 26,
+      "geography": 10,
       "security": 3,
+      "work_agri": 0,
       "culture": 3,
-      "other": 5
+      "landmarks": 1,
+      "other": 4
     },
     "top_category": "nature",
-    "top_category_pct": 43.1,
-    "classified_pct": 91.4
+    "top_category_pct": 44.8,
+    "classified_pct": 93.1
   },
   {
     "code": 29,
@@ -16740,25 +17500,29 @@
     ],
     "categories": {
       "persons": 0.0,
-      "nature": 59.1,
-      "geography": 9.1,
       "tradition": 0.0,
+      "nature": 59.1,
+      "geography": 13.6,
       "security": 0.0,
-      "culture": 13.6,
-      "other": 18.2
+      "work_agri": 4.5,
+      "culture": 9.1,
+      "landmarks": 4.5,
+      "other": 9.1
     },
     "category_counts": {
       "persons": 0,
-      "nature": 13,
-      "geography": 2,
       "tradition": 0,
+      "nature": 13,
+      "geography": 3,
       "security": 0,
-      "culture": 3,
-      "other": 4
+      "work_agri": 1,
+      "culture": 2,
+      "landmarks": 1,
+      "other": 2
     },
     "top_category": "nature",
     "top_category_pct": 59.1,
-    "classified_pct": 81.8
+    "classified_pct": 90.9
   },
   {
     "code": 3760,
@@ -16820,20 +17584,24 @@
     ],
     "categories": {
       "persons": 0.0,
+      "tradition": 1.0,
       "nature": 63.7,
       "geography": 20.6,
-      "tradition": 1.0,
       "security": 2.9,
+      "work_agri": 0.0,
       "culture": 2.9,
+      "landmarks": 0.0,
       "other": 8.8
     },
     "category_counts": {
       "persons": 0,
+      "tradition": 1,
       "nature": 65,
       "geography": 21,
-      "tradition": 1,
       "security": 3,
+      "work_agri": 0,
       "culture": 3,
+      "landmarks": 0,
       "other": 9
     },
     "top_category": "nature",
@@ -16902,25 +17670,29 @@
     ],
     "categories": {
       "persons": 1.1,
-      "nature": 57.3,
-      "geography": 18.0,
       "tradition": 0.0,
+      "nature": 58.4,
+      "geography": 19.1,
       "security": 2.2,
+      "work_agri": 0.0,
       "culture": 10.1,
-      "other": 11.2
+      "landmarks": 0.0,
+      "other": 9.0
     },
     "category_counts": {
       "persons": 1,
-      "nature": 51,
-      "geography": 16,
       "tradition": 0,
+      "nature": 52,
+      "geography": 17,
       "security": 2,
+      "work_agri": 0,
       "culture": 9,
-      "other": 10
+      "landmarks": 0,
+      "other": 8
     },
     "top_category": "nature",
-    "top_category_pct": 57.3,
-    "classified_pct": 88.8
+    "top_category_pct": 58.4,
+    "classified_pct": 91.0
   },
   {
     "code": 41,
@@ -16982,20 +17754,24 @@
     ],
     "categories": {
       "persons": 0.0,
+      "tradition": 4.3,
       "nature": 84.8,
       "geography": 2.2,
-      "tradition": 4.3,
       "security": 4.3,
+      "work_agri": 0.0,
       "culture": 0.0,
+      "landmarks": 0.0,
       "other": 4.3
     },
     "category_counts": {
       "persons": 0,
+      "tradition": 2,
       "nature": 39,
       "geography": 1,
-      "tradition": 2,
       "security": 2,
+      "work_agri": 0,
       "culture": 0,
+      "landmarks": 0,
       "other": 2
     },
     "top_category": "nature",

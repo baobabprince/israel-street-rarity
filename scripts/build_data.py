@@ -30,6 +30,8 @@ from categories import (  # noqa: E402
     CATEGORY_ORDER,
     build_categories_meta,
     build_classifier_context,
+    classify_street,
+    compute_street_index_categories,
     enrich_local_outputs,
     summarize_city_streets,
 )
@@ -271,6 +273,8 @@ def main(argv: list[str] | None = None) -> None:
         .to_dict()
     )
 
+    cat_ctx = build_classifier_context(aliases)
+
     # Top 25 most widespread street names in Israel
     top_shared_df = (
         df_dedup.groupby("norm")
@@ -286,6 +290,7 @@ def main(argv: list[str] | None = None) -> None:
             "weight_log": round(float(1.0 / np.log2(1 + int(r["n"]))), 3),
             "weight_sqrt": round(float(1.0 / np.sqrt(int(r["n"]))), 3),
             "weight_norm_idf": round(float(norm_idf_weight(int(r["n"]), corpus_localities)), 3),
+            "category": classify_street(str(r["norm"]), False, cat_ctx),
         }
         for _, r in top_shared_df.iterrows()
     ]
@@ -316,6 +321,7 @@ def main(argv: list[str] | None = None) -> None:
             "weight_sqrt": round(float(1.0 / np.sqrt(n)), 3),
             "weight_norm_idf": round(float(norm_idf_weight(n, corpus_localities)), 3),
             "unique": n == 1,
+            "category": classify_street(str(row["norm"]), False, cat_ctx),
         })
     random.Random(42).shuffle(examples)
     (OUT / "examples.json").write_text(json.dumps(examples, ensure_ascii=False, indent=2), encoding="utf-8")
@@ -390,7 +396,6 @@ def main(argv: list[str] | None = None) -> None:
     places_dropped = places_before_min - len(places)
     print(f"places status filter={places_before_min}, after min {MIN_STREETS} streets={len(places)} (dropped {places_dropped})")
 
-    cat_ctx = build_classifier_context(aliases)
     city_streets_map: dict[int, list[str]] = {
         int(code): [str(x) for x in grp["norm"].tolist()]
         for code, grp in df_dedup.groupby("סמל_ישוב")
@@ -478,6 +483,16 @@ def main(argv: list[str] | None = None) -> None:
     street_index = build_street_index(
         df, loc_meta, {x["code"] for x in out}, corpus_localities, updated_at
     )
+    arab_codes = {int(x["code"]) for x in out if x.get("is_arab")}
+    cat_order, st_cat = compute_street_index_categories(street_index, arab_codes, cat_ctx)
+    street_index["cat_order"] = cat_order
+    street_index["st_cat"] = st_cat
+    norm_to_cat = {str(row[0]): cat_order[ci] for row, ci in zip(street_index["st"], st_cat)}
+    for item in top_shared:
+        item["category"] = norm_to_cat.get(item["name"], item["category"])
+    for ex in examples:
+        ex["category"] = norm_to_cat.get(ex["name"], ex["category"])
+    (OUT / "examples.json").write_text(json.dumps(examples, ensure_ascii=False, indent=2), encoding="utf-8")
     (OUT / "streets.json").write_text(
         json.dumps(street_index, ensure_ascii=False, separators=(",", ":")), encoding="utf-8"
     )
@@ -507,7 +522,7 @@ def main(argv: list[str] | None = None) -> None:
         "sector_source": "CBS official דת יישוב (1=יהודי, 2=ערבי כולל דרוזים וצ׳רקסים, 4=מעורב)",
         "normalize_mode": "structural + parenthetical name rejoin + dedup per city + reversed person names + cleaned mazal_aliases + definite-article variant merge (הX↔X, only when both spellings occur — no blind ה strip)",
         "top_shared": top_shared,
-        "categories": build_categories_meta(out),
+        "categories": build_categories_meta(out, cat_ctx),
     }
     (OUT / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"Wrote {len(out)} places", Counter(x["kind"] for x in out), "sectors:", sector_counts)
