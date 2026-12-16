@@ -19,8 +19,11 @@ pytest
 
 ## מבנה הפרויקט
 - `scripts/normalize.py` — לוגיקת ניקוי מבני, איחוד שמות אישים הפוכים, איחוד צורות הידוע (הX ↔ X כששתי הכתיבות קיימות במאגר), וסיווג מגזרי לפי הלמ״ס
-- `scripts/categories.py` — סיווג שמות הרחובות המנורמלים (בעברית ובערבית) ל־7 קטגוריות נושאיות, חישוב אחוזים לכל יישוב וריכוז מדדים ארציים/מגזריים
+- `scripts/categories.py` — סיווג שמות הרחובות המנורמלים (בעברית ובערבית) ל־9 קטגוריות נושאיות על בסיס טבלת הסיווג של Google Gemini Decision 2 (`data/street_categories.json`) עם גיבוי כללים דטרמיניסטי, חישוב אחוזים לכל יישוב, תיוג רחובות בודדים ב־`streets.json` ו־`examples.json`, וריכוז מדדים ארציים/מגזריים
+- `scripts/classify_streets_gemini.py` — סיווג סמנטי אצוותי של כל שמות הרחובות הייחודיים באמצעות **Google Gemini Decision 2** (`POST https://generativelanguage.googleapis.com/v1beta/decisions`, מודל `gemini-decision-2`) עם שמירה מצטברת ב־`data/street_categories.json`
+- `scripts/explore_categories.py` — כלי CLI לחקירה, סינון, בדיקת שמות גבוליים (`--audit`), דירוג יישובים לפי קטגוריה (`--leaders`) וייצוא CSV של כלל סיווגי הרחובות
 - `scripts/build_data.py` — הורדת נתונים, נרמול, הסרת כפילויות וחישוב מדדי נדירות וקטגוריות (הרצה מקומית ללא רשת: `python scripts/build_data.py --categories-only`)
+- `.github/workflows/classify-streets.yml` — Action ייעודי להרצת סיווג הרחובות ב־Gemini Decision 2 באמצעות `GEMINI_API_KEY` מתוך GitHub Secrets ועדכון כל קובצי הנתונים
 - `scripts/beta_diversity.py` — חישוב **שונות ביטא (Beta Diversity)**: מטריצות מרחקים בין כל זוג יישובים (ובין כל זוג מחוזות) — Jaccard, Sørensen–Dice, Cosine על ווקטורי Norm-IDF, ופירוק Baselga (2010) לתחלופה (Turnover, β_sim) מול קינון (Nestedness, β_sne). פלט: `beta_diversity.json` (+ ‏`beta_dashboard.json` עם `--dashboard` — נתוני MDS/פרופילים לדשבורד)
 - `scripts/build_mazal_aliases.py` — בניית מפת כינויים מבוקרת ישירות מרשומות מז״ל (MARC21 XML ב־`iiif.nli.org.il/IIIFv21/marc/authority/{J9U}`) + Wikidata `P8189` + VIAF `J9U` + הרחבת נרדפות ב־NLI API (`NLI_API_KEY`) + עקיפות ידניות
 - `data/mazal_aliases.json` — מפת כינויים מבוקרת ומנורמלת

@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
 """Unified Hebrew & Arabic street-name semantic category classifier and city aggregator.
 
-Pure Python stdlib + :mod:`normalize` (no heavy scientific dependencies), so the
-annual GitHub Actions data-refresh workflow works out of the box with ``requirements.txt``.
+Uses precomputed Google Gemini Decision 2 (``gemini-decision-2``) classifications from
+``data/street_categories.json`` when available, with a pure-Python Hebrew & Arabic
+rule-based fallback (no heavy scientific dependencies) so local offline runs, tests,
+and GitHub Actions refreshes always work cleanly.
 """
 from __future__ import annotations
 
@@ -14,53 +16,81 @@ from typing import Any, Iterable
 
 from normalize import build_given_names, load_aliases
 
+# CVD-validated 8-hue dark-theme ordering (all adjacent pairs ΔE ≥ 10.1 CVD / ≥ 21.1 normal on #0f1724 & #131c2b)
 CATEGORY_ORDER: tuple[str, ...] = (
     "persons",
-    "nature",
     "geography",
+    "landmarks",
+    "work_agri",
+    "culture",
+    "nature",
     "tradition",
     "security",
-    "culture",
     "other",
 )
 NAMED_CATEGORIES: tuple[str, ...] = (
     "persons",
-    "nature",
     "geography",
+    "landmarks",
+    "work_agri",
+    "culture",
+    "nature",
     "tradition",
     "security",
-    "culture",
 )
 
 CATEGORY_LABELS: dict[str, str] = {
     "persons": "אישים",
-    "nature": "טבע וצומח",
-    "geography": "גאוגרפיה ומקומות",
     "tradition": "דת ומסורת",
-    "security": "ביטחון ומחתרות",
-    "culture": "ערכים ותרבות",
+    "nature": "טבע, צומח וחי",
+    "geography": "גאוגרפיה ומקומות",
+    "security": "ביטחון, צבא ומאבק",
+    "work_agri": "עבודה, חקלאות ומלאכה",
+    "culture": "ערכים, תרבות ואמנות",
+    "landmarks": "שכונות, מוסדות ומרחב מקומי",
+    "other": "אחר",
+}
+
+CATEGORY_SHORT_LABELS: dict[str, str] = {
+    "persons": "אישים",
+    "tradition": "דת ומסורת",
+    "nature": "טבע וחי",
+    "geography": "גאוגרפיה",
+    "security": "ביטחון",
+    "work_agri": "עבודה וחקלאות",
+    "culture": "תרבות וערכים",
+    "landmarks": "מרחב ומוסדות",
     "other": "אחר",
 }
 
 CATEGORY_DESCRIPTIONS: dict[str, str] = {
-    "persons": "אנשי ציבור, תרבות, מדע, ספרות והיסטוריה",
-    "nature": "עצים, פרחים, צמחייה ובעלי חיים",
-    "geography": "חבלי ארץ, נחלים, הרים, יישובים ומקומות",
-    "tradition": "רבנים, נביאים, כתבי קודש ומורשת דתית",
-    "security": "צה״ל, מחתרות, מבצעים, חטיבות וזיכרון",
-    "culture": "ערכים, מלאכות, אבני חן, חודשים, אמנות ותרבות",
-    "other": "שמות שלא שויכו אוטומטית לאחת הקטגוריות",
+    "persons": "אנשי ציבור, תרבות, מדע, ספרות והיסטוריה (חילוניים וכלליים)",
+    "tradition": "רבנים, נביאים, דמויות מקראיות/אסלאמיות/נוצריות/דרוזיות, כתבי קודש וחגים",
+    "nature": "עצים, פרחים, צמחייה, בעלי חיים, עונות ותופעות טבע",
+    "geography": "חבלי ארץ, נחלים, הרים, יישובים, מדינות ואתרים היסטוריים",
+    "security": "צה״ל, מחתרות, מבצעים, חטיבות, מלחמות וזיכרון לוחמים",
+    "work_agri": "חקלאות, בציר וקציר, מלאכות, תעשייה, בעלי מקצוע וימאות",
+    "culture": "ערכים, אמנות, מוזיקה, ספרות, מדע, אבני חן, חודשים וסמלים",
+    "landmarks": "שכונות, שיכונים, מבני ציבור, מוסדות, חארה וציוני דרך מקומיים",
+    "other": "שמות מספריים/אותיות, קודים או שמות שלא שויכו בביטחון",
 }
 
+# Validated 8-slot dark palette on #0f1724 / #131c2b (OKLCH L 0.48–0.70, ≥3:1 contrast, CVD ΔE ≥ 10.1) + slate
 CATEGORY_COLORS: dict[str, str] = {
-    "persons": "#60a5fa",
-    "nature": "#34d399",
-    "geography": "#f59e0b",
-    "tradition": "#a78bfa",
-    "security": "#f87171",
-    "culture": "#f472b6",
+    "persons": "#338ced",
+    "geography": "#e76624",
+    "landmarks": "#00a888",
+    "work_agri": "#d28e05",
+    "culture": "#e24d8b",
+    "nature": "#0aac23",
+    "tradition": "#9887ef",
+    "security": "#eb6263",
     "other": "#64748b",
 }
+
+DEFAULT_STREET_CATEGORIES_PATH = (
+    Path(__file__).resolve().parent.parent / "data" / "street_categories.json"
+)
 
 # ---------------------------------------------------------------------------
 # 1. Religion / Rabbis / Biblical & Religious Tradition
@@ -69,7 +99,7 @@ RELIGIOUS_PREFIX_WORDS = frozenset({
     "הרב", "רבי", "רב", "רבן", "רבנו", "אדמו״ר", "האדמו״ר", "מהר״ל", "מהר״ם",
     "מהרש״א", "מהרש״ל", "רמב״ם", "רמב״ן", "רש״י", "ראב״ע", "ראב״ד", "רשב״א",
     "רשב״י", "רש״ר", "ריטב״א", "רלב״ג", "הרבנית", "הגאון", "ר׳", "רבני", "חכמי",
-    "תלמידי", "ישיבת", "בית הכנסת", "חסידות", "קדושי",
+    "תלמידי", "ישיבת", "בית הכנסת", "חסידות", "קדושי", "רמח״ל",
 })
 
 RELIGIOUS_ANY_WORDS = frozenset({
@@ -85,6 +115,7 @@ RELIGIOUS_PHRASES = (
     "בעל שם טוב", "חפץ חיים", "חזון איש", "חתם סופר", "אור החיים",
     "בן זכאי", "בר כוכבא", "בר יוחאי", "אבן גבירול", "אבן עזרא",
     "בעל הנס", "בית הכנסת", "אהבת ציון", "שאר ישוב", "קדושי קהיר",
+    "שירת הים",
 )
 
 RELIGIOUS_EXACT = frozenset({
@@ -112,11 +143,11 @@ RELIGIOUS_EXACT = frozenset({
     "האר״י", "סעדיה גאון", "בן ציון מאיר חי עוזיאל", "אברהם ישעיהו קרליץ",
     "ישראל מאיר הכהן", "יצחק אייזיק הלוי הרצוג", "שבזי", "אלחריזי",
     "זרובבל", "יותם", "יואב", "יעקב", "דניאל", "ברוריה", "אלקלעי",
-    # Audited additions from high-frequency unclassified Hebrew streets
     "רד״ק", "בועז", "יהושפט", "יהודית", "אבשלום", "בת שבע", "אלפסי", "יעבץ",
     "שמעיה", "אבטליון", "יוסף", "יצחק", "נעמי", "חנה", "אבנר", "חושן",
     "גאולים", "ריינס", "ישורון", "שבתאי", "אהבת ציון", "שאר ישוב", "קדושי קהיר",
     "הגר״א", "החיד״א", "השל״ה", "הרא״ש", "הרי״ף", "הנצי״ב", "מהר״ל", "אור החיים",
+    "רמח״ל", "הביכורים", "ביכורים", "נוטרדאם", "שירת הים",
 })
 
 NON_PERSON_RELIGIOUS = frozenset({
@@ -127,7 +158,8 @@ NON_PERSON_RELIGIOUS = frozenset({
     "שבטי ישראל", "שנים עשר השבטים", "חגי ישראל", "שבת", "סליחות", "תפילה", "כהונה",
     "הכוזרי", "מסילת ישרים", "משנה תורה", "שולחן ערוך", "מגילת רות",
     "הנביאים", "השופטים", "מלכי ישראל", "האבות", "הכוהנים", "הלוויים", "מוריה", "דן",
-    "המלכים", "חושן", "גאולים", "אהבת ציון", "שאר ישוב",
+    "המלכים", "חושן", "גאולים", "אהבת ציון", "שאר ישוב", "הביכורים", "ביכורים",
+    "נוטרדאם", "שירת הים",
 })
 
 # ---------------------------------------------------------------------------
@@ -160,7 +192,7 @@ MILITARY_EXACT = frozenset({
 SAFE_MILITARY_EXACT = MILITARY_EXACT - {"יפתח", "אלכסנדר", "כרמלי", "גולן", "דוכיפת"}
 
 # ---------------------------------------------------------------------------
-# 3. Nature: Flora & Fauna
+# 3. Nature: Flora, Fauna, Sky & Seasons
 # ---------------------------------------------------------------------------
 FLORA_FAUNA_STEMS = frozenset({
     # Trees & shrubs
@@ -172,9 +204,9 @@ FLORA_FAUNA_STEMS = frozenset({
     "רותם", "קידה", "לוטם", "אילן", "אילנות", "צמח", "עץ", "זרע",
     "שיבולת", "חיטה", "שעורה", "שעורים", "תירס", "אורז", "כוסמת", "שיפון", "חמנייה",
     "חמניה", "כותנה", "שושן", "הדס", "בוסתן", "פרדס", "כרם", "כרמים", "הדר", "הדרים",
-    "חורש", "תדהר", "מורן", "שיזף", "אקליפטוס", "צאלון", "צאלים",
+    "חורש", "תדהר", "מורן", "שיזף", "אקליפטוס", "צאלון", "צאלים", "צאלה",
     "תאשור", "ליבנה", "אשחר", "דגן", "אפרסמון", "תירוש", "ערוגה", "ערוגות",
-    "פיקוס", "ערמון", "סיגלון", "צלף", "קינמון", "אלומות", "שיבולים",
+    "פיקוס", "ערמון", "סיגלון", "צלף", "קינמון", "אלומות", "שיבולים", "שריג",
     # Flowers & herbs
     "כלנית", "רקפת", "נרקיס", "יסמין", "סביון", "נורית", "חרצית", "אירוס", "איריס", "תורמוס",
     "חבצלת", "שושנה", "ורד", "לולב", "ער", "חצב", "צבעוני", "כרכום", "סתוונית",
@@ -184,28 +216,31 @@ FLORA_FAUNA_STEMS = frozenset({
     "אורנית", "חמציץ", "חרדל", "מור", "אלוורה", "אגבה", "קקטוס", "צבר", "שרך",
     "פרח", "ניצן", "נבט", "עלה", "ענף", "שורש", "פרי", "יבול", "רדוף", "הרדוף",
     "מרגנית", "פעמונית", "יקינטון", "נופר", "ברקן", "אדמונית", "ריחן", "בשמת",
-    "תלתן", "סייפן", "דודאים", "דודאי", "חבצלות", "כלניות", "שושנים",
+    "תלתן", "סייפן", "דודאים", "דודאי", "חבצלות", "כלניות", "שושנים", "ורדית",
     "עינב", "עדעד", "חלמונית", "צוקית", "חיננית", "דבורנית", "צורית", "דגנית", "שונית",
     # Birds, mammals, insects & sea life
     "דוכיפת", "סנונית", "נשר", "עיט", "נץ", "בז", "יונה", "תור", "חסידה", "שקנאי",
     "עגור", "אגמית", "אנפה", "שלדג", "נקר", "צופית", "בולבול", "שחרור", "דרור",
     "פרוש", "חוחית", "זרזיר", "עורב", "שחף", "ינשוף", "תנשמת", "אוח", "כוס",
-    "קוקייה", "זמיר", "סלעית", "שלוו", "חוגלה", "טווס", "ברבור",
+    "קוקייה", "זמיר", "סלעית", "שלוו", "חוגלה", "טווס", "ברבור", "דיה", "חנקן", "כחל",
     "אווז", "ברווז", "פלמינגו", "שליו", "אלמוג", "דג", "לוויתן", "דולפין", "שחפית",
-    "עפרוני", "נחליאלי", "פשוש", "יסעור", "חופית", "סנפיר",
+    "עפרוני", "נחליאלי", "פשוש", "יסעור", "חופית", "סנפיר", "צדף", "צדפים",
     "אריה", "נמר", "ברדלס", "זאב", "שועל", "תן", "צבי", "אייל", "יעל", "דישון",
     "ראם", "יחמור", "כריש", "אילה", "איילה", "צביון", "שפן", "קיפוד", "חפרפרת",
     "סנאי", "עופר", "דוב", "גמל", "סוס", "פרפר", "דבורה", "דבש", "נמלה", "צרעה",
     "שפירית", "גחלילית", "חרגול", "איל", "ציפור", "כנף", "נוצה", "קן",
+    # Seasons & natural phenomena
+    "אביב", "קיץ", "סתיו", "חורף", "שמש", "ירח", "כוכבים", "זריחה", "שקיעה",
+    "טל", "מטר", "גשם", "רוח", "גלים", "שחר", "נחשול", "שביט",
 })
 
 FLORA_PHRASES = frozenset({
     "כליל החורש", "אלת המסטיק", "אמנון ותמר", "לוע הארי", "אדום החזה",
     "שושנת העמקים", "חבצלת השרון", "חבצלת החוף", "אדמונית החורש", "אירוס הארגמן",
     "הרדוף הנחלים", "ערוגות הבושם", "שושן צחור", "פרדס רימונים", "עץ השדה",
+    "שבעת המינים", "נר הלילה", "שיח השדה",
 })
 
-# 2-word constructs starting with a nature token that belong to Geography/Tradition/Culture
 NON_FLORA_2W_PREFIXES = frozenset({"נוף", "גן", "כרם", "שדרה", "שורש", "פרי", "זרע", "חסידות", "תור", "עץ"})
 
 _SOFIT_TO_MED = {"ך": "כ", "ם": "מ", "ן": "נ", "ף": "פ", "ץ": "צ"}
@@ -213,13 +248,13 @@ _SOFIT_TO_MED = {"ך": "כ", "ם": "מ", "ן": "נ", "ף": "פ", "ץ": "צ"}
 
 def _build_flora_forms() -> frozenset[str]:
     forms: set[str] = set(FLORA_FAUNA_STEMS) | set(FLORA_PHRASES)
-    # Irregular / explicit plurals frequently missed by regular suffix rules
     forms.update({
         "לבנה", "דגן", "שושנים", "צאלים", "פרדס",
         "זיתים", "תותים", "תאנים", "חיטים", "שקמים", "שיקמים",
         "רקפות", "חבצלות", "אלות", "תנשמות", "ערמונים", "ציפורים",
         "תמרים", "רימונים", "אגוזים", "שקדים", "גפנים", "ורדים", "וורדים",
         "עצים", "ציפורנים", "צפורנים", "פרחים", "ניצנים", "ינשופים",
+        "דולפינים", "שריגים", "צדפים",
     })
     for s in list(FLORA_FAUNA_STEMS):
         if " " in s:
@@ -247,16 +282,15 @@ def _build_flora_forms() -> frozenset[str]:
 _FLORA_SINGLE_FORMS = _build_flora_forms()
 
 # ---------------------------------------------------------------------------
-# 4. Geography & Eretz Yisrael
+# 4. Geography & Eretz Yisrael / World Places
 # ---------------------------------------------------------------------------
 GEO_PREFIX_WORDS = frozenset({
     "נחל", "הר", "הרי", "עין", "עינות", "כפר", "תל", "גבעת", "גבעות", "רמת",
     "רמות", "עמק", "עמקי", "מעלה", "מעלות", "שער", "שערי", "באר", "חוף", "חופי",
     "יער", "יערות", "בקעת", "מדבר", "מפרץ", "מצפה", "נווה", "נוה", "נוף", "קריית",
     "קרית", "שדה", "שדות", "כוכב", "גיא", "אגם", "נהר", "מפל", "מערת", "מצודת",
-    "חומת", "חומות", "גשר", "אזור", "פארק", "מתחם", "שכונת", "שכונה", "מושב",
-    "קיבוץ", "אפיק", "אפיקי", "שביל", "סלע", "מבוא", "נאות", "מרכז", "כיכר",
-    "רובע", "קריה", "ארץ", "איי", "ים", "מעיין", "מעין", "מעיינות", "שדרת", "שדרות",
+    "חומת", "חומות", "גשר", "מושב", "קיבוץ", "אפיק", "אפיקי", "שביל", "סלע",
+    "מבוא", "נאות", "ארץ", "איי", "ים", "מעיין", "מעין", "מעיינות", "צלע", "צמרת",
 })
 
 GEO_PLACES_EXACT = frozenset({
@@ -270,7 +304,7 @@ GEO_PLACES_EXACT = frozenset({
     "השרון", "השפלה", "הכרמל", "הגלבוע", "החרמון", "הירדן", "הירקון", "הקישון",
     "התבור", "המירון", "הארבל", "הכנרת", "הערבה", "ים המלח", "ראש הנקרה",
     "גלעד", "הגלעד", "בשן", "הבשן", "עמק", "העמק", "גיא", "הגיא", "עצמון", "מודיעין",
-    "בארי", "ניצנה", "צור", "הצור", "ים", "הים", "עמידר", "רסקו", "בנה ביתך", "שיכון",
+    "בארי", "ניצנה", "צור", "הצור", "ים", "הים",
     "יפה נוף", "איילת השחר", "אילת השחר", "יחיעם", "אילון", "הבאר", "בזלת", "חלמיש", "רביבים",
     "עזה", "גדרה", "פתח תקווה", "ראשון לציון", "רחובות", "נס ציונה", "חדרה", "נתניה",
     "זכרון יעקב", "ראש פינה", "מטולה", "דגניה", "נהלל", "יבנה", "שילה", "מעון",
@@ -278,13 +312,14 @@ GEO_PLACES_EXACT = frozenset({
     "שדרות", "נתיבות", "כרמיאל", "נהריה", "קריית שמונה", "עפולה", "בית שאן",
     "בית לחם", "בית אל", "בית שמש", "בית גוברין", "בית חורון", "בית הכרם", "בית הערבה",
     "בית יוסף", "בית דגן", "בית שערים", "בית יצחק", "בית זרע",
-    # Audited additions from high-frequency unclassified Hebrew streets
     "אפק", "המעלות", "מעלות", "גוש חלב", "אופירה", "חניתה", "כנען", "פקיעין",
     "הגבעה", "גבעה", "פולג", "נעמן", "העיר העתיקה", "קדרון", "בזל", "בית וגן",
-    "גבעון", "הירמוך", "ירמוך", "מסדה", "דביר", "הנחל", "החורשה", "חורשה",
-    "היער", "יער", "גבע", "עדולם", "אריאל", "השילוח", "שילוח", "ההר", "המרכז",
-    "פלג", "ארנון", "יובלים", "האוניברסיטה", "הכנסת", "אגמון", "שרון", "נוף",
-    # Diaspora cities / regions commonly commemorated
+    "גבעון", "הירמוך", "ירמוך", "מסדה", "דביר", "הנחל", "הנחלים", "החורשה", "חורשה",
+    "היער", "יער", "גבע", "עדולם", "אריאל", "השילוח", "שילוח", "ההר",
+    "פלג", "ארנון", "יובלים", "אגמון", "נוף", "בנטל", "זוויתן", "שיאון",
+    "השדות", "השדה", "החוף", "האגם", "המעיין", "מעיין", "הואדי", "הכפר", "הלבנון", "לבנון",
+    "מצריים", "מצרים", "הגנים", "הגן", "אידמית",
+    # Diaspora / world cities & regions
     "וילנה", "ורשה", "קרקוב", "לובלין", "קישינב", "אודסה", "פראג", "סלוניקי",
     "בגדד", "קזבלנקה", "פאס", "תימן", "מרוקו", "ספרד", "בבל", "צרפת", "אנגליה",
     "איטליה", "לונדון", "פריז", "וינה", "ברלין", "מוסקבה", "טולדו", "גרנדה",
@@ -292,7 +327,48 @@ GEO_PLACES_EXACT = frozenset({
 })
 
 # ---------------------------------------------------------------------------
-# 5. Values, Crafts, Gemstones, Hebrew Months & Culture
+# 5. Work, Agriculture, Crafts, Industry & Maritime Labor (work_agri)
+# ---------------------------------------------------------------------------
+WORK_AGRI_PREFIX_WORDS = frozenset({
+    "מלאכת", "עבודת", "בניית", "תעשיית",
+})
+
+WORK_AGRI_EXACT = frozenset({
+    "מלאכה", "המלאכה", "עבודה", "העבודה", "תעשייה", "התעשייה", "התעשיה", "תעשיה",
+    "חרושת", "החרושת", "מסגר", "המסגר", "מסגרים", "המסגרים", "נפח", "הנפח", "צורף", "הצורף",
+    "אורג", "האורג", "האורגים", "בנאי", "הבנאים", "הבנאי", "נגר", "הנגר", "הנגרים",
+    "סנדלר", "הסנדלר", "חייט", "החייט", "אופה", "האופה", "איכר", "האיכרים", "האיכר",
+    "הזורע", "זורע", "הקוצר", "קוצר", "הבוצר", "בוצר", "דייג", "הדייג", "דייגים", "הדייגים",
+    "מלח", "מלחים", "ספן", "הספנים", "הקדר", "קדר", "עמל", "העמל", "חרש", "החרש",
+    "ברזל", "הברזל", "נחושת", "הנחושת", "פלדה", "הפלדה", "החורטים", "חורטים",
+    "סדנה", "הסדנה", "בניין", "המסחר", "מסחר", "מלאכות", "עובדים", "הפועלים",
+    "חקלאות", "החקלאות", "חקלאים", "החקלאים", "החשמל", "חשמל", "הרכבת", "רכבת",
+    "הגורן", "גורן", "האסיף", "אסיף", "הבציר", "בציר", "המסיק", "מסיק",
+    "הקציר", "קציר", "החריש", "חריש", "הקטיף", "קטיף", "גדיד", "הגדיד",
+    "המחרשה", "מחרשה", "המגל", "מגל", "מורג", "החרמש", "חרמש", "הנוטע", "נוטע",
+    "המטע", "מטע", "הגת", "גת", "היקב", "יקב", "היוגב", "יוגב", "החלב",
+    "העוגן", "עוגן", "המסילה", "מסילה", "התורן", "תורן", "המפרש", "מפרש", "דוגית",
+    "אזור התעשיה", "אזור התעשייה", "גזית", "גרניט", "שיש", "השיש",
+})
+
+# ---------------------------------------------------------------------------
+# 6. Local Landmarks, Neighborhoods, Institutions & Civic Spaces (landmarks)
+# ---------------------------------------------------------------------------
+LANDMARKS_PREFIX_WORDS = frozenset({
+    "אזור", "מרכז", "פארק", "מתחם", "שכונת", "שכונה", "כיכר", "רובע", "קריה",
+    "שיכון", "שכון", "בית אבות", "אכסנית", "אכסניית", "מכללת", "אוניברסיטת", "מכון",
+    "מגדל", "תחנת", "קריית",
+})
+
+LANDMARKS_EXACT = frozenset({
+    "עמידר", "רסקו", "בנה ביתך", "שיכון", "שיכון עממי", "המרכז", "האוניברסיטה",
+    "הכנסת", "מגדל המים", "המגדל", "הבריכה", "המחלבה", "אולפן", "אולפן קיבוץ",
+    "קרוונים", "הרחבה", "אזור הסיטי", "הסיטי", "משכנות", "המושבה", "בית ראשון במולדת",
+    "השוק", "שוק", "מרכז מסחרי", "מרכז הכפר", "בית העם", "התחנה",
+})
+
+# ---------------------------------------------------------------------------
+# 7. Values, Arts, Music, Gemstones, Hebrew Months & Culture (culture)
 # ---------------------------------------------------------------------------
 VALUES_CULTURE_EXACT = frozenset({
     # Civic / Zionist values & pioneers
@@ -302,42 +378,27 @@ VALUES_CULTURE_EXACT = frozenset({
     "ראשונים", "הראשונים", "בונים", "הבונים", "מתנדבים", "המתנדבים", "גאולה", "הגאולה",
     "תחייה", "התחייה", "תקומה", "התקומה", "עלייה", "העלייה", "העליה", "עליה",
     "שיבת ציון", "קיבוץ גלויות", "קבוץ גלויות", "חובבי ציון", "ביל״ו", "עליית הנוער",
-    "התחיה", "עממי", "עובדים", "הפועלים", "הגת", "גת", "היקב", "יקב",
-    "המתמיד", "הנדיב", "בני ברית", "מרגלית",
+    "התחיה", "המתמיד", "הנדיב", "בני ברית", "מרגלית", "הנתינה", "הברית", "הותיקים", "מולדת",
     "אור", "האור", "קרן היסוד", "קרן קיימת לישראל", "קק״ל", "הסתדרות", "ההסתדרות",
     "ההגשמה", "הגשמה", "התנופה", "תנופה", "הקדמה", "קדמה", "חוסן", "ידיד", "ברכה",
     "תפארת", "הדר", "זוהר", "תהילה", "שלווה", "נחת", "מרגוע", "שמחה", "גיל", "רינה",
-    "שישו", "דרורה", "מופת", "אמונה", "הבטחון", "עתיד", "העתיד", "בראשית",
+    "שישו", "דרורה", "מופת", "אמונה", "הבטחון", "עתיד", "העתיד",
     "היצירה", "יצירה", "הקשת", "קשת", "היובל", "יובל", "הנשיא", "אחד העם",
-    # Crafts, labor & industry
-    "מלאכה", "המלאכה", "עבודה", "העבודה", "תעשייה", "התעשייה", "התעשיה", "תעשיה",
-    "חרושת", "החרושת", "מסגר", "המסגר", "נפח", "הנפח", "צורף", "הצורף",
-    "אורג", "האורג", "האורגים", "בנאי", "הבנאים", "הבנאי", "נגר", "הנגר",
-    "סנדלר", "הסנדלר", "חייט", "החייט", "אופה", "האופה", "איכר", "האיכרים", "האיכר",
-    "הזורע", "זורע", "הקוצר", "קוצר", "הבוצר", "בוצר", "דייג", "הדייג", "מלח", "מלחים",
-    "ספן", "הספנים", "הקדר", "קדר", "עמל", "העמל", "חרש", "החרש", "ברזל", "הברזל",
-    "נחושת", "הנחושת", "פלדה", "הפלדה", "יוצרים", "היוצרים", "אומנים", "האומנים", "האומן",
-    "סדנה", "הסדנה", "בניין", "התמדה", "שיתוף", "המסחר", "מסחר", "מלאכות",
-    "חקלאות", "החקלאות", "החשמל", "חשמל", "הרכבת", "רכבת", "הגורן", "גורן", "האסיף", "אסיף",
-    "גזית", "גרניט", "סמדר", "אשל",
-    # Audited additions
-    "ארגמן", "העוגן", "עוגן", "המסילה", "מסילה", "היוצר", "יוצר", "הקציר", "קציר",
-    "היוגב", "יוגב", "השיש", "שיש", "עולים", "העולים", "משכנות", "התורן", "תורן",
-    "הקרן", "הנשיאים", "הצופים", "עלומים", "הגביש", "גביש", "היין", "שביט",
-    "חמה", "רוטרי", "בת חן", "אזור התעשיה", "אזור התעשייה", "תור הזהב",
+    "יוצרים", "היוצרים", "אומנים", "האומנים", "האומן", "היוצר", "יוצר",
+    "התמדה", "שיתוף", "ארגמן", "תכלת", "עולים", "העולים", "הקרן", "הנשיאים",
+    "הצופים", "עלומים", "הגביש", "גביש", "היין", "רוטרי", "בת חן", "תור הזהב",
+    "שלהבת", "שנהב", "חיסכון", "הפעמון", "מיתר",
     # Gemstones
     "אודם", "פטדה", "ברקת", "נופך", "ספיר", "יהלום", "היהלום", "לשם", "שבו", "אחלמה",
     "תרשיש", "שוהם", "ישפה", "ענבר", "פנינה", "הפנינה", "טורקיז", "אזמרגד", "טופז",
-    "אבני חן", "חן", "קריסטל", "בדולח", "עדי",
-    # Arts, music, science, seasons
+    "אבני חן", "חן", "קריסטל", "בדולח", "עדי", "אופל", "שחם",
+    # Arts, music, science
     "כינור", "הכינור", "חליל", "החליל", "נבל", "הנבל", "תוף", "עוגב", "פסנתר",
     "צליל", "מנגינה", "שיר", "השיר", "שירה", "זמר", "הזמר", "מחול", "המחול",
     "אמנות", "האמנות", "תרבות", "מדע", "המדע", "טכנולוגיה", "חינוך", "החינוך",
     "ספורט", "הספורט", "התעופה", "רפואה", "משפט", "ספרות", "הספרות", "דעת", "חכמה",
-    "אביב", "האביב", "קיץ", "סתיו", "הסתיו", "חורף", "החורף", "שמש", "השמש",
-    "ירח", "הירח", "כוכבים", "זריחה", "הזריחה", "שקיעה", "השקיעה", "טל", "הטל",
-    "מטר", "גשם", "הגשם", "אופק", "האופק", "פסגה", "הפסגה", "צפירה", "רוח", "הרוח",
-    "גלים", "הגלים", "שחר", "השחר", "דמדומים", "זיו", "נוגה", "מאור", "ספרא", "השכלה", "בינה",
+    "אופק", "האופק", "פסגה", "הפסגה", "צפירה", "דמדומים", "זיו", "נוגה", "מאור",
+    "ספרא", "השכלה", "בינה",
     # Calendar dates & Hebrew months
     "תשרי", "חשוון", "מרחשוון", "כסלו", "טבת", "אדר", "ניסן", "אייר", "סיוון", "סיון",
     "תמוז", "אב", "אלול", "כ״ט בנובמבר", "ה׳ באייר", "אחד במאי", "א׳ במאי", "תש״ח",
@@ -345,11 +406,11 @@ VALUES_CULTURE_EXACT = frozenset({
 })
 
 # ---------------------------------------------------------------------------
-# 6. Secular & Public Persons
+# 8. Secular & Public Persons
 # ---------------------------------------------------------------------------
 SECULAR_TITLE_PREFIXES = frozenset({
     "פרופ׳", "פרופסור", "ד״ר", "דר", "דוקטור", "הברון", "ברון", "הברון דה",
-    "הנשיא", "נשיא", "סר", "לורד", "מר", "מדאם", "אדריכל", "האדריכל",
+    "הנשיא", "נשיא", "השר", "סר", "לורד", "מר", "מדאם", "אדריכל", "האדריכל",
     "המשורר", "המשוררת", "הסופר", "הסופרת", "אלוף", "רב אלוף", "תא״ל",
     "אל״מ", "סא״ל", "רס״ן", "סרן", "סגן", "סמ״ר", "סמל", "טוראי",
 })
@@ -364,7 +425,7 @@ NON_PERSON_PREFIXES = frozenset({
     "מלחמת", "שלום", "יום", "ראש", "תשרי", "אייר", "שדרות", "אחד", "ארבע",
     "שבע", "שלוש", "חמש", "שש", "עשר", "מאה", "קול", "זכר", "יד", "קבר",
     "לוחמי", "מעפילי", "גיבורי", "גבורי", "חללי", "חסידי", "חסידות", "מורדי", "מייסדי", "בוני",
-    "מזל", "יפה", "טובה", "חן", "אור", "ברכה", "אורה", "שמחה",
+    "מזל", "יפה", "טובה", "חן", "אור", "ברכה", "אורה", "שמחה", "שיכון", "רובע", "מגדל",
     "דליה", "תמר", "הדס", "ורד", "רקפת", "נרקיס", "אלה", "איריס", "איילת", "מעיין",
     "נילי", "ציפורן", "שושנה", "סיגל", "כוכבה", "כנרת", "שירה", "רינה", "אביטל",
 })
@@ -435,30 +496,87 @@ KNOWN_SECULAR_PERSONS = frozenset({
     "זולא", "היינה", "פושקין", "פרויד", "מנדלסון", "ברנשטיין", "רובנשטיין",
     "בורוכוב", "גולומב", "הרצוג", "יוספטל", "רופין", "חנקין", "זמנהוף", "פנקס",
     "פרץ", "וולפסון", "יאיר", "ויתקין", "סירקין", "שרת", "פינס", "קפלנסקי",
-    # Audited high-frequency secular figures & multi-word names with flora homonyms
     "רזיאל", "מזרחי", "הס", "אימבר", "גרץ", "סמילנסקי", "יהואש", "כורש",
-    "סנש", "ברזילי", "שח״ל", "מיכאל", "הדסה",
+    "סנש", "ברזילי", "שח״ל", "מיכאל", "הדסה", "וינגייט", "גיסין", "אקרמן", "גלוסקין", "אלמליח", "שמחוני",
     "יונה וולך", "לאה גולדברג", "נעמי שמר", "גולדה מאיר", "הנרייטה סאלד",
     "שולמית אלוני", "עפרה חזה", "תרצה אתר", "חנה סנש", "שרה אהרנסון",
     "דבורה עומר", "דבורה בארון", "אילן רמון", "יעל רום", "נורית הירש",
     "דליה רביקוביץ", "שושנה דמארי", "זאב ז׳בוטינסקי", "אריה אליאב", "אריה דולצ׳ין",
     "אריה שנקר", "צבי צור", "צבי לבנון", "צבי שץ", "צבי גרץ", "זאב וילנאי",
-    "יונה בוגלה", "יעל מן",
+    "יונה בוגלה", "יעל מן", "צביה לובטקין",
 })
 
-# Non-person tokens excluded from the "Last First" 2-word fallback
 _NON_PERSON_ANY_WORDS = (
     NON_PERSON_PREFIXES
     | GEO_PREFIX_WORDS
     | MILITARY_FIRST_WORDS
     | RELIGIOUS_PREFIX_WORDS
-    | {"מזל", "אזור", "שדרת", "חודש", "בניית", "תעשיית", "אבני", "אבן", "עבודת", "מלאכת"}
+    | WORK_AGRI_PREFIX_WORDS
+    | LANDMARKS_PREFIX_WORDS
+    | {"מזל", "אזור", "שדרת", "חודש", "אבני", "אבן"}
 )
 
 
-def build_classifier_context(aliases: dict[str, str] | None = None) -> dict[str, Any]:
-    """Precompute lookup sets from ``mazal_aliases.json`` for fast street classification."""
+def load_street_categories(
+    path: Path | None = None,
+) -> tuple[dict[str, str], dict[str, float], dict[str, Any]]:
+    """Load precomputed Gemini Decision 2 street classifications from JSON if present."""
+    p = path if path is not None else DEFAULT_STREET_CATEGORIES_PATH
+    if not p.exists():
+        return {}, {}, {}
+    try:
+        payload = json.loads(p.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return {}, {}, {}
+
+    valid = set(CATEGORY_ORDER)
+    raw_streets = payload.get("streets") or {}
+    cat_map: dict[str, str] = {}
+    conf_map: dict[str, float] = {}
+    for name, val in raw_streets.items():
+        if isinstance(val, list) and val:
+            cat = str(val[0])
+            conf = float(val[1]) if len(val) >= 2 and val[1] is not None else 1.0
+        elif isinstance(val, dict):
+            cat = str(val.get("category") or val.get("cat") or "")
+            conf = float(val.get("confidence") or val.get("conf") or 1.0)
+        elif isinstance(val, str):
+            cat = val
+            conf = 1.0
+        else:
+            continue
+        if cat in valid:
+            cat_map[str(name)] = cat
+            conf_map[str(name)] = conf
+
+    meta = {
+        "model": payload.get("model"),
+        "updated_at": payload.get("updated_at"),
+        "stats": payload.get("stats") or {},
+    }
+    return cat_map, conf_map, meta
+
+
+def build_classifier_context(
+    aliases: dict[str, str] | None = None,
+    street_categories: dict[str, str] | None = None,
+    street_confidences: dict[str, float] | None = None,
+    category_meta: dict[str, Any] | None = None,
+    street_categories_path: Path | None = None,
+) -> dict[str, Any]:
+    """Precompute lookup sets from ``mazal_aliases.json`` and ``data/street_categories.json``."""
     aliases = aliases or {}
+    if street_categories is None:
+        loaded_cats, loaded_confs, loaded_meta = load_street_categories(street_categories_path)
+        street_categories = loaded_cats
+        if street_confidences is None:
+            street_confidences = loaded_confs
+        if category_meta is None:
+            category_meta = loaded_meta
+    else:
+        street_confidences = street_confidences or {}
+        category_meta = category_meta or {}
+
     alias_given = build_given_names(aliases, min_headings=2)
     extra_given = (FEMALE_GIVEN_NAMES | MALE_ONLY_GIVEN_NAMES | UNISEX_NAMES) - NON_PERSON_PREFIXES
     person_given_names = frozenset((alias_given - NON_PERSON_PREFIXES) | extra_given)
@@ -468,11 +586,15 @@ def build_classifier_context(aliases: dict[str, str] | None = None) -> dict[str,
         - FLORA_FAUNA_STEMS
         - GEO_PLACES_EXACT
         - VALUES_CULTURE_EXACT
+        - WORK_AGRI_EXACT
+        - LANDMARKS_EXACT
     )
     non_person_entities = (
         SAFE_MILITARY_EXACT
         | GEO_PLACES_EXACT
         | VALUES_CULTURE_EXACT
+        | WORK_AGRI_EXACT
+        | LANDMARKS_EXACT
         | NON_PERSON_RELIGIOUS
         | FLORA_FAUNA_STEMS
         | FLORA_PHRASES
@@ -482,6 +604,7 @@ def build_classifier_context(aliases: dict[str, str] | None = None) -> dict[str,
         | GEO_PREFIX_WORDS
         | MILITARY_FIRST_WORDS
         | RELIGIOUS_PREFIX_WORDS
+        | LANDMARKS_PREFIX_WORDS
     )
     preferred_entities = frozenset(
         v
@@ -492,6 +615,9 @@ def build_classifier_context(aliases: dict[str, str] | None = None) -> dict[str,
         "preferred_entities": preferred_entities,
         "person_given_names": person_given_names,
         "unambiguous_given_names": unambiguous_given,
+        "gemini_categories": dict(street_categories),
+        "gemini_confidences": dict(street_confidences or {}),
+        "gemini_meta": dict(category_meta or {}),
     }
 
 
@@ -500,7 +626,7 @@ def _strip_leading_he(tok: str) -> str:
 
 
 def classify_hebrew_street(norm_name: str, ctx: dict[str, Any]) -> str:
-    """Classify a Hebrew normalized street name into one of the 7 category keys."""
+    """Heuristic fallback: classify a Hebrew normalized street name into the 9 category keys."""
     s = str(norm_name).strip()
     if not s:
         return "other"
@@ -528,7 +654,7 @@ def classify_hebrew_street(norm_name: str, ctx: dict[str, Any]) -> str:
     ):
         return "security"
 
-    # 3. Explicit known secular persons (before 2-word nature heuristic so "זאב ז׳בוטינסקי" etc. stay persons)
+    # 3. Explicit known secular persons
     preferred_entities: frozenset[str] = ctx["preferred_entities"]
     person_given_names: frozenset[str] = ctx["person_given_names"]
     unambiguous_given: frozenset[str] = ctx["unambiguous_given_names"]
@@ -536,7 +662,16 @@ def classify_hebrew_street(norm_name: str, ctx: dict[str, Any]) -> str:
     if s in KNOWN_SECULAR_PERSONS:
         return "persons"
 
-    # 4. Nature: flora & fauna (exact phrases, 1-word forms, or 2-word non-person constructs)
+    # 4. Work, agriculture, crafts, industry & maritime labor
+    if (
+        s in WORK_AGRI_EXACT
+        or base_s in WORK_AGRI_EXACT
+        or norm_yi in WORK_AGRI_EXACT
+        or (len(words) >= 2 and w0 in WORK_AGRI_PREFIX_WORDS)
+    ):
+        return "work_agri"
+
+    # 5. Nature: flora, fauna, seasons & natural phenomena
     if (
         s in FLORA_PHRASES
         or s in _FLORA_SINGLE_FORMS
@@ -552,7 +687,16 @@ def classify_hebrew_street(norm_name: str, ctx: dict[str, Any]) -> str:
     ):
         return "nature"
 
-    # 5. Geography & Eretz Yisrael
+    # 6. Local neighborhoods, institutions & civic landmarks
+    if (
+        s in LANDMARKS_EXACT
+        or base_s in LANDMARKS_EXACT
+        or (len(words) >= 2 and w0 in LANDMARKS_PREFIX_WORDS)
+        or (len(words) >= 2 and w0 == "בית" and words[1] in {"אבות", "ספר", "חולים", "העם", "התרבות", "העולים", "ראשון"})
+    ):
+        return "landmarks"
+
+    # 7. Geography & Eretz Yisrael / World places
     if (
         w0 in GEO_PREFIX_WORDS
         or s in GEO_PLACES_EXACT
@@ -566,16 +710,16 @@ def classify_hebrew_street(norm_name: str, ctx: dict[str, Any]) -> str:
     ):
         return "geography"
 
-    # 6. Values, crafts, gemstones, Hebrew months & culture
+    # 8. Values, arts, gemstones, Hebrew months & culture
     if (
         s in VALUES_CULTURE_EXACT
         or base_s in VALUES_CULTURE_EXACT
         or norm_yi in VALUES_CULTURE_EXACT
-        or (len(words) >= 2 and w0 in {"מזל", "מלאכת", "עבודת", "שדרת", "חודש", "בניית", "תעשיית", "אבני", "אבן"})
+        or (len(words) >= 2 and w0 in {"מזל", "שדרת", "חודש", "אבני", "אבן"})
     ):
         return "culture"
 
-    # 7. Secular / public persons ("Title Name", alias entity, "First Last", or conservative "Last First")
+    # 9. Secular / public persons ("Title Name", alias entity, "First Last", or conservative "Last First")
     if (
         s in preferred_entities
         or (len(words) >= 2 and w0 in SECULAR_TITLE_PREFIXES)
@@ -592,6 +736,8 @@ def classify_hebrew_street(norm_name: str, ctx: dict[str, Any]) -> str:
             and w0 not in _FLORA_SINGLE_FORMS
             and w0 not in GEO_PLACES_EXACT
             and w0 not in VALUES_CULTURE_EXACT
+            and w0 not in WORK_AGRI_EXACT
+            and w0 not in LANDMARKS_EXACT
             and words[1] in unambiguous_given
         )
         or (len(words) >= 2 and w0 == "בן" and words[1] in {"גוריון", "צבי", "יהודה", "עמי", "זאב", "אליעזר", "שמן"})
@@ -602,58 +748,68 @@ def classify_hebrew_street(norm_name: str, ctx: dict[str, Any]) -> str:
 
 
 # ---------------------------------------------------------------------------
-# Arabic Orthographic Normalization & Semantic Classification
+# Arabic Orthographic Normalization & Semantic Classification (fallback)
 # ---------------------------------------------------------------------------
 ARAB_TRADITION = frozenset({
     "עותמאן", "עומאר", "אבו בכר", "סעד", "חאלד אבן אלוליד", "שאפעי", "שאפיעי",
-    "בוחארי", "פארוק", "אקסה", "בוראק", "זמזם", "חלוה", "גאמע", "מסגד", "זהראה",
+    "בוחארי", "פארוק", "אקסה", "אקצה", "בוראק", "זמזם", "חלוה", "גאמע", "מסגד", "זהראה",
     "חדר", "נבי", "שועייב", "שייח", "שיח", "סחאבה", "כעבה", "בלאל", "קראן",
-    "כליפה", "מסיח", "כנסיה", "מארון", "חג", "צאלחין", "הלאל",
-    "אע׳א", "חמזה", "רשואן", "מוסתפא", "צאלח", "מרזוק", "שעבאן", "רמדאן",
+    "כליפה", "מסיח", "כנסיה", "מארון", "חג", "צאלחין", "הלאל", "מוסלא",
+    "אע׳א", "חמזה", "רשואן", "מוסתפא", "צאלח", "מרזוק", "שעבאן", "רמדאן", "נוטרדאם",
+})
+
+ARAB_WORK_AGRI = frozenset({
+    "ביאדר", "בידר", "מעסרה", "באבור", "פלאח", "פלח", "אזור התעשיה", "אזור התעשייה",
+    "עמל", "סנאעה", "תגארה",
+})
+
+ARAB_LANDMARKS = frozenset({
+    "חארה", "חארת", "סאחה", "סאחת", "מידאן", "מונטזה", "מדרסה", "מנזול", "דאר",
+    "מחטה", "מחאטה", "קנטרה", "חדיקה", "שכונה", "מרכז הכפר", "באב", "קצבה", "זקאק",
 })
 
 ARAB_FLORA = frozenset({
-    "זיתון", "זית", "ביאדר", "נרגס", "נרגיס", "ורוד", "ורד", "ורדה", "יאסמין", "יסמין",
-    "חרוב", "נחיל", "נחל", "ריחאן", "ריחן", "תין", "רומאן", "רמאן", "רומן", "טוט", "תות",
+    "זיתון", "זית", "נרגס", "נרגיס", "ורוד", "ורד", "ורדה", "יאסמין", "יסמין",
+    "חרוב", "נחיל", "נחל", "ריחאן", "ריחן", "תין", "רומאן", "רמאן", "רומן", "טוט", "תות", "תותה",
     "לימון", "בורתוקאל", "בורתקאל", "צבר", "סנדיאן", "סנדיאנה", "בלוט", "סרו", "ארז",
     "דולב", "שקד", "לוז", "שוסנה", "זהור", "זהרה", "זוהור", "עצפור", "עוספור",
     "ענב", "דליה", "קראנפול", "קרנפול", "סחלב", "סנובר", "צנובר", "חוסון", "עסאפיר",
-    "בוסתאן", "בוסתן", "זעתר", "כרום", "כרם", "זנבק", "סנאבל", "נסר", "סריס",
+    "בוסתאן", "בוסתן", "זעתר", "כרום", "כרם", "זנבק", "זאנבק", "סנאבל", "נסר", "סריס",
     "סופסאף", "נורס", "ברקוק", "זערור", "סבר", "סבאר", "גוז", "ימאמה", "חסון",
     "קנדול", "נענע", "הודהוד", "חגל", "שגרה", "טיון", "חור", "ענאב", "סקר",
     "בלאן", "זעפראן", "דפלה", "רימאן", "משמש", "חוח", "חמציץ", "לולו", "פרח",
-    "אשגאר", "ענבר", "תמר", "שמשם", "גזר", "אשוק", "קטף",
+    "אשגאר", "ענבר", "תמר", "שמשם", "גזר", "אשוק", "קטף", "תפאח", "רביע", "אביב",
+    "שמס", "קמר", "נגם", "פגר",
 })
 
 ARAB_GEO = frozenset({
-    "ואדי", "ואד", "עין", "ביר", "ראס", "גבל", "הר", "תל", "חלה", "חלת", "חארה", "חארת",
-    "באב", "שארע", "טריק", "דרב", "מגר", "סאחה", "קודס", "יפו", "יאפה", "חיפה", "עכו",
+    "ואדי", "ואד", "עין", "ביר", "ראס", "גבל", "הר", "תל", "חלה", "חלת",
+    "שארע", "טריק", "דרב", "מגר", "קודס", "יפו", "יאפה", "חיפה", "עכו",
     "עכה", "לוד", "רמלה", "נצרת", "טבריה", "ירושלים", "כרמל", "גליל", "שרון", "מרג",
     "בסאתין", "סחל", "סהל", "מנצורה", "בירה", "בלאד", "בלד", "שמאל", "גנוב", "שרק",
-    "ע׳רב", "גרב", "חודוד", "מחטה", "מחאטה", "מונטזה", "קנטרה", "מעבר", "מעמורה",
+    "ע׳רב", "גרב", "חודוד", "מעבר", "מעמורה",
     "אנדלוס", "שאם", "חטין", "חיטין", "חליל", "בירות", "ביסאן", "מכה", "מדינה",
-    "קלעה", "מידאן", "מטל", "גולאן", "קאדסיה", "מנארה", "ירמוק", "קאהרה", "בגדאד",
-    "דמשק", "עמאן", "עסקלאן", "פוראת", "ניל", "נקב", "טור", "ביאדה", "מעסרה",
-    "באבור", "מראח", "בידר", "ביארה", "זקאק", "נבעה", "חדיקה", "מנזול", "מדרסה",
-    "רודה", "ספה", "מרוה", "ריאד", "רבאט", "בדר", "סאחל", "קריה", "שכונה", "דאר",
+    "קלעה", "מטל", "גולאן", "קאדסיה", "מנארה", "ירמוק", "קאהרה", "בגדאד",
+    "דמשק", "עמאן", "עסקלאן", "עסגלאן", "פוראת", "ניל", "נקב", "טור", "ביאדה",
+    "ביארה", "נבעה", "רודה", "ספה", "מרוה", "ריאד", "רבאט", "בדר", "סאחל", "קריה",
     "גשר", "עקבה", "צפד", "צפת", "גנין", "נאבלס", "שכם", "חברון", "עזה", "סוריה",
-    "לבנון", "מצרים", "ירדן", "פלסטין", "באר שבע", "מרכז הכפר", "כפר",
+    "לבנון", "מצרים", "ירדן", "פלסטין", "באר שבע", "כפר", "מסקט", "גזאאיר",
 })
 
 ARAB_GEO_FIRST_WORDS = frozenset({
-    "ואדי", "עין", "ביר", "ראס", "חלת", "שארע", "טריק", "דרב", "באב", "גבל",
-    "מגר", "אום", "חארת", "סאחת", "קצבה", "תל", "הר",
+    "ואדי", "עין", "ביר", "ראס", "חלת", "שארע", "טריק", "דרב", "גבל",
+    "מגר", "אום", "תל", "הר",
 })
 
 ARAB_CULTURE = frozenset({
-    "סלאם", "שלום", "אמל", "אמאל", "תקווה", "תקוה", "נור", "אור", "רביע", "אביב",
+    "סלאם", "שלום", "אמל", "אמאל", "תקווה", "תקוה", "נור", "אור",
     "חוריה", "חרייה", "חירות", "וחדה", "אחדות", "מחבה", "מחאבה", "אהבה", "אחווה", "אחוה",
-    "חכמה", "עלם", "עילם", "חיאה", "מוסתקבל", "מסתקבל", "פגר", "שמס", "קמר", "נגם",
-    "סעאדה", "נהדה", "כרמה", "כראמה", "עמל", "נגאח", "רשאד", "הודא", "הודה",
-    "אמאן", "אמאנה", "סלאמה", "זמאן", "פלח", "פלאח", "רחמה", "מגד", "פרדוס",
+    "חכמה", "עלם", "עילם", "חיאה", "מוסתקבל", "מסתקבל",
+    "סעאדה", "נהדה", "כרמה", "כראמה", "נגאח", "רשאד", "הודא", "הודה",
+    "אמאן", "אמאנה", "סלאמה", "זמאן", "רחמה", "מגד", "פרדוס",
     "אנואר", "סדאקה", "ופאה", "ביאן", "מערפה", "מיזאן", "עדל", "ברכה", "אמין",
     "חיר", "ריאן", "סעידה", "שורוק", "תעלים", "תקאפה", "אדב", "פן", "שעב",
-    "אסתיקלאל", "תוחיד", "תעאון", "איחא", "אזור התעשיה", "אזור התעשייה",
+    "אסתיקלאל", "תוחיד", "תעאון", "איחא", "סמאחה", "איאר",
 })
 
 ARAB_PERSON_WORDS = frozenset({
@@ -693,7 +849,7 @@ def _strip_arabic_al(tok: str) -> str:
 
 
 def classify_arab_street(norm_ortho: str) -> str:
-    """Classify an orthographically normalized Arabic street name into the 7 category keys."""
+    """Heuristic fallback: classify an orthographically normalized Arabic street name."""
     s = str(norm_ortho).strip()
     if not s:
         return "other"
@@ -706,12 +862,18 @@ def classify_arab_street(norm_ortho: str) -> str:
     if (
         bare in ARAB_TRADITION
         or any(bw in ARAB_TRADITION for bw in bare_words)
-        or any(phrase in s for phrase in ("עותמאן בן עפאן", "סעד בן אבי וקאס", "עומר אבן אלחטאב", "חאלד אבן אלוליד"))
+        or any(phrase in s for phrase in ("עותמאן בן עפאן", "סעד בן אבי וקאס", "עומר אבן אלחטאב", "חאלד אבן אלוליד", "עלי בן אבי טאלב"))
     ):
         return "tradition"
 
+    if s in ARAB_WORK_AGRI or bare in ARAB_WORK_AGRI or any(bw in ARAB_WORK_AGRI for bw in bare_words):
+        return "work_agri"
+
     if bare in ARAB_FLORA or any(bw in ARAB_FLORA for bw in bare_words):
         return "nature"
+
+    if s in ARAB_LANDMARKS or bare in ARAB_LANDMARKS or any(bw in ARAB_LANDMARKS for bw in bare_words):
+        return "landmarks"
 
     if (
         words[0] in ARAB_GEO_FIRST_WORDS
@@ -735,8 +897,8 @@ def classify_arab_street(norm_ortho: str) -> str:
     return "other"
 
 
-def classify_street(norm_name: str, is_arab: bool, ctx: dict[str, Any]) -> str:
-    """Classify any normalized street name with cross-lingual fallback for mixed/minority towns."""
+def classify_street_heuristic(norm_name: str, is_arab: bool, ctx: dict[str, Any]) -> str:
+    """Rule-based fallback classifier with cross-lingual fallback."""
     s = str(norm_name).strip()
     if not s:
         return "other"
@@ -749,6 +911,17 @@ def classify_street(norm_name: str, is_arab: bool, ctx: dict[str, Any]) -> str:
     if cat != "other":
         return cat
     return classify_arab_street(normalize_arabic_ortho(s))
+
+
+def classify_street(norm_name: str, is_arab: bool, ctx: dict[str, Any]) -> str:
+    """Classify any normalized street name using Gemini Decision 2 cache with heuristic fallback."""
+    s = str(norm_name).strip()
+    if not s:
+        return "other"
+    gemini_cats: dict[str, str] | None = ctx.get("gemini_categories")
+    if gemini_cats and s in gemini_cats:
+        return gemini_cats[s]
+    return classify_street_heuristic(s, is_arab, ctx)
 
 
 def summarize_city_streets(
@@ -791,7 +964,10 @@ def _avg_city_pcts(cities: list[dict[str, Any]]) -> dict[str, float]:
     }
 
 
-def build_categories_meta(cities: list[dict[str, Any]]) -> dict[str, Any]:
+def build_categories_meta(
+    cities: list[dict[str, Any]],
+    ctx: dict[str, Any] | None = None,
+) -> dict[str, Any]:
     """Build aggregate national and per-sector category distributions for ``meta.json``."""
     tot_counts: Counter[str] = Counter()
     tot_streets = 0
@@ -817,9 +993,20 @@ def build_categories_meta(cities: list[dict[str, Any]]) -> dict[str, Any]:
         if sub:
             sector_avg_pct[sec] = _avg_city_pcts(sub)
 
-    return {
+    gemini_cats = (ctx or {}).get("gemini_categories") or {}
+    gemini_confs = (ctx or {}).get("gemini_confidences") or {}
+    gemini_meta = (ctx or {}).get("gemini_meta") or {}
+    used_gemini = len(gemini_cats) > 0
+    mean_conf = (
+        round(sum(gemini_confs.values()) / len(gemini_confs), 3)
+        if gemini_confs
+        else None
+    )
+
+    out: dict[str, Any] = {
         "order": list(CATEGORY_ORDER),
         "labels": dict(CATEGORY_LABELS),
+        "short_labels": dict(CATEGORY_SHORT_LABELS),
         "descriptions": dict(CATEGORY_DESCRIPTIONS),
         "colors": dict(CATEGORY_COLORS),
         "national_pct": national_pct,
@@ -827,25 +1014,139 @@ def build_categories_meta(cities: list[dict[str, Any]]) -> dict[str, Any]:
         "sector_avg_pct": sector_avg_pct,
         "classified_pct": classified_pct,
         "total_ranked_streets": tot_streets,
+        "classifier": (gemini_meta.get("model") or "gemini-decision-2") if used_gemini else "heuristic",
+        "gemini_classified_unique": len(gemini_cats),
+    }
+    if mean_conf is not None:
+        out["mean_confidence"] = mean_conf
+    if gemini_meta.get("updated_at"):
+        out["classified_at"] = gemini_meta["updated_at"]
+    return out
+
+
+CONFIDENCE_BINS: tuple[tuple[str, int, int], ...] = (
+    ("<40%", 0, 40),
+    ("40–54%", 40, 55),
+    ("55–69%", 55, 70),
+    ("70–84%", 70, 85),
+    ("85–94%", 85, 95),
+    ("95–100%", 95, 101),
+)
+
+
+def compute_street_index_categories(
+    streets_idx: dict[str, Any],
+    arab_codes: set[int],
+    ctx: dict[str, Any],
+) -> tuple[list[str], list[int], list[int]]:
+    """Compute compact ``cat_order``, parallel ``st_cat`` indices, and ``st_conf`` (0–100, or -1 if heuristic)."""
+    loc_arab = {i: int(row[0]) in arab_codes for i, row in enumerate(streets_idx["loc"])}
+    order = list(CATEGORY_ORDER)
+    cat_to_idx = {k: i for i, k in enumerate(order)}
+    gemini_confs: dict[str, float] = ctx.get("gemini_confidences") or {}
+    st_cat: list[int] = []
+    st_conf: list[int] = []
+    for norm, _variants, occ in streets_idx["st"]:
+        nm = str(norm)
+        ar_n = sum(1 for item in occ if loc_arab.get(item if isinstance(item, int) else item[0], False))
+        is_arab = ar_n > len(occ) / 2
+        cat = classify_street(nm, is_arab, ctx)
+        st_cat.append(cat_to_idx.get(cat, cat_to_idx["other"]))
+        if nm in gemini_confs:
+            st_conf.append(max(0, min(100, int(round(float(gemini_confs[nm]) * 100)))))
+        else:
+            st_conf.append(-1)
+    return order, st_cat, st_conf
+
+
+def build_street_category_diagnostics(
+    streets_idx: dict[str, Any],
+    cat_order: list[str],
+    st_cat: list[int],
+    st_conf: list[int],
+) -> dict[str, Any]:
+    """Compute confidence histogram and per-category uniqueness/confidence diagnostics for ``meta.json``."""
+    per_cat: dict[str, dict[str, Any]] = {
+        k: {
+            "unique_streets": 0,
+            "total_occurrences": 0,
+            "exclusive_streets": 0,
+            "conf_sum": 0,
+            "conf_n": 0,
+            "low_conf_count": 0,
+        }
+        for k in cat_order
+    }
+    bin_counts = [0] * len(CONFIDENCE_BINS)
+    total_conf_n = 0
+
+    for row, c_idx, conf_pct in zip(streets_idx["st"], st_cat, st_conf):
+        k = cat_order[c_idx]
+        n_occ = len(row[2])
+        rec = per_cat[k]
+        rec["unique_streets"] += 1
+        rec["total_occurrences"] += n_occ
+        if n_occ == 1:
+            rec["exclusive_streets"] += 1
+        if conf_pct >= 0:
+            rec["conf_sum"] += conf_pct
+            rec["conf_n"] += 1
+            total_conf_n += 1
+            if conf_pct < 55:
+                rec["low_conf_count"] += 1
+            for bi, (_lbl, lo, hi) in enumerate(CONFIDENCE_BINS):
+                if lo <= conf_pct < hi:
+                    bin_counts[bi] += 1
+                    break
+
+    per_category_stats: dict[str, dict[str, Any]] = {}
+    for k in cat_order:
+        r = per_cat[k]
+        u = r["unique_streets"]
+        per_category_stats[k] = {
+            "unique_streets": u,
+            "total_occurrences": r["total_occurrences"],
+            "exclusive_pct": round(r["exclusive_streets"] / u * 100.0, 1) if u else 0.0,
+            "mean_confidence": round(r["conf_sum"] / r["conf_n"], 1) if r["conf_n"] else None,
+            "low_conf_count": r["low_conf_count"],
+        }
+
+    confidence_buckets = [
+        {
+            "label": lbl,
+            "min": lo,
+            "max": min(hi - 1, 100),
+            "count": bin_counts[bi],
+            "pct": round(bin_counts[bi] / total_conf_n * 100.0, 1) if total_conf_n else 0.0,
+        }
+        for bi, (lbl, lo, hi) in enumerate(CONFIDENCE_BINS)
+    ]
+    return {
+        "confidence_buckets": confidence_buckets,
+        "per_category_stats": per_category_stats,
+        "total_unique_streets": len(st_cat),
     }
 
 
 def enrich_local_outputs(root: Path) -> dict[str, Any]:
-    """Attach per-city category metrics to existing ``data.json``, ``data.min.json``, and ``meta.json``."""
+    """Attach per-city & per-street category metrics to local JSON outputs without fetching data."""
     data_path = root / "data.json"
     min_path = root / "data.min.json"
     streets_path = root / "streets.json"
+    examples_path = root / "examples.json"
     meta_path = root / "meta.json"
     aliases_path = root / "data" / "mazal_aliases.json"
+    street_cats_path = root / "data" / "street_categories.json"
 
     data: list[dict[str, Any]] = json.loads(data_path.read_text(encoding="utf-8"))
     streets_idx: dict[str, Any] = json.loads(streets_path.read_text(encoding="utf-8"))
     meta: dict[str, Any] = json.loads(meta_path.read_text(encoding="utf-8")) if meta_path.exists() else {}
     aliases = load_aliases(aliases_path)
-    ctx = build_classifier_context(aliases)
+    ctx = build_classifier_context(aliases, street_categories_path=street_cats_path)
 
     loc_code = {i: int(row[0]) for i, row in enumerate(streets_idx["loc"])}
     ranked_codes = {int(d["code"]) for d in data}
+    arab_codes = {int(d["code"]) for d in data if d.get("is_arab")}
     streets_by_code: dict[int, list[str]] = {c: [] for c in ranked_codes}
 
     for norm, _variants, occ in streets_idx["st"]:
@@ -866,19 +1167,47 @@ def enrich_local_outputs(root: Path) -> dict[str, Any]:
         cat_info = summarize_city_streets(names, bool(d.get("is_arab")), ctx)
         d.update(cat_info)
 
-    cats_meta = build_categories_meta(data)
+    # Parallel per-street category & confidence arrays in streets.json (keeps st 3-tuples untouched)
+    cat_order, st_cat, st_conf = compute_street_index_categories(streets_idx, arab_codes, ctx)
+    streets_idx["cat_order"] = cat_order
+    streets_idx["st_cat"] = st_cat
+    streets_idx["st_conf"] = st_conf
+    norm_to_cat = {
+        str(row[0]): cat_order[c_idx]
+        for row, c_idx in zip(streets_idx["st"], st_cat)
+    }
+
+    # Enrich meta.top_shared with each street's category
+    if isinstance(meta.get("top_shared"), list):
+        for item in meta["top_shared"]:
+            nm = str(item.get("name") or "")
+            item["category"] = norm_to_cat.get(nm, classify_street(nm, False, ctx))
+
+    # Enrich examples.json with each street's category
+    if examples_path.exists():
+        examples = json.loads(examples_path.read_text(encoding="utf-8"))
+        for ex in examples:
+            nm = str(ex.get("name") or "")
+            ex["category"] = norm_to_cat.get(nm, classify_street(nm, False, ctx))
+        examples_path.write_text(json.dumps(examples, ensure_ascii=False, indent=2), encoding="utf-8")
+
+    cats_meta = build_categories_meta(data, ctx)
+    cats_meta.update(build_street_category_diagnostics(streets_idx, cat_order, st_cat, st_conf))
     meta["categories"] = cats_meta
 
     data_path.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
     min_path.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    streets_path.write_text(json.dumps(streets_idx, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     meta_path.write_text(json.dumps(meta, ensure_ascii=False, indent=2), encoding="utf-8")
 
-    # Report per-sector coverage summary
     for sec in ("יהודי", "מעורב", "ערבי"):
         sub = [d for d in data if d.get("sector") == sec]
         tot_s = sum(d["streets"] for d in sub)
         tot_cls = sum(d["streets"] - d["category_counts"]["other"] for d in sub)
         pct = round(tot_cls / tot_s * 100.0, 1) if tot_s else 0.0
         print(f"  Sector {sec}: {len(sub)} places, {tot_s} streets, classified={pct}%", flush=True)
-    print(f"Enriched {len(data)} places -> overall classified={cats_meta['classified_pct']}%", flush=True)
+    print(
+        f"Enriched {len(data)} places ({cats_meta['classifier']}) -> overall classified={cats_meta['classified_pct']}%",
+        flush=True,
+    )
     return cats_meta
