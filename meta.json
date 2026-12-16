@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-11-25",
-  "rows_raw": 63662,
-  "unique_raw": 31743,
-  "rows_placeholder_9000": 1316,
-  "rows_after_numeric_filter": 59320,
-  "unique_after_numeric_filter": 29112,
-  "rows_after_normalize": 57686,
-  "rows_intra_city_dups_removed": 1548,
-  "unique_after_normalize": 22820,
-  "pure_exclusive_names": 16718,
-  "places_in_ranking": 193,
+  "updated_at": "2026-12-14",
+  "rows_raw": 64027,
+  "unique_raw": 31903,
+  "rows_placeholder_9000": 1327,
+  "rows_after_numeric_filter": 59675,
+  "unique_after_numeric_filter": 29267,
+  "rows_after_normalize": 57978,
+  "rows_intra_city_dups_removed": 1611,
+  "unique_after_normalize": 22112,
+  "pure_exclusive_names": 16350,
+  "places_in_ranking": 194,
   "sector_counts": {
-    "ערבי": 71,
+    "ערבי": 72,
     "מעורב": 8,
     "יהודי": 114
   },
@@ -19,185 +19,186 @@
   "places_dropped_lt_min_streets": 3,
   "mazal_aliases_count": 4191,
   "reversed_pairs_merged": 47,
+  "article_variants_merged": 841,
   "paren_names_joined": 15,
-  "idf_corpus_localities": 817,
+  "idf_corpus_localities": 823,
   "sector_source": "CBS official דת יישוב (1=יהודי, 2=ערבי כולל דרוזים וצ׳רקסים, 4=מעורב)",
-  "normalize_mode": "structural + parenthetical name rejoin + dedup per city + reversed person names + cleaned mazal_aliases (no auto definite-article strip)",
+  "normalize_mode": "structural + parenthetical name rejoin + dedup per city + reversed person names + cleaned mazal_aliases + definite-article variant merge (הX↔X, only when both spellings occur — no blind ה strip)",
   "top_shared": [
     {
       "name": "הזית",
-      "n_places": 232,
-      "weight_log": 0.127,
-      "weight_sqrt": 0.066,
-      "weight_norm_idf": 0.188
+      "n_places": 297,
+      "weight_log": 0.122,
+      "weight_sqrt": 0.058,
+      "weight_norm_idf": 0.152
     },
     {
       "name": "הגפן",
-      "n_places": 223,
-      "weight_log": 0.128,
-      "weight_sqrt": 0.067,
-      "weight_norm_idf": 0.194
+      "n_places": 292,
+      "weight_log": 0.122,
+      "weight_sqrt": 0.059,
+      "weight_norm_idf": 0.154
     },
     {
       "name": "הרימון",
-      "n_places": 183,
-      "weight_log": 0.133,
-      "weight_sqrt": 0.074,
-      "weight_norm_idf": 0.223
+      "n_places": 266,
+      "weight_log": 0.124,
+      "weight_sqrt": 0.061,
+      "weight_norm_idf": 0.168
     },
     {
       "name": "התאנה",
-      "n_places": 182,
-      "weight_log": 0.133,
-      "weight_sqrt": 0.074,
-      "weight_norm_idf": 0.224
+      "n_places": 252,
+      "weight_log": 0.125,
+      "weight_sqrt": 0.063,
+      "weight_norm_idf": 0.176
     },
     {
       "name": "התמר",
-      "n_places": 140,
+      "n_places": 222,
+      "weight_log": 0.128,
+      "weight_sqrt": 0.067,
+      "weight_norm_idf": 0.195
+    },
+    {
+      "name": "השקד",
+      "n_places": 193,
+      "weight_log": 0.132,
+      "weight_sqrt": 0.072,
+      "weight_norm_idf": 0.216
+    },
+    {
+      "name": "האלון",
+      "n_places": 192,
+      "weight_log": 0.132,
+      "weight_sqrt": 0.072,
+      "weight_norm_idf": 0.217
+    },
+    {
+      "name": "האלה",
+      "n_places": 186,
+      "weight_log": 0.133,
+      "weight_sqrt": 0.073,
+      "weight_norm_idf": 0.222
+    },
+    {
+      "name": "הדקל",
+      "n_places": 169,
+      "weight_log": 0.135,
+      "weight_sqrt": 0.077,
+      "weight_norm_idf": 0.236
+    },
+    {
+      "name": "הברוש",
+      "n_places": 163,
+      "weight_log": 0.136,
+      "weight_sqrt": 0.078,
+      "weight_norm_idf": 0.241
+    },
+    {
+      "name": "החרוב",
+      "n_places": 158,
+      "weight_log": 0.137,
+      "weight_sqrt": 0.08,
+      "weight_norm_idf": 0.246
+    },
+    {
+      "name": "האורן",
+      "n_places": 157,
+      "weight_log": 0.137,
+      "weight_sqrt": 0.08,
+      "weight_norm_idf": 0.247
+    },
+    {
+      "name": "הכלנית",
+      "n_places": 145,
+      "weight_log": 0.139,
+      "weight_sqrt": 0.083,
+      "weight_norm_idf": 0.259
+    },
+    {
+      "name": "הערבה",
+      "n_places": 141,
       "weight_log": 0.14,
-      "weight_sqrt": 0.085,
+      "weight_sqrt": 0.084,
       "weight_norm_idf": 0.263
     },
     {
       "name": "המייסדים",
-      "n_places": 135,
+      "n_places": 139,
+      "weight_log": 0.14,
+      "weight_sqrt": 0.085,
+      "weight_norm_idf": 0.265
+    },
+    {
+      "name": "הדס",
+      "n_places": 136,
       "weight_log": 0.141,
       "weight_sqrt": 0.086,
       "weight_norm_idf": 0.268
     },
     {
-      "name": "האלה",
-      "n_places": 124,
-      "weight_log": 0.144,
-      "weight_sqrt": 0.09,
-      "weight_norm_idf": 0.281
+      "name": "הרקפת",
+      "n_places": 129,
+      "weight_log": 0.142,
+      "weight_sqrt": 0.088,
+      "weight_norm_idf": 0.276
     },
     {
-      "name": "השקד",
+      "name": "החצב",
       "n_places": 123,
       "weight_log": 0.144,
       "weight_sqrt": 0.09,
-      "weight_norm_idf": 0.282
+      "weight_norm_idf": 0.283
     },
     {
-      "name": "הדקל",
-      "n_places": 121,
-      "weight_log": 0.144,
-      "weight_sqrt": 0.091,
-      "weight_norm_idf": 0.285
-    },
-    {
-      "name": "החרוב",
-      "n_places": 113,
+      "name": "הארז",
+      "n_places": 115,
       "weight_log": 0.146,
-      "weight_sqrt": 0.094,
-      "weight_norm_idf": 0.295
+      "weight_sqrt": 0.093,
+      "weight_norm_idf": 0.293
     },
     {
-      "name": "הברוש",
+      "name": "הנרקיס",
+      "n_places": 112,
+      "weight_log": 0.147,
+      "weight_sqrt": 0.094,
+      "weight_norm_idf": 0.297
+    },
+    {
+      "name": "יסמין",
       "n_places": 110,
       "weight_log": 0.147,
       "weight_sqrt": 0.095,
-      "weight_norm_idf": 0.299
-    },
-    {
-      "name": "האלון",
-      "n_places": 109,
-      "weight_log": 0.147,
-      "weight_sqrt": 0.096,
       "weight_norm_idf": 0.3
     },
     {
-      "name": "האורן",
-      "n_places": 91,
-      "weight_log": 0.153,
-      "weight_sqrt": 0.105,
-      "weight_norm_idf": 0.327
-    },
-    {
-      "name": "הערבה",
-      "n_places": 89,
-      "weight_log": 0.154,
-      "weight_sqrt": 0.106,
-      "weight_norm_idf": 0.331
-    },
-    {
-      "name": "אלון",
-      "n_places": 85,
-      "weight_log": 0.156,
-      "weight_sqrt": 0.108,
-      "weight_norm_idf": 0.337
-    },
-    {
-      "name": "הדס",
-      "n_places": 85,
-      "weight_log": 0.156,
-      "weight_sqrt": 0.108,
-      "weight_norm_idf": 0.337
-    },
-    {
-      "name": "הכלנית",
-      "n_places": 84,
-      "weight_log": 0.156,
-      "weight_sqrt": 0.109,
-      "weight_norm_idf": 0.339
-    },
-    {
-      "name": "רימון",
-      "n_places": 82,
-      "weight_log": 0.157,
-      "weight_sqrt": 0.11,
-      "weight_norm_idf": 0.343
-    },
-    {
-      "name": "תמר",
-      "n_places": 80,
-      "weight_log": 0.158,
-      "weight_sqrt": 0.112,
-      "weight_norm_idf": 0.347
-    },
-    {
       "name": "דולב",
-      "n_places": 77,
-      "weight_log": 0.159,
-      "weight_sqrt": 0.114,
-      "weight_norm_idf": 0.352
+      "n_places": 107,
+      "weight_log": 0.148,
+      "weight_sqrt": 0.097,
+      "weight_norm_idf": 0.304
+    },
+    {
+      "name": "רותם",
+      "n_places": 104,
+      "weight_log": 0.149,
+      "weight_sqrt": 0.098,
+      "weight_norm_idf": 0.308
     },
     {
       "name": "השיטה",
-      "n_places": 77,
-      "weight_log": 0.159,
-      "weight_sqrt": 0.114,
-      "weight_norm_idf": 0.352
+      "n_places": 104,
+      "weight_log": 0.149,
+      "weight_sqrt": 0.098,
+      "weight_norm_idf": 0.308
     },
     {
-      "name": "הראשונים",
-      "n_places": 76,
-      "weight_log": 0.16,
-      "weight_sqrt": 0.115,
-      "weight_norm_idf": 0.354
-    },
-    {
-      "name": "הבנים",
-      "n_places": 73,
-      "weight_log": 0.161,
-      "weight_sqrt": 0.117,
-      "weight_norm_idf": 0.36
-    },
-    {
-      "name": "תאנה",
-      "n_places": 71,
-      "weight_log": 0.162,
-      "weight_sqrt": 0.119,
-      "weight_norm_idf": 0.364
-    },
-    {
-      "name": "ברקת",
-      "n_places": 70,
-      "weight_log": 0.163,
-      "weight_sqrt": 0.12,
-      "weight_norm_idf": 0.366
+      "name": "האשל",
+      "n_places": 99,
+      "weight_log": 0.151,
+      "weight_sqrt": 0.101,
+      "weight_norm_idf": 0.315
     }
   ],
   "categories": {
@@ -238,45 +239,45 @@
       "other": "#64748b"
     },
     "national_pct": {
-      "persons": 19.8,
-      "nature": 15.4,
+      "persons": 19.9,
+      "nature": 15.3,
       "geography": 13.8,
       "tradition": 7.7,
-      "security": 3.7,
-      "culture": 6.8,
-      "other": 32.8
+      "security": 3.8,
+      "culture": 6.7,
+      "other": 32.7
     },
     "city_avg_pct": {
       "persons": 13.8,
       "nature": 21.6,
       "geography": 15.9,
       "tradition": 6.5,
-      "security": 2.9,
+      "security": 3.0,
       "culture": 7.0,
       "other": 32.3
     },
     "sector_avg_pct": {
       "יהודי": {
-        "persons": 14.4,
+        "persons": 14.5,
         "nature": 27.6,
-        "geography": 15.1,
+        "geography": 15.0,
         "tradition": 8.2,
-        "security": 4.7,
+        "security": 4.8,
         "culture": 8.0,
-        "other": 21.9
+        "other": 21.8
       },
       "ערבי": {
-        "persons": 11.7,
-        "nature": 12.5,
+        "persons": 11.6,
+        "nature": 12.7,
         "geography": 17.7,
-        "tradition": 3.5,
+        "tradition": 3.6,
         "security": 0.0,
-        "culture": 5.3,
-        "other": 49.2
+        "culture": 5.4,
+        "other": 49.1
       },
       "מעורב": {
-        "persons": 24.0,
-        "nature": 15.8,
+        "persons": 24.1,
+        "nature": 15.7,
         "geography": 11.7,
         "tradition": 7.2,
         "security": 3.5,
@@ -284,7 +285,7 @@
         "other": 30.6
       }
     },
-    "classified_pct": 67.2,
-    "total_ranked_streets": 48531
+    "classified_pct": 67.3,
+    "total_ranked_streets": 48689
   }
 }

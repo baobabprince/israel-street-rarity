@@ -31,14 +31,24 @@ jobs:
       - name: Build data
         run: python scripts/build_data.py
 
+      - name: Build beta diversity
+        run: python scripts/beta_diversity.py --dashboard
+
       - name: Run tests
-        run: pytest -q
+        run: |
+          set -o pipefail
+          pytest -q 2>&1 | tee pytest-ci.log || status=$?
+          if [ "${status:-0}" -ne 0 ]; then
+            # Surface the pytest tail as a run annotation (logs need sign-in to fetch)
+            tail -c 3500 pytest-ci.log | tr '\n' '~' | sed 's/^/::error::/'
+          fi
+          exit "${status:-0}"
 
       - name: Commit and push if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data.json data.min.json examples.json meta.json streets.json
+          git add data.json data.min.json examples.json meta.json streets.json beta_diversity.json beta_dashboard.json
           if git diff --staged --quiet; then
             echo "No data changes"
           else
