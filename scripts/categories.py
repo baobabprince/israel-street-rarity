@@ -16,26 +16,27 @@ from typing import Any, Iterable
 
 from normalize import build_given_names, load_aliases
 
+# CVD-validated 8-hue dark-theme ordering (all adjacent pairs ΔE ≥ 10.1 CVD / ≥ 21.1 normal on #0f1724 & #131c2b)
 CATEGORY_ORDER: tuple[str, ...] = (
     "persons",
-    "tradition",
-    "nature",
     "geography",
-    "security",
+    "landmarks",
     "work_agri",
     "culture",
-    "landmarks",
+    "nature",
+    "tradition",
+    "security",
     "other",
 )
 NAMED_CATEGORIES: tuple[str, ...] = (
     "persons",
-    "tradition",
-    "nature",
     "geography",
-    "security",
+    "landmarks",
     "work_agri",
     "culture",
-    "landmarks",
+    "nature",
+    "tradition",
+    "security",
 )
 
 CATEGORY_LABELS: dict[str, str] = {
@@ -74,16 +75,16 @@ CATEGORY_DESCRIPTIONS: dict[str, str] = {
     "other": "שמות מספריים/אותיות, קודים או שמות שלא שויכו בביטחון",
 }
 
-# 8 maximally separated hues on the dark (#0f1724) surface + neutral slate for other
+# Validated 8-slot dark palette on #0f1724 / #131c2b (OKLCH L 0.48–0.70, ≥3:1 contrast, CVD ΔE ≥ 10.1) + slate
 CATEGORY_COLORS: dict[str, str] = {
-    "persons": "#60a5fa",
-    "tradition": "#a78bfa",
-    "nature": "#34d399",
-    "geography": "#f59e0b",
-    "security": "#f87171",
-    "work_agri": "#a3e635",
-    "culture": "#f472b6",
-    "landmarks": "#22d3ee",
+    "persons": "#338ced",
+    "geography": "#e76624",
+    "landmarks": "#00a888",
+    "work_agri": "#d28e05",
+    "culture": "#e24d8b",
+    "nature": "#0aac23",
+    "tradition": "#9887ef",
+    "security": "#eb6263",
     "other": "#64748b",
 }
 
@@ -1023,22 +1024,108 @@ def build_categories_meta(
     return out
 
 
+CONFIDENCE_BINS: tuple[tuple[str, int, int], ...] = (
+    ("<40%", 0, 40),
+    ("40–54%", 40, 55),
+    ("55–69%", 55, 70),
+    ("70–84%", 70, 85),
+    ("85–94%", 85, 95),
+    ("95–100%", 95, 101),
+)
+
+
 def compute_street_index_categories(
     streets_idx: dict[str, Any],
     arab_codes: set[int],
     ctx: dict[str, Any],
-) -> tuple[list[str], list[int]]:
-    """Compute compact ``cat_order`` + parallel ``st_cat`` index list for ``streets.json``."""
+) -> tuple[list[str], list[int], list[int]]:
+    """Compute compact ``cat_order``, parallel ``st_cat`` indices, and ``st_conf`` (0–100, or -1 if heuristic)."""
     loc_arab = {i: int(row[0]) in arab_codes for i, row in enumerate(streets_idx["loc"])}
     order = list(CATEGORY_ORDER)
     cat_to_idx = {k: i for i, k in enumerate(order)}
+    gemini_confs: dict[str, float] = ctx.get("gemini_confidences") or {}
     st_cat: list[int] = []
+    st_conf: list[int] = []
     for norm, _variants, occ in streets_idx["st"]:
+        nm = str(norm)
         ar_n = sum(1 for item in occ if loc_arab.get(item if isinstance(item, int) else item[0], False))
         is_arab = ar_n > len(occ) / 2
-        cat = classify_street(str(norm), is_arab, ctx)
+        cat = classify_street(nm, is_arab, ctx)
         st_cat.append(cat_to_idx.get(cat, cat_to_idx["other"]))
-    return order, st_cat
+        if nm in gemini_confs:
+            st_conf.append(max(0, min(100, int(round(float(gemini_confs[nm]) * 100)))))
+        else:
+            st_conf.append(-1)
+    return order, st_cat, st_conf
+
+
+def build_street_category_diagnostics(
+    streets_idx: dict[str, Any],
+    cat_order: list[str],
+    st_cat: list[int],
+    st_conf: list[int],
+) -> dict[str, Any]:
+    """Compute confidence histogram and per-category uniqueness/confidence diagnostics for ``meta.json``."""
+    per_cat: dict[str, dict[str, Any]] = {
+        k: {
+            "unique_streets": 0,
+            "total_occurrences": 0,
+            "exclusive_streets": 0,
+            "conf_sum": 0,
+            "conf_n": 0,
+            "low_conf_count": 0,
+        }
+        for k in cat_order
+    }
+    bin_counts = [0] * len(CONFIDENCE_BINS)
+    total_conf_n = 0
+
+    for row, c_idx, conf_pct in zip(streets_idx["st"], st_cat, st_conf):
+        k = cat_order[c_idx]
+        n_occ = len(row[2])
+        rec = per_cat[k]
+        rec["unique_streets"] += 1
+        rec["total_occurrences"] += n_occ
+        if n_occ == 1:
+            rec["exclusive_streets"] += 1
+        if conf_pct >= 0:
+            rec["conf_sum"] += conf_pct
+            rec["conf_n"] += 1
+            total_conf_n += 1
+            if conf_pct < 55:
+                rec["low_conf_count"] += 1
+            for bi, (_lbl, lo, hi) in enumerate(CONFIDENCE_BINS):
+                if lo <= conf_pct < hi:
+                    bin_counts[bi] += 1
+                    break
+
+    per_category_stats: dict[str, dict[str, Any]] = {}
+    for k in cat_order:
+        r = per_cat[k]
+        u = r["unique_streets"]
+        per_category_stats[k] = {
+            "unique_streets": u,
+            "total_occurrences": r["total_occurrences"],
+            "exclusive_pct": round(r["exclusive_streets"] / u * 100.0, 1) if u else 0.0,
+            "mean_confidence": round(r["conf_sum"] / r["conf_n"], 1) if r["conf_n"] else None,
+            "low_conf_count": r["low_conf_count"],
+        }
+
+    confidence_buckets = [
+        {
+            "label": lbl,
+            "min": lo,
+            "max": min(hi - 1, 100),
+            "count": bin_counts[bi],
+            "pct": round(bin_counts[bi] / total_conf_n * 100.0, 1) if total_conf_n else 0.0,
+        }
+        for bi, (lbl, lo, hi) in enumerate(CONFIDENCE_BINS)
+    ]
+    return {
+        "confidence_buckets": confidence_buckets,
+        "per_category_stats": per_category_stats,
+        "total_unique_streets": len(st_cat),
+    }
 
 
 def enrich_local_outputs(root: Path) -> dict[str, Any]:
@@ -1080,10 +1167,11 @@ def enrich_local_outputs(root: Path) -> dict[str, Any]:
         cat_info = summarize_city_streets(names, bool(d.get("is_arab")), ctx)
         d.update(cat_info)
 
-    # Parallel per-street category array in streets.json (keeps st 3-tuples untouched)
-    cat_order, st_cat = compute_street_index_categories(streets_idx, arab_codes, ctx)
+    # Parallel per-street category & confidence arrays in streets.json (keeps st 3-tuples untouched)
+    cat_order, st_cat, st_conf = compute_street_index_categories(streets_idx, arab_codes, ctx)
     streets_idx["cat_order"] = cat_order
     streets_idx["st_cat"] = st_cat
+    streets_idx["st_conf"] = st_conf
     norm_to_cat = {
         str(row[0]): cat_order[c_idx]
         for row, c_idx in zip(streets_idx["st"], st_cat)
@@ -1104,6 +1192,7 @@ def enrich_local_outputs(root: Path) -> dict[str, Any]:
         examples_path.write_text(json.dumps(examples, ensure_ascii=False, indent=2), encoding="utf-8")
 
     cats_meta = build_categories_meta(data, ctx)
+    cats_meta.update(build_street_category_diagnostics(streets_idx, cat_order, st_cat, st_conf))
     meta["categories"] = cats_meta
 
     data_path.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")

@@ -31,6 +31,11 @@ from classify_streets_gemini import (  # noqa: E402
     classify_single_batch,
     parse_decision_response,
 )
+from explore_categories import (  # noqa: E402
+    export_records_csv,
+    filter_street_records,
+    load_explorer_dataset,
+)
 from normalize import load_aliases  # noqa: E402
 
 
@@ -287,10 +292,12 @@ def test_generated_city_categories_data_integrity():
         assert 0.0 <= d["top_category_pct"] <= 100.0, d["name"]
         assert 0.0 <= d["classified_pct"] <= 100.0, d["name"]
 
-    # Per-street categories parallel array in streets.json
+    # Per-street categories & confidence parallel arrays in streets.json
     assert tuple(streets_idx.get("cat_order", [])) == CATEGORY_ORDER
     assert len(streets_idx.get("st_cat", [])) == len(streets_idx["st"])
     assert all(isinstance(ci, int) and 0 <= ci < len(CATEGORY_ORDER) for ci in streets_idx["st_cat"])
+    assert len(streets_idx.get("st_conf", [])) == len(streets_idx["st"])
+    assert all(isinstance(cf, int) and (-1 <= cf <= 100) for cf in streets_idx["st_conf"])
 
     # Examples & top_shared carry valid categories
     assert all(ex.get("category") in CATEGORY_ORDER for ex in examples)
@@ -303,6 +310,12 @@ def test_generated_city_categories_data_integrity():
     assert set(cat_meta["national_pct"]) == set(CATEGORY_ORDER)
     assert set(cat_meta["city_avg_pct"]) == set(CATEGORY_ORDER)
     assert {"יהודי", "ערבי", "מעורב"} <= set(cat_meta["sector_avg_pct"])
+    assert set(cat_meta.get("per_category_stats", {})) == set(CATEGORY_ORDER)
+    assert sum(v["unique_streets"] for v in cat_meta["per_category_stats"].values()) == len(streets_idx["st"])
+    buckets = cat_meta.get("confidence_buckets") or []
+    assert len(buckets) == 6
+    if cat_meta.get("classifier") == "gemini-decision-2":
+        assert sum(b["count"] for b in buckets) == len(streets_idx["st"])
 
     # Coverage thresholds per sector (higher floor when Gemini Decision 2 cache is populated)
     non_arab = [d for d in data if not d["is_arab"]]
@@ -325,6 +338,19 @@ def test_generated_city_categories_data_integrity():
     assert by_name["מצפה רמון"]["top_category"] == "geography"
 
 
+def test_explore_categories_cli_helpers(tmp_path):
+    ds = load_explorer_dataset(ROOT)
+    assert len(ds["records"]) > 10000
+    low = filter_street_records(ds["records"], max_conf=0.54, sort_by="conf_asc")
+    assert low and all(r["confidence"] <= 0.54 for r in low)
+    arab_work = filter_street_records(ds["records"], category="work_agri", sector="ערבי", sort_by="common")
+    assert arab_work and all(r["category"] == "work_agri" and r["sector"] == "ערבי" for r in arab_work)
+    csv_out = tmp_path / "slice.csv"
+    export_records_csv(arab_work[:10], csv_out)
+    lines = csv_out.read_text(encoding="utf-8-sig").splitlines()
+    assert len(lines) == min(10, len(arab_work)) + 1
+
+
 def test_dashboard_html_and_js_syntax():
     html = (ROOT / "index.html").read_text(encoding="utf-8")
     for req_id in (
@@ -338,6 +364,22 @@ def test_dashboard_html_and_js_syntax():
         "cCmpB",
         "cmp-legend",
         "cCmpDiff",
+        "cat-leaderboard",
+        "cCatLeaders",
+        "cat-diagnostics",
+        "cCatConfHist",
+        "cat-depth-tb",
+        "cat-explorer",
+        "exp-cat-pills",
+        "exp-q",
+        "exp-sec",
+        "exp-rarity",
+        "exp-conf",
+        "exp-sort",
+        "exp-tb",
+        "exp-csv",
+        "exp-audit-btn",
+        "map-cat-focus",
         "fc",
         "ex-cat-filter",
         "modal-compare",

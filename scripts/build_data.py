@@ -30,6 +30,7 @@ from categories import (  # noqa: E402
     CATEGORY_ORDER,
     build_categories_meta,
     build_classifier_context,
+    build_street_category_diagnostics,
     classify_street,
     compute_street_index_categories,
     enrich_local_outputs,
@@ -484,9 +485,10 @@ def main(argv: list[str] | None = None) -> None:
         df, loc_meta, {x["code"] for x in out}, corpus_localities, updated_at
     )
     arab_codes = {int(x["code"]) for x in out if x.get("is_arab")}
-    cat_order, st_cat = compute_street_index_categories(street_index, arab_codes, cat_ctx)
+    cat_order, st_cat, st_conf = compute_street_index_categories(street_index, arab_codes, cat_ctx)
     street_index["cat_order"] = cat_order
     street_index["st_cat"] = st_cat
+    street_index["st_conf"] = st_conf
     norm_to_cat = {str(row[0]): cat_order[ci] for row, ci in zip(street_index["st"], st_cat)}
     for item in top_shared:
         item["category"] = norm_to_cat.get(item["name"], item["category"])
@@ -499,6 +501,8 @@ def main(argv: list[str] | None = None) -> None:
     print(f"Wrote street search index: {len(street_index['st'])} names, {len(street_index['loc'])} localities")
 
     sector_counts = dict(Counter(x["sector"] for x in out))
+    cats_meta = build_categories_meta(out, cat_ctx)
+    cats_meta.update(build_street_category_diagnostics(street_index, cat_order, st_cat, st_conf))
     meta = {
         "updated_at": updated_at,
         "rows_raw": rows_raw,
@@ -522,7 +526,7 @@ def main(argv: list[str] | None = None) -> None:
         "sector_source": "CBS official דת יישוב (1=יהודי, 2=ערבי כולל דרוזים וצ׳רקסים, 4=מעורב)",
         "normalize_mode": "structural + parenthetical name rejoin + dedup per city + reversed person names + cleaned mazal_aliases + definite-article variant merge (הX↔X, only when both spellings occur — no blind ה strip)",
         "top_shared": top_shared,
-        "categories": build_categories_meta(out, cat_ctx),
+        "categories": cats_meta,
     }
     (OUT / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"Wrote {len(out)} places", Counter(x["kind"] for x in out), "sectors:", sector_counts)

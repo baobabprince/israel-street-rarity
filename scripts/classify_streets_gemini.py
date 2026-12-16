@@ -485,7 +485,7 @@ def load_existing_cache(out_path: Path, model: str, force: bool) -> tuple[dict[s
         existing = json.loads(out_path.read_text(encoding="utf-8"))
     except (OSError, json.JSONDecodeError):
         return {}, 0, 0
-    if list(existing.get("taxonomy") or []) != list(CATEGORY_ORDER):
+    if set(existing.get("taxonomy") or []) != set(CATEGORY_ORDER):
         print("Existing cache taxonomy differs from current 9-category taxonomy -> reclassifying all.", flush=True)
         return {}, 0, 0
     if existing.get("model") != model:

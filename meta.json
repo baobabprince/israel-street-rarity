@@ -229,13 +229,13 @@
   "categories": {
     "order": [
       "persons",
-      "tradition",
-      "nature",
       "geography",
-      "security",
+      "landmarks",
       "work_agri",
       "culture",
-      "landmarks",
+      "nature",
+      "tradition",
+      "security",
       "other"
     ],
     "labels": {
@@ -272,70 +272,70 @@
       "other": "שמות מספריים/אותיות, קודים או שמות שלא שויכו בביטחון"
     },
     "colors": {
-      "persons": "#60a5fa",
-      "tradition": "#a78bfa",
-      "nature": "#34d399",
-      "geography": "#f59e0b",
-      "security": "#f87171",
-      "work_agri": "#a3e635",
-      "culture": "#f472b6",
-      "landmarks": "#22d3ee",
+      "persons": "#338ced",
+      "geography": "#e76624",
+      "landmarks": "#00a888",
+      "work_agri": "#d28e05",
+      "culture": "#e24d8b",
+      "nature": "#0aac23",
+      "tradition": "#9887ef",
+      "security": "#eb6263",
       "other": "#64748b"
     },
     "national_pct": {
       "persons": 23.5,
-      "tradition": 13.9,
-      "nature": 19.4,
       "geography": 16.9,
-      "security": 4.6,
+      "landmarks": 8.0,
       "work_agri": 4.7,
       "culture": 8.1,
-      "landmarks": 8.0,
+      "nature": 19.4,
+      "tradition": 13.9,
+      "security": 4.6,
       "other": 1.0
     },
     "city_avg_pct": {
       "persons": 14.6,
-      "tradition": 12.5,
-      "nature": 25.6,
       "geography": 19.8,
-      "security": 3.4,
+      "landmarks": 9.5,
       "work_agri": 5.2,
       "culture": 8.2,
-      "landmarks": 9.5,
+      "nature": 25.6,
+      "tradition": 12.5,
+      "security": 3.4,
       "other": 1.2
     },
     "sector_avg_pct": {
       "יהודי": {
         "persons": 15.0,
-        "tradition": 12.4,
-        "nature": 31.7,
         "geography": 15.7,
-        "security": 5.2,
+        "landmarks": 5.8,
         "work_agri": 5.1,
         "culture": 8.6,
-        "landmarks": 5.8,
+        "nature": 31.7,
+        "tradition": 12.4,
+        "security": 5.2,
         "other": 0.5
       },
       "ערבי": {
         "persons": 12.3,
-        "tradition": 12.7,
-        "nature": 16.6,
         "geography": 27.2,
-        "security": 0.4,
+        "landmarks": 15.4,
         "work_agri": 5.4,
         "culture": 7.6,
-        "landmarks": 15.4,
+        "nature": 16.6,
+        "tradition": 12.7,
+        "security": 0.4,
         "other": 2.4
       },
       "מעורב": {
         "persons": 29.0,
-        "tradition": 13.1,
-        "nature": 18.8,
         "geography": 12.4,
-        "security": 4.6,
+        "landmarks": 8.4,
         "work_agri": 5.3,
         "culture": 6.7,
-        "landmarks": 8.4,
+        "nature": 18.8,
+        "tradition": 13.1,
+        "security": 4.6,
         "other": 1.7
       }
     },
@@ -344,6 +344,116 @@
     "classifier": "gemini-decision-2",
     "gemini_classified_unique": 22112,
     "mean_confidence": 0.76,
-    "classified_at": "2026-12-16"
+    "classified_at": "2026-12-16",
+    "confidence_buckets": [
+      {
+        "label": "<40%",
+        "min": 0,
+        "max": 39,
+        "count": 1908,
+        "pct": 8.6
+      },
+      {
+        "label": "40–54%",
+        "min": 40,
+        "max": 54,
+        "count": 2504,
+        "pct": 11.3
+      },
+      {
+        "label": "55–69%",
+        "min": 55,
+        "max": 69,
+        "count": 2889,
+        "pct": 13.1
+      },
+      {
+        "label": "70–84%",
+        "min": 70,
+        "max": 84,
+        "count": 3926,
+        "pct": 17.8
+      },
+      {
+        "label": "85–94%",
+        "min": 85,
+        "max": 94,
+        "count": 5591,
+        "pct": 25.3
+      },
+      {
+        "label": "95–100%",
+        "min": 95,
+        "max": 100,
+        "count": 5294,
+        "pct": 23.9
+      }
+    ],
+    "per_category_stats": {
+      "persons": {
+        "unique_streets": 6015,
+        "total_occurrences": 11574,
+        "exclusive_pct": 79.5,
+        "mean_confidence": 83.2,
+        "low_conf_count": 667
+      },
+      "geography": {
+        "unique_streets": 4315,
+        "total_occurrences": 9850,
+        "exclusive_pct": 72.7,
+        "mean_confidence": 73.0,
+        "low_conf_count": 1024
+      },
+      "landmarks": {
+        "unique_streets": 3081,
+        "total_occurrences": 4356,
+        "exclusive_pct": 86.2,
+        "mean_confidence": 68.6,
+        "low_conf_count": 857
+      },
+      "work_agri": {
+        "unique_streets": 915,
+        "total_occurrences": 2966,
+        "exclusive_pct": 65.0,
+        "mean_confidence": 70.2,
+        "low_conf_count": 250
+      },
+      "culture": {
+        "unique_streets": 1454,
+        "total_occurrences": 4765,
+        "exclusive_pct": 63.9,
+        "mean_confidence": 69.7,
+        "low_conf_count": 390
+      },
+      "nature": {
+        "unique_streets": 2182,
+        "total_occurrences": 14292,
+        "exclusive_pct": 60.4,
+        "mean_confidence": 77.1,
+        "low_conf_count": 400
+      },
+      "tradition": {
+        "unique_streets": 3045,
+        "total_occurrences": 7223,
+        "exclusive_pct": 69.6,
+        "mean_confidence": 80.1,
+        "low_conf_count": 436
+      },
+      "security": {
+        "unique_streets": 644,
+        "total_occurrences": 2431,
+        "exclusive_pct": 60.6,
+        "mean_confidence": 78.8,
+        "low_conf_count": 107
+      },
+      "other": {
+        "unique_streets": 461,
+        "total_occurrences": 521,
+        "exclusive_pct": 91.5,
+        "mean_confidence": 52.1,
+        "low_conf_count": 281
+      }
+    },
+    "total_unique_streets": 22112
   }
 }
