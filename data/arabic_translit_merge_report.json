@@ -1,5 +1,5 @@
 {
-  "merged": 188,
+  "merged": 30,
   "rejected": [
     {
       "norm_name": "אבו חצירה",
@@ -46,6 +46,10 @@
       "reason": "tribal ancestor, identity as street honoree unclear"
     },
     {
+      "norm_name": "בן עמר",
+      "reason": "score 90, no MAZAL validation"
+    },
+    {
       "norm_name": "זייד ת׳אבת",
       "reason": "score 85, no MAZAL validation"
     },
@@ -68,24 +72,23 @@
   ],
   "skipped": [],
   "merged_by_status": {
-    "matched": 169,
-    "matched_approx": 7,
-    "matched_no_birth": 12
+    "matched": 29,
+    "matched_approx": 1
   },
   "coverage_combined": {
     "total_unique": 9060,
-    "matched_exact_unique": 3401,
-    "matched_exact_pct": 37.5,
-    "matched_incl_approx_unique": 3503,
+    "matched_exact_unique": 3430,
+    "matched_exact_pct": 37.9,
+    "matched_incl_approx_unique": 3533,
     "total_occurrences": 18797,
-    "matched_exact_occurrences": 10018,
-    "matched_exact_occ_pct": 53.3,
+    "matched_exact_occurrences": 10071,
+    "matched_exact_occ_pct": 53.6,
     "total_osm_km": 3699.4,
-    "matched_osm_km": 2601.6,
+    "matched_osm_km": 2601.8,
     "matched_osm_km_pct": 70.3,
     "median_birth_year": 1896.0,
-    "mean_birth_year": 1686.6,
-    "q25_birth_year": 1848.0,
+    "mean_birth_year": 1678.6,
+    "q25_birth_year": 1845.0,
     "q75_birth_year": 1918.0
   }
 }

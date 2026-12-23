@@ -46,7 +46,9 @@ WIKIDATA_API = "https://www.wikidata.org/w/api.php"
 ARWIKI_API = "https://ar.wikipedia.org/w/api.php"
 UA = {"User-Agent": "israel-street-rarity/1.0 (https://github.com/baobabprince/israel-street-rarity; research)"}
 
-ARABIC_PATTERN = re.compile(r"(^|\s)(אל|אבו|אבן|אום|עבד)|׳")
+# NB: בן must be here, not just אבן — בלאל בן רבאח, אוסאמה בן זייד and
+# 104 other pending names were silently excluded from the pipeline.
+ARABIC_PATTERN = re.compile(r"(^|\s)(אל|אבו|אבן|אום|עבד)|(^|\s)בן(\s|$)|׳")
 
 # ---------------------------------------------------------------------------
 # Hebrew -> Arabic transliteration
@@ -163,6 +165,18 @@ def arabic_variants(norm_name: str, cap: int = 24) -> list[str]:
             add(["ال" + v[3:]])
             if v[3:4] == "ا":
                 add(["الأ" + v[4:]])
+    # בן/אבן are the same word: بن <-> ابن (בלאל אבן רבאח = بلال بن رباح)
+    for v in list(variants):
+        if " بن " in f" {v} ":
+            add([v.replace(" بن ", " ابن ")])
+        if " ابن " in f" {v} ":
+            add([v.replace(" ابن ", " بن ")])
+    # collapsed doubled letters (Hebrew spelling doubles matres that Arabic
+    # writes once, and vice versa: בילאל -> بلال via drop_matres above)
+    for v in list(variants):
+        collapsed = re.sub(r"(.)\1+", r"\1", v)
+        if collapsed != v:
+            add([collapsed])
     return variants[:cap]
 
 
@@ -174,16 +188,32 @@ def norm_arabic(s: str) -> str:
 
 
 def _tokens(s: str) -> list[str]:
-    return [t[2:] if t.startswith("ال") and len(t) > 3 else t
-            for t in norm_arabic(s).split()]
+    out = []
+    for t in norm_arabic(s).split():
+        if t.startswith("ال") and len(t) > 3:
+            t = t[2:]
+        if t == "ابن":  # בן/אבן equivalence
+            t = "بن"
+        out.append(t)
+    return out
+
+
+def _is_nisba(token: str) -> bool:
+    """Adjectival suffix token like الحبشي / البغدادي (after ال-stripping)."""
+    return len(token) >= 4 and token.endswith("ي")
 
 
 def match_score(variant: str, label: str) -> int:
-    """100 exact, 85 street tokens subset of label, 0 otherwise."""
+    """100 exact, 90 subset + nisba suffix only, 85 subset, 0 otherwise."""
     if norm_arabic(variant) == norm_arabic(label):
         return 100
     vt, lt = _tokens(variant), _tokens(label)
     if vt and all(t in lt for t in vt) and len(lt) - len(vt) <= 3:
+        extra = [t for t in lt if t not in vt]
+        # بلال بن رباح vs بلال بن رباح الحبشي: the only extra token is a
+        # nisba, which identifies rather than distinguishes a namesake.
+        if extra and all(_is_nisba(t) for t in extra):
+            return 90
         return 85
     return 0
 
@@ -535,6 +565,7 @@ MANUAL_POSITIVE = {
     "אבו בקר אלסדיק": "Q334923", "אבו בכר אלצדיק": "Q334923",
     "ח׳אלד בן אלוליד": "Q26918", "אבן זיידון": "Q555348",
     "אלג׳זאלי": "Q9546", "אלבוח׳ארי": "Q241026", "עומר בן עבד אל עזיז": "Q184141",
+    "בלאל בן רבאח": "Q493136",  # was excluded: pattern lacked בן
 }
 # Pending Arabic-pattern names that are NOT people: must not match.
 MANUAL_NEGATIVE = ["אלהודא", "אלפרדוס", "אלאקסא", "אלבוראק", "אלג׳אמע",
