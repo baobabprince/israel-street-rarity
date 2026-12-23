@@ -186,13 +186,13 @@
 מלכי ישראל,tradition,85,14,9.531,146.56,non_person,stage0_prefilter,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 מנדלי מוכר ספרים,persons,98,14,3.533,39.68,matched,stage1_hewiki_title,Q359694,מנדלי מוכר ספרים,מנדלי מוכר ספרים,סופר יידי ועברי (1836–1917),1835,,exact,wikidata+hewiki,1835,1836,1917,,1,0,male,0,1800_1849,Mendele Mocher Sforim,,,
 מנשה,tradition,51,14,2.146,24.16,ambiguous_single_word,stage0_ambiguous,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-עומר בן אלח׳טאב,tradition,98,14,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+עומר בן אלח׳טאב,tradition,98,14,0.0,0.0,matched,stage5_arabic_translit,Q8467,עומר בן אל-ח'טאב,עומר בן אל-ח'טאב,,583,,exact,wikidata+arwiki,583,,644,,1,0,unknown,0,0_999,,عمر بن الخطاب,"ʻUmar ibn al-Khaṭṭāb,",987007269275205171
 רמח״ל,tradition,99,14,3.116,38.85,matched,stage1_hewiki_title,Q982845,"רמח""ל","רמח""ל","רבי משה חיים לוצאטו, רב ומקובל יהודי איטלקי",1707,,exact,wikidata+hewiki,1707,1707,1746,,1,0,male,0,1500_1799,Moshe Chaim Luzzatto,موشي حاييم لوزاتو,,
 שמואל הנביא,tradition,98,14,5.029,73.23,matched,stage1_hewiki_title,Q6577515,שמואל,שמואל,"נביא בתנ""ך",-1102,,exact,wikidata,-1102,,-1014,,1,0,male,1,biblical_ancient,Samuel,صموئيل,,
 שמואל הנגיד,tradition,53,14,4.327,56.37,matched,stage1_hewiki_title,Q467161,שמואל הנגיד,שמואל הנגיד,משורר עברי בימי הביניים בספרד ו-וזיר בממלכה גרנדה המוסלמית,993,,exact,wikidata+hewiki,993,993,1055,,1,0,male,0,0_999,Samuel ibn Naghrillah,ابن نغريلة,,
 אורי צבי גרינברג,persons,99,13,4.899,92.88,matched,stage1_hewiki_title,Q162793,אורי צבי גרינברג,אורי צבי גרינברג,משורר וסופר ישראלי,1896,,exact,wikidata+hewiki,1896,1896,1981,,1,0,male,0,1850_1899,Uri Zvi Greenberg,أوري تسفي غرينبيرغ,,
 אל הודא,tradition,60,13,0.0,0.0,matched,stage4_hewiki_search,Q2096713,תאופיק אבו אל-הודא,תאופיק אבו אל-הודא,פוליטיקאי ירדני,1894,,exact,wikidata+hewiki,1894,1894,1956,,1,0,male,0,1850_1899,Tawfik Abu Al-Huda,توفيق أبو الهدى,,
-אלשאפעי,tradition,97,13,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+אלשאפעי,tradition,97,13,0.0,0.0,matched,stage5_arabic_translit,Q294281,מוחמד אבן אידריס א-שאפעי,מוחמד אבן אידריס א-שאפעי,,767,,exact,wikidata+arwiki,767,,820,,1,0,unknown,0,0_999,,محمد بن إدريس الشافعي,"א-שאפעי, מוחמד אבן אידריס",987007257037205171
 דבורה עומר,persons,99,13,1.996,18.65,matched,stage1_hewiki_title,Q2910028,דבורה עומר,דבורה עומר,סופרת ישראלית,1932,,exact,wikidata+hewiki,1932,1932,2013,,1,0,female,0,1900_1949,Dvora Omer,دفورا عومر,,
 המלכים,tradition,59,13,4.308,66.74,non_person,stage0_prefilter,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 וינגייט,persons,98,13,7.741,118.22,matched,curated_hewiki,Q451466,אורד צ'ארלס וינגייט,אורד צ'ארלס וינגייט,גנרל בריטי במלחמת העולם השנייה (1903-1944),1903,,exact,wikidata+hewiki,1903,1903,1944,,1,0,male,0,1900_1949,Orde Wingate,أورد تشارلز وينغيت,,
@@ -456,7 +456,7 @@
 אונקלוס,tradition,82,6,0.771,5.96,matched_approx,stage1_hewiki_title,Q2533433,אונקלוס,אונקלוס,מתרגם התורה לארמית,,1,century,wikidata_coarse,,,120,,1,0,male,0,0_999,Onkelos,,,
 אוסקר שינדלר,persons,99,6,2.24,37.1,matched,stage1_hewiki_title,Q60029,אוסקר שינדלר,אוסקר שינדלר,תעשיין גרמני וחסיד אומות העולם,1908,,exact,wikidata+hewiki,1908,1908,1974,,1,0,male,0,1900_1949,Oskar Schindler,أوسكار شيندلر,,
 אחיעזר,tradition,84,6,0.706,6.28,matched_no_birth,stage1_hewiki_title,Q2920035,אחיעזר,אחיעזר,מושב בישראל,,,missing,missing,,,,,0,0,unknown,0,unknown,Ahi'ezer,,,
-אל חסון,persons,40,6,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+אל חסון,persons,40,6,0.0,0.0,matched,stage5_arabic_translit,Q182914,חסן בן עלי,חסן בן עלי,,625,,exact,wikidata+arwiki,625,,669,,1,0,unknown,0,0_999,,الحسن بن علي,"Ḥasan ibn ʻAlī,",987007301337705171
 אלאימאן,tradition,59,6,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אלג׳אמע,tradition,78,6,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אלח׳נסאא,persons,93,6,0.0,0.0,matched,curated_hewiki,Q2420369,אל-ח'נסאא,אל-ח'נסאא,משוררת אסלאמית מהמאה ה-7,575,,exact,wikidata+hewiki,575,575,645,,1,0,female,0,0_999,Al-Khansa',الخنساء,,
@@ -527,7 +527,7 @@
 תובל,tradition,44,6,2.267,31.82,matched_no_birth,stage1_hewiki_title,Q2890219,תובל,תובל,קיבוץ בישראל,,,missing,missing,,,,,0,0,unknown,0,unknown,Tuval,,,
 תרצה אתר,persons,98,6,0.671,8.66,matched,stage1_hewiki_title,Q11318984,תרצה אתר,תרצה אתר,משוררת וסופרת ילדים עברית (1941–1977),1941,,exact,wikidata+hewiki,1941,1941,1977,,1,0,female,0,1900_1949,Tirtza Atar,,,
 אבא קובנר,persons,98,5,0.812,9.95,matched,stage1_hewiki_title,Q305775,אבא קובנר,אבא קובנר,ממנהיגי מרד גטו וילנה,1918,,exact,wikidata+hewiki,1918,1918,1987,,1,0,male,0,1900_1949,Abba Kovner,أبا كوفنر,,
-אבו בקר אלסדיק,tradition,97,5,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+אבו בקר אלסדיק,tradition,97,5,0.0,0.0,matched,stage5_arabic_translit,Q334923,אבו בכר,אבו בכר,,573,,exact,wikidata+arwiki,573,,634,,1,0,unknown,0,0_999,,أبو بكر الصديق,"Abū Bakr,",987007257303105171
 אבו חצירה,tradition,95,5,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אבן אלהיתם,persons,97,5,0.0,0.0,matched,curated_hewiki,Q11104,אבן אל-היית'ם,אבן אל-היית'ם,"פיזיקאי, מתמטיקאי ואסטרונום ערבי",965,,exact,wikidata+hewiki,965,965,1039,,1,0,male,0,0_999,Ibn al-Haytham,ابن الهيثم,,
 אברהם,tradition,92,5,0.329,3.11,ambiguous_single_word,stage0_ambiguous,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
@@ -537,7 +537,7 @@
 אל מערי,persons,43,5,0.18,3.24,matched,stage1_hewiki_title,Q277073,אבו אל-עלאא אל-מערי,אבו אל-עלאא אל-מערי,משורר ופילוסוף ערבי סורי,973,,exact,wikidata+hewiki,973,973,1057,,1,0,male,0,0_999,Al-Ma'arri,أبو العلاء المعري,,
 אל פרזדק,persons,97,5,0.0,0.0,matched,curated_wikidata_qid,Q591558,,,משורר עיראקי,641,,exact,wikidata,641,,728,,1,0,male,0,0_999,Al-Farazdaq,الفرزدق,,
 אלאסראא,tradition,93,5,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-אלבוח׳ארי,tradition,95,5,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+אלבוח׳ארי,tradition,95,5,0.0,0.0,matched,stage5_arabic_translit,Q241026,מוחמד אל-בוח'ארי,אל-בוח'ארי,,810,,exact,wikidata+arwiki,810,,870,,1,0,unknown,0,0_999,,محمد بن إسماعيل البخاري,"אלבח'ארי, מחמד בן אסמאעיל,",987007256706205171
 אלברט איינשטיין,persons,99,5,1.321,22.63,matched,stage1_hewiki_title,Q937,אלברט איינשטיין,אלברט איינשטיין,"פיזיקאי יהודי-גרמני-אמריקאי, מגדולי המדענים בכל הזמנים",1879,,exact,wikidata+hewiki,1879,1879,1955,,1,0,male,0,1850_1899,Albert Einstein,ألبرت أينشتاين,,
 אליהו חכים,persons,95,5,1.442,21.43,matched,stage1_hewiki_title,Q1961122,אליהו חכים,אליהו חכים,"לוחם הלח""י",1925,,exact,wikidata+hewiki,1925,1925,1945,,1,0,male,0,1900_1949,Eliyahu Hakim,إلياهو حكيم,,
 אלישיב,tradition,84,5,0.791,7.02,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
@@ -586,7 +586,7 @@
 חירם,tradition,46,5,1.51,25.16,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 חנא נקארה,persons,96,5,0.058,0.0,matched,stage1_hewiki_title,Q6641503,חנא נקארה,חנא נקארה,משפטן ערבי-ישראלי שהגדיר עצמו גם כפלסטיני,1912,,exact,wikidata+hewiki,1912,1912,1984,,1,0,male,0,1900_1949,,حنا نقارة,,
 חנניה,tradition,86,5,0.457,5.66,matched_no_birth,stage2_mazal_cache,Q1061616,חנניה בן אחי רבי יהושע,חנניה בן אחי רבי יהושע,"תנא בדור השני, בראשית המאה השניה",,,missing,missing,,,,,1,0,male,0,unknown,Haninah ben Ahi R. Joshua,,,
-ח׳אלד בן אלוליד,tradition,68,5,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+ח׳אלד בן אלוליד,tradition,68,5,0.0,0.0,matched,stage5_arabic_translit,Q26918,ח'אלד בן אל-וליד,ח'אלד בן אל-וליד,,582,,exact,wikidata+arwiki,582,,642,,1,0,unknown,0,0_999,,خالد بن الوليد,"Khālid ibn al-Walīd,",987007313421605171
 טארק אבן זיאד,persons,87,5,0.0,0.0,matched,stage1_hewiki_title,Q230497,טארק בן זיאד,טאריק בן זיאד,,670,,exact,wikidata,670,,720,,1,0,male,0,0_999,Tariq ibn Ziyad,طارق بن زياد,,
 טבנקין,persons,98,5,1.507,19.7,matched,curated_hewiki,Q155242,יצחק טבנקין,יצחק טבנקין,פוליטיקאי ישראלי,1887,,exact,wikidata+hewiki,1887,1887,1971,,1,0,male,0,1850_1899,Yitzhak Tabenkin,إسحاق تابنكين,,
 טהון,persons,81,5,0.748,14.09,matched,curated_hewiki,Q63508,יהושע טהון,יהושע טהון,עסקן ומנהיג ציוני פולני,1870,,exact,wikidata+hewiki,1870,1870,1936,,1,0,male,0,1850_1899,Ozjasz Thon,,,
@@ -665,11 +665,11 @@
 שמעון הצדיק,tradition,96,5,2.893,40.09,matched_no_birth,stage1_hewiki_title,Q2664632,שמעון הצדיק,שמעון הצדיק,"כהן גדול, תנא, מאנשי כנסת הגדולה",,,missing,missing,,,,,0,0,male,0,unknown,Simeon the Just,,,
 שמעון פרוג,persons,99,5,0.105,1.27,matched,stage1_hewiki_title,Q1390527,שמעון פרוג,שמעון פרוג,משורר יהודי שכתב בעיקר ברוסית ויידיש,1860,,exact,wikidata+hewiki,1860,1860,1916,,1,0,male,0,1850_1899,Simon Frug,,,
 אבא אבן,persons,99,4,3.166,55.9,matched,stage1_hewiki_title,Q305776,אבא אבן,אבא אבן,דיפלומט ומדינאי ישראלי,1915,,exact,wikidata+hewiki,1915,1915,2002,,1,0,male,0,1900_1949,Abba Eban,أبا إيبان,,
-אבו בכר אלצדיק,tradition,97,4,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+אבו בכר אלצדיק,tradition,97,4,0.0,0.0,matched,stage5_arabic_translit,Q334923,אבו בכר,אבו בכר,,573,,exact,wikidata+arwiki,573,,634,,1,0,unknown,0,0_999,,أبو بكر الصديق,"Abū Bakr,",987007257303105171
 אבישי,tradition,73,4,0.909,10.95,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אבן אלנפיס,persons,96,4,0.0,0.0,matched,unmatched,,,,,1210,,exact,nli_openlibrary_api,,,1288,,1,0,unknown,0,1000_1499,,,ابن النفيس، علي بن ابي الحزم,
-אבן זיידון,persons,95,4,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-אבן חיאן,persons,91,4,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+אבן זיידון,persons,95,4,0.0,0.0,matched,stage5_arabic_translit,Q555348,,,,1003,,exact,wikidata+arwiki,1003,,1071,,1,0,unknown,0,1000_1499,,ابن زيدون,"Ibn Zaydūn, Aḥmad ibn ʻAbd Allāh,",987007277977905171
+אבן חיאן,persons,91,4,0.0,0.0,matched,stage5_arabic_translit,Q2745220,,,,987,,exact,wikidata+arwiki,987,,1076,,1,0,unknown,0,0_999,,ابن حيان القرطبي,"Ibn Ḥayyān, Abū Marwān Ḥayyān ibn Khalaf,",987007275994505171
 אבן חנבל,tradition,94,4,0.0,0.0,matched,stage4_hewiki_search,Q194442,אחמד אבן חנבל,אחמד אבן חנבל,,780,,exact,wikidata+hewiki,780,780,855,,1,0,male,0,0_999,Ahmad ibn Hanbal,أحمد بن حنبل,,
 אבן רשד,persons,98,4,0.203,2.12,matched,stage1_hewiki_title,Q39837,אבן רושד,אבן רושד,פילוסוף מוסלמי,1126,,exact,wikidata+hewiki,1126,1126,1198,1199,1,0,male,0,1000_1499,Averroes,ابن رشد,,
 אברהם אבינו,tradition,99,4,2.084,32.84,matched,stage1_hewiki_title,Q9181,אברהם,אברהם,דמות מקראית. הראשון משלושת האבות של עם ישראל,-1813,,exact,wikidata,-1813,,-1638,,1,0,male,1,biblical_ancient,Abraham,إبراهيم,,
@@ -686,7 +686,7 @@
 אילן רמון,persons,99,4,2.58,55.85,matched,stage1_hewiki_title,Q219569,אילן רמון,אילן רמון,טייס קרב והאסטרונאוט הישראלי הראשון,1954,,exact,wikidata+hewiki,1954,1954,2003,,1,0,male,0,1950_plus,Ilan Ramon,إيلان رامون,,
 איש מצליח,tradition,85,4,0.915,10.91,rejected_non_human,stage4_hewiki_search,Q55649423,איש מצליח (סידור),איש מצליח,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אל אדריסי,persons,96,4,0.161,1.87,matched,stage4_hewiki_search,Q173441,מוחמד אל-אדריסי,מוחמד אל-אדריסי,גאוגרף ערבי (1100–1165),1110,,exact,wikidata (hewiki_diff),1110,1100,1166,,1,0,male,0,1000_1499,Muhammad al-Idrisi,الإدريسي,,
-אל אח׳טל,persons,96,4,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+אל אח׳טל,persons,96,4,0.0,0.0,matched,stage5_arabic_translit,Q2385789,,,,640,,exact,wikidata+arwiki,640,,709,,1,0,unknown,0,0_999,,الأخطل,"Akhṭal, Ghiyāth ibn Ghawth al-Taghlibī,",987007291034205171
 אל אמין,tradition,68,4,0.0,0.0,matched,stage1_hewiki_title,Q293495,אל-אמין,אל-אמין,,787,,exact,wikidata+hewiki,787,787,813,,1,0,male,0,0_999,Al-Amin,محمد الأمين,,
 אל אנסאר,tradition,87,4,0.895,12.31,rejected_non_human,stage1_hewiki_title,Q169327,אל-אנסאר,אל-אנסאר,קבוצת כדורגל מלבנון,,,missing,missing,,,,,0,0,unknown,0,unknown,Al Ansar FC,نادي الأنصار (لبنان),,
 אל בלאן,persons,31,4,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
@@ -698,22 +698,22 @@
 אל פארוק,tradition,90,4,0.0,0.0,rejected_non_human,stage4_hewiki_search,Q7026167,טיבוע אל-אמיר פארוק,האמיר פארוק,"אוניית מלחמה ששמשה כאוניית הדגל של הצי המצרי[א] האונייה השתתפה בסיוע לחיל המשלוח המצרי בארץ ישראל, וטובעה מול חוף עזה ב-22 באוקטובר 1948 על ידי סירות נפץ שרכש חיל הים הישראלית",,,missing,missing,,,,,0,0,unknown,0,unknown,Egyptian sloop El Amir Farouq,الطوافة الأمير فاروق,,
 אל פראבי,persons,97,4,0.204,0.0,matched,unmatched,,,,,874,,exact,nli_openlibrary_api,,,950,,1,0,unknown,0,0_999,,,الفارابي,
 אלאזהר,tradition,56,4,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-אלאמין,tradition,51,4,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+אלאמין,tradition,51,4,0.0,0.0,matched,stage5_arabic_translit,Q293495,אל-אמין,אל-אמין,,787,,exact,wikidata+arwiki,787,,813,,1,0,unknown,0,0_999,,محمد الأمين,"Amīn,",987007310741305171
 אלאנסאר,tradition,89,4,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אלג׳זאלי,persons,48,4,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אלדיר,tradition,59,4,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אלהג׳רה,tradition,80,4,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אלזהרא,tradition,59,4,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-אלזהראוי,persons,94,4,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+אלזהראוי,persons,94,4,0.0,0.0,matched,stage5_arabic_translit,Q311495,אבו אל-קאסם א-זהראווי,אבו אל-קאסם א-זהראווי,,936,,exact,wikidata+arwiki,936,,1010,,1,0,unknown,0,0_999,,الزهراوي,"אל-זהראוי, ח'לף בן עבאס",987007586348205171
 אלחרם,tradition,88,4,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-אלח׳וארזמי,persons,97,4,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+אלח׳וארזמי,persons,97,4,0.0,0.0,matched,stage5_arabic_translit,Q9038,מוחמד אבן מוסא אל-ח'ואריזמי,מוחמד אבן מוסא אל-ח'ואריזמי,,750,,exact,wikidata+arwiki,750,,846,,1,0,unknown,0,0_999,,محمد بن موسى الخوارزمي,"אל-ח'ואריזמי, מוחמד אבן מוסא",987007263605905171
 אלי הורביץ,persons,98,4,2.205,40.81,matched,stage1_hewiki_title,Q2910069,אלי הורביץ,אלי הורביץ,תעשיין ישראלי,1932,,exact,wikidata+hewiki,1932,1932,2011,,1,0,male,0,1900_1949,Eli Hurvitz,,,
 אליהו בחור,persons,73,4,0.818,10.79,matched,stage1_hewiki_title,Q66031,אליהו בחור,אליהו בחור,"בלשן עברי, חוקר המסורה, ממדקדקי העברית וסופר יידי",1469,,exact,wikidata+hewiki,1469,1469,1549,,1,0,male,0,1000_1499,Elia Levita,,,
 אליעזר קשאני,persons,86,4,1.233,17.02,matched,stage1_hewiki_title,Q8774845,אליעזר קשאני,אליעזר קשאני,"מעולי הגרדום, לוחם מחתרת האצ""ל שהוצא להורג בתלייה על ידי הבריטים (1923–1947)",1923,,exact,wikidata+hewiki,1923,1923,1947,,1,0,male,0,1900_1949,Eliezer Kashani,,,
 אלישע וישליצקי,tradition,95,4,1.017,13.86,matched,stage1_hewiki_title,Q7006525,אלישע וישליצקי,אלישע וישליצקי,מרבני הציבור הדתי לאומי,1954,,exact,wikidata+hewiki,1954,1954,2019,,1,0,male,0,1950_plus,,,,
-אלכוארזמי,persons,97,4,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+אלכוארזמי,persons,97,4,0.0,0.0,matched,stage5_arabic_translit,Q9038,מוחמד אבן מוסא אל-ח'ואריזמי,מוחמד אבן מוסא אל-ח'ואריזמי,,750,,exact,wikidata+arwiki,750,,846,,1,0,unknown,0,0_999,,محمد بن موسى الخوارزمي,"אל-ח'ואריזמי, מוחמד אבן מוסא",987007263605905171
 אלכוות׳ר,tradition,76,4,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-אלמאמון,persons,86,4,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+אלמאמון,persons,86,4,0.0,0.0,matched,stage5_arabic_translit,Q61056,אל-מאמון,אל-מאמון,,786,,exact,wikidata+arwiki,786,,833,,1,0,unknown,0,0_999,,عبد الله المأمون,"Maʼmūn,",987007275035705171
 אלמועתסם,persons,85,4,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אלמזאר,tradition,80,4,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אלמעראג׳,tradition,92,4,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
@@ -820,7 +820,7 @@
 נעמה,tradition,58,4,0.437,5.63,matched_no_birth,stage1_hewiki_title,Q1542154,נעמה,נעמה,"דמות מקראית – בתו של למך בן מתושאל מצלה אשתו, אחותו של תובל קין",,,missing,missing,,,,,0,0,female,1,unknown,Naamah (Genesis),امرأة نوح,,
 נשיאי ישראל,persons,58,4,5.918,99.41,rejected_non_human,stage1_hewiki_title,Q327948,נשיא מדינת ישראל,נשיא מדינת ישראל,ראש מדינת ישראל,,,missing,missing,,,,,0,0,unknown,0,unknown,President of Israel,رئيس إسرائيل,,
 נתן יונתן,persons,97,4,0.95,14.61,matched,stage1_hewiki_title,Q2083299,נתן יונתן,נתן יונתן,משורר ישראלי (1923–2004),1923,,exact,wikidata+hewiki,1923,1923,2004,,1,0,male,0,1900_1949,Natan Yonatan,,,
-סולטאן באשא אלאטרש,persons,96,4,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+סולטאן באשא אלאטרש,persons,96,4,0.0,0.0,matched,stage5_arabic_translit,Q403646,סולטאן אל-אטרש,סולטאן אל-אטרש,,1891,,exact,wikidata+arwiki,1891,,1982,,1,0,unknown,0,1850_1899,,سلطان الأطرش,"אל-אטרש, סולטאן,",987007304331605171
 סיבויה,persons,94,4,0.0,0.0,matched,stage1_hewiki_title,Q983355,סיבויה,סיבויה,,760,,exact,wikidata+hewiki,760,760,797,,1,0,male,0,0_999,Sibawayh,سيبويه,,
 סלמאן אלפארסי,tradition,95,4,0.0,0.0,matched,stage1_hewiki_title,Q557378,סלמאן הפרסי,סלמאן הפרסי,אחד מחברי הנביא מוחמד,568,,exact,wikidata,568,,657,,1,0,male,0,0_999,Salman the Persian,سلمان الفارسي,,
 ספרא,tradition,41,4,0.89,11.56,rejected_non_human,stage1_hewiki_title,Q2916608,ספרא,ספרא,"מדרש הלכה על ספר ויקרא, שכונה בבבל בשם ""הספר"" (""ספרא""), ומקורות ארץ-ישראלי",,,missing,missing,,,,,0,0,unknown,0,unknown,Sifra,,,
@@ -885,8 +885,8 @@
 א רייאן,tradition,67,3,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אבו בכר א ס׳דיק,tradition,97,3,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אבו נוואס,persons,97,3,0.0,0.0,matched,stage1_hewiki_title,Q5670,אבו נוואס,אבו נוואס,משורר עיראקי,756,,exact,wikidata (hewiki_diff),756,762,814,,1,0,male,0,0_999,Abu Nuwas,أبو نواس,,
-אבו סלמא,persons,93,3,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-אבו ערב,persons,50,3,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+אבו סלמא,persons,93,3,0.0,0.0,matched,stage5_arabic_translit,Q4055170,,עבד אל-כרים אל-כרמי,,1909,,exact,wikidata+arwiki,1909,,1980,,1,0,unknown,0,1900_1949,,عبد الكريم الكرمي,"Karmī, Abū Salmá ʻAbd al-Karīm",987007455791905171
+אבו ערב,persons,50,3,0.0,0.0,matched,stage5_arabic_translit,Q16588890,,,,1931,,exact,wikidata+arwiki,1931,,2014,,1,0,unknown,0,1900_1949,,أبو عرب,"Ṣāliḥ, Ibrāhīm Abū ʻArab,",987007515349305171
 אבולעפיה,tradition,74,3,0.499,3.91,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אביי,tradition,98,3,2.462,39.77,matched,stage1_hewiki_title,Q304924,אביי,אביי,"אמורא בבלי, דור רביעי, חברו של רבא, ראש ישיבת פומבדיתא.",278,,exact,wikidata+hewiki,278,280,338,,1,0,male,0,0_999,Abaye,,,
 אבימלך,tradition,77,3,0.643,8.35,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
@@ -915,44 +915,44 @@
 אל אקצא,tradition,97,3,0.281,3.66,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אל בוראק,tradition,85,3,0.0,0.0,rejected_non_human,stage1_hewiki_title,Q332242,אל-בוראק,אל-בוראק,דמות מיתית במסורת האסלאמית,,,missing,missing,,,,,0,0,unknown,0,unknown,Buraq,البراق (دابة),,
 אל זהראא,tradition,76,3,0.0,0.0,matched,curated_hewiki,Q180123,פאטמה בת מוחמד,פאטמה בנת מוחמד,"אישה קדושה באיסלם השיעי, בתו של מוחמד מאשתו הראשונה ואשתו של עלי",615,,exact,wikidata (hewiki_diff),615,604,632,,1,0,female,0,0_999,Fatima,فاطمة الزهراء,,
-אל חסן,tradition,60,3,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+אל חסן,tradition,60,3,0.0,0.0,matched,stage5_arabic_translit,Q182914,חסן בן עלי,חסן בן עלי,,625,,exact,wikidata+arwiki,625,,669,,1,0,unknown,0,0_999,,الحسن بن علي,"Ḥasan ibn ʻAlī,",987007301337705171
 אל חרירי,persons,70,3,0.46,5.24,matched,stage1_hewiki_title,Q286097,אל-חרירי,אל-חרירי,משורר ערבי,1054,,exact,wikidata+hewiki,1054,1054,1122,,1,0,male,0,1000_1499,Al-Hariri of Basra,أبو محمد القاسم الحريري,,
 אל ח׳טיב,persons,31,3,0.0,0.0,matched,unmatched,,,,,1914,,exact,nli_openlibrary_api,,,1994,,1,0,unknown,0,1900_1949,,,الخطيب، روحي,
 אל ח׳לווה,tradition,89,3,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אל מאמון,persons,88,3,0.417,5.21,matched,stage1_hewiki_title,Q61056,אל-מאמון,אל-מאמון,ח׳ליף עבאסי ששלט באימפריה המוסלמית,786,,exact,wikidata+hewiki,786,786,833,,1,0,male,0,0_999,Al-Ma'mun,عبد الله المأمون,,
 אל מנסור,persons,57,3,0.0,0.0,matched,stage1_hewiki_title,Q31066,אל-מנסור (ח'ליף),אל-מנצור,,713,,exact,wikidata+hewiki,713,714,775,,1,0,male,0,0_999,Al-Mansur,أبو جعفر المنصور,,
-אל מנפלוטי,persons,98,3,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+אל מנפלוטי,persons,98,3,0.0,0.0,matched,stage5_arabic_translit,Q403744,,,,1876,,exact,wikidata+arwiki,1876,,1924,,1,0,unknown,0,1850_1899,,مصطفى لطفي المنفلوطي,"Manfalūṭī, Muṣṭafá Luṭfī,",987007275186005171
 אל מקריזי,persons,96,3,0.0,0.0,matched,stage1_hewiki_title,Q293604,אל-מקריזי,אל-מקריזי,,1364,,exact,wikidata+hewiki,1364,1364,1442,,1,0,male,0,1000_1499,Al-Maqrizi,تقي الدين المقريزي,,
 אל מראעי,persons,28,3,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אל עבאס,tradition,53,3,0.225,2.51,matched,stage1_hewiki_title,Q293599,אל-עבאס,אל-עבאס,,568,,exact,wikidata+hewiki,568,568,653,,1,0,male,0,0_999,Abbas ibn Abd al-Muttalib,العباس بن عبد المطلب,,
 אל קובה,tradition,39,3,0.0,0.0,rejected_non_human,stage4_hewiki_search,Q126364298,קרב מוצב אל-קובה,קרב מוצב אל-קובה,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אל רשיד,persons,83,3,0.0,0.0,matched,stage4_hewiki_search,Q369936,רשיד עאלי אל-כילאני,רשיד עאלי אל-כילאני,פוליטיקאי עיראקי,1892,,exact,wikidata+hewiki,1892,1892,1965,,1,0,male,0,1850_1899,Rashid Ali al-Gaylani,رشيد عالي الكيلاني,,
 אל ר׳זאלי,tradition,54,3,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-אלאח׳טל,persons,96,3,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+אלאח׳טל,persons,96,3,0.0,0.0,matched,stage5_arabic_translit,Q2385789,,,,640,,exact,wikidata+arwiki,640,,709,,1,0,unknown,0,0_999,,الأخطل,"Akhṭal, Ghiyāth ibn Ghawth al-Taghlibī,",987007291034205171
 אלאמיר,persons,58,3,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אלאנביא,tradition,95,3,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אלאסבאט,tradition,61,3,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-אלאסמעי,tradition,39,3,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+אלאסמעי,tradition,39,3,0.0,0.0,matched,stage5_arabic_translit,Q2390573,אל-אצמעי,אל-אצמעי,,740,,exact,wikidata+arwiki,740,,831,,1,0,unknown,0,0_999,,الأصمعي,אל-אצמעי,987007275620705171
 אלבאשא,persons,69,3,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אלחג׳,tradition,93,3,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-אלחוסין,tradition,74,3,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+אלחוסין,tradition,74,3,0.0,0.0,matched,stage5_arabic_translit,Q182914,חסן בן עלי,חסן בן עלי,,625,,exact,wikidata+arwiki,625,,669,,1,0,unknown,0,0_999,,الحسن بن علي,"Ḥasan ibn ʻAlī,",987007301337705171
 אלח׳דר,tradition,93,3,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אלח׳ד׳ר,tradition,90,3,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אלח׳טאב,tradition,90,3,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אלי ויזל,persons,99,3,0.571,11.01,matched,stage1_hewiki_title,Q18391,אלי ויזל,אלי ויזל,עיתונאי וסופר יהודי ניצול השואה שפעל רבות להנצחת השואה,1928,,exact,wikidata+hewiki,1928,1928,2016,,1,0,male,0,1900_1949,Elie Wiesel,إيلي فيزيل,,
 אליעזר,tradition,60,3,0.0,0.0,matched,stage2_mazal_cache,Q94362348,,אליעזר זלדס,,1874,,exact,wikidata,1874,,1954,,1,0,male,0,1850_1899,,,,
 אליעזר פרי,persons,91,3,0.786,13.13,matched,stage2_mazal_cache,Q2900203,אליעזר פרי (חבר הכנסת),אליעזר פרי,פוליטיקאי ישראלי,1902,,exact,wikidata+hewiki,1902,1902,1970,,1,0,male,0,1900_1949,Eliezer Peri,,,
-אלכנסאא,persons,94,3,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+אלכנסאא,persons,94,3,0.0,0.0,matched,stage5_arabic_translit,Q2420369,אל-ח'נסאא,אל-ח'נסאא,,575,,exact,wikidata+arwiki,575,,645,,1,0,unknown,0,0_999,,الخنساء,"Khansāʼ,",987007451714905171
 אלמהד,tradition,24,3,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אלמנבר,tradition,62,3,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אלמנסור,persons,60,3,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-אלמתנבי,persons,98,3,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+אלמתנבי,persons,98,3,0.0,0.0,matched_approx,stage5_arabic_translit,Q284542,אל-מתנבי,אל-מותנבי,,,920,decade,wikidata (mazal_diff),,,965,,1,0,unknown,0,0_999,,أبو الطيب المتنبي,"אלמתנבי, אחמד בן אלחסין",987007265751505171
 אלסולטאן,persons,68,3,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אלספאח,tradition,30,3,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אלסראט,tradition,76,3,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אלקות׳ר,tradition,68,3,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אלרואי דוד,persons,82,3,0.318,4.06,matched,stage1_hewiki_title,Q1173561,דוד אלרואי,דוד אלרואי,משיח שקר,1160,,exact,wikidata,1160,,1160,1200,1,0,male,0,1000_1499,David Alroy,داود الروحي,,
-אלשאפיעי,tradition,97,3,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+אלשאפיעי,tradition,97,3,0.0,0.0,matched,stage5_arabic_translit,Q294281,מוחמד אבן אידריס א-שאפעי,מוחמד אבן אידריס א-שאפעי,,767,,exact,wikidata+arwiki,767,,820,,1,0,unknown,0,0_999,,محمد بن إدريس الشافعي,"א-שאפעי, מוחמד אבן אידריס",987007257037205171
 אלשיח׳,tradition,85,3,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אלשייח,tradition,88,3,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אלשימאא,persons,61,3,0.101,0.82,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
@@ -986,14 +986,14 @@
 גרטרוד קראוס,persons,99,3,0.304,0.62,matched,stage1_hewiki_title,Q5553261,גרטרוד קראוס,גרטרוד קראוס,מחלוצות המחול המודרני בארץ ישראל,1901,,exact,wikidata+hewiki,1901,1901,1977,,1,0,female,0,1900_1949,Gertrud Kraus,جيرترود كراوس,,
 גרשון,tradition,75,3,0.252,2.75,matched_no_birth,stage1_hewiki_title,Q2915121,גרשון,גרשון,"דמות מקראית, בנו של לוי",,,missing,missing,,,,,0,0,male,1,unknown,Gershon,جرشون,,
 ג׳אבר אבן חיאן,persons,97,3,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-ג׳ובראן,persons,94,3,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+ג׳ובראן,persons,94,3,0.0,0.0,matched,stage5_arabic_translit,Q47737,ג'ובראן ח'ליל ג'ובראן,ג'ובראן ח'ליל ג'ובראן,,1883,,exact,wikidata+arwiki,1883,,1931,,1,0,unknown,0,1850_1899,,جبران خليل جبران,"ג'בראן, ג'בראן ח'ליל,",987007261759205171
 דב בער ממזריטש,tradition,95,3,2.044,33.76,matched,stage1_hewiki_title,Q1253011,המגיד ממזריטש,דב בער ממזריטש,מראשוני החסידות,1704,,exact,wikidata+hewiki,1704,1704,1772,,1,0,male,0,1500_1799,Dov Ber of Mezeritch,,,
 דב לאוטמן,persons,99,3,0.818,13.41,matched,stage1_hewiki_title,Q7058233,דב לאוטמן,דב לאוטמן,איש עסקים ישראלי,1936,,exact,wikidata+hewiki,1936,1936,2013,,1,0,male,0,1900_1949,,,,
 דוד באזוב,tradition,90,3,0.159,0.0,matched,stage1_hewiki_title,Q4128091,דוד באזוב,דוד באזוב,"רב גאורגי ציוני, ממנהיגי הציונות הדתית בגאורגיה",1883,,exact,wikidata+hewiki,1883,1883,1947,,1,0,male,0,1850_1899,David Baazov,,,
 דוד תדהר,persons,98,3,1.012,11.96,matched,stage1_hewiki_title,Q7047511,דוד תדהר,דוד תדהר,"קצין משטרה, בלש פרטי ועורך האנציקלופדיה לחלוצי הישוב (1897–1970)",1897,,exact,wikidata+hewiki,1897,1897,1970,,1,0,male,0,1850_1899,David Tidhar,,,
 דינור בן ציון,persons,98,3,0.209,2.8,matched,stage1_hewiki_title,Q816401,בן-ציון דינור,בן-ציון דינור,פרופ' להיסטוריה של עם ישראל באוניברסיטה העברית,1884,,exact,wikidata+hewiki,1884,1884,1973,,1,0,male,0,1850_1899,Ben-Zion Dinur,بن صهيون دينور,,
 דמשק אליעזר,tradition,83,3,0.559,7.52,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-ד׳ו אלנורין,tradition,93,3,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+ד׳ו אלנורין,tradition,93,3,0.0,0.0,matched,stage5_arabic_translit,Q37731,עות'מאן בן עפאן,עות'מאן בן עפאן,,574,,exact,wikidata+arwiki,574,,656,,1,0,unknown,0,0_999,,عثمان بن عفان,"ʻUthmān ibn ʻAffān,",987007269445405171
 האדמו״ר מגור,tradition,98,3,0.628,8.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 האדמו״ר מויז׳ניץ,tradition,98,3,0.658,7.99,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 הארי,tradition,66,3,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
@@ -1164,11 +1164,11 @@
 עובד בן עמי,persons,98,3,2.761,61.75,matched,stage1_hewiki_title,Q6962176,עובד בן עמי,עובד בן עמי,"פוליטיקאי ישראלי; ראש עיריית נתניה, ממקימי אשדוד ויהלומן ישראלי",1905,,exact,wikidata+hewiki,1905,1905,1988,,1,0,male,0,1900_1949,Oved Ben-Ami,,,
 עובדיה בן שלום,tradition,71,3,0.243,3.31,matched,stage1_hewiki_title,Q16132887,עובדיה בן-שלום,עובדיה בן-שלום,מייסד ונשיא האגודה לטיפוח חברה ותרבות,1923,,exact,wikidata+hewiki,1923,1923,2004,,1,0,male,0,1900_1949,,,,
 עוזיהו המלך,tradition,96,3,0.154,1.64,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-עומר אבן אלח׳טאב,tradition,98,3,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+עומר אבן אלח׳טאב,tradition,98,3,0.0,0.0,matched,stage5_arabic_translit,Q8467,עומר בן אל-ח'טאב,עומר בן אל-ח'טאב,,583,,exact,wikidata+arwiki,583,,644,,1,0,unknown,0,0_999,,عمر بن الخطاب,"ʻUmar ibn al-Khaṭṭāb,",987007269275205171
 עומר אל מוח׳תאר,persons,94,3,0.0,0.0,matched,stage1_hewiki_title,Q212388,עומר אל-מוח'תאר,עומר אל-מוח'תאר,,1858,,exact,wikidata+hewiki,1858,1858,1931,,1,0,male,0,1850_1899,Omar al-Mukhtar,عمر المختار,,
-עומר אלמוח׳תאר,persons,94,3,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+עומר אלמוח׳תאר,persons,94,3,0.0,0.0,matched,stage5_arabic_translit,Q212388,עומר אל-מוח'תאר,עומר אל-מוח'תאר,,1858,,exact,wikidata+arwiki,1858,,1931,,1,0,unknown,0,1850_1899,,عمر المختار,"Mukhtār, ʻUmar,",987007271844305171
 עומר בן אל ח׳טאב,tradition,98,3,1.026,14.38,matched,stage1_hewiki_title,Q8467,עומר בן אל-ח'טאב,עומר בן אל-ח'טאב,"הח'ליפה השני, שלט בשנים 644-634",583,,exact,wikidata+hewiki,583,585,644,,1,0,male,0,0_999,Umar,عمر بن الخطاب,,
-עומר בן עבד אלעזיז,tradition,85,3,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+עומר בן עבד אלעזיז,tradition,85,3,0.0,0.0,matched,stage5_arabic_translit,Q298403,עומר השני,עומר השני,,681,,exact,wikidata+arwiki,681,,720,,1,0,unknown,0,0_999,,عمر بن عبد العزيز,ʻUmar,987007280498105171
 עוקבה בן נאפע,persons,60,3,0.0,0.0,matched,stage1_hewiki_title,Q423772,עוקבה בן נאפע,עוקבה בן נאפע,,622,,exact,wikidata+hewiki,622,622,683,,1,0,male,0,0_999,Uqba ibn Nafi,عقبة بن نافع,,
 עזריאל,persons,51,3,1.082,13.99,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 עמיחי,persons,50,3,0.875,11.91,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
@@ -1260,9 +1260,9 @@
 א שריף,tradition,43,2,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אבא חושי,persons,98,2,3.983,93.96,matched,stage1_hewiki_title,Q2917557,אבא חושי,אבא חושי,"פוליטיקאי ישראלי, פעיל ציוני וסוציאליסטי, ראש עיריית חיפה לשעבר",1898,,exact,wikidata+hewiki,1898,1898,1969,,1,0,male,0,1850_1899,Abba Hushi,آبا حوشي,,
 אבו אל קאסם א שאבי,persons,55,2,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-אבו אלעתאהיה,persons,96,2,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+אבו אלעתאהיה,persons,96,2,0.0,0.0,matched,stage5_arabic_translit,Q481493,אבו אל-עתאהיה,אבו אל-עתאהיה,,748,,exact,wikidata+arwiki,748,,826,,1,0,unknown,0,0_999,,أبو العتاهية,"Abū al-ʻAtāhiyah, Ismāʻīl ibn al-Qāsim,",987007275108805171
 אבו בכר א סדיק,tradition,97,2,1.067,12.0,matched,stage1_hewiki_title,Q334923,אבו בכר,אבו בכר,הח'ליף הראשון,573,,exact,wikidata+hewiki,573,573,634,,1,0,male,0,0_999,Abu Bakr,أبو بكر الصديق,,
-אבו בקר,tradition,96,2,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+אבו בקר,tradition,96,2,0.0,0.0,matched,stage5_arabic_translit,Q334923,אבו בכר,אבו בכר,,573,,exact,wikidata+arwiki,573,,634,,1,0,unknown,0,0_999,,أبو بكر الصديق,"Abū Bakr,",987007257303105171
 אבו בקר א ס׳דיק,tradition,97,2,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אבו בקר אל צדיק,tradition,97,2,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אבו ד׳ר אל ר׳פארי,tradition,94,2,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
@@ -1285,7 +1285,7 @@
 אבן חזם,persons,88,2,0.219,2.43,matched,stage1_hewiki_title,Q317787,אבן חזם אל-אנדלוסי,אבן חזם אל-אנדלוסי,מלומד מוסלמי בספרד במאה ה-11,994,,exact,wikidata+hewiki,994,994,1064,,1,0,male,0,0_999,Ibn Hazm,ابن حزم الأندلسي,,
 אבן ח׳ולדון,persons,99,2,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אבן עאמר,tradition,59,2,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-אבן קת׳יר,tradition,68,2,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+אבן קת׳יר,tradition,68,2,0.0,0.0,matched,stage5_arabic_translit,Q369690,,אבן כת'יר,,1301,,exact,wikidata+arwiki,1301,,1373,,1,0,unknown,0,1000_1499,,ابن كثير الدمشقي,"Ibn Kathīr, Ismāʻīl ibn ʻUmar,",987007262905805171
 אבנט,tradition,53,2,0.04,0.33,rejected_non_human,stage1_hewiki_title,Q1370565,אבנט,אבנט,חגורה קישוטית,,,missing,missing,,,,,0,0,unknown,0,unknown,Sash,وشاح,,
 אבנר חי שאקי,persons,97,2,1.827,31.57,matched,stage1_hewiki_title,Q2909821,אבנר חי שאקי,אבנר חי שאקי,פוליטיקאי ישראלי,1926,,exact,wikidata+hewiki,1926,1926,2005,,1,0,male,0,1900_1949,Avner Shaki,أفنير شاكي,,
 אברהם בורנשטיין,tradition,94,2,1.319,18.99,matched,stage1_hewiki_title,Q2909191,אברהם בורנשטיין,אברהם בורנשטיין,"רב ואדמו""ר פולני, מייסד חסידות סוכטשוב",1838,,exact,wikidata+hewiki,1838,1838,1910,,1,0,male,0,1800_1849,Avrohom Bornsztain,,,
@@ -1349,13 +1349,13 @@
 אל איספהאני,persons,74,2,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אל איסראא,tradition,94,2,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אל אספהאני,persons,73,2,0.203,1.87,matched_no_birth,stage4_hewiki_search,Q2821737,אבו עיסא אל אספהאני,אבו עיסא אל אספהאני,,,,missing,missing,,,,,0,0,male,0,unknown,Abu Isa,أبو عيسى الأصفهاني,,
-אל אס׳מעי,persons,66,2,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+אל אס׳מעי,persons,66,2,0.0,0.0,matched,stage5_arabic_translit,Q2390573,אל-אצמעי,אל-אצמעי,,740,,exact,wikidata+arwiki,740,,831,,1,0,unknown,0,0_999,,الأصمعي,אל-אצמעי,987007275620705171
 אל אפנדי,persons,51,2,0.0,0.0,matched_approx,stage4_hewiki_search,Q1963898,נג'יב אפנדי אל-יאסין,נג'יב אפנדי אל-יאסין,ראש עיריית חיפה בין 1873-1877 בתקופת האימפריה העותמנית,,1900,century,wikidata_coarse,,,,,0,0,male,0,1900_1949,Najib Effendi al-Yasin,,,
 אל אצמעי,persons,93,2,0.0,0.0,matched,stage1_hewiki_title,Q2390573,אל-אצמעי,אל-אצמעי,,740,,exact,wikidata+hewiki,740,740,831,,1,0,male,0,0_999,Al-Asmaʿi,الأصمعي,,
 אל אקסא,tradition,97,2,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אל אקס׳א,tradition,97,2,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אל ארקם,tradition,87,2,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-אל בוחתורי,persons,93,2,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+אל בוחתורי,persons,93,2,0.0,0.0,matched,stage5_arabic_translit,Q930082,,,,819,,exact,wikidata+arwiki,819,,897,,1,0,unknown,0,0_999,,البحتري,"Buḥturī, al-Walīd ibn ʻUbayd,",987007276226905171
 אל בורק,tradition,81,2,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אל בטריק,tradition,64,2,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אל בישארה,tradition,73,2,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
@@ -1388,13 +1388,13 @@
 אל רזק,persons,34,2,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אל רחמאן,tradition,70,2,0.0,0.0,matched,stage4_hewiki_search,Q10374663,עבד א-רחמאן אל-חאג',עבד א-רחמאן אל-חאג',פוליטיקאי ערבי,1870,,exact,wikidata+hewiki,1870,1870,1945,,1,0,male,0,1850_1899,,,,
 אל שאפעי,tradition,97,2,0.0,0.0,matched,unmatched,,,,,767,,exact,nli_openlibrary_api,,,819,,1,0,unknown,0,0_999,,,الشافعي، محمد بن ادريس,
-אלאדריסי,persons,94,2,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+אלאדריסי,persons,94,2,0.0,0.0,matched_approx,stage5_arabic_translit,Q173441,מוחמד אל-אדריסי,מוחמד אל-אדריסי,,,1110,decade,wikidata (mazal_diff),,,1166,,1,0,unknown,0,1000_1499,,الإدريسي,"אל-אדריסי, מוחמד",987007262810705171
 אלאנביאא,tradition,95,2,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אלאנפאל,tradition,91,2,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-אלאספהאני,persons,67,2,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+אלאספהאני,persons,67,2,0.0,0.0,matched,stage5_arabic_translit,Q335599,,,,897,,exact,wikidata+arwiki,897,,973,,1,0,unknown,0,0_999,,أبو الفرج الأصفهاني,"אבו אלפרג' אלאצפהאני,",987007256701905171
 אלאסרא,tradition,93,2,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-אלבוחתורי,persons,95,2,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-אלבח׳ארי,tradition,95,2,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+אלבוחתורי,persons,95,2,0.0,0.0,matched,stage5_arabic_translit,Q930082,,,,819,,exact,wikidata+arwiki,819,,897,,1,0,unknown,0,0_999,,البحتري,"Buḥturī, al-Walīd ibn ʻUbayd,",987007276226905171
+אלבח׳ארי,tradition,95,2,0.0,0.0,matched,stage5_arabic_translit,Q241026,מוחמד אל-בוח'ארי,אל-בוח'ארי,,810,,exact,wikidata+arwiki,810,,870,,1,0,unknown,0,0_999,,محمد بن إسماعيل البخاري,"אלבח'ארי, מחמד בן אסמאעיל,",987007256706205171
 אלביאתי,persons,38,2,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אלגזאלי,persons,51,2,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אלג׳נאת,tradition,67,2,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
@@ -1406,9 +1406,9 @@
 אלוף שמחוני,persons,96,2,0.149,1.67,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אלחלווה,tradition,69,2,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אלחסיד,tradition,50,2,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-אלחסן,tradition,50,2,0.086,0.69,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+אלחסן,tradition,50,2,0.086,0.69,matched,stage5_arabic_translit,Q182914,חסן בן עלי,חסן בן עלי,,625,,exact,wikidata+arwiki,625,,669,,1,0,unknown,0,0_999,,الحسن بن علي,"Ḥasan ibn ʻAlī,",987007301337705171
 אלח׳ואריזמי,persons,97,2,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-אלטבראני,persons,40,2,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+אלטבראני,persons,40,2,0.0,0.0,matched,stage5_arabic_translit,Q2627801,א-טבראני,אל-טבראני,,873,,exact,wikidata+arwiki,873,,971,,1,0,unknown,0,0_999,,الطبراني,"אל-טבראני,",987007257153705171
 אלי תבין,persons,72,2,1.384,17.32,matched,stage1_hewiki_title,Q12403925,אלי תבין,אלי תבין,"מפקד באצ""ל וחבר ההנהלה הציונית",1919,,exact,wikidata+hewiki,1919,1919,1994,,1,0,male,0,1900_1949,,,,
 אליהו דוד רבינוביץ׳ תאומים,tradition,94,2,0.141,0.0,matched,stage1_hewiki_title,Q5362056,אליהו דוד רבינוביץ' תאומים,אליהו דוד רבינוביץ' תאומים,רב ליטאי,1843,,exact,wikidata+hewiki,1843,1843,1905,,1,0,male,0,1800_1849,Eliyahu David Rabinowitz-Teomim,,,
 אלימלך שמעון רימלט,persons,93,2,0.0,0.0,matched,stage1_hewiki_title,Q2334860,אלימלך-שמעון רימלט,אלימלך-שמעון רימלט,פוליטיקאי ישראלי,1907,,exact,wikidata+hewiki,1907,1907,1987,,1,0,male,0,1900_1949,Elimelekh Rimalt,,,
@@ -1420,7 +1420,7 @@
 אלישבע,persons,53,2,0.249,3.29,matched,stage2_mazal_cache,Q3051140,אלישבע (משוררת),אלישבע,משוררת וסופרת עברית,1888,,exact,wikidata+hewiki,1888,1888,1949,,1,0,female,0,1850_1899,Elisheva Bikhovski,إليشيفا بيكوفسكي,,
 אלישבע קפלן,persons,96,2,0.242,2.61,matched,stage1_hewiki_title,Q21984452,אלישבע קפלן,אלישבע קפלן,"פעילה ציונית בפולין, חברת הוועד הפועל הציוני, חברה במוסדות הסתדרות העובדים הכללית, ממייסדות מועצת הפועלות",1900,,exact,wikidata+hewiki,1900,1900,1959,,1,0,female,0,1900_1949,,,,
 אלישר,persons,91,2,0.622,8.26,matched_no_birth,stage1_hewiki_title,Q13048924,משפחת אלישר,אלישר,משפחה יהודית ספרדית,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-אלכנדי,persons,95,2,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+אלכנדי,persons,95,2,0.0,0.0,matched,stage5_arabic_translit,Q179759,אל-כנדי,אל-כנדי,,801,,exact,wikidata+arwiki,801,,870,,1,0,unknown,0,0_999,,الكندي,"אלכנדי,",987007270187605171
 אלכניסה,tradition,90,2,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אלכסנדר גרהם בל,persons,99,2,0.528,3.68,matched,stage1_hewiki_title,Q34286,אלכסנדר גרהם בל,אלכסנדר גרהם בל,מדען וממציא בריטי. ידוע כממציא הטלפון,1847,,exact,wikidata+hewiki,1847,1847,1922,,1,0,male,0,1800_1849,Alexander Graham Bell,ألكسندر غراهام بل,,
 אלכסנדר הגדול,persons,98,2,0.817,9.41,matched,stage1_hewiki_title,Q8409,אלכסנדר הגדול,אלכסנדר הגדול,"מלך מוקדון במאה ה-4 לפני הספירה, מגדולי המצביאים בהיסטוריה, מבשר התרבות ההלניסטית",-356,,exact,wikidata (hewiki_diff),-356,-20,-323,,1,0,male,1,biblical_ancient,Alexander the Great,الإسكندر الأكبر,,
@@ -1432,9 +1432,9 @@
 אלמוסטפא,tradition,90,2,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אלמות׳נא,persons,83,2,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אלמלק,persons,50,2,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-אלמנפלוטי,persons,96,2,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+אלמנפלוטי,persons,96,2,0.0,0.0,matched,stage5_arabic_translit,Q403744,,,,1876,,exact,wikidata+arwiki,1876,,1924,,1,0,unknown,0,1850_1899,,مصطفى لطفي المنفلوطي,"Manfalūṭī, Muṣṭafá Luṭfī,",987007275186005171
 אלמקדסי,persons,83,2,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-אלנבי הוד,tradition,43,2,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+אלנבי הוד,tradition,43,2,0.0,0.0,matched_no_birth,stage5_arabic_translit,Q193669,הוד (נביא),הוד,,,,missing,missing,,,,,0,0,unknown,0,unknown,,هود,,
 אלנבי יוסף,tradition,84,2,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אלנבי מוסא,tradition,95,2,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אלנבי נוח,tradition,90,2,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
@@ -1716,7 +1716,7 @@
 חכם יצחק עמדי,tradition,90,2,0.802,9.65,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 חלב ודבש,tradition,47,2,0.0,0.0,matched_no_birth,stage1_hewiki_title,Q926040,חלב ודבש,חלב ודבש,להקת פופ ישראלית,,,missing,missing,,,,,0,0,unknown,0,unknown,Milk and Honey (Israeli group),,,
 חמד,tradition,34,2,0.062,0.66,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-חמזה בן עבד אלמוטלב,tradition,82,2,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+חמזה בן עבד אלמוטלב,tradition,82,2,0.0,0.0,matched,stage5_arabic_translit,Q770033,חמזה אבן עבד אלמטלב,חמזה אבן עבד אלמטלב,,568,,exact,wikidata+arwiki,568,,625,,1,0,unknown,0,0_999,,حمزة بن عبد المطلب,"Ḥamzah ibn ʻAbd al-Muṭṭalib,",987007385873605171
 חנדלה,persons,59,2,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 חנה אבנור,persons,96,2,0.268,3.6,matched,stage1_hewiki_title,Q17523657,חנה אבנור,חנה אבנור,שופטת ישראלית,1919,,exact,wikidata+hewiki,1919,1919,2003,,1,0,female,0,1900_1949,,,,
 חנה זמר,persons,96,2,0.314,4.0,matched,stage1_hewiki_title,Q5053318,חנה זמר,חנה זמר,עיתונאית ישראלית,1924,,exact,wikidata+hewiki,1924,1924,2003,,1,0,female,0,1900_1949,Hannah Semer,,,
@@ -1738,7 +1738,7 @@
 ח׳אלד אבן אל ווליד,tradition,61,2,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 ח׳אלד אבן אלוליד,tradition,68,2,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 ח׳אלד בין אל וליד,tradition,82,2,0.0,0.0,rejected_non_human,stage4_hewiki_search,Q24905856,צבא ח'אלד בן אל-וליד,צבא ח'אלד בן אל-וליד,,,,missing,missing,,,,,0,0,unknown,0,unknown,Khalid ibn al-Walid Army,جيش خالد بن الوليد,,
-ח׳דיג׳ה בנת ח׳וילד,tradition,95,2,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+ח׳דיג׳ה בנת ח׳וילד,tradition,95,2,0.0,0.0,matched,stage5_arabic_translit,Q42034,ח'דיג'ה,ח'דיג'ה,,557,,exact,wikidata+arwiki,557,,619,,1,0,unknown,0,0_999,,خديجة بنت خويلد,"Khadījah,",987007368393905171
 ח׳ליל א סכאכיני,persons,97,2,0.0,0.0,matched,stage1_hewiki_title,Q2777797,ח'ליל א-סכאכיני,ח'ליל א-סכאכיני,"מחנך, מנהיג פוליטי, איש רוח וסופר פלסטיני",1878,,exact,wikidata+hewiki,1878,1878,1953,,1,0,male,0,1850_1899,Khalil Sakakini,خليل السكاكيني,,
 טאהא,persons,48,2,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 טביב,persons,74,2,0.524,6.71,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
@@ -1978,7 +1978,7 @@
 סמי אלמגריבי,persons,93,2,0.025,0.0,matched,stage1_hewiki_title,Q2741016,סמי אלמגריבי,סמי אלמגריבי,מוזיקאי מרוקאי,1922,,exact,wikidata+hewiki,1922,1922,2008,,1,0,male,0,1900_1949,Samy Elmaghribi,سامي المغربي,,
 סעד בין מועאד,tradition,93,2,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 סעד בן וקאס,tradition,91,2,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-סעד זג׳לול,persons,94,2,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+סעד זג׳לול,persons,94,2,0.0,0.0,matched,stage5_arabic_translit,Q328734,סעד זע'לול,סעד זע'לול,,1858,,exact,wikidata+arwiki,1858,,1927,,1,0,unknown,0,1850_1899,,سعد زغلول,"זע'לול, סעד,",987007302323305171
 ספי ריבלין,persons,99,2,0.267,2.65,matched,stage1_hewiki_title,Q12410132,ספי ריבלין,ספי ריבלין,שחקן וקומיקאי ישראלי,1947,,exact,wikidata+hewiki,1947,1947,2013,,1,0,male,0,1900_1949,Sefi Rivlin,,,
 ספקטור,persons,86,2,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 ספראי,tradition,86,2,0.044,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
@@ -1986,7 +1986,7 @@
 סתר המדרגה,tradition,45,2,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 ס׳לאח א דין,persons,90,2,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 עאישה,tradition,88,2,0.0,0.0,matched,stage1_hewiki_title,Q4730963,עאישה,עאישה,אשתו השלישית של מוחמד,614,,exact,wikidata (hewiki_diff),614,605,678,,1,0,female,0,0_999,Aisha,عائشة بنت أبي بكر,,
-עבאדה בן אלסאמת,tradition,91,2,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+עבאדה בן אלסאמת,tradition,91,2,0.0,0.0,matched,stage5_arabic_translit,Q7876446,עובאדה א-סאמת,עובאדה א-סאמת,,586,,exact,wikidata+arwiki,586,,655,,1,0,unknown,0,0_999,,عبادة بن الصامت,,
 עבד אל כרים אל כרמי,persons,97,2,0.0,0.0,matched,stage2_mazal_cache,Q4055170,,עבד אל-כרים אל-כרמי,משורר ירדני,1909,,exact,wikidata,1909,,1980,,1,0,male,0,1900_1949,Abu Salma,عبد الكريم الكرمي,,
 עדה גלר,persons,93,2,0.428,4.88,matched,stage1_hewiki_title,Q62787358,עדה גלר,עדה גלר,"פעילה ציונית, מורה ומנהלת בית ספר ורואת החשבון הראשונה בארץ ישראל המנדטורית",1888,,exact,wikidata+hewiki,1888,1888,1949,,1,0,female,0,1850_1899,Ada Geller,,,
 עדה מימון,persons,98,2,0.0,0.0,matched,stage1_hewiki_title,Q2653058,עדה מימון,עדה מימון,"מהמייסדות ומהמובילות של מפלגת הפועל הצעיר ותנועת הפועלות, חברת כנסת מטעם מפא""י בכנסת הראשונה והשנייה",1893,,exact,wikidata+hewiki,1893,1893,1973,,1,0,female,0,1850_1899,Ada Maimon,آدا مايمون,,
@@ -1994,7 +1994,7 @@
 עומר אבן אלעאס,tradition,89,2,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 עומר איבן אל ח׳טאב,tradition,97,2,0.0,0.0,rejected_non_human,stage4_hewiki_search,Q16133196,כיכר עומר אבן אל ח'טאב,כיכר עומר אבן אל ח'טאב,כיכר בעיר העתיקה בירושלים בסמוך לשער יפו,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 עומר אל ח׳יאם,persons,98,2,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-עומר אלמכתאר,persons,91,2,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+עומר אלמכתאר,persons,91,2,0.0,0.0,matched,stage5_arabic_translit,Q212388,עומר אל-מוח'תאר,עומר אל-מוח'תאר,,1858,,exact,wikidata+arwiki,1858,,1931,,1,0,unknown,0,1850_1899,,عمر المختار,"Mukhtār, ʻUmar,",987007271844305171
 עומר ח׳יאם,persons,98,2,0.0,0.0,matched,stage1_hewiki_title,Q35900,עומר ח'יאם,עומר ח'יאם,"פילוסוף, מתמטיקאי, אסטרונום ומשורר פרסי בן המאות ה-11 וה-12",1048,,exact,wikidata+hewiki,1048,1048,1131,,1,0,male,0,1000_1499,Omar Khayyam,عمر الخيام,,
 עות׳מאן בין עפאן,tradition,97,2,0.0,0.0,matched,stage4_hewiki_search,Q37731,עות'מאן בן עפאן,עות'מאן בן עפאן,הח'ליף השלישי,574,,exact,wikidata+hewiki,574,574,656,,1,0,male,0,0_999,Uthman,عثمان بن عفان,,
 עזאר שמואל,persons,65,2,0.0,0.0,matched,stage1_hewiki_title,Q6959148,שמואל עזר,שמואל עזר,"אחד מ""נידוני קהיר"", שהועמדו לדין והוצאו להורג במצרים בעקבות ""העסק הביש""",1929,,exact,wikidata+hewiki,1929,1929,1955,,1,0,male,0,1900_1949,,,,
@@ -2007,7 +2007,7 @@
 עמוס עוז,persons,99,2,0.496,4.17,matched,stage1_hewiki_title,Q151872,עמוס עוז,עמוס עוז,סופר ישראלי,1939,,exact,wikidata+hewiki,1939,1939,2018,,1,0,male,0,1900_1949,Amos Oz,عاموس عوز,,
 עמי,persons,30,2,0.151,1.53,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 עמיאל,tradition,81,2,0.095,0.96,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-עמרו בן אלעאס,tradition,83,2,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+עמרו בן אלעאס,tradition,83,2,0.0,0.0,matched,stage5_arabic_translit,Q314781,עמר אבן אל-עאץ,עמר אבן אל-עאץ,,570,,exact,wikidata+arwiki,570,,664,,1,0,unknown,0,0_999,,عمرو بن العاص,,
 עמרי,tradition,85,2,0.0,0.0,matched,stage1_hewiki_title,Q313221,עמרי,עמרי,מלך ישראל,-940,,exact,wikidata,-940,,-874,,1,0,male,1,biblical_ancient,Omri,عمري,,
 ענבל פרלמוטר,persons,98,2,0.0,0.0,matched,stage1_hewiki_title,Q6013924,ענבל פרלמוטר,ענבל פרלמוטר,"זמרת ישראלית, מייסדת וסולנית להקת ""המכשפות""",1971,,exact,wikidata+hewiki,1971,1971,1997,,1,0,female,0,1950_plus,Inbal Perlmuter,,,
 ענתבי,persons,68,2,0.129,1.56,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
@@ -2052,7 +2052,7 @@
 צימוקי אריה,persons,39,2,0.0,0.0,matched,stage1_hewiki_title,Q6812168,אריה צימוקי,אריה צימוקי,עיתונאי ישראלי,1919,,exact,wikidata+hewiki,1919,1919,1985,,1,0,male,0,1900_1949,,,,
 ציפורה זייד,persons,98,2,0.311,2.97,matched,stage1_hewiki_title,Q25491229,ציפורה זייד,ציפורה זייד,"אשת העלייה השנייה, ממייסדי ארגון השומר, לוחמת למען קידום השוויון בין נשים לגברים בפלשתינה-א""י",1892,,exact,wikidata+hewiki,1892,1892,1968,,1,0,female,0,1850_1899,,,,
 צלאח א דין,persons,91,2,0.0,0.0,matched,stage1_hewiki_title,Q8581,סלאח א-דין,צלאח א-דין,מצביא מוסלמי ומייסד השושלת האיובית,1138,,exact,wikidata+hewiki,1138,1138,1193,,1,0,male,0,1000_1499,Saladin,صلاح الدين الأيوبي,,
-צלאח אלדין,persons,91,2,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+צלאח אלדין,persons,91,2,0.0,0.0,matched,stage5_arabic_translit,Q8581,סלאח א-דין,צלאח א-דין,,1138,,exact,wikidata+arwiki,1138,,1193,,1,0,unknown,0,1000_1499,,صلاح الدين الأيوبي,צלאח אל-דין אל-איובי,987007302373005171
 צלופחד,tradition,94,2,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 צפורה,tradition,79,2,0.118,1.56,matched_no_birth,stage1_hewiki_title,Q205523,צפורה,צפורה,דמות מקראית. אשתו של משה רבנו.,,,missing,missing,,,,,0,0,female,1,unknown,Zipporah,صفورة,,
 צפנת,tradition,48,2,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
@@ -2156,7 +2156,7 @@
 תורה מציון,tradition,92,2,0.464,6.77,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 תורת חובות הלבבות,tradition,94,2,0.62,7.3,rejected_non_human,stage1_hewiki_title,Q2367130,תורת חובות הלבבות,תורת חובות הלבבות,ספר מוסר מאת רבנו בחיי אבן פקודה,,,missing,missing,,,,,0,0,unknown,0,unknown,Chovot HaLevavot,,,
 תלמה ילין,persons,98,2,0.253,3.01,matched,stage2_mazal_cache,Q12412098,תלמה ילין (צ'לנית),תלמה ילין,מוזיקאית ישראלית,1895,,exact,wikidata+hewiki,1895,1895,1959,,1,0,female,0,1850_1899,,,,
-תמים אלדארי,tradition,90,2,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+תמים אלדארי,tradition,90,2,0.0,0.0,matched_no_birth,stage5_arabic_translit,Q3818186,תמים א-דארי,תמים א-דארי,,,,missing,missing,,,661,,1,0,unknown,0,unknown,,تميم الداري,"Tamīm ibn Aws al-Dārī,",987007588117605171
 תמרי נחמיה,persons,95,2,0.0,0.0,matched,stage1_hewiki_title,Q2906439,נחמיה תמרי,נחמיה תמרי,"איש צבא ישראלי ואלוף פיקוד המרכז, נהרג בעת מילוי תפקידו.",1946,,exact,wikidata+hewiki,1946,1946,1994,,1,0,male,0,1900_1949,Nehemiah Tamari,,,
 12 השבטים,tradition,95,1,0.0,0.0,rejected_non_human,stage1_hewiki_title,Q2605404,שבטי ישראל,שבטי ישראל,השבטים אשר לפי המקרא הרכיבו את עם ישראל הקדום,,,missing,missing,,,,,0,0,unknown,0,unknown,Twelve Tribes of Israel,أسباط بني إسرائيل الاثني عشر,,
 א דינאוורי,persons,79,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
@@ -2240,7 +2240,7 @@
 אבו א דרדאא,tradition,92,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אבו א ד׳ר,tradition,90,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אבו א סראיא,persons,42,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-אבו אדריס,tradition,38,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+אבו אדריס,tradition,38,1,0.0,0.0,matched,stage5_arabic_translit,Q125685196,,,,1954,,exact,wikidata+arwiki,1954,,2024,,1,0,unknown,0,1950_plus,,محمد عبد الفتاح أبو إدريس,,
 אבו איוב אל אנס׳ארי,tradition,95,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אבו איימן,persons,65,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אבו אל אסוד א דואלי,persons,90,1,0.0,0.0,matched,stage4_hewiki_search,Q337029,אבו אל-אסווד א-דואלי,אבו אל-אסווד א-דואלי,,603,,exact,wikidata+hewiki,603,603,688,,1,0,male,0,0_999,Abu al-Aswad ad-Du'ali,أبو الأسود الدؤلي,,
@@ -2251,30 +2251,30 @@
 אבו אל קמח,tradition,24,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אבו אלהאוה,persons,21,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אבו אלהיתם,persons,24,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-אבו אלופא,persons,48,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+אבו אלופא,persons,48,1,0.0,0.0,matched,stage5_arabic_translit,Q298439,אבו אל-ופא בוזג'אני,אבו אל-ופא אל-בוזג'אני,,940,,exact,wikidata+arwiki,940,,998,,1,0,unknown,0,0_999,,أبو الوفاء البوزجاني,"Abū al-Wafāʼ al-Būzjānī,",987007372504405171
 אבו אלחסן,tradition,48,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אבו אלנואס,persons,94,1,0.0,0.0,matched,unmatched,,,,,762,,exact,nli_openlibrary_api,,,812,,1,0,unknown,0,0_999,,,ابو نواس,
 אבו אלעלא אל מערי,persons,96,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אבו אלעלא אלמערי,persons,97,1,0.0,0.0,matched,unmatched,,,,,973,,exact,nli_openlibrary_api,,,1057,,1,0,unknown,0,0_999,,,أبو العلاء المعري,
-אבו אלקאסם אלשאבי,persons,96,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+אבו אלקאסם אלשאבי,persons,96,1,0.0,0.0,matched,stage5_arabic_translit,Q335543,,,,1909,,exact,wikidata+arwiki,1909,,1934,,1,0,unknown,0,1900_1949,,أبو القاسم الشابي,"Shābbī, Abū al-Qāsim",987007272651905171
 אבו אלקסם אשאבי,persons,55,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אבו בכר א צדיק,tradition,97,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אבו בכר א ראזי,persons,90,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אבו בכר אבן אל ערבי,tradition,66,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אבו בכר אל סדיק,tradition,97,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אבו בכר אלסאדיק,tradition,96,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-אבו בכר סאלם,tradition,50,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+אבו בכר סאלם,tradition,50,1,0.0,0.0,matched,stage5_arabic_translit,Q12177902,,,,1939,,exact,wikidata+arwiki,1939,,2017,,1,0,unknown,0,1900_1949,,أبو بكر سالم,,
 אבו בלאל,persons,56,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-אבו בקר אלצדיק,tradition,97,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+אבו בקר אלצדיק,tradition,97,1,0.0,0.0,matched,stage5_arabic_translit,Q334923,אבו בכר,אבו בכר,,573,,exact,wikidata+arwiki,573,,634,,1,0,unknown,0,0_999,,أبو بكر الصديق,"Abū Bakr,",987007257303105171
 אבו גראד,persons,56,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אבו ג׳לאל,persons,55,1,0.0,0.0,rejected_false_match,stage3_wikidata_sparql,Q142394330,נאפז סביח,נאפז סביח,ראש הזרוע הצבאית של החמאס,,,missing,missing,1972,1972,,,1,0,unknown,0,unknown,Nafez Sabih,نافذ صبيح,,
-אבו ג׳עפר אלמנסור,persons,92,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+אבו ג׳עפר אלמנסור,persons,92,1,0.0,0.0,matched,stage5_arabic_translit,Q31066,אל-מנסור (ח'ליף),אל-מנצור,,714,,exact,wikidata+arwiki,714,,775,,1,0,unknown,0,0_999,,أبو جعفر المنصور,"Manṣūr, Abū Jaʻfar,",987007256739505171
 אבו דאג׳ר,persons,37,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אבו דבוס,persons,39,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אבו דוויח,persons,42,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אבו דרע,persons,33,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אבו ד׳ר אל ע׳פארי,tradition,94,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-אבו ד׳ר אלגפארי,tradition,93,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+אבו ד׳ר אלגפארי,tradition,93,1,0.0,0.0,matched_no_birth,stage5_arabic_translit,Q1029610,אבו ד'ר אלע'פארי,אבו ד'ר אל-ע'פארי,,,,missing,missing,,,652,,1,0,unknown,0,unknown,,أبو ذر الغفاري,"Abū Dharr al-Ghifārī,",987007305348205171
 אבו ד׳ר ע׳פארי,tradition,92,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אבו הבר,persons,31,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אבו זאיד,persons,62,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
@@ -2286,12 +2286,12 @@
 אבו חאמד,persons,54,1,0.0,0.0,rejected_living_homonym,stage4_hewiki_search,Q136999621,טארק אבו חאמד,טארק אבו חאמד,,,,missing,missing,,1972,,2021,0,0,unknown,0,unknown,,,,
 אבו חאמד אל ע׳זאלי,tradition,58,1,0.0,0.0,matched,stage1_hewiki_title,Q9546,אל-ע'זאלי,אל-ע'זאלי,פילוסוף ומתקן דת מוסלמי,1058,,exact,wikidata+hewiki,1058,1058,1111,,1,0,male,0,1000_1499,Al-Ghazali,أبو حامد الغزالي,,
 אבו חאמד אל ר׳זאלי,tradition,67,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-אבו חאמד אלג׳זאלי,tradition,70,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+אבו חאמד אלג׳זאלי,tradition,70,1,0.0,0.0,matched,stage5_arabic_translit,Q9546,אל-ע'זאלי,אל-ע'זאלי,,1058,,exact,wikidata+arwiki,1058,,1111,,1,0,unknown,0,1000_1499,,أبو حامد الغزالي,"אלע'זאלי, מחמד בן מחמד,",987007261615905171
 אבו חאמד אלע׳זאלי,tradition,65,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אבו חדיפה אלנעמאן,tradition,62,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אבו חנון,persons,42,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-אבו חניפה אלנעמאן,tradition,94,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-אבו חסן אלאשערי,tradition,85,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+אבו חניפה אלנעמאן,tradition,94,1,0.0,0.0,matched,stage5_arabic_translit,Q190896,אל נעמאן בן ת'אבת אבו חניפה,אל נעמאן בן ת'אבת אבו חניפה,,699,,exact,wikidata+arwiki,699,,767,,1,0,unknown,0,0_999,,أبو حنيفة النعمان,"Abū Ḥanīfah,",987007302278705171
+אבו חסן אלאשערי,tradition,85,1,0.0,0.0,matched,stage5_arabic_translit,Q316349,אבו אל-חסן אל-אשערי,אבו אל-חסן אל-אשערי,,873,,exact,wikidata+arwiki,873,,935,,1,0,unknown,0,0_999,,أبو الحسن الأشعري,"אל-אשערי, אבו אל-חסן",987007278681405171
 אבו חצירא,tradition,92,1,0.0,0.0,rejected_non_human,stage1_hewiki_title,Q124301976,משפחת אבוחצירא,משפחת אבוחצירא,"משפחה יהודית ממוצא מרוקאי, מן הקהילה שקדמה למגורשי ספרד במרוקו, שהצמיחה רבנים רבים.",,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אבו חצירה ישראל,tradition,93,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אבו חרב,persons,39,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
@@ -2320,7 +2320,7 @@
 אבו סמארה,persons,48,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אבו סמרה,persons,48,1,0.0,0.0,matched_approx,stage4_hewiki_search,Q16058007,מוחמד אבו סמרה,מוחמד אבו סמרה,המזכיר הכללי של המפלגה האסלאמית במצרים,,2000,century,wikidata_coarse,,,,,0,0,male,0,1950_plus,Mohamed Abu Samra,,,
 אבו סנה,persons,43,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-אבו ספיאן,persons,60,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+אבו ספיאן,persons,60,1,0.0,0.0,matched,stage5_arabic_translit,Q335430,אבו סופיאן,אבו סופיאן,,570,,exact,wikidata+arwiki,570,,640,,1,0,unknown,0,0_999,,أبو سفيان بن حرب,,
 אבו סראג׳,persons,52,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אבו עובדיה,tradition,86,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אבו עובידה אל ג׳ראח,tradition,83,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
@@ -2401,17 +2401,17 @@
 אבן אלאת׳יר,persons,96,1,0.0,0.0,matched,unmatched,,,,,1160,,exact,nli_openlibrary_api,,,1233,,1,0,unknown,0,1000_1499,,,ابن الاثير، علي بن محمد,
 אבן אלג׳אוזי,persons,54,1,0.0,0.0,matched,unmatched,,,,,1116,,exact,nli_openlibrary_api,,,1201,,1,0,unknown,0,1000_1499,,,ابن الجوزي، أبو الفرج عبد الرحمن بن علي، نحو,
 אבן אלג׳ראח,persons,56,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-אבן אלורדי,persons,63,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-אבן אלח׳שאב,persons,44,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-אבן אלמוקפע,persons,97,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+אבן אלורדי,persons,63,1,0.0,0.0,matched,stage5_arabic_translit,Q5984176,,אבן אל-ורדני,,1290,,exact,wikidata+arwiki,1290,,1349,,1,0,unknown,0,1000_1499,,ابن الوردي,"Ibn al-Wardī, Zayn al-Dīn ʻUmar ibn al-Muẓaffar,",987007306604905171
+אבן אלח׳שאב,persons,44,1,0.0,0.0,matched,stage5_arabic_translit,Q6533428,,,,1098,,exact,wikidata+arwiki,1098,,1172,,1,0,unknown,0,1000_1499,,ابن الخشاب,"Ibn al-Khashshāb, ʻAbd Allāh ibn Aḥmad,",987007305294505171
+אבן אלמוקפע,persons,97,1,0.0,0.0,matched,stage5_arabic_translit,Q1060637,אבן אל-מוקפע,אבן אל-מוקפע,,724,,exact,wikidata+arwiki,724,,840,,1,0,unknown,0,0_999,,عبد الله بن المقفع,"בן אלמקפע, עבד אלה",987007302335605171
 אבן אלפארד,persons,85,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אבן אלפארד׳,persons,71,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-אבן אלרומי,persons,80,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+אבן אלרומי,persons,80,1,0.0,0.0,matched,stage5_arabic_translit,Q3141116,,,,836,,exact,wikidata+arwiki,836,,896,,1,0,unknown,0,0_999,,ابن الرومي,"Ibn al-Rūmī,",987007295034705171
 אבן אלרושד,persons,97,1,0.0,0.0,matched,unmatched,,,,,1126,,exact,nli_openlibrary_api,,,1198,,1,0,unknown,0,1000_1499,,,ابن رشد، محمد بن احمد,
-אבן אלשאטר,persons,87,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+אבן אלשאטר,persons,87,1,0.0,0.0,matched,stage5_arabic_translit,Q718169,,,,1304,,exact,wikidata+arwiki,1304,,1375,,1,0,unknown,0,1000_1499,,ابن الشاطر,"Ibn al-Shāṭir, ʻAlī ibn Ibrāhīm,",987007576095905171
 אבן ארי מיכאל,persons,90,1,0.0,0.0,matched,stage1_hewiki_title,Q216524,מיכאל אבן-ארי,מיכאל אבן-ארי,"בוטנאי ישראלי, חתן פרס ישראל",1904,,exact,wikidata+hewiki,1904,1904,1989,,1,0,male,0,1900_1949,Michael Evenari,ميخائيل بن آري,,
 אבן באג׳ה,persons,97,1,0.0,0.0,matched,stage1_hewiki_title,Q11362,אבן באג'ה,אבן באג'ה,"פילוסוף, רופא, אסטרונום, סוקר, מוזיקאי ומשורר של אל-אנדלוס במאה ה-12",1095,,exact,wikidata (hewiki_diff),1095,1080,1139,,1,0,male,0,1000_1499,Avempace,ابن باجة,,
-אבן ג׳ראח,persons,32,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+אבן ג׳ראח,persons,32,1,0.0,0.0,matched,stage5_arabic_translit,Q12240578,,,,1904,,exact,wikidata+arwiki,1904,,1996,,1,0,unknown,0,1900_1949,,محمد بن سليمان الجراح,"Āl Jarrāḥ, Muḥammad ibn Sulaymān,",987007302106305171
 אבן דנן,tradition,74,1,0.094,1.33,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אבן חאן,persons,36,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אבן חארת׳ה,persons,59,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
@@ -2425,18 +2425,18 @@
 אבן ח׳ולד,persons,77,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אבן טולון,persons,93,1,0.0,0.0,matched,stage4_hewiki_search,Q374374,אחמד אבן טולון,אחמד אבן טולון,שליט הלבנט במאה ה-9 ומייסד שושלת טולון,835,,exact,wikidata+hewiki,835,835,884,,1,0,male,0,0_999,Ahmad ibn Tulun,أحمد بن طولون,,
 אבן יהושע,tradition,39,1,0.038,0.34,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-אבן מאגה,tradition,87,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-אבן מאליכ,persons,74,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+אבן מאגה,tradition,87,1,0.0,0.0,matched,stage5_arabic_translit,Q381469,אבן מאג'ה,בן מאג'ה,,824,,exact,wikidata+arwiki,824,,886,,1,0,unknown,0,0_999,,ابن ماجه,"בן מאג'ה,",987007274687205171
+אבן מאליכ,persons,74,1,0.0,0.0,matched,stage5_arabic_translit,Q716704,אבן מאלכ,אבן מאלכ,,1204,,exact,wikidata+arwiki,1204,,1274,,1,0,unknown,0,1000_1499,,ابن مالك,"Ibn Mālik, Muḥammad ibn ʻAbd Allāh,",987007274687005171
 אבן מרואן,persons,69,1,0.0,0.0,matched_approx,stage3_wikidata_sparql,Q1361572,,אבן מרואן,,,900,century,wikidata_coarse,,,,,0,0,male,0,0_999,Ibn Marwan al-Jilliqi,عبد الرحمن بن مروان الجليقي,,
 אבן סינאא,persons,98,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אבן עבאד,persons,59,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-אבן עבאס,tradition,75,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+אבן עבאס,tradition,75,1,0.0,0.0,matched,stage5_arabic_translit,Q423600,אבן אל-עבאס,אבן אל-עבאס,,619,,exact,wikidata+arwiki,619,,688,,1,0,unknown,0,0_999,,عبد الله بن عباس,"ʻAbd Allāh ibn al-ʻAbbās,",987007273611605171
 אבן עוף,persons,52,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אבן עפאן,tradition,87,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אבן פראס אל חמדאני,persons,92,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-אבן פרנאס,persons,97,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+אבן פרנאס,persons,97,1,0.0,0.0,matched,stage5_arabic_translit,Q305975,עבאס איבן פירנאס,עבאס קאסים איבן פירנאס,,810,,exact,wikidata+arwiki,810,,887,,1,0,unknown,0,0_999,,عباس بن فرناس,"ʻAbbās Ibn Firnās,",987012932976505171
 אבן קאת׳יר,tradition,75,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-אבן שושן,persons,94,1,0.226,2.69,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+אבן שושן,persons,94,1,0.226,2.69,matched,stage5_arabic_translit,,,"אבן שושן, שלמה,",,1910,,exact,nli_mazal_sru,,,2004,,1,0,unknown,0,1900_1949,,,"אבן שושן, שלמה,",
 אבן תיבון,persons,80,1,0.0,0.0,rejected_non_human,stage1_hewiki_title,Q1525696,אבן תיבון,אבן תיבון,משפחה יהודית ידועה בימי הביניים,,,missing,missing,,,,,0,0,unknown,0,unknown,Ibn Tibbon,,,
 אבן תיימה,persons,60,1,0.0,0.0,matched,stage4_hewiki_search,Q491558,אבן תיימיה,אבן תיימיה,הוגה מוסלמי בתחילת המאה ה-14,1263,,exact,wikidata+hewiki,1263,1263,1328,,1,0,male,0,1000_1499,Ibn Taymiyya,ابن تيمية,,
 אבנאא יעקב,tradition,80,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
@@ -2450,7 +2450,7 @@
 אבראהים אלח׳ליל,tradition,89,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אבראהים בן אדהם,tradition,86,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אברהים אבן פרג׳,persons,85,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-אברהים אלהג׳רי,persons,70,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+אברהים אלהג׳רי,persons,70,1,0.0,0.0,matched,stage5_arabic_translit,Q107002887,,,,1804,,exact,wikidata+arwiki,1804,,1840,,1,0,unknown,0,1800_1849,,إبراهيم الهجري,,
 אברהים אלח׳ליל,tradition,88,1,0.0,0.0,matched,unmatched,,,,,1877,,exact,nli_mazal_sru,,,1937,,1,0,unknown,0,1850_1899,,,"אלח'ליל, אברהים ביי,",
 אברהים חוא,persons,82,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אברהים ח׳ליל אללה,tradition,94,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
@@ -2708,7 +2708,7 @@
 אחמד אסעד אל דארי,persons,79,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אחמד אסעד דארי,persons,88,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אחמד בן בלה,persons,97,1,0.0,0.0,matched,stage1_hewiki_title,Q179908,אחמד בן בלה,אחמד בן בלה,נשיא אלג'יריה,1916,,exact,wikidata+hewiki,1916,1916,2012,,1,0,male,0,1900_1949,Ahmed Ben Bella,أحمد بن بلة,,
-אחמד בן מאג׳ד,persons,88,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+אחמד בן מאג׳ד,persons,88,1,0.0,0.0,matched,stage5_arabic_translit,Q1919866,,אחמד איבן מאג'ד,,1432,,exact,wikidata+arwiki,1432,,1500,,1,0,unknown,0,1000_1499,,أحمد بن ماجد,"Aḥmad ibn Mājid al-Saʻdī,",987007275213005171
 אחמד בשר,persons,77,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אחמד ג׳באלי,persons,81,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אחמד וח׳ליל כיכאן,persons,90,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
@@ -2746,7 +2746,7 @@
 איבן דורייד,persons,96,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 איבן היית׳ם,persons,97,1,0.0,0.0,matched,stage4_hewiki_search,Q11104,אבן אל-היית'ם,אבן אל-היית'ם,"פיזיקאי, מתמטיקאי ואסטרונום ערבי",965,,exact,wikidata+hewiki,965,965,1039,,1,0,male,0,0_999,Ibn al-Haytham,ابن الهيثم,,
 איבן חזם,persons,91,1,0.0,0.0,matched,stage4_hewiki_search,Q317787,אבן חזם אל-אנדלוסי,אבן חזם אל-אנדלוסי,מלומד מוסלמי בספרד במאה ה-11,994,,exact,wikidata+hewiki,994,994,1064,,1,0,male,0,0_999,Ibn Hazm,ابن حزم الأندلسي,,
-איבן מאג׳ה,tradition,86,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+איבן מאג׳ה,tradition,86,1,0.0,0.0,matched,stage5_arabic_translit,Q381469,אבן מאג'ה,בן מאג'ה,,824,,exact,wikidata+arwiki,824,,886,,1,0,unknown,0,0_999,,ابن ماجه,"בן מאג'ה,",987007274687205171
 איבן מלכא אל בגדאדי,persons,87,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 איבן מנדור,persons,94,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 איבן מסעוד,tradition,67,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
@@ -2839,7 +2839,7 @@
 אל אימאם אבו חניפה,tradition,96,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אל אימאם אבן חנבל,tradition,96,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אל אימאם אל קורטובי,tradition,88,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-אל אימאם מוסלים,tradition,94,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+אל אימאם מוסלים,tradition,94,1,0.0,0.0,matched_approx,stage5_arabic_translit,Q140124,,מוסלם בן אל-חג'אג',,,817,decade,wikidata (mazal_diff),,,875,,1,0,unknown,0,0_999,,مسلم بن الحجاج,"Muslim ibn al-Ḥajjāj al-Qushayrī,",987007303310805171
 אל איסראא׳,tradition,94,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אל אמינה,tradition,36,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אל אמיר,persons,62,1,0.0,0.0,rejected_non_human,stage4_hewiki_search,Q2916039,עיראק אל-אמיר,עיראק אל-אמיר,אתר ארכאולוגי בירדן,,,missing,missing,,,,,0,0,unknown,0,unknown,Iraq al-Amir,عراق الأمير,,
@@ -2859,7 +2859,7 @@
 אל באשא,persons,75,1,0.0,0.0,rejected_non_human,stage4_hewiki_search,Q12200560,ביר אל-באשא,ביר אל-באשא,,,,missing,missing,,,,,0,0,unknown,0,unknown,Bir al-Basha,بير الباشا,,
 אל בואסל,persons,33,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אל בוזג׳אני,persons,26,1,0.0,0.0,matched,stage4_hewiki_search,Q298439,אבו אל-ופא בוזג'אני,אבו אל-ופא אל-בוזג'אני,מתמטיקאי ואסטרונום פרסי,940,,exact,wikidata,940,,998,,1,0,male,0,0_999,Abu al-Wafa' al-Buzjani,أبو الوفاء البوزجاني,,
-אל בוחתרי,persons,93,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+אל בוחתרי,persons,93,1,0.0,0.0,matched,stage5_arabic_translit,Q930082,,,,819,,exact,wikidata+arwiki,819,,897,,1,0,unknown,0,0_999,,البحتري,"Buḥturī, al-Walīd ibn ʻUbayd,",987007276226905171
 אל בוכתורי,persons,59,1,0.051,0.36,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אל בוסטמי,persons,52,1,0.0,0.0,rejected_living_homonym,stage4_hewiki_search,Q16154073,יסמין אל-בוסטמי,יסמין אל-בוסטמי,שחקנית מאיחוד האמירויות הערביות,,,missing,missing,1993,1988,,,0,0,unknown,0,unknown,Yasmine Al-Bustami,ياسمين البسطامي,,
 אל בורדה,tradition,62,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
@@ -2870,11 +2870,11 @@
 אל ברא׳,tradition,23,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אל ברר׳ותי,persons,69,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אל בשארה,tradition,69,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-אל בתאני,persons,67,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+אל בתאני,persons,67,1,0.0,0.0,matched,stage5_arabic_translit,Q11079,,מוחמד אל-בטאני,,858,,exact,wikidata+arwiki,858,,930,,1,0,unknown,0,0_999,,محمد بن جابر بن سنان البتاني,"Battānī, Muḥammad ibn Jābir,",987007258345105171
 אל גאמע,tradition,86,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אל גול,persons,27,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אל ג׳אמע אל קדים,tradition,80,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-אל ג׳ואהרי,persons,90,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+אל ג׳ואהרי,persons,90,1,0.0,0.0,matched,stage5_arabic_translit,Q4121866,מוחמד מהדי אל-ג'וואהירי,מוחמד מהדי אל-ג'וואהירי,,1899,,exact,wikidata+arwiki,1899,,1997,,1,0,unknown,0,1850_1899,,محمد مهدي الجواهري,"Jawāhirī, Muḥammad Mahdī,",987007296451805171
 אל ג׳ומעה,tradition,85,1,0.231,2.81,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אל ג׳לאני,tradition,44,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אל דוירי,persons,28,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
@@ -2893,25 +2893,25 @@
 אל זאוויה,tradition,48,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אל זאקור,persons,18,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אל זהרא׳,tradition,47,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-אל זידאני,persons,82,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+אל זידאני,persons,82,1,0.0,0.0,matched_no_birth,stage5_arabic_translit,Q124746045,,,,,,missing,missing,,,1327,,1,0,unknown,0,unknown,,,,
 אל חאג׳,tradition,79,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אל חאמד,persons,51,1,0.0,0.0,matched,unmatched,,,,,1910,,exact,nli_openlibrary_api,,,1969,,1,0,unknown,0,1900_1949,,,الحامد، محمد,
-אל חגאג בן יוסף,persons,86,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+אל חגאג בן יוסף,persons,86,1,0.0,0.0,matched,stage5_arabic_translit,Q293460,אל-חג'אג' בן יוסף,אל-חג'אג' בן יוסף,,661,,exact,wikidata+arwiki,661,,714,,1,0,unknown,0,0_999,,الحجاج بن يوسف الثقفي,"Ḥajjāj ibn Yūsuf,",987007275185205171
 אל חג׳ יחיא,persons,37,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אל חג׳אב,tradition,40,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אל חג׳וג׳,tradition,42,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-אל חוארזמי,persons,97,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+אל חוארזמי,persons,97,1,0.0,0.0,matched,stage5_arabic_translit,Q9038,מוחמד אבן מוסא אל-ח'ואריזמי,מוחמד אבן מוסא אל-ח'ואריזמי,,750,,exact,wikidata+arwiki,750,,846,,1,0,unknown,0,0_999,,محمد بن موسى الخوارزمي,"אל-ח'ואריזמי, מוחמד אבן מוסא",987007263605905171
 אל חווא,persons,28,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-אל חוסיין,persons,51,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-אל חוסיין בן עלי,tradition,86,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+אל חוסיין,persons,51,1,0.0,0.0,matched,stage5_arabic_translit,Q112128,חוסיין (בן עלי),חוסיין בן עלי,,626,,exact,wikidata+arwiki,626,,680,,1,0,unknown,0,0_999,,الحسين بن علي,"Ḥusayn ibn ʻAlī,",987007257188405171
+אל חוסיין בן עלי,tradition,86,1,0.0,0.0,matched,stage5_arabic_translit,Q112128,חוסיין (בן עלי),חוסיין בן עלי,,626,,exact,wikidata+arwiki,626,,680,,1,0,unknown,0,0_999,,الحسين بن علي,"Ḥusayn ibn ʻAlī,",987007257188405171
 אל חוסרי,persons,34,1,0.0,0.0,matched,unmatched,,,,,1881,,exact,nli_openlibrary_api,,,1968,,1,0,unknown,0,1850_1899,,,الحصري، أبو خلدون ساطع,
 אל חי אל אח׳דר,tradition,70,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אל חמדאני,persons,77,1,0.0,0.0,matched,stage4_hewiki_search,Q28123938,עדנאן אל-חמדאני,עדנאן אל-חמדאני,פוליטיקאי עיראקי,1940,,exact,wikidata+hewiki,1940,1940,1979,,1,0,male,0,1900_1949,Adnan al-Hamdani,عدنان الحمداني,,
 אל חמיד,tradition,36,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אל חנאא׳,tradition,47,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-אל חנני,persons,22,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+אל חנני,persons,22,1,0.0,0.0,matched,stage5_arabic_translit,,,"אל-חנני, אריה,",,1898,,exact,nli_mazal_sru,,,1985,,1,0,unknown,0,1850_1899,,,"אל-חנני, אריה,",
 אל חנסא,persons,94,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-אל חנסאא,persons,93,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+אל חנסאא,persons,93,1,0.0,0.0,matched,stage5_arabic_translit,Q2420369,אל-ח'נסאא,אל-ח'נסאא,,575,,exact,wikidata+arwiki,575,,645,,1,0,unknown,0,0_999,,الخنساء,"Khansāʼ,",987007451714905171
 אל חסן אל בס׳רי,tradition,84,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אל חסנייה,persons,20,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אל חסנין,tradition,30,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
@@ -2986,7 +2986,7 @@
 אל מעתצם,persons,90,1,0.0,0.0,matched,stage1_hewiki_title,Q284550,אל-מעתצם,אל-מעתצם,,796,,exact,wikidata+hewiki,796,794,842,,1,0,male,0,0_999,Al-Mu'tasim,المعتصم بالله,,
 אל מקאם,tradition,88,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אל מראבטין,tradition,60,1,0.716,9.09,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-אל מרזוקי,persons,52,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+אל מרזוקי,persons,52,1,0.0,0.0,matched,stage5_arabic_translit,Q6419029,,,,942,,exact,wikidata+arwiki,942,,1030,,1,0,unknown,0,0_999,,المرزوقي,"Marzūqī, Aḥmad ibn Muḥammad,",987007311075205171
 אל משאהד,tradition,52,1,1.603,22.6,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אל משהד,tradition,45,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אל נאדר,persons,27,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
@@ -3005,7 +3005,7 @@
 אל סקאקיני,persons,62,1,0.0,0.0,matched,unmatched,,,,,1878,,exact,nli_openlibrary_api,,,1953,,1,0,unknown,0,1850_1899,,,السكاكينى، خليل,
 אל סראג׳,persons,30,1,0.0,0.0,matched,stage4_hewiki_search,Q307244,עבד אל-חמיד סראג',עבד אל-חמיד סראג',פוליטיקאי סורי,1925,,exact,wikidata+hewiki,1925,1925,2013,,1,0,male,0,1900_1949,Abdul Hamid al-Sarraj,عبد الحميد السراج,,
 אל סריס,persons,44,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-אל סת נסב,persons,64,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+אל סת נסב,persons,64,1,0.0,0.0,matched_no_birth,stage5_arabic_translit,Q63431766,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,السيدة نسب,,
 אל סת שהואנה,tradition,59,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אל עאזי איברהים,persons,63,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אל עאיק,persons,33,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
@@ -3024,7 +3024,7 @@
 אל פורקאן,tradition,92,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אל פיאד,persons,33,1,0.0,0.0,rejected_living_homonym,stage4_hewiki_search,Q45197794,פאלח אל-פיאד,פאלח אל-פיאד,,,,missing,missing,1956,1956,,,0,0,unknown,0,unknown,Falih Al-Fayyad,فالح الفياض,,
 אל פירדאוס,tradition,85,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-אל פראהידי,persons,94,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+אל פראהידי,persons,94,1,0.0,0.0,matched,stage5_arabic_translit,Q293515,אל-ח'ליל בן אחמד,אל-ח'ליל בן אחמד,,718,,exact,wikidata+arwiki,718,,786,,1,0,unknown,0,0_999,,الخليل بن أحمد الفراهيدي,"Khalīl ibn Aḥmad,",987007276104605171
 אל צדיק,tradition,63,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אל קאדי,tradition,70,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אל קאדי אל פאדל,persons,80,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
@@ -3041,7 +3041,7 @@
 אל קנדיל,tradition,21,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אל קסאם,persons,58,1,0.0,0.0,matched,stage4_hewiki_search,Q471099,עז א-דין אל-קסאם,עז א-דין אל-קסאם,אימאם סורי וטרוריסט אסלאמיסטי,1882,,exact,wikidata+hewiki,1882,1882,1935,,1,0,male,0,1850_1899,Izz ad-Din al-Qassam,عز الدين القسام,,
 אל קרמי אבו סלמה,persons,80,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-אל קרעאוי,persons,31,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+אל קרעאוי,persons,31,1,0.0,0.0,matched,stage5_arabic_translit,Q124768031,,,,1898,,exact,wikidata+arwiki,1898,,1969,,1,0,unknown,0,1850_1899,,,,
 אל קרעאן,persons,38,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אל ראוי,persons,30,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אל ראפעי,tradition,54,1,0.0,0.0,matched,unmatched,,,,,1880,,exact,nli_openlibrary_api,,,1937,,1,0,unknown,0,1850_1899,,,الرافعي، مصطفى صادق,
@@ -3058,14 +3058,14 @@
 אל שנאר,persons,24,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אל תווחיד,tradition,74,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אל תראב,persons,31,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-אל ת׳ורי,tradition,32,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+אל ת׳ורי,tradition,32,1,0.0,0.0,matched,stage5_arabic_translit,Q205788,,,,716,,exact,wikidata+arwiki,716,,784,,1,0,unknown,0,0_999,,سفيان الثوري,"Sufyān ibn Saʻīd al-Thawrī,",987007302384005171
 אלאומויון,tradition,25,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-אלאחנף בן קייס,persons,72,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+אלאחנף בן קייס,persons,72,1,0.0,0.0,matched_no_birth,stage5_arabic_translit,Q3780240,,,,,,missing,missing,,,687,,1,0,unknown,0,unknown,,الأحنف بن قيس,"Aḥnaf ibn Qays,",987007304487705171
 אלאח׳דר,tradition,58,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אלאיובי,persons,41,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-אלאכטל,persons,89,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+אלאכטל,persons,89,1,0.0,0.0,matched,stage5_arabic_translit,Q2385789,,,,640,,exact,wikidata+arwiki,640,,709,,1,0,unknown,0,0_999,,الأخطل,"Akhṭal, Ghiyāth ibn Ghawth al-Taghlibī,",987007291034205171
 אלאמאם,tradition,87,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-אלאמאם אחמד,tradition,92,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+אלאמאם אחמד,tradition,92,1,0.0,0.0,matched,stage5_arabic_translit,Q194442,אחמד אבן חנבל,אחמד אבן חנבל,,780,,exact,wikidata+arwiki,780,,855,,1,0,unknown,0,0_999,,أحمد بن حنبل,"אבן חנבל, אחמד,",987007262820105171
 אלאמאם עלי,tradition,96,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אלאמיר אלסייד,persons,62,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אלאמירה,persons,38,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
@@ -3074,13 +3074,13 @@
 אלאקצה,tradition,98,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אלאקצה אלעמריה,tradition,89,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אלארקם,tradition,67,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-אלאשערי,tradition,82,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+אלאשערי,tradition,82,1,0.0,0.0,matched_no_birth,stage5_arabic_translit,Q125098083,,,,,,missing,missing,,,1203,,1,0,unknown,0,unknown,,,,
 אלבאסל,persons,49,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אלבארוני,persons,40,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אלבוכארי,tradition,91,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אלבוריני,persons,26,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-אלבחתורי,persons,93,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-אלבחתרי,persons,94,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+אלבחתורי,persons,93,1,0.0,0.0,matched,stage5_arabic_translit,Q930082,,,,819,,exact,wikidata+arwiki,819,,897,,1,0,unknown,0,0_999,,البحتري,"Buḥturī, al-Walīd ibn ʻUbayd,",987007276226905171
+אלבחתרי,persons,94,1,0.0,0.0,matched,stage5_arabic_translit,Q930082,,,,819,,exact,wikidata+arwiki,819,,897,,1,0,unknown,0,0_999,,البحتري,"Buḥturī, al-Walīd ibn ʻUbayd,",987007276226905171
 אלביטר עבדאלראוף,persons,82,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אלביק,persons,38,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אלבראא,tradition,72,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
@@ -3093,16 +3093,16 @@
 אלגזי,persons,38,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אלג׳אדורי,persons,26,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אלג׳אחז,persons,95,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-אלג׳ואהרי,persons,91,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+אלג׳ואהרי,persons,91,1,0.0,0.0,matched,stage5_arabic_translit,Q4121866,מוחמד מהדי אל-ג'וואהירי,מוחמד מהדי אל-ג'וואהירי,,1899,,exact,wikidata+arwiki,1899,,1997,,1,0,unknown,0,1850_1899,,محمد مهدي الجواهري,"Jawāhirī, Muḥammad Mahdī,",987007296451805171
 אלג׳ומעה,tradition,76,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אלג׳זאר,persons,55,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-אלג׳זרי,persons,83,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+אלג׳זרי,persons,83,1,0.0,0.0,matched,stage5_arabic_translit,Q81627,אל-ג'זארי,אל-ג'זארי,,1136,,exact,wikidata+arwiki,1136,,1206,,1,0,unknown,0,1000_1499,,الجزري,אל-ג'זארי,987008212590005171
 אלג׳ילאני,tradition,81,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אלג׳לאלי,persons,27,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אלג׳עדה,persons,22,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אלדאהר,persons,79,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אלדד,tradition,43,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-אלדוירי,persons,25,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+אלדוירי,persons,25,1,0.0,0.0,matched_no_birth,stage5_arabic_translit,Q141127559,,,,,,missing,missing,,,1885,,1,0,unknown,0,unknown,,,,
 אלהדא,tradition,33,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אלהדאיה,tradition,37,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אלהיג׳רה,tradition,71,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
@@ -3121,7 +3121,7 @@
 אלוף שאלתיאל,persons,75,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אלזבייר בן אלעוואם,tradition,87,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אלזובייר בן אלעואם,tradition,93,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-אלזמח׳שרי,persons,71,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+אלזמח׳שרי,persons,71,1,0.0,0.0,matched,stage5_arabic_translit,Q482451,אל-זמח'שרי,זמח'שרי,,1075,,exact,wikidata+arwiki,1075,,1144,,1,0,unknown,0,1000_1499,,الزمخشري,"Zamakhsharī, Maḥmūd ibn ʻUmar,",987007256854205171
 אלזריקי,persons,20,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אלחאג׳,tradition,81,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אלחאג׳ מוסטפא,tradition,46,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
@@ -3142,9 +3142,9 @@
 אלחנן,persons,43,1,0.398,5.36,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אלחנן וסרמן,tradition,95,1,0.0,0.0,matched,stage1_hewiki_title,Q2737824,אלחנן וסרמן,אלחנן וסרמן,רב ליטאי,1875,,exact,wikidata+hewiki,1875,1875,1941,,1,0,male,0,1850_1899,Elchonon Wasserman,,,
 אלחנני,persons,42,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-אלחנסאא,persons,93,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+אלחנסאא,persons,93,1,0.0,0.0,matched,stage5_arabic_translit,Q2420369,אל-ח'נסאא,אל-ח'נסאא,,575,,exact,wikidata+arwiki,575,,645,,1,0,unknown,0,0_999,,الخنساء,"Khansāʼ,",987007451714905171
 אלחנפי,tradition,88,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-אלחסן בן עלי,tradition,87,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+אלחסן בן עלי,tradition,87,1,0.0,0.0,matched,stage5_arabic_translit,Q182914,חסן בן עלי,חסן בן עלי,,625,,exact,wikidata+arwiki,625,,669,,1,0,unknown,0,0_999,,الحسن بن علي,"Ḥasan ibn ʻAlī,",987007301337705171
 אלחרירי,persons,81,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אלחרמין,tradition,74,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אלח׳דירה,tradition,43,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
@@ -3159,7 +3159,7 @@
 אלח׳ליפה מועאויה,persons,72,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אלח׳לפאא,tradition,86,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אלח׳נסא,persons,93,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-אלח׳נסאא׳,persons,94,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+אלח׳נסאא׳,persons,94,1,0.0,0.0,matched,stage5_arabic_translit,Q2420369,אל-ח'נסאא,אל-ח'נסאא,,575,,exact,wikidata+arwiki,575,,645,,1,0,unknown,0,0_999,,الخنساء,"Khansāʼ,",987007451714905171
 אלטאי,persons,56,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אלטארק,tradition,27,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אלי ביטון,persons,65,1,0.0,0.0,rejected_living_homonym,stage1_hewiki_title,Q6773195,אלי ביטון,אלי ביטון,כדורגלן ישראלי,,,missing,missing,1982,1982,,,0,0,unknown,0,unknown,,,,
@@ -3233,7 +3233,7 @@
 אליעזר פאפו,tradition,92,1,0.535,4.61,matched,stage1_hewiki_title,Q5360768,אליעזר פאפו,אליעזר פאפו,"רב בולגרי בעל ""הפלא יועץ""",1785,,exact,wikidata+hewiki,1785,1785,1828,,1,0,male,0,1500_1799,Eliezer Papo,,,
 אליעזר שילוני,persons,90,1,0.2,5.08,matched,unmatched,,,,,1915,,exact,nli_mazal_sru,,,2001,,1,0,unknown,0,1900_1949,,,"שילוני, אליעזר,",
 אליעזרוב,persons,81,1,0.227,2.53,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-אליעקובי,tradition,42,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+אליעקובי,tradition,42,1,0.0,0.0,matched,stage5_arabic_translit,Q293689,אחמד אל-יעקובי,אחמד אל-יעקובי,,801,,exact,wikidata+arwiki,801,,905,,1,0,unknown,0,0_999,,اليعقوبي,"אליעקובי, אחמד בן אבי יעקוב,",987007257268805171
 אליפז,tradition,88,1,0.072,0.8,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אליפלט,tradition,91,1,0.628,8.52,matched_no_birth,stage1_hewiki_title,Q2777576,אליפלט,אליפלט,מושב בישראל,,,missing,missing,,,,,0,0,unknown,0,unknown,Elifelet,,,
 אליקים בן מנחם,persons,63,1,0.226,2.98,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
@@ -3243,7 +3243,7 @@
 אלכביר,persons,31,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אלכוטראן,persons,21,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אלכנאאיס,tradition,86,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-אלכנסאא׳,persons,91,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+אלכנסאא׳,persons,91,1,0.0,0.0,matched,stage5_arabic_translit,Q2420369,אל-ח'נסאא,אל-ח'נסאא,,575,,exact,wikidata+arwiki,575,,645,,1,0,unknown,0,0_999,,الخنساء,"Khansāʼ,",987007451714905171
 אלכס יוסף צבי,persons,92,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אלכס כרמל,persons,98,1,0.0,0.0,matched,stage1_hewiki_title,Q216519,אלכס כרמל,אלכס כרמל,היסטוריון ישראלי,1931,,exact,wikidata+hewiki,1931,1931,2002,,1,0,male,0,1900_1949,,,,
 אלכסנדר איג,persons,97,1,0.221,2.69,matched,stage1_hewiki_title,Q2622975,אלכסנדר איג,אלכסנדר איג,בוטנאי ישראלי,1894,,exact,wikidata+hewiki,1894,1894,1938,,1,0,male,0,1850_1899,Alexander Eig,,,
@@ -3259,10 +3259,10 @@
 אלמהדי,tradition,72,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אלמואמנין,tradition,70,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אלמוהג׳ריין,tradition,68,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-אלמוטראן,tradition,81,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+אלמוטראן,tradition,81,1,0.0,0.0,matched,stage5_arabic_translit,Q124768878,,,,1815,,exact,wikidata+arwiki,1815,,1899,,1,0,unknown,0,1800_1849,,,,
 אלמוכתאר דיב,persons,82,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אלמוסנינו מ״ר,tradition,52,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-אלמותנביא,persons,96,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+אלמותנביא,persons,96,1,0.0,0.0,matched_approx,stage5_arabic_translit,Q284542,אל-מתנבי,אל-מותנבי,,,920,decade,wikidata (mazal_diff),,,965,,1,0,unknown,0,0_999,,أبو الطيب المتنبي,"אלמתנבי, אחמד בן אלחסין",987007265751505171
 אלמות׳ינא בן חארת׳א,persons,78,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אלמחאג׳ר,tradition,66,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אלמח׳תפי,tradition,54,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
@@ -3273,11 +3273,11 @@
 אלמלכ אלמועט׳ם עיסא,persons,92,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אלמסג׳ד,tradition,89,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אלמסנאוי,persons,22,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-אלמסעודי,persons,93,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+אלמסעודי,persons,93,1,0.0,0.0,matched,stage5_arabic_translit,Q168705,אל-מסעודי,אל-מסעודי,,896,,exact,wikidata+arwiki,896,,957,,1,0,unknown,0,0_999,,المسعودي,"אלמסעודי, עלי בן אלחסין",987007256717805171
 אלמעון,tradition,25,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-אלמעתסם,persons,64,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+אלמעתסם,persons,64,1,0.0,0.0,matched,stage5_arabic_translit,Q284550,אל-מעתצם,אל-מעתצם,,796,,exact,wikidata+arwiki,796,,842,,1,0,unknown,0,0_999,,المعتصم بالله,"Muʻtaṣim,",987007265751405171
 אלמקדאד,tradition,78,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-אלמקריזי,persons,95,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+אלמקריזי,persons,95,1,0.0,0.0,matched,stage5_arabic_translit,Q293604,אל-מקריזי,אל-מקריזי,,1364,,exact,wikidata+arwiki,1364,,1442,,1,0,unknown,0,1000_1499,,تقي الدين المقريزي,"אל מקריזי, אחמד בן עלי,",987007313914605171
 אלמראבט,tradition,46,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אלמראבטין,tradition,71,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אלמרואני,persons,50,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
@@ -3307,8 +3307,8 @@
 אלסומעה,tradition,42,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אלסועוד,persons,26,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אלסופייה,tradition,37,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-אלסיאב,persons,91,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-אלסיד,tradition,65,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+אלסיאב,persons,91,1,0.0,0.0,matched,stage5_arabic_translit,Q2756530,בדר שאכר א-סיאב,בדר שאכר א-סיאב,,1926,,exact,wikidata+arwiki,1926,,1964,,1,0,unknown,0,1900_1949,,بدر شاكر السياب,"א-סיאב, בדר שאכר,",987007278515105171
+אלסיד,tradition,65,1,0.0,0.0,matched_approx,stage5_arabic_translit,Q43958,אל סיד,אל סיד,,,1048,decade,wikidata (mazal_diff),,,1099,,1,0,unknown,0,1000_1499,,رودريغو دياث دي بيبار,"אל סיד,",987007259614105171
 אלסידה אמנה,tradition,75,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אלסידה האגר,tradition,89,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אלסידה זינב,tradition,88,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
@@ -3355,7 +3355,7 @@
 אלפורקאן,tradition,93,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אלפיה,persons,49,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אלפנדרי,persons,67,1,0.321,3.1,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-אלפראהידי,persons,93,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+אלפראהידי,persons,93,1,0.0,0.0,matched,stage5_arabic_translit,Q293515,אל-ח'ליל בן אחמד,אל-ח'ליל בן אחמד,,718,,exact,wikidata+arwiki,718,,786,,1,0,unknown,0,0_999,,الخليل بن أحمد الفراهيدي,"Khalīl ibn Aḥmad,",987007276104605171
 אלפרד דבלין,persons,98,1,0.172,2.34,matched,stage1_hewiki_title,Q57389,אלפרד דבלין,אלפרד דבלין,רופא וסופר אקספרסיוניסטי גרמני ממוצא יהודי,1878,,exact,wikidata+hewiki,1878,1878,1957,,1,0,male,0,1850_1899,Alfred Döblin,ألفرد دوبلن,,
 אלפרד מרדכי,persons,92,1,0.148,1.71,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אלפרד נובל,persons,99,1,0.288,3.21,matched,stage1_hewiki_title,Q23810,אלפרד נובל,אלפרד נובל,"כימאי ומהנדס שוודי, ויוזם פרס הנובל",1833,,exact,wikidata+hewiki,1833,1833,1896,,1,0,male,0,1800_1849,Alfred Nobel,ألفرد نوبل,,
@@ -3366,13 +3366,13 @@
 אלקאסמי,persons,52,1,0.0,0.0,rejected_non_human,stage1_hewiki_title,Q12236066,מכללת אלקאסמי,מכללת אלקאסמי,מכללה אקדמית בבאקה אל-גרבייה,,,missing,missing,,,,,0,0,unknown,0,unknown,Al-Qasemi Academic College of Education,كلية القاسمي,,
 אלקאק,persons,43,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אלקדומי,persons,31,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-אלקדיס באסיליוס,tradition,80,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+אלקדיס באסיליוס,tradition,80,1,0.0,0.0,matched,stage5_arabic_translit,Q44258,בסיליוס הגדול,בזיליוס הגדול,,329,,exact,wikidata+arwiki,329,,379,,1,0,unknown,0,0_999,,باسيليوس القيصري,"Basil,",987007258242105171
 אלקדיסה תיריזה,tradition,71,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אלקדר,tradition,29,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אלקובסי,persons,26,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אלקוותר,tradition,74,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אלקוטראן,persons,24,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-אלקורטבי,persons,51,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+אלקורטבי,persons,51,1,0.0,0.0,matched,stage5_arabic_translit,Q1151805,אימאם אל-קורטובי,אימאם אל-קורטובי,,1214,,exact,wikidata+arwiki,1214,,1273,,1,0,unknown,0,1000_1499,,القرطبي,"אלקרטבי, מחמד בן אחמד,",987007277974205171
 אלקיים ניסים,persons,93,1,0.0,0.0,matched,stage4_hewiki_search,Q130319974,נסים אלקיים,נסים אלקיים,"סוחר יהודי, ממקימי היישוב היהודי בעזה, באר שבע וחוות רוחמה",1864,,exact,hewiki_category,,1864,1930,,1,0,male,0,1850_1899,,,,
 אלקסארא אבן סיד,persons,44,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אלקעקאע,tradition,52,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
@@ -3408,7 +3408,7 @@
 אלשיך יוסף,tradition,90,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אלשיך רביע,tradition,81,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אלשיך רומי,tradition,86,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-אלשעראוי,tradition,60,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+אלשעראוי,tradition,60,1,0.0,0.0,matched,stage5_arabic_translit,Q4164538,,,,1911,,exact,wikidata+arwiki,1911,,1998,,1,0,unknown,0,1900_1949,,محمد متولي الشعراوي,"Shaʻrāwī, Muḥammad Mutawallī",987007300581905171
 אלשריף חוסין,persons,72,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אלתאבעין,tradition,90,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אלתאובה,tradition,58,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
@@ -3421,7 +3421,7 @@
 אלתר רחל,persons,91,1,0.0,0.0,matched,unmatched,,,,,1917,,exact,nli_mazal_sru,,,1968,,1,0,unknown,0,1900_1949,,,"אלתר, רחל,",
 אל״מ פרידן בן ציון,persons,97,1,0.0,0.0,matched,stage1_hewiki_title,Q7187315,בנץ פרידן,בן ציון פרידן (זיו),"איש צבא ישראלי, קצין צה""ל בדרגת אלוף-משנה. יו""ר עמותת אלכסנדרוני הראשון",1917,,exact,wikidata+hewiki,1917,1917,2014,,1,0,male,0,1900_1949,,,,
 אם כל חי,tradition,74,1,0.128,1.69,matched,stage2_mazal_cache,Q7026734,חוה שפירא,חוה שפירא,,1876,,exact,wikidata+hewiki,1876,1876,1943,,1,0,female,0,1850_1899,Chava Shapiro,,,
-אמאם אבו חניפה,tradition,96,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+אמאם אבו חניפה,tradition,96,1,0.0,0.0,matched,stage5_arabic_translit,Q190896,אל נעמאן בן ת'אבת אבו חניפה,אל נעמאן בן ת'אבת אבו חניפה,,699,,exact,wikidata+arwiki,699,,767,,1,0,unknown,0,0_999,,أبو حنيفة النعمان,"Abū Ḥanīfah,",987007302278705171
 אמאם אלבוח׳ארי,tradition,97,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אמה תלמי,persons,81,1,0.0,0.0,matched,stage1_hewiki_title,Q2909759,אמה תלמי,אמה תלמי,חברת כנסת וסופרת ישראלית (1905–2004),1905,,exact,wikidata+hewiki,1905,1905,2004,,1,0,female,0,1900_1949,Emma Talmi,,,
 אמיל בוטה,persons,97,1,0.0,0.0,matched,stage4_hewiki_search,Q720688,פול-אמיל בוטה,פול-אמיל בוטה,ארכיאולוג צרפתי,1802,,exact,wikidata+hewiki,1802,1802,1870,,1,0,male,0,1800_1849,Paul-Émile Botta,بول إميل بوتا,,
@@ -3438,7 +3438,7 @@
 אמסטר לאה,persons,94,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אמסלם שלום,persons,87,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אמראו אלקיס,persons,94,1,0.125,1.66,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-אמרוא אלקייס,persons,94,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+אמרוא אלקייס,persons,94,1,0.0,0.0,matched_approx,stage5_arabic_translit,Q1051776,,אימרו אל-קייס,,,501,decade,wikidata (mazal_diff),,,544,,1,0,unknown,0,0_999,,امرؤ القيس,"אמרו אלקיס,",987007276923505171
 אמרי ברוך,tradition,87,1,0.31,3.6,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אמרי מרדכי,tradition,81,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 אמרי קלמן,tradition,65,1,0.081,0.82,rejected_living_homonym,stage1_hewiki_title,Q47525580,אמרי קלמן,אמרי קלמן,"פעיל חברתי להט""בי",,,missing,missing,1986,1986,,,0,0,unknown,0,unknown,Imri Kalmann,إيمري كالمان,,
@@ -4207,21 +4207,21 @@
 ג׳ו ליברמן,persons,97,1,0.505,0.0,matched,stage1_hewiki_title,Q160157,ג'ו ליברמן,ג'ו ליברמן,פוליטיקאי יהודי-אמריקאי,1942,,exact,wikidata+hewiki,1942,1942,2024,,1,0,male,0,1900_1949,Joe Lieberman,جو ليبرمان,,
 ג׳והרה ג׳וג׳ו,persons,78,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 ג׳וזף ארלנגר,persons,97,1,0.0,0.0,matched,stage1_hewiki_title,Q243532,ג'וזף ארלנגר,ג'וזף ארלנגר,"פיזיולוג יהודי אמריקאי, זוכה פרס נובל",1874,,exact,wikidata+hewiki,1874,1874,1965,,1,0,male,0,1850_1899,Joseph Erlanger,جوزف إيرلنغر,,
-ג׳ול ג׳מאל,persons,48,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+ג׳ול ג׳מאל,persons,48,1,0.0,0.0,matched,stage5_arabic_translit,Q6305905,,,,1932,,exact,wikidata+arwiki,1932,,1956,,1,0,unknown,0,1900_1949,,جول جمال,,
 ג׳ומעה,tradition,65,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 ג׳ון לנון,persons,98,1,0.0,0.0,matched,stage1_hewiki_title,Q1203,ג'ון לנון,ג'ון לנון,"מוזיקאי וזמר אנגלי, חבר להקת הביטלס",1940,,exact,wikidata+hewiki,1940,1940,1980,,1,0,male,0,1900_1949,John Lennon,جون لينون,,
 ג׳ון פ. קנדי,persons,99,1,0.955,11.75,matched,stage1_hewiki_title,Q9696,ג'ון פ. קנדי,ג'ון פ. קנדי,הנשיא ה-35 של ארצות הברית (1917–1963),1917,,exact,wikidata+hewiki,1917,1917,1963,,1,0,male,0,1900_1949,John F. Kennedy,جون كينيدي,,
 ג׳ורג׳ אדם סמית,persons,97,1,0.274,3.75,matched,stage2_mazal_cache,Q5536061,,ג'ורג' אדם סמית,,1856,,exact,wikidata,1856,,1942,,1,0,male,0,1850_1899,George Adam Smith,,,
-ג׳ורג׳ בראק,persons,95,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+ג׳ורג׳ בראק,persons,95,1,0.0,0.0,matched,stage5_arabic_translit,Q153793,ז'ורז' בראק,ז'ורז' בראק,,1882,,exact,wikidata+arwiki,1882,,1963,,1,0,unknown,0,1850_1899,,جورج براك,"בראק, ז'ורז',",987007259186205171
 ג׳ורג׳ ברלינג,persons,95,1,0.0,0.0,matched,stage1_hewiki_title,Q2559186,ג'ורג' ברלינג,ג'ורג' ברלינג,"טייס קרב קנדי בזמן מלחמת העולם השנייה, ומתנדב בשירות האווירי",1921,,exact,wikidata+hewiki,1921,1921,1948,,1,0,male,0,1900_1949,George Beurling,,,
 ג׳ורג׳ וייז,persons,98,1,0.0,0.0,matched,stage1_hewiki_title,Q211095,ג'ורג' וייז,ג'ורג' וייז,"תעשיין ויזם עסקי, פילנתרופ ומחנך יהודי-אמריקאי ונשיאהּ הראשון של אוניברסיטת תל אביב",1906,,exact,wikidata+hewiki,1906,1906,1987,,1,0,male,0,1900_1949,George S. Wise,جورج إس. وايز,,
 ג׳ורג׳ לנדאור,persons,96,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-ג׳ורג׳ מיני,persons,91,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+ג׳ורג׳ מיני,persons,91,1,0.0,0.0,matched,stage5_arabic_translit,Q141704,,,,1894,,exact,wikidata+arwiki,1894,,1980,,1,0,unknown,0,1850_1899,,جورج ميني,"Meany, George,",987007599135205171
 ג׳ורי מועלם,persons,84,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 ג׳זאר,persons,41,1,0.0,0.0,matched,stage1_hewiki_title,Q2453214,אחמד אל-ג'זאר,אחמד אל-ג'זאר,מושל בארץ ישראל בתקופה העות'מאנית,1722,,exact,wikidata+hewiki,1722,1722,1804,,1,0,male,0,1500_1799,Jazzar Pasha,أحمد باشا الجزار,,
 ג׳ימס מקדונלד,persons,97,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 ג׳ינאו מאיר,persons,73,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-ג׳לאל אלדין אלרומי,persons,72,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+ג׳לאל אלדין אלרומי,persons,72,1,0.0,0.0,matched,stage5_arabic_translit,Q43347,ג'לאל א-דין רומי,ג'לאל א-דין רומי,,1207,,exact,wikidata+arwiki,1207,,1273,,1,0,unknown,0,1000_1499,,جلال الدين الرومي,"ג'לאל אלדין רומי,",987007267346005171
 ג׳לאל פלאח ביסאן,persons,89,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 ג׳מיל דוד,persons,79,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 ג׳מיל נאיף,persons,88,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
@@ -4288,7 +4288,7 @@
 דה וינצי,persons,97,1,0.0,0.0,matched,stage1_hewiki_title,Q762,לאונרדו דה וינצ'י,לאונרדו דה וינצ'י,"אמן, מדען וממציא איטלקי מתקופת הרנסנס",1452,,exact,wikidata+hewiki,1452,1452,1519,,1,0,male,0,1000_1499,Leonardo da Vinci,ليوناردو دا فينشي,,
 דה לימה נחמיה,persons,89,1,0.0,0.0,matched,stage1_hewiki_title,Q6617409,נחמיה דה לימה,נחמיה דה לימה,בנקאי ומנהיג ציוני וסוציאליסטי הולנדי,1882,,exact,wikidata+hewiki,1882,1882,1940,,1,0,male,0,1850_1899,Nehemia de Lieme,,,
 דה מודינה אריה,persons,85,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-דה פיג׳וטו,persons,88,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+דה פיג׳וטו,persons,88,1,0.0,0.0,matched,stage5_arabic_translit,,,"דה פיג'וטו, משה,",,1868,,exact,nli_mazal_sru,,,1942,,1,0,unknown,0,1850_1899,,,"דה פיג'וטו, משה,",
 דה פיליפ אדיס,persons,84,1,0.061,0.56,matched,stage1_hewiki_title,Q12403449,אדיס דה פיליפ,אדיס דה פיליפ,זמרת סופרן ישראלית,1912,,exact,wikidata+hewiki,1912,1912,1978,,1,0,female,0,1900_1949,,,,
 דה רוסי,persons,87,1,0.112,1.25,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 דה שליט,persons,95,1,0.239,3.18,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
@@ -4455,7 +4455,7 @@
 דשבסקי ישראל,persons,96,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 ד׳אהר אלעומר,persons,95,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 ד׳את אל נטאקין,tradition,80,1,0.398,4.73,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-ד׳את אלנטאקיין,tradition,86,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+ד׳את אלנטאקיין,tradition,86,1,0.0,0.0,matched,stage5_arabic_translit,Q2444841,אסמאא בנת אבי בכר,אסמאא בנת אבי בכר,,595,,exact,wikidata+arwiki,595,,692,,1,0,unknown,0,0_999,,أسماء بنت أبي بكر,,
 ד׳י יזן,persons,83,1,0.0,0.0,rejected_living_homonym,stage4_hewiki_search,Q104828519,ד'י יזן בן היית'ם אאל סעיד,ד'י יזן בן היית'ם אאל סעיד,דיפלומט עומאני,,,missing,missing,1990,1990,,,0,0,unknown,0,unknown,Theyazin bin Haitham,ذي يزن بن هيثم آل سعيد,,
 ד׳יאב סולטאני,persons,76,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 ד׳כריא אל אנצארי,tradition,81,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
@@ -5176,7 +5176,7 @@
 הרשד״ם,tradition,64,1,0.09,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 הרשנזון,persons,90,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 הרשש,persons,58,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-השאם בן עבד אלמלק,persons,86,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+השאם בן עבד אלמלק,persons,86,1,0.0,0.0,matched,stage5_arabic_translit,Q128332,השאם אבן עבד אל-מלכ,השאם אבן עבד אל-מלכ,,691,,exact,wikidata+arwiki,691,,743,,1,0,unknown,0,0_999,,هشام بن عبد الملك,"Hishām ibn ʻAbd al-Malik,",987007262738805171
 השגריר ארגוב שלמה,persons,98,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 השופט אלקיים,persons,94,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 השופט בנימין,persons,60,1,0.24,2.19,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
@@ -5354,16 +5354,16 @@
 זיגמונט טורקוב,persons,99,1,0.0,0.0,matched,stage1_hewiki_title,Q2902473,זיגמונט טורקוב,זיגמונט טורקוב,שחקן פולני,1896,,exact,wikidata+hewiki,1896,1896,1970,,1,0,male,0,1850_1899,Zygmunt Turkow,,,
 זיגמן,persons,87,1,0.104,1.69,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 זיגפריד מוזס,persons,99,1,0.0,0.0,matched,stage1_hewiki_title,Q2283626,זיגפריד מוזס,זיגפריד מוזס,רואה חשבון ומבקר המדינה הראשון,1887,,exact,wikidata+hewiki,1887,1887,1974,,1,0,male,0,1850_1899,Siegfried Moses,,,
-זיד בין חארת׳ה,tradition,93,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-זיד בין ת׳אבת,tradition,93,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+זיד בין חארת׳ה,tradition,93,1,0.0,0.0,matched,stage5_arabic_translit,Q34418,זיד אבן חרת'ה אל־כלבי,זיד בן חארת'ה,,581,,exact,wikidata+arwiki,581,,629,,1,0,unknown,0,0_999,,زيد بن حارثة,"Zayd ibn Ḥārithah,",987007526227805171
+זיד בין ת׳אבת,tradition,93,1,0.0,0.0,matched,stage5_arabic_translit,Q144302,זייד אבן ת'אבת,זייד אבן ת'אבת,,615,,exact,wikidata+arwiki,615,,665,,1,0,unknown,0,0_999,,زيد بن ثابت,,
 זיד בן אלארקם,tradition,93,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 זידאן נהאד סיף,persons,91,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 זידאן סאלח עביד,persons,86,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 זידאן סלאמה,persons,85,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 זיו יוסף,tradition,55,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-זייד בן חארית׳ה,tradition,95,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-זייד בן חארת׳ה,tradition,93,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-זייד בן ת׳אבת,tradition,94,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+זייד בן חארית׳ה,tradition,95,1,0.0,0.0,matched,stage5_arabic_translit,Q34418,זיד אבן חרת'ה אל־כלבי,זיד בן חארת'ה,,581,,exact,wikidata+arwiki,581,,629,,1,0,unknown,0,0_999,,زيد بن حارثة,"Zayd ibn Ḥārithah,",987007526227805171
+זייד בן חארת׳ה,tradition,93,1,0.0,0.0,matched,stage5_arabic_translit,Q34418,זיד אבן חרת'ה אל־כלבי,זיד בן חארת'ה,,581,,exact,wikidata+arwiki,581,,629,,1,0,unknown,0,0_999,,زيد بن حارثة,"Zayd ibn Ḥārithah,",987007526227805171
+זייד בן ת׳אבת,tradition,94,1,0.0,0.0,matched,stage5_arabic_translit,Q144302,זייד אבן ת'אבת,זייד אבן ת'אבת,,615,,exact,wikidata+arwiki,615,,665,,1,0,unknown,0,0_999,,زيد بن ثابت,,
 זייד ת׳אבת,tradition,89,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 זיידל,persons,75,1,0.188,2.36,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 זיידמן,persons,91,1,0.379,4.26,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
@@ -5375,7 +5375,7 @@
 זימן,persons,68,1,0.298,3.01,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 זימנא נחום ד״ר,persons,95,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 זין אל עאבדין,tradition,90,1,0.0,0.0,matched,stage1_hewiki_title,Q314978,עלי בן חוסיין,עלי בן חוסיין,,659,,exact,wikidata+hewiki,659,659,713,,1,0,male,0,0_999,Ali al-Sajjad,علي زين العابدين,,
-זינב בינת ג׳חש,tradition,89,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+זינב בינת ג׳חש,tradition,89,1,0.0,0.0,matched,stage5_arabic_translit,Q144396,זינב בנת ג'חש,זינב בנת ג'חש,,592,,exact,wikidata+arwiki,592,,641,,1,0,unknown,0,0_999,,زينب بنت جحش,"Zaynab bint Jaḥsh,",987007286280805171
 זינגר,persons,87,1,0.459,5.33,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 זינגר בשביס יצחק,persons,98,1,0.0,0.0,matched,stage4_hewiki_search,Q75612,יצחק בשביס-זינגר,יצחק בשביס-זינגר,"סופר יידיש יהודי-אמריקאי, חתן פרס נובל לספרות",1904,,exact,wikidata+hewiki,1904,1902,1991,,1,0,male,0,1900_1949,Isaac Bashevis Singer,إساك سنجر,,
 זינגר יהודה,persons,96,1,0.0,0.0,matched,unmatched,,,,,1907,,exact,nli_mazal_sru,,,1971,,1,0,unknown,0,1900_1949,,,"זינגר, יהודה דב,",
@@ -5442,7 +5442,7 @@
 ח כ שלם,persons,72,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 חאג׳ עותמאן,persons,50,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 חאלד בן אל וליד,tradition,60,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-חאלד בן אלוליד,tradition,62,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+חאלד בן אלוליד,tradition,62,1,0.0,0.0,matched,stage5_arabic_translit,Q26918,ח'אלד בן אל-וליד,ח'אלד בן אל-וליד,,582,,exact,wikidata+arwiki,582,,642,,1,0,unknown,0,0_999,,خالد بن الوليد,"Khālid ibn al-Walīd,",987007313421605171
 חאמזה,tradition,55,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 חאפז אברהים,persons,94,1,0.0,0.0,matched,unmatched,,,,,1871,,exact,nli_openlibrary_api,,,1932,,1,0,unknown,0,1850_1899,,,حافظ ابراهيم، محمد,
 חאפז חאפי,persons,77,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
@@ -5471,8 +5471,8 @@
 חדד סנדר,persons,91,1,0.0,0.0,matched,stage1_hewiki_title,Q38066474,סנדר חדד,סנדר חדד,שומר יהודי בזמן העלייה הראשונה,1859,,exact,wikidata+hewiki,1859,1859,1899,,1,0,male,0,1850_1899,,,,
 חדד סעדיא,persons,72,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 חדוה שפיגל,persons,95,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-חדיג׳ה בינת ח׳וילד,tradition,93,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-חדיג׳ה בנת ח׳וילד,tradition,94,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+חדיג׳ה בינת ח׳וילד,tradition,93,1,0.0,0.0,matched,stage5_arabic_translit,Q42034,ח'דיג'ה,ח'דיג'ה,,557,,exact,wikidata+arwiki,557,,619,,1,0,unknown,0,0_999,,خديجة بنت خويلد,"Khadījah,",987007368393905171
+חדיג׳ה בנת ח׳וילד,tradition,94,1,0.0,0.0,matched,stage5_arabic_translit,Q42034,ח'דיג'ה,ח'דיג'ה,,557,,exact,wikidata+arwiki,557,,619,,1,0,unknown,0,0_999,,خديجة بنت خويلد,"Khadījah,",987007368393905171
 חדש בן דור,persons,74,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 חואטו סייג,persons,77,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 חובב מאיר וצבי,persons,85,1,0.095,1.06,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
@@ -5634,8 +5634,8 @@
 חננאל אשר,persons,69,1,0.0,0.0,matched,stage1_hewiki_title,Q12404313,אשר חננאל,אשר חננאל,רב והיסטוריון בולגרי,1895,,exact,wikidata+hewiki,1895,1895,1964,,1,0,male,0,1850_1899,,,,
 חנני,persons,58,1,0.144,1.71,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 חנניה עמר,persons,78,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-חסאן אבן ת׳אבת,tradition,53,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-חסאן בן ת׳אבת,tradition,72,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+חסאן אבן ת׳אבת,tradition,53,1,0.0,0.0,matched,stage5_arabic_translit,Q2315457,,חסן אבן ת'אבת,,554,,exact,wikidata+arwiki,554,,674,,1,0,unknown,0,0_999,,حسان بن ثابت,"Ḥassān ibn Thābit,",987007279214805171
+חסאן בן ת׳אבת,tradition,72,1,0.0,0.0,matched,stage5_arabic_translit,Q2315457,,חסן אבן ת'אבת,,554,,exact,wikidata+arwiki,554,,674,,1,0,unknown,0,0_999,,حسان بن ثابت,"Ḥassān ibn Thābit,",987007279214805171
 חסד לאברהם,tradition,79,1,0.055,0.0,matched,stage1_hewiki_title,Q1977082,אברהם אזולאי,אברהם אזולאי,רב ומקובל מהמאה ה-17,1570,,exact,wikidata+hewiki,1570,1570,1643,,1,0,male,0,1500_1799,Abraham Azulai,أبرهام أزولاي,,
 חסדא,tradition,46,1,0.0,0.0,matched,stage1_hewiki_title,Q1391057,רב חסדא,רב חסדא,אמורא בבלי חי בדור השני והשלישי של תקופת האמוראים,217,,exact,wikidata+hewiki,217,217,309,,1,0,male,0,0_999,Rav Chisda,,,
 חסדאי אליעזר,persons,59,1,0.0,0.0,matched,stage1_hewiki_title,Q96047376,חסדאי אליעזר,חסדאי אליעזר,פוליטיקאי ואיש ציבור ישראלי,1955,,exact,wikidata+hewiki,1955,1955,2012,,1,0,male,0,1950_plus,,,,
@@ -5656,7 +5656,7 @@
 חסין מוסטפא אלג׳מאל,persons,92,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 חסכון בן דור,persons,52,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 חסמן מרק,persons,90,1,0.0,0.0,matched,stage1_hewiki_title,Q6636642,מרק חסמן,מרק חסמן,שחקן תיאטרון ישראלי,1929,,exact,hewiki_extract,,1929,1992,,1,0,male,0,1900_1949,,,,
-חסן אלבצרי,tradition,89,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+חסן אלבצרי,tradition,89,1,0.0,0.0,matched,stage5_arabic_translit,Q293500,חסן אל-בסרי,חסן אלבסרי,,642,,exact,wikidata+arwiki,642,,728,,1,0,unknown,0,0_999,,الحسن البصري,"Ḥasan al-Baṣrī,",987007298050805171
 חסן בין ת׳אבת,tradition,54,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 חסן בן עלי,tradition,63,1,0.0,0.0,matched,stage1_hewiki_title,Q182914,חסן בן עלי,חסן בן עלי,,625,,exact,wikidata+hewiki,625,624,669,,1,0,male,0,0_999,Hasan ibn Ali,الحسن بن علي,,
 חסן ובן גרה,persons,45,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
@@ -5667,7 +5667,7 @@
 חסן שוקרי,persons,98,1,0.508,8.1,matched,stage1_hewiki_title,Q7212411,חסן שוכרי,חסן שוכרי,מראשי העיר חיפה בתקופה הע'ותמנית,1876,,exact,wikidata+hewiki,1876,1876,1940,,1,0,male,0,1850_1899,Hassan Bey Shukri,حسن بك شكري,,
 חפיסה בינת עמרו,persons,55,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 חפני,tradition,58,1,0.113,0.92,matched_no_birth,stage1_hewiki_title,Q2918302,חפני ופינחס,חפני ופינחס,"דמויות מקראיות, בני עלי הכהן, המתוארים ככוהנים מושחתים",,,missing,missing,,,,,1,0,unknown,0,unknown,Hophni and Phinehas,حفني وفينحاس,,
-חפס׳ה בנת עומר,tradition,92,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+חפס׳ה בנת עומר,tradition,92,1,0.0,0.0,matched,stage5_arabic_translit,Q263791,חפסה בנת עומר,חפסה בנת עומר,,604,,exact,wikidata+arwiki,604,,665,,1,0,unknown,0,0_999,,حفصة بنت عمر,"Ḥafṣah bint ʻUmar,",987007296562605171
 חפץ,persons,62,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 חפץ מרדכי,persons,76,1,0.267,2.91,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 חפצדי נחום,persons,66,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
@@ -5690,9 +5690,9 @@
 ח׳ושח׳אש,persons,25,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 ח׳טיב,persons,33,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 ח׳לואת אלרוג׳אב,tradition,68,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-ח׳ליל אלח׳אלדי,persons,84,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+ח׳ליל אלח׳אלדי,persons,84,1,0.0,0.0,matched,stage5_arabic_translit,Q28042237,,,,1866,,exact,wikidata+arwiki,1866,,1941,,1,0,unknown,0,1850_1899,,خليل الخالدي,"Khālidī, Khalīl,",987007585397805171
 ח׳ליל אלסכאניני,persons,97,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-ח׳ליל מוטראן,persons,98,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+ח׳ליל מוטראן,persons,98,1,0.0,0.0,matched,stage5_arabic_translit,Q1059713,,,,1872,,exact,wikidata+arwiki,1872,,1949,,1,0,unknown,0,1850_1899,,خليل مطران,"Muṭrān, Khalīl,",987007279562205171
 ח׳ליל סכאכיני,persons,98,1,0.0,0.0,matched,stage4_hewiki_search,Q2777797,ח'ליל א-סכאכיני,ח'ליל א-סכאכיני,"מחנך, מנהיג פוליטי, איש רוח וסופר פלסטיני",1878,,exact,wikidata+hewiki,1878,1878,1953,,1,0,male,0,1850_1899,Khalil Sakakini,خليل السكاكيني,,
 ח׳ליל עבד אלחק נאסר,persons,95,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 ח׳לף אחמד א סעידי,persons,86,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
@@ -5776,7 +5776,7 @@
 טרכטנברג,persons,94,1,0.421,4.97,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 טרפא אבן אלעבד,persons,86,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 טרפה איבן אל עבד,persons,95,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-טרפה בן אלעבד,persons,57,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+טרפה בן אלעבד,persons,57,1,0.0,0.0,matched_approx,stage5_arabic_translit,Q1047131,,,,,543,decade,wikidata (mazal_diff),,,569,,1,0,unknown,0,0_999,,طرفة بن العبد,Ṭarafah ibn al-ʻAbd,987007276857505171
 טרפון,persons,63,1,0.304,3.16,matched_approx,stage1_hewiki_title,Q1268142,רבי טרפון,רבי טרפון,תנא,,50,century,wikidata_coarse,,,130,,1,0,male,0,0_999,Rabbi Tarfon,,,
 טרק גבריאל,persons,51,1,0.0,0.0,matched,stage4_hewiki_search,Q12404842,גבריאל טורק,גבריאל טורק,מנתח אורתופדי ישראלי,1917,,exact,wikidata+hewiki,1917,1917,1991,,1,0,male,0,1900_1949,,,,
 טשרנא,persons,58,1,0.203,2.37,matched,stage1_hewiki_title,Q12411717,שלום יונה טשרנו,שלום יונה טשרנו,"מחנך עברי ברוסיה, בפולין ובליטא",1878,,exact,wikidata+hewiki,1878,1878,1932,,1,0,male,0,1850_1899,,,,
@@ -6623,7 +6623,7 @@
 מוזפר א נואב,persons,67,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 מוחי בוקרה,persons,59,1,0.029,0.63,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 מוחמד אבו ח׳דיר,persons,90,1,0.0,0.0,rejected_non_human,stage1_hewiki_title,Q17305304,רצח מוחמד אבו ח'דיר,רצח מוחמד אבו ח'דיר,אירוע רצח של נער פלסטיני ב-2014,,,missing,missing,,,,,1,0,unknown,0,unknown,Kidnapping and murder of Mohammed Abu Khdeir,خطف وقتل محمد أبو خضير,,
-מוחמד אבו שקרא,persons,85,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+מוחמד אבו שקרא,persons,85,1,0.0,0.0,matched,stage5_arabic_translit,Q12239504,,,,1910,,exact,wikidata+arwiki,1910,,1991,,1,0,unknown,0,1900_1949,,محمد أبو شقرا,,
 מוחמד אל ענזה,persons,53,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 מוחמד אנואר א סאדאת,persons,98,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 מוחמד גמגום,persons,85,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
@@ -6669,7 +6669,7 @@
 מוס׳עב בן עומייר,tradition,95,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 מועאד בין ג׳בל,tradition,94,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 מועאד בן ג׳בל,tradition,95,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-מועאד׳ בן ג׳בל,tradition,96,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+מועאד׳ בן ג׳בל,tradition,96,1,0.0,0.0,matched,stage5_arabic_translit,Q1147464,מועאד' אבן ג'בל,מועאד' אבן ג'בל,,600,,exact,wikidata+arwiki,600,,638,,1,0,unknown,0,0_999,,معاذ بن جبل,,
 מועאויה אבו ספיאן,persons,56,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 מועדי ישראל,tradition,90,1,0.561,6.29,rejected_non_human,stage1_hewiki_title,Q94920,חגי ישראל ומועדיו,חגי ישראל ומועדיו,רשימת חגים ומועדים יהודיים,,,missing,missing,,,,,0,0,unknown,0,unknown,Jewish holidays,أعياد يهودية,,
 מועדים,tradition,82,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
@@ -6903,7 +6903,7 @@
 מע ק אליהו,tradition,61,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 מע ק נחום,persons,51,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 מע ק שמואל,tradition,38,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-מעאד בן ג׳בל,tradition,95,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+מעאד בן ג׳בל,tradition,95,1,0.0,0.0,matched,stage5_arabic_translit,Q1147464,מועאד' אבן ג'בל,מועאד' אבן ג'בל,,600,,exact,wikidata+arwiki,600,,638,,1,0,unknown,0,0_999,,معاذ بن جبل,,
 מעאויה בן אביסופיאן,tradition,48,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 מעבר אהרן אליאס,persons,91,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 מעבר הראבד,tradition,85,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
@@ -6920,7 +6920,7 @@
 מערבא,tradition,42,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 מערוף א רסאפי,persons,96,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 מערוף אל רסאפי,persons,97,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-מערוף אלרסאפי,persons,97,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+מערוף אלרסאפי,persons,97,1,0.0,0.0,matched,stage5_arabic_translit,Q4164543,מערוף אל-רוצאפי,מערוף אלרצאפי,,1875,,exact,wikidata+arwiki,1875,,1945,,1,0,unknown,0,1850_1899,,معروف الرصافي,"Ruṣāfī, Maʻrūf,",987007257071005171
 מערת הנביאים,tradition,76,1,0.0,0.0,rejected_non_human,stage1_hewiki_title,Q2885760,מערת הנביאים,מערת הנביאים,מערת קבורה בירושלים,,,missing,missing,,,,,0,0,unknown,0,unknown,Tomb of the Prophets,قبور الأنبياء,,
 מעשה חושב,tradition,58,1,0.286,3.13,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 מעשי חייא,tradition,90,1,0.207,2.31,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
@@ -6984,7 +6984,7 @@
 מרדכי שטיינברג,persons,96,1,0.043,0.8,matched,unmatched,,,,,1914,,exact,nli_openlibrary_api,,,,,0,0,unknown,0,1900_1949,,,"שטינברג, מרדכי",
 מרדכי שפיגל,persons,93,1,0.224,2.95,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 מרדכי שרעבי,tradition,90,1,0.0,0.0,matched,stage1_hewiki_title,Q6909679,מרדכי שרעבי,מרדכי שרעבי,"מקובל יהודי תימני, ראש ישיבת נהר שלום",1912,,exact,wikidata+hewiki,1912,1912,1983,,1,0,male,0,1900_1949,Mordechai Sharabi,مردخاي شرعبي,,
-מרואן בן אלחכם,persons,71,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+מרואן בן אלחכם,persons,71,1,0.0,0.0,matched,stage5_arabic_translit,Q298577,מרואן הראשון,מרואן הראשון,,623,,exact,wikidata+arwiki,623,,685,,1,0,unknown,0,0_999,,مروان بن الحكم,,
 מרואני מכלוף,persons,78,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 מרזוק ועזר,persons,60,1,0.323,4.84,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 מרזוק ושמואל,persons,60,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
@@ -6997,9 +6997,9 @@
 מריה קאלאס,persons,98,1,0.083,0.75,matched,stage1_hewiki_title,Q128297,מריה קאלאס,מריה קאלאס,זמרת יוונית ילידת אמריקה,1923,,exact,wikidata+hewiki,1923,1923,1977,,1,0,female,0,1900_1949,Maria Callas,ماريا كالاس,,
 מריה קוטרבה,persons,84,1,0.0,0.0,matched,stage1_hewiki_title,Q726164,מריה קוטרבה,מריה קוטרבה,"חסידת אומות עולם, פעילה בתנועת המחתרת הפולנית",1907,,exact,wikidata+hewiki,1907,1907,1956,,1,0,female,0,1900_1949,Maria Kotarba,,,
 מרים אליאש,persons,97,1,0.0,0.0,matched,stage1_hewiki_title,Q105528114,מרים אליאש,מרים אליאש,פעילה מרכזית בזרם הציונות הדתית בישראל,1909,,exact,wikidata+hewiki,1909,1909,1987,,1,0,female,0,1900_1949,,,,
-מרים אלמג׳דליה,persons,34,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+מרים אלמג׳דליה,persons,34,1,0.0,0.0,matched_no_birth,stage5_arabic_translit,Q63070,מרים המגדלית,מרים המגדלית,,,,missing,missing,,,100,,1,0,unknown,0,unknown,,مريم المجدلية,מריה מגדלנה,987007313739605171
 מרים אלעדרא,tradition,92,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-מרים אלעדראא,tradition,91,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+מרים אלעדראא,tradition,91,1,0.0,0.0,matched,stage5_arabic_translit,Q345,"מרים, אם ישו","מרים, אם ישו",,-18,,exact,wikidata+arwiki,-18,,48,,1,0,unknown,0,biblical_ancient,,مريم العذراء,מרים (אם ישו),987007265172505171
 מרים אלעד׳רא,tradition,93,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 מרים בוארדי,persons,88,1,0.0,0.0,matched,stage1_hewiki_title,Q451590,מרים בוארדי,מרים בוארדי,כהנת דת לבנונית,1846,,exact,wikidata+hewiki,1846,1846,1878,,1,0,female,0,1800_1849,Mariam Baouardy,مريم بواردي,,
 מרים בנת עמראן,tradition,94,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
@@ -7185,7 +7185,7 @@
 נור א דין,persons,72,1,0.0,0.0,matched,stage1_hewiki_title,Q312973,נור א-דין,נור א-דין,קונדוטיירי סורי,1118,,exact,wikidata+hewiki,1118,1116,1174,,1,0,male,0,1000_1499,Nur al-Din Zengi,نور الدين زنكي,,
 נור אל דין,persons,72,1,0.0,0.0,matched,stage4_hewiki_search,Q59691,נור א-דין אל-אתאסי,נור א-דין אל-אתאסי,פוליטיקאי סורי,1929,,exact,wikidata+hewiki,1929,1929,1992,,1,0,male,0,1900_1949,Nureddin al-Atassi,نور الدين الأتاسي,,
 נור אלדין זינקי,persons,93,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-נור אלדין זנקי,persons,92,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+נור אלדין זנקי,persons,92,1,0.0,0.0,matched,stage5_arabic_translit,Q312973,נור א-דין,נור א-דין,,1118,,exact,wikidata+arwiki,1118,,1174,,1,0,unknown,0,1000_1499,,نور الدين زنكي,"Nūr al-Dīn,",987007307186205171
 נורי דוד,persons,74,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 נורי מורד,persons,79,1,0.0,0.0,matched_approx,stage1_hewiki_title,Q118215703,נורי מורד,נורי מורד,רופא ישראלי יליד עיראק,,1950,century,hewiki_century,,,2009,,1,0,male,0,1950_plus,,,,
 נוריאל,persons,38,1,0.1,0.71,rejected_non_human,stage1_hewiki_title,Q7070127,נוריאל,נוריאל,מלאך מן המיתולוגיה היהודית,,,missing,missing,,,,,0,0,unknown,0,unknown,Nuriel,,,
@@ -7412,7 +7412,7 @@
 סיידת אל ג׳ליל,tradition,42,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 סיימון אריה,persons,92,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 סייף אל דין קוטוז,persons,92,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-סייף אלדין קטז,persons,93,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+סייף אלדין קטז,persons,93,1,0.0,0.0,matched_no_birth,stage5_arabic_translit,Q336471,קוטוז,קוטוז,,,,missing,missing,,,1260,,1,0,unknown,0,unknown,,سيف الدين قطز,"אלמלכ אל-מט'פר סיף אלדין קטז,",987007574585305171
 סילברשטיין צבי,persons,97,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 סילמן,persons,69,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 סילמן יהודה קדיש,persons,93,1,0.0,0.0,matched,stage1_hewiki_title,Q12410952,קדיש סילמן,קדיש סילמן,"מורה, משורר, סופר, מתרגם ובלשן ארץ-ישראלי",1880,,exact,wikidata+hewiki,1880,1880,1937,,1,0,male,0,1850_1899,,,,
@@ -7445,12 +7445,12 @@
 סלזיאן,tradition,59,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 סלח שלום,persons,83,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 סליבא,persons,27,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-סלים אלת׳אני,persons,81,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+סלים אלת׳אני,persons,81,1,0.0,0.0,matched,stage5_arabic_translit,Q161872,סלים השני,סלים השני,,1524,,exact,wikidata+arwiki,1524,,1574,,1,0,unknown,0,1500_1799,,سليم الثاني,סלים,987007596700905171
 סלים ג׳ובראן,persons,96,1,0.051,0.61,matched,stage1_hewiki_title,Q726108,סלים ג'ובראן,סלים ג'ובראן,שופט ישראלי,1947,,exact,wikidata+hewiki,1947,1947,2024,,1,0,male,0,1900_1949,Salim Joubran,سليم جبران,,
 סלימאן,persons,47,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 סלימאן אבו עביד,persons,88,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 סלימאן אל ח׳ורי,persons,83,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-סלימאן אלח׳ליל,persons,79,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+סלימאן אלח׳ליל,persons,79,1,0.0,0.0,matched,stage5_arabic_translit,Q138448267,,,,1953,,exact,wikidata+arwiki,1953,,2026,,1,0,unknown,0,1950_plus,,,,
 סלימאן זריק,persons,92,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 סלימאני,persons,36,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 סלינגר דוד,persons,95,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
@@ -7496,10 +7496,10 @@
 סנט פרנציס,tradition,88,1,0.265,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 סניור,persons,82,1,0.0,0.0,rejected_non_human,stage1_hewiki_title,Q2366336,סניור,סניור,תואר אצולה,,,missing,missing,,,,,0,0,unknown,0,unknown,Seigneur,,,
 סנקר אשר,persons,83,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-סעד אבן אבי וקאץ,tradition,94,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+סעד אבן אבי וקאץ,tradition,94,1,0.0,0.0,matched,stage5_arabic_translit,Q380184,,סעד בן אבי ווקאס,,595,,exact,wikidata+arwiki,595,,675,,1,0,unknown,0,0_999,,سعد بن أبي وقاص,"Saʻd ibn Abī Waqqāṣ,",987007375754305171
 סעד בין אבי וקאס,tradition,93,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 סעד בין עבאדה,tradition,94,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-סעד בן מועאד׳,tradition,94,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+סעד בן מועאד׳,tradition,94,1,0.0,0.0,matched,stage5_arabic_translit,Q2002479,,,,590,,exact,wikidata+arwiki,590,,627,,1,0,unknown,0,0_999,,سعد بن معاذ,,
 סעד וסעיד,tradition,40,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 סעד זר׳לול,persons,95,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 סעד ח׳ניפס,persons,87,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
@@ -7516,7 +7516,7 @@
 סעיד בין ג׳וביר,tradition,91,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 סעיד בין זיד,tradition,93,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 סעיד בין עאמר,tradition,93,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-סעיד בן ג׳ביר,tradition,92,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+סעיד בן ג׳ביר,tradition,92,1,0.0,0.0,matched,stage5_arabic_translit,Q1842675,,,,665,,exact,wikidata+arwiki,665,,714,,1,0,unknown,0,0_999,,سعيد بن جبير,سعيد بن جبير،,987007308987905171
 סעיד בן ג׳ובייר,tradition,92,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 סעיד בן זייד,tradition,93,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 סעיד משיח,persons,73,1,0.116,1.53,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
@@ -7548,7 +7548,7 @@
 סת נזירה,persons,47,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 סתי שמסה,tradition,56,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 ס׳אלח א דין,persons,90,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-ס׳לאח אלדין,persons,90,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+ס׳לאח אלדין,persons,90,1,0.0,0.0,matched,stage5_arabic_translit,Q8581,סלאח א-דין,צלאח א-דין,,1138,,exact,wikidata+arwiki,1138,,1193,,1,0,unknown,0,1000_1499,,صلاح الدين الأيوبي,צלאח אל-דין אל-איובי,987007302373005171
 עאטף משלב,persons,84,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 עאישה בנת אבו בכר,tradition,94,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 עאמר בן אלג׳ראח,tradition,87,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
@@ -7573,26 +7573,26 @@
 עבד אל עזיז,persons,71,1,0.0,0.0,matched,stage1_hewiki_title,Q151500,אבדילאזיז,אבדילאזיז,סולטאן עות'מאני,1830,,exact,wikidata+hewiki,1830,1830,1876,,1,0,male,0,1800_1849,Abdulaziz,عبد العزيز الأول,,
 עבד אל ראוף שרקיה,persons,62,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 עבד אלחמיד,persons,62,1,0.0,0.0,matched,unmatched,,,,,1842,,exact,nli_openlibrary_api,,,1918,,1,0,unknown,0,1800_1849,,,عبد الحميد الثاني، سلطان الدولة العثمانية,
-עבד אלח׳ליל,persons,46,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-עבד אלכרים אלכרמי,persons,96,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-עבד אללה אלחאג׳,persons,59,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-עבד אללה בין עומר,tradition,94,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-עבד אללה בין רואחה,tradition,92,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+עבד אלח׳ליל,persons,46,1,0.0,0.0,matched,stage5_arabic_translit,Q11470310,,,,1866,,exact,wikidata+arwiki,1866,,1957,,1,0,unknown,0,1850_1899,,,"Yamada, Torajirō",987013285796005171
+עבד אלכרים אלכרמי,persons,96,1,0.0,0.0,matched,stage5_arabic_translit,Q4055170,,עבד אל-כרים אל-כרמי,,1909,,exact,wikidata+arwiki,1909,,1980,,1,0,unknown,0,1900_1949,,عبد الكريم الكرمي,"Karmī, Abū Salmá ʻAbd al-Karīm",987007455791905171
+עבד אללה אלחאג׳,persons,59,1,0.0,0.0,matched_no_birth,stage5_arabic_translit,Q2594691,,,,,,missing,missing,,,1843,,1,0,unknown,0,unknown,,,,
+עבד אללה בין עומר,tradition,94,1,0.0,0.0,matched,stage5_arabic_translit,Q2046261,עבדאללה בן עומר בן אל-ח'טאב,עבדאללה בן עומר בן אל-ח'טאב,,610,,exact,wikidata+arwiki,610,,693,,1,0,unknown,0,0_999,,عبد الله بن عمر بن الخطاب,"ʻAbd Allāh ibn ʻUmar ibn al-Khaṭṭāb,",987007310715205171
+עבד אללה בין רואחה,tradition,92,1,0.0,0.0,matched_no_birth,stage5_arabic_translit,Q1111126,,עבדאללה בן רוואחה,,,,missing,missing,,,629,,1,0,unknown,0,unknown,,عبد الله بن رواحة,,
 עבד אללה ח׳יר,persons,80,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 עבד אללה מוסטפא,persons,74,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 עבד אלמאלק בן מרואן,persons,91,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 עבד אלמלק,persons,63,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 עבד אלנאסר,persons,89,1,0.0,0.0,matched,unmatched,,,,,1918,,exact,nli_openlibrary_api,,,1970,,1,0,unknown,0,1900_1949,,,عبد الناصر، جمال,
 עבד אלקאדר אלגזארי,persons,87,1,0.0,0.0,matched,unmatched,,,,,1807,,exact,nli_openlibrary_api,,,1883,,1,0,unknown,0,1800_1849,,,الجزائرى، عبد القادر الامير,
-עבד אלרחים מחמוד,persons,95,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+עבד אלרחים מחמוד,persons,95,1,0.0,0.0,matched,stage5_arabic_translit,Q12222828,,,,1913,,exact,wikidata+arwiki,1913,,1948,,1,0,unknown,0,1900_1949,,عبد الرحيم محمود,"Maḥmūd, ʻAbd al-Raḥīm,",987007298650405171
 עבד אלרחמאן,tradition,55,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-עבד אלרחמן אלדאח׳ל,persons,93,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+עבד אלרחמן אלדאח׳ל,persons,93,1,0.0,0.0,matched,stage5_arabic_translit,Q29000,עבד א-רחמן הראשון,עבד א-רחמן הראשון,,731,,exact,wikidata+arwiki,731,,788,,1,0,unknown,0,0_999,,عبد الرحمن الداخل,ʻAbd al-Raḥmān,987007303349005171
 עבד אלרחמן אלדאכל,persons,92,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-עבדאל עזיז,persons,69,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+עבדאל עזיז,persons,69,1,0.0,0.0,matched,stage5_arabic_translit,Q30077804,,,,1935,,exact,wikidata+arwiki,1935,,,,0,0,unknown,0,1900_1949,,عبد العزيز (مصارع),,
 עבדאל רחמן,tradition,51,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 עבדאלה בן רוחה,tradition,86,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 עבדאללה בהיג׳,persons,85,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-עבדאללה בן עבאס,tradition,94,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+עבדאללה בן עבאס,tradition,94,1,0.0,0.0,matched,stage5_arabic_translit,Q423600,אבן אל-עבאס,אבן אל-עבאס,,619,,exact,wikidata+arwiki,619,,688,,1,0,unknown,0,0_999,,عبد الله بن عباس,"ʻAbd Allāh ibn al-ʻAbbās,",987007273611605171
 עבדאללה חסון,persons,90,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 עבדאללה קדרי,persons,90,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 עבדו,persons,38,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
@@ -7643,8 +7643,8 @@
 עומר אבן אל חטאב,tradition,98,1,0.0,0.0,matched,stage1_hewiki_title,Q8467,עומר בן אל-ח'טאב,עומר בן אל-ח'טאב,"הח'ליפה השני, שלט בשנים 644-634",583,,exact,wikidata+hewiki,583,585,644,,1,0,male,0,0_999,Umar,عمر بن الخطاب,,
 עומר אבן אל ח׳טאב,tradition,98,1,0.0,0.0,matched,stage1_hewiki_title,Q8467,עומר בן אל-ח'טאב,עומר בן אל-ח'טאב,"הח'ליפה השני, שלט בשנים 644-634",583,,exact,wikidata+hewiki,583,585,644,,1,0,male,0,0_999,Umar,عمر بن الخطاب,,
 עומר אבן אל עאס,tradition,85,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-עומר אבן אלחטאב,tradition,97,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-עומר אבן אלכטאב,tradition,97,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+עומר אבן אלחטאב,tradition,97,1,0.0,0.0,matched,stage5_arabic_translit,Q8467,עומר בן אל-ח'טאב,עומר בן אל-ח'טאב,,583,,exact,wikidata+arwiki,583,,644,,1,0,unknown,0,0_999,,عمر بن الخطاب,"ʻUmar ibn al-Khaṭṭāb,",987007269275205171
+עומר אבן אלכטאב,tradition,97,1,0.0,0.0,matched,stage5_arabic_translit,Q8467,עומר בן אל-ח'טאב,עומר בן אל-ח'טאב,,583,,exact,wikidata+arwiki,583,,644,,1,0,unknown,0,0_999,,عمر بن الخطاب,"ʻUmar ibn al-Khaṭṭāb,",987007269275205171
 עומר אבן אלן אלחטאב,tradition,94,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 עומר אבן כתב,tradition,92,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 עומר איבן אל עאס,tradition,82,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
@@ -7653,14 +7653,14 @@
 עומר אל מוכתאר,persons,90,1,0.0,0.0,matched,stage1_hewiki_title,Q212388,עומר אל-מוח'תאר,עומר אל-מוח'תאר,,1858,,exact,wikidata+hewiki,1858,1858,1931,,1,0,male,0,1850_1899,Omar al-Mukhtar,عمر المختار,,
 עומר אל פארוק,tradition,94,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 עומר אלג׳רבוני,persons,67,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-עומר אליאפי,persons,50,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-עומר אלמח׳תאר,persons,92,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-עומר בין אלח׳טאב,tradition,98,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+עומר אליאפי,persons,50,1,0.0,0.0,matched,stage5_arabic_translit,Q107239597,,,,1759,,exact,wikidata+arwiki,1759,,1818,,1,0,unknown,0,1500_1799,,عمر بن محمد اليافي,"Yāfī, ʻUmar ibn Muḥammad,",987007305085805171
+עומר אלמח׳תאר,persons,92,1,0.0,0.0,matched,stage5_arabic_translit,Q212388,עומר אל-מוח'תאר,עומר אל-מוח'תאר,,1858,,exact,wikidata+arwiki,1858,,1931,,1,0,unknown,0,1850_1899,,عمر المختار,"Mukhtār, ʻUmar,",987007271844305171
+עומר בין אלח׳טאב,tradition,98,1,0.0,0.0,matched,stage5_arabic_translit,Q8467,עומר בן אל-ח'טאב,עומר בן אל-ח'טאב,,583,,exact,wikidata+arwiki,583,,644,,1,0,unknown,0,0_999,,عمر بن الخطاب,"ʻUmar ibn al-Khaṭṭāb,",987007269275205171
 עומר בן אבי רביעה,persons,89,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 עומר בן אל חטאב,tradition,98,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 עומר בן אלחטאב,tradition,98,1,0.0,0.0,matched,stage1_hewiki_title,Q8467,עומר בן אל-ח'טאב,עומר בן אל-ח'טאב,"הח'ליפה השני, שלט בשנים 644-634",583,,exact,wikidata+hewiki,583,585,644,,1,0,male,0,0_999,Umar,عمر بن الخطاب,,
-עומר בן אלכטאב,tradition,98,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-עומר בן אלעאס,tradition,87,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+עומר בן אלכטאב,tradition,98,1,0.0,0.0,matched,stage5_arabic_translit,Q8467,עומר בן אל-ח'טאב,עומר בן אל-ח'טאב,,583,,exact,wikidata+arwiki,583,,644,,1,0,unknown,0,0_999,,عمر بن الخطاب,"ʻUmar ibn al-Khaṭṭāb,",987007269275205171
+עומר בן אלעאס,tradition,87,1,0.0,0.0,matched,stage5_arabic_translit,Q314781,עמר אבן אל-עאץ,עמר אבן אל-עאץ,,570,,exact,wikidata+arwiki,570,,664,,1,0,unknown,0,0_999,,عمرو بن العاص,,
 עומר בן עבד אלעזיר,tradition,61,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 עומר כתב,persons,52,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 עומר סעסעאני,persons,71,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
@@ -7676,7 +7676,7 @@
 עותמי שלום,persons,34,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 עותמן אל עפאן,tradition,97,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 עות׳מאן,tradition,90,1,0.0,0.0,matched,stage1_hewiki_title,Q37731,עות'מאן בן עפאן,עות'מאן בן עפאן,הח'ליף השלישי,574,,exact,wikidata+hewiki,574,574,656,,1,0,male,0,0_999,Uthman,عثمان بن عفان,,
-עות׳מאן איבן עפאן,tradition,98,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+עות׳מאן איבן עפאן,tradition,98,1,0.0,0.0,matched,stage5_arabic_translit,Q37731,עות'מאן בן עפאן,עות'מאן בן עפאן,,574,,exact,wikidata+arwiki,574,,656,,1,0,unknown,0,0_999,,عثمان بن عفان,"ʻUthmān ibn ʻAffān,",987007269445405171
 עות׳מאן בין מוד׳עין,tradition,83,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 עו״ד יעקב רובין,persons,98,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 עזו אג׳ואד עג׳מיה,persons,35,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
@@ -7690,7 +7690,7 @@
 עזרה זהר,persons,97,1,0.0,0.0,matched,stage1_hewiki_title,Q12410276,עזרה זהר,עזרה זהר,"רופא ישראלי, ממקימי בית הספר לרפואה באוניברסיטת תל אביב, ופעיל פוליטי",1922,,exact,wikidata+hewiki,1922,1922,2014,,1,0,male,0,1900_1949,,,,
 עזריה בסיס,tradition,96,1,0.0,0.0,matched,stage1_hewiki_title,Q24038317,עזריה בסיס,עזריה בסיס,"רב ופוסק הלכה, רבה הראשי של ראש העין וחבר מועצת הרבנות הראשית",1945,,exact,wikidata+hewiki,1945,1945,2018,,1,0,male,0,1900_1949,,,,
 עזריה מן האדומים,persons,47,1,0.0,0.0,matched,stage1_hewiki_title,Q793598,עזריה מן האדומים,עזריה מן האדומים,רב איטלקי,1513,,exact,wikidata+hewiki,1513,1513,1577,,1,0,male,0,1500_1799,Azariah dei Rossi,,,
-עטא אלזיר,persons,84,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+עטא אלזיר,persons,84,1,0.0,0.0,matched,stage5_arabic_translit,Q12227344,,,,1895,,exact,wikidata+arwiki,1895,,1930,,1,0,unknown,0,1850_1899,,عطا أحمد الزير,,
 עטר חיים,persons,62,1,0.0,0.0,matched_no_birth,stage4_hewiki_search,Q108855383,חיים בן עטר (הראשון),חיים בן עטר (הראשון),"ראש ישיבה בעיר סלא שבמרוקו, המאה ה-17",,,missing,missing,,,1721,,1,0,male,0,unknown,Chaim Ben Attar (the elder),,,
 עטרת צבי,tradition,35,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 עטרת ראש,tradition,46,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
@@ -7703,7 +7703,7 @@
 עיסא אלחשיש,persons,61,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 עירוני חפץ חיים,tradition,50,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 עירם צילה,persons,52,1,0.19,1.91,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-עכרמה בן אבי ג׳הל,tradition,92,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+עכרמה בן אבי ג׳הל,tradition,92,1,0.0,0.0,matched,stage5_arabic_translit,Q565522,,עכרמה אבן אבו ג'אהל,,598,,exact,wikidata+arwiki,598,,636,,1,0,unknown,0,0_999,,عكرمة بن أبي جهل,,
 עכרמה בן ג׳הל,tradition,84,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 עלא דין,tradition,51,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 עלואן,persons,46,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
@@ -7744,9 +7744,9 @@
 עמנואל עמירן,persons,97,1,0.0,0.0,matched,stage1_hewiki_title,Q5369019,עמנואל עמירן,עמנואל עמירן,מלחין ישראלי,1909,,exact,wikidata+hewiki,1909,1909,1993,,1,0,male,0,1900_1949,Emanuel Amiran-Pougatchov,,,
 עמנואל שפר,persons,83,1,0.0,0.0,matched,stage1_hewiki_title,Q2527091,עמנואל שפר,עמנואל שפר,מאמן כדורגל ישראלי,1923,,exact,wikidata+hewiki,1923,1924,2012,,1,0,male,0,1900_1949,Emmanuel Scheffer,,,
 עמנואלה בן יעקב,persons,84,1,0.205,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-עמר אלמח׳תאר,persons,93,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+עמר אלמח׳תאר,persons,93,1,0.0,0.0,matched,stage5_arabic_translit,Q212388,עומר אל-מוח'תאר,עומר אל-מוח'תאר,,1858,,exact,wikidata+arwiki,1858,,1931,,1,0,unknown,0,1850_1899,,عمر المختار,"Mukhtār, ʻUmar,",987007271844305171
 עמר בן אלח׳טאב,tradition,98,1,0.0,0.0,matched,stage1_hewiki_title,Q8467,עומר בן אל-ח'טאב,עומר בן אל-ח'טאב,"הח'ליפה השני, שלט בשנים 644-634",583,,exact,wikidata+hewiki,583,585,644,,1,0,male,0,0_999,Umar,عمر بن الخطاب,,
-עמר בן אלעאס,tradition,90,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+עמר בן אלעאס,tradition,90,1,0.0,0.0,matched,stage5_arabic_translit,Q314781,עמר אבן אל-עאץ,עמר אבן אל-עאץ,,570,,exact,wikidata+arwiki,570,,664,,1,0,unknown,0,0_999,,عمرو بن العاص,,
 עמרו בין אל עאס׳,tradition,90,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 עמרו בן אל עאס׳,tradition,92,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 עמרו בן אלאס,tradition,84,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
@@ -7776,12 +7776,12 @@
 עקילה,persons,43,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 עראקי שלמה,persons,89,1,0.0,0.0,matched,stage4_hewiki_search,Q31198138,חיים שלמה עראקי,חיים שלמה עראקי,"איש ציבור ירושלמי, ראש ישיבה ודיין, מייסד שכונת נחלת אחים בעיר",1887,,exact,wikidata+hewiki,1887,1887,1971,,1,0,male,0,1850_1899,,,,
 עשרת השבטים,tradition,93,1,0.342,4.61,rejected_non_human,stage1_hewiki_title,Q1125226,עשרת השבטים,עשרת השבטים,"עשרה שבטים מתוך שנים עשר שבטי ישראל, אשר לפי המסורת המקראית גלו ומאז לא נודע גורלם",,,missing,missing,,,,,0,0,unknown,0,unknown,Ten Lost Tribes,الأسباط العشرة المفقودة,,
-עתמאן אבן עפאן,tradition,97,1,1.106,15.05,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+עתמאן אבן עפאן,tradition,97,1,1.106,15.05,matched,stage5_arabic_translit,Q37731,עות'מאן בן עפאן,עות'מאן בן עפאן,,574,,exact,wikidata+arwiki,574,,656,,1,0,unknown,0,0_999,,عثمان بن عفان,"ʻUthmān ibn ʻAffān,",987007269445405171
 עתמאן בן עפאן,tradition,98,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 עתניאל בן קנז,tradition,96,1,0.692,8.23,matched_no_birth,stage1_hewiki_title,Q536485,עתניאל בן קנז,עתניאל בן קנז,דמות מקראית,,,missing,missing,,,,,0,0,male,1,unknown,Othniel,,,
 ע׳אפר,tradition,28,1,0.375,4.96,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 ע׳סאן,persons,67,1,0.0,0.0,rejected_non_human,stage1_hewiki_title,Q733668,שבט ע'סאן,שבט ע'סאן,שבט ערבי נוצרי שמוצאו בחלקו הדרומי של חצי האי ערב,,,missing,missing,,,,,0,0,unknown,0,unknown,Ghassanids,غساسنة,,
-ע׳תמאן אבן עפאן,tradition,97,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+ע׳תמאן אבן עפאן,tradition,97,1,0.0,0.0,matched,stage5_arabic_translit,Q37731,עות'מאן בן עפאן,עות'מאן בן עפאן,,574,,exact,wikidata+arwiki,574,,656,,1,0,unknown,0,0_999,,عثمان بن عفان,"ʻUthmān ibn ʻAffān,",987007269445405171
 פאבל,persons,52,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 פאגי בית וגן,persons,42,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 פאג״י,tradition,32,1,0.0,0.0,rejected_non_human,stage1_hewiki_title,Q12410473,"פאג""י","פאג""י",מפלגה ישראלית לשעבר,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
@@ -7797,7 +7797,7 @@
 פאטמה אל זהרא׳,tradition,92,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 פאטמה אלזהאא,tradition,85,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 פאטמה אלזהרא,tradition,89,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-פאטמה אלזהראא,tradition,90,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+פאטמה אלזהראא,tradition,90,1,0.0,0.0,matched,stage5_arabic_translit,Q180123,פאטמה בת מוחמד,פאטמה בנת מוחמד,,605,,exact,wikidata+arwiki,605,,633,,1,0,unknown,0,0_999,,فاطمة الزهراء,"פאטמה בת מוחמד,",987007261038105171
 פאי,persons,50,1,0.0,0.0,rejected_non_human,stage1_hewiki_title,Q167,פאי,פאי,קבוע מתמטי ליחס בין היקף מעגל לקוטרו,,,missing,missing,,,,,0,0,unknown,0,unknown,Pi,ط (رياضيات),,
 פאני מוגרבי,persons,90,1,0.839,11.15,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 פאנצו,persons,58,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
@@ -7849,7 +7849,7 @@
 פורר משה,persons,97,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 פורר שלום,persons,92,1,0.101,1.12,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 פח׳ר א דין,persons,91,1,0.0,0.0,matched,stage4_hewiki_search,Q579354,פח'ר א-דין השני,פח'ר א-דין השני,,1572,,exact,wikidata+hewiki,1572,1572,1635,,1,0,male,0,1500_1799,Fakhr al-Din II,فخر الدين المعني الثاني,,
-פח׳ר אלדין אלמעני,persons,94,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+פח׳ר אלדין אלמעני,persons,94,1,0.0,0.0,matched,stage5_arabic_translit,Q579354,פח'ר א-דין השני,פח'ר א-דין השני,,1572,,exact,wikidata+arwiki,1572,,1635,,1,0,unknown,0,1500_1799,,فخر الدين المعني الثاني,Fakhr al-Dīn,987007260924205171
 פטאי,persons,64,1,0.206,2.49,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 פטר פביאן,persons,95,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 פטריארך לחאם,tradition,82,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
@@ -8205,7 +8205,7 @@
 קיוסו אלברט,persons,94,1,0.296,3.29,matched,stage1_hewiki_title,Q119581081,אלברט קיוסו,אלברט קיוסו,נשיא מכבי בולגריה ומייסד אגודת הספורט מכבי יפו,1898,,exact,wikidata+hewiki,1898,1898,1963,,1,0,male,0,1850_1899,,,,
 קיזרמן נתן,persons,98,1,0.0,0.0,matched,stage4_hewiki_search,Q6945509,נתן קייזרמן,נתן קייזרמן,"אגרונום, בנקאי ופעיל ציבור בתקופת היישוב",1863,,exact,wikidata+hewiki,1863,1863,1945,,1,0,male,0,1850_1899,,,,
 קיי אברהם,persons,90,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-קייס בן אלמלוח,persons,91,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+קייס בן אלמלוח,persons,91,1,0.0,0.0,matched,stage5_arabic_translit,Q14354376,,,,644,,exact,wikidata+arwiki,644,,688,,1,0,unknown,0,0_999,,قيس بن الملوح,"מג'נון לילא,",987007272650705171
 קיכלר זילברמן לנה,persons,97,1,0.0,0.0,matched,stage1_hewiki_title,Q14919759,לנה קיכלר-זילברמן,לנה קיכלר-זילברמן,סופרת יהודית,1910,,exact,wikidata+hewiki,1910,1910,1987,,1,0,female,0,1900_1949,Lena Küchler-Silberman,,,
 קינד דוד,tradition,60,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 קינד מוטי,persons,94,1,0.0,0.0,matched,stage3_wikidata_sparql,Q6926844,מרדכי קינד,מרדכי קינד,כדורגלן ישראלי,1951,,exact,wikidata+hewiki,1951,1951,1975,,1,0,male,0,1950_plus,,,,
@@ -8494,7 +8494,7 @@
 רוז׳ני יהודא ורחל,persons,54,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 רוז׳נסקי,persons,93,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 רוז׳נסקי מרדכי,persons,97,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-רוחי אלח׳אלדי,persons,94,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+רוחי אלח׳אלדי,persons,94,1,0.0,0.0,matched,stage5_arabic_translit,Q7378659,,,,1864,,exact,wikidata+arwiki,1864,,1913,,1,0,unknown,0,1850_1899,,روحي الخالدي,"Khālidī, Rūḥī,",987007275483605171
 רוט אגון,persons,90,1,0.096,1.37,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 רוט יעקב,persons,95,1,0.0,0.0,rejected_living_homonym,stage4_hewiki_search,Q22667416,יצחק יעקב רוט,יצחק יעקב רוט,עיתונאי ישראלי,,,missing,missing,1954,1954,,,0,0,unknown,0,unknown,,,,
 רוטברד ברוך,persons,94,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
@@ -8756,7 +8756,7 @@
 שייח דאוד,tradition,85,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 שייח חסין אל עאבד,tradition,85,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 שייח׳ ג׳אבר,tradition,86,1,0.106,1.18,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
-שייח׳ מחמוד,tradition,76,1,0.12,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
+שייח׳ מחמוד,tradition,76,1,0.12,0.0,matched,stage5_arabic_translit,Q887905,מחמוד ברזאנג'י,מחמוד ברזאנג'י,,1878,,exact,wikidata+arwiki,1878,,1956,,1,0,unknown,0,1850_1899,,محمود الحفيد,"ברזאנג'י, מחמוד,",987007390683105171
 שייח׳ סאלח ח׳ניפס,tradition,69,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 שייך עודה,tradition,79,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
 שיין ברנט,persons,87,1,0.0,0.0,pending,unmatched,,,,,,,missing,missing,,,,,0,0,unknown,0,unknown,,,,
