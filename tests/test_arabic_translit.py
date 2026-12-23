@@ -9,6 +9,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 
 import arabic_translit_lookup  # noqa: E402
 from arabic_translit_lookup import (  # noqa: E402
+    ARABIC_PATTERN,
     arabic_variants,
     build_benchmark,
     evaluate,
@@ -78,6 +79,29 @@ def test_benchmark_shape() -> None:
     assert 150 <= len(bench) <= 220
     kinds = {b["kind"] for b in bench}
     assert kinds == {"control_matched", "pending_known", "negative_nonperson"}
+
+
+def test_pattern_includes_ben() -> None:
+    # Regression: בן was missing, silently excluding בלאל בן רבאח et al.
+    assert ARABIC_PATTERN.search("בלאל בן רבאח")
+    assert ARABIC_PATTERN.search("אוסאמה בן זייד")
+    assert not ARABIC_PATTERN.search("בנימין")
+
+
+def test_ben_ibn_and_nisba_variants() -> None:
+    assert _has("בלאל בן רבאח", "بلال بن رباح")
+    assert _has("בלאל אבן רבאח", "بلال بن رباح")
+    assert _has("בלאל בן רבאח", "بلال ابن رباح")
+    # label carrying only an extra nisba suffix scores above plain subset
+    assert match_score("بلال بن رباح", "بلال بن رباح الحبشي") == 90
+    assert match_score("بلال ابن رباح", "بلال بن رباح") == 85
+
+
+def test_evaluate_accepts_bilal_with_nisba_label() -> None:
+    ents = {"Q493136": _ent("بلال بن رباح الحبشي", birth=580)}
+    got = evaluate("בלאל בן רבאח", arabic_variants("בלאל בן רבאח"),
+                   ["Q493136"], ents)
+    assert got and got["qid"] == "Q493136" and got["score"] == 90
 
 
 def test_mazal_alias_proposal():
