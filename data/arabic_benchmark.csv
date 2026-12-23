@@ -1,0 +1,191 @@
+norm_name,expected_qid,kind,got_qid,verdict,score,matched_label_ar
+אבא אבן,Q305776,control_matched,,FN,,
+אבו אל אסוד א דואלי,Q337029,control_matched,,FN,,
+אבו אל עתאהיה,Q481493,control_matched,,FN,,
+אבו בכר,Q334923,control_matched,Q334923,TP,100,ابو بكر
+אבו בכר א סדיק,Q334923,control_matched,,FN,,
+אבו בכר אלסדיק,Q334923,control_matched,Q334923,TP,100,أبو بكر الصديق
+אבו הורירה,Q69326,control_matched,,FN,,
+אבו זיד,Q12052714,control_matched,Q2083502,FP_wrong_qid,85,أبو زيد الهلالي
+אבו חאמד אל ע׳זאלי,Q9546,control_matched,,FN,,
+אבו חניפה,Q190896,control_matched,,FN,,
+אבו מאדי,Q2312843,control_matched,,FN,,
+אבו מוסא אל אשערי,Q335170,control_matched,,FN,,
+אבו נוואס,Q5670,control_matched,,FN,,
+אבו סופיאן,Q335430,control_matched,,FN,,
+אבו עוביידה,Q747731,control_matched,,FN,,
+אבו תמאם,Q1750054,control_matched,Q1750054,TP,100,أبو تمام
+אבן א נפיס,Q319146,control_matched,,FN,,
+אבן אל אתיר,Q334854,control_matched,,FN,,
+אבן אל את׳יר,Q334854,control_matched,,FN,,
+אבן אל היית׳ם,Q11104,control_matched,,FN,,
+אבן אל מוקפע,Q1060637,control_matched,,FN,,
+אבן אל נפיס,Q319146,control_matched,,FN,,
+אבן אלהיתם,Q11104,control_matched,Q11104,TP,100,ابن الهيثم
+אבן אסחאק,Q334847,control_matched,Q334847,TP,100,ابن إسحاق
+אבן ארי מיכאל,Q216524,control_matched,,FN,,
+אבן באג׳ה,Q11362,control_matched,Q11362,TP,100,ابن باجة
+אבן בטוטה,Q7331,control_matched,Q7331,TP,100,ابن بطوطة
+אבן ג׳ובייר,Q367319,control_matched,,FN,,
+אבן חג׳ר אל עסקלאני,Q471116,control_matched,,FN,,
+אבן חג׳ר אלעסקלאני,Q471116,control_matched,Q471116,TP,100,ابن حجر العسقلاني
+אבן חווקל,Q367330,control_matched,,FN,,
+אבן חזם,Q317787,control_matched,,FN,,
+אבן חזם אל אנדלוסי,Q317787,control_matched,,FN,,
+אבן חנבל,Q194442,control_matched,Q194442,TP,100,ابن حنبل
+אבן ח׳לדון,Q9294,control_matched,Q9294,TP,100,ابن خلدون
+אבן טולון,Q374374,control_matched,Q374374,TP,100,ابن طولون
+אבן כת׳יר,Q369690,control_matched,Q369690,TP,100,إبن كثير
+אבן מסעוד,Q423557,control_matched,Q423557,TP,100,ابن مسعود
+אבן סינא,Q8011,control_matched,Q8011,TP,100,ابن سينا
+אבן רושד,Q39837,control_matched,Q39837,TP,100,ابن رشد
+אבן רשד,Q39837,control_matched,Q39837,TP,100,ابن رشد
+אבן שפרוט,Q182498,control_matched,Q182498,TP,100,ابن شفروط
+אבן תיימה,Q491558,control_matched,,FN,,
+אבן תיימיה,Q491558,control_matched,Q491558,TP,100,ابن تيمية
+אברהם אבן עזרא,Q270670,control_matched,,MAZAL_ONLY,90,"Ibn Ezra, Abraham ben Meïr,"
+אברהם אבן שושן,Q2687402,control_matched,,FN,,
+אדם מיצקביץ׳,Q79822,control_matched,,FN,,
+אדמונד אלנבי,Q334846,control_matched,Q334846,TP,100,إدموند ألنبي
+אהרן צ׳חנובר,Q233205,control_matched,,FN,,
+אום כולתום,Q1110560,control_matched,,FN,,
+אום סלמה,Q42104,control_matched,Q42104,TP,100,أم سلمة
+אחמד אבן חנבל,Q194442,control_matched,Q194442,TP,100,احمد ابن حنبل
+איבן אל את׳יר,Q334854,control_matched,,FN,,
+איבן אל היית׳ם,Q11104,control_matched,,FN,,
+איבן אל היתם,Q11104,control_matched,,FN,,
+איבן היית׳ם,Q11104,control_matched,Q11104,TP,85,ابن الهيثم
+איליא אבו מאדי,Q2312843,control_matched,,FN,,
+אל אדריסי,Q173441,control_matched,Q173441,TP,100,الإدريسي
+אל אמין,Q293495,control_matched,Q293495,TP,100,الأمين
+אל אצמעי,Q2390573,control_matched,Q2390573,TP,100,الأصمعي
+אל בארודי,Q2528405,control_matched,Q2528405,TP,100,البارودي
+אל בוזג׳אני,Q298439,control_matched,Q298439,TP,100,البوزجاني
+אל בוח׳ארי,Q1023470,control_matched,Q241026,FP_wrong_qid,100,البخاري
+אל בירוני,Q11826,control_matched,Q11826,TP,100,البيروني
+אל גזאלי,Q9546,control_matched,,FN,,
+אל ג׳אחז,Q293497,control_matched,,FN,,
+אל ג׳זאר,Q2453214,control_matched,,FN,,
+אל ג׳ילאני,Q307365,control_matched,,FN,,
+אל הודא,Q2096713,control_matched,,FN,,
+אל זהראא,Q180123,control_matched,,FN,,
+אל חג׳אג׳,Q293460,control_matched,,FN,,
+אל חג׳אג׳ בן יוסף,Q293460,control_matched,Q293460,TP,100,الحجاج بن يوسف
+אל חמדאני,Q28123938,control_matched,,FN,,
+אל חרירי,Q286097,control_matched,,FN,,
+אל ח׳וארזמי,Q9038,control_matched,Q9038,TP,100,الخوارزمي
+אל ח׳ואריזמי,Q9038,control_matched,,FN,,
+אל ח׳ליל בין אחמד,Q293515,control_matched,Q293515,TP,100,الخليل بن أحمد
+אל ח׳נסאא,Q2420369,control_matched,Q2420369,TP,100,الخنساء
+אל כנדי,Q179759,control_matched,Q179759,TP,100,الكندي
+אל מאמון,Q61056,control_matched,,FN,,
+אל מהדי,Q293482,control_matched,,FN,,
+אל מועתסם,Q284550,control_matched,,FN,,
+אל מוקדסי,Q294116,control_matched,Q294116,TP,85,شمس الدين المقدسي
+אל מותנבי,Q284542,control_matched,Q284542,TP,100,المتنبي
+אל מלכ סולימאן,Q284233,control_matched,Q367825,FP_wrong_qid,85,الملك سلمان بن عبدالعزيز
+אל מנסור,Q31066,control_matched,,FN,,
+אל מסעודי,Q168705,control_matched,Q168705,TP,100,المسعودي
+אל מערי,Q277073,control_matched,Q277073,TP,100,المعري
+אל מעתצם,Q284550,control_matched,Q284550,TP,100,المعتصم
+אל מקריזי,Q293604,control_matched,Q293604,TP,100,المقريزى
+אל סולטאן,Q276936,control_matched,,FN,,
+אל סלאח,Q500447,control_matched,,FN,,
+אל סעיד,Q57331,control_matched,,FN,,
+אל סראג׳,Q307244,control_matched,,FN,,
+אל עבאס,Q293599,control_matched,,FN,,
+אל עקאד,Q29453380,control_matched,,MAZAL_ONLY,90,العقاد، عباس محمود،
+אל ע׳זאלי,Q9546,control_matched,,FN,,
+אל פאראבי,Q160460,control_matched,Q160460,TP,100,الفارابي
+אל פרזדק,Q591558,control_matched,Q591558,TP,100,الفرزدق
+אל קורטובי,Q1151805,control_matched,Q1151805,TP,100,القرطبي
+אל קזוויני,Q144639,control_matched,,FN,,
+אל קינדי,Q179759,control_matched,,FN,,
+אל קסאם,Q471099,control_matched,,MAZAL_ONLY,90,القسام، عز الدين،
+אל ראזי,Q169234,control_matched,,MAZAL_ONLY,90,الرازي، محمد بن زكرياء،
+אל רשיד,Q369936,control_matched,,FN,,
+אלברט איינשטיין,Q937,control_matched,,MAZAL_ONLY,90,"Einstein, Albert,"
+אלברטו ג׳קומטי,Q157194,control_matched,,MAZAL_ONLY,90,"Giacometti, Alberto,"
+אלון אבוטבול,Q2438420,control_matched,,MAZAL_ONLY,90,"אבוטבול, אלון,"
+אלוף יריב אהרון,Q2886487,control_matched,,FN,,
+אלחריזי,Q1350978,control_matched,,FN,,
+אלח׳נסאא,Q2420369,control_matched,Q2420369,TP,100,الخنساء
+אלי ויזל,Q18391,control_matched,,FN,,
+אלי כהן,Q223311,control_matched,,FN,,
+אלי עמיר,Q1328795,control_matched,,MAZAL_ONLY,90,"עמיר, אלי,"
+אליאס קנטי,Q80064,control_matched,,MAZAL_ONLY,90,"Canetti, Elias,"
+אליה קהואג׳יאן,Q15965045,control_matched,,FN,,
+אליהו גולומב,Q1329454,control_matched,,MAZAL_ONLY,90,"גולומב, אליהו,"
+אליהו הנביא,Q133507,control_matched,,FN,,
+אליהו חכים,Q1961122,control_matched,,MAZAL_ONLY,90,"חכים, אליהו,"
+אליהו מזרחי,Q463374,control_matched,,FN,,
+אליהו נאוי,Q5362062,control_matched,,MAZAL_ONLY,90,"נאוי, אליהו,"
+אליהו ששון,Q674248,control_matched,,FN,,
+אלינור אוסטרום,Q153761,control_matched,,FN,,
+אליס מונרו,Q234819,control_matched,Q234819,TP,100,أليس مونرو
+אליעזר בן יהודה,Q181728,control_matched,,MAZAL_ONLY,90,"Ben-Yehuda, Eliezer,"
+אליעזר קפלן,Q1329314,control_matched,,MAZAL_ONLY,90,"Kaplan, Eliezer,"
+אליעזר שמאלי,Q4270697,control_matched,,MAZAL_ONLY,90,"Smoly, Eliezer,"
+אלישבע,Q3051140,control_matched,,FN,,
+אלישבע גולדשמידט,Q6695295,control_matched,,MAZAL_ONLY,90,"גולדשמידט, אלישבע,"
+אלישע,Q206238,control_matched,,FN,,
+אלישע הנביא,Q206238,control_matched,,FN,,
+אלכסנדר ביין,Q88903,control_matched,Q384882,FP_wrong_qid,100,ألكسندر بين
+אלכסנדר גרהם בל,Q34286,control_matched,,MAZAL_ONLY,90,"בל, אלכסנדר גרהם,"
+אלכסנדר הגדול,Q8409,control_matched,,FN,,
+אלכסנדר ינאי,Q319107,control_matched,,FN,,
+אלכסנדר פושקין,Q7200,control_matched,,MAZAL_ONLY,90,"פושקין, אלכסנדר סרגיביץ',"
+אלכסנדר פצ׳רסקי,Q153322,control_matched,,FN,,
+אלמותנבי,Q284542,control_matched,Q284542,TP,100,المتنبي
+אלמערי,Q277073,control_matched,Q277073,TP,100,المعري
+אלן טיורינג,Q7251,control_matched,,MAZAL_ONLY,90,"Turing, Alan,"
+אלעזר אבוחצירא,Q4749200,control_matched,,MAZAL_ONLY,90,"אבוחצירא, אלעזר,"
+אלעזר מנחם מן שך,Q1324942,control_matched,,FN,,
+אלעזר רוקח,Q7050738,control_matched,,MAZAL_ONLY,90,"Rokach, Eleazar,"
+אלעקאד,Q305962,control_matched,,FN,,
+אלפרד דבלין,Q57389,control_matched,,MAZAL_ONLY,90,"Döblin, Alfred,"
+אלפרד נובל,Q23810,control_matched,Q23810,TP,100,ألفرد نوبل
+אלפרזדק,Q591558,control_matched,Q591558,TP,100,الفرزدق
+אלרואי דוד,Q1173561,control_matched,,FN,,
+ארבלי אלמוזלינו,Q2777751,control_matched,,FN,,
+אריה אלחנני,Q7039109,control_matched,,FN,,
+אריה אליאב,Q658086,control_matched,,FN,,
+אריה אליאס,Q12404234,control_matched,,MAZAL_ONLY,90,"אליאס, אריה,"
+ארתור ג׳יימס בלפור,Q19008,control_matched,,FN,,
+באבא אלעזר,Q4749200,control_matched,,FN,,
+בוטרוס אבו מנה,Q6579214,control_matched,Q6579214,TP,100,بطرس أبو منة
+בילאל אבן רבאח,Q493136,control_matched,,FN,,
+בנג׳מין דיזראלי,Q82006,control_matched,,FN,,
+בנימין בן אליעזר,Q128888,control_matched,,MAZAL_ONLY,90,"בנימין בן אליעזר,"
+גדליה אלון,Q2687016,control_matched,,MAZAL_ONLY,90,"אלון, גדליה,"
+גילה אלמגור,Q450602,control_matched,,MAZAL_ONLY,90,"אלמגור, גילה,"
+ג׳אבר בן חיאן,Q167852,control_matched,Q167852,TP,100,جابر بن حيان
+ג׳ו אלון,Q8055883,control_matched,Q3179964,FP_wrong_qid,100,جو آلون
+ג׳ו ליברמן,Q160157,control_matched,,MAZAL_ONLY,90,"ליברמן, ג'ו,"
+ג׳ו עמר,Q2515370,control_matched,,FN,,
+ג׳ובראן ח׳ליל ג׳ובראן,Q47737,control_matched,Q47737,TP,100,جبران خليل جبران
+ג׳וזף ארלנגר,Q243532,control_matched,,FN,,
+ג׳ון לנון,Q1203,control_matched,,FN,,
+ג׳ון פ. קנדי,Q9696,control_matched,,FN,,
+ג׳ורג׳ אליוט,Q131333,control_matched,,MAZAL_ONLY,90,"Eliot, George,"
+ג׳ורג׳ וייז,Q211095,control_matched,,FN,,
+עומר בן אלח׳טאב,Q8467,pending_known,Q8467,TP,100,عمر بن الخطاب
+אלשאפעי,Q294281,pending_known,Q294281,TP,100,الشافعى
+אלזהראא,Q34529,pending_known,,FN,,
+אבו בקר אלסדיק,Q334923,pending_known,Q334923,TP,100,أبو بكر الصديق
+אבו בכר אלצדיק,Q334923,pending_known,Q334923,TP,100,أبو بكر الصديق
+ח׳אלד בן אלוליד,Q26918,pending_known,Q26918,TP,100,خالد بن الوليد
+אבן זיידון,Q555348,pending_known,Q555348,TP,100,ابن زيدون
+אלג׳זאלי,Q9546,pending_known,,FN,,
+אלבוח׳ארי,Q241026,pending_known,Q241026,TP,100,البخاري
+עומר בן עבד אל עזיז,Q184141,pending_known,,FN,,
+אלהודא,,negative_nonperson,,TN,,
+אלפרדוס,,negative_nonperson,,TN,,
+אלאקסא,,negative_nonperson,,TN,,
+אלבוראק,,negative_nonperson,,TN,,
+אלג׳אמע,,negative_nonperson,,TN,,
+אלרבאט,,negative_nonperson,,TN,,
+אלאימאן,,negative_nonperson,,TN,,
+אלסחאבה,,negative_nonperson,,TN,,
+אלאסראא,,negative_nonperson,,TN,,
+אלרדואן,,negative_nonperson,,TN,,

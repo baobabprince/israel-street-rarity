@@ -1,0 +1,91 @@
+{
+  "merged": 188,
+  "rejected": [
+    {
+      "norm_name": "אבו חצירה",
+      "reason": "family name; existing living-homonym guard blocks matching"
+    },
+    {
+      "norm_name": "אבו אלהיתם",
+      "reason": "score 85, no MAZAL validation"
+    },
+    {
+      "norm_name": "אבו דרע",
+      "reason": "born >=1940 without death evidence (living guard)"
+    },
+    {
+      "norm_name": "אבו זינה",
+      "reason": "born >=1940 without death evidence (living guard)"
+    },
+    {
+      "norm_name": "אחמד אלאסעד",
+      "reason": "born >=1940 without death evidence (living guard)"
+    },
+    {
+      "norm_name": "אחמד אלחוראני",
+      "reason": "born >=1940 without death evidence (living guard)"
+    },
+    {
+      "norm_name": "אחמד אלתופיק",
+      "reason": "born >=1940 without death evidence (living guard)"
+    },
+    {
+      "norm_name": "אל מהנא",
+      "reason": "score 85, no MAZAL validation"
+    },
+    {
+      "norm_name": "אל עומראן",
+      "reason": "family (Qur'anic clan), not a person"
+    },
+    {
+      "norm_name": "אל עמראן",
+      "reason": "family (Qur'anic clan), not a person"
+    },
+    {
+      "norm_name": "אלארקם",
+      "reason": "tribal ancestor, identity as street honoree unclear"
+    },
+    {
+      "norm_name": "זייד ת׳אבת",
+      "reason": "score 85, no MAZAL validation"
+    },
+    {
+      "norm_name": "יוסף אלגריב",
+      "reason": "born >=1940 without death evidence (living guard)"
+    },
+    {
+      "norm_name": "עג׳לאן",
+      "reason": "no description/label to verify identity"
+    },
+    {
+      "norm_name": "עלי חג׳אזי",
+      "reason": "born >=1940 without death evidence (living guard)"
+    },
+    {
+      "norm_name": "פארס ח׳ורי",
+      "reason": "matched an entomologist; street almost certainly Fares al-Khoury the politician"
+    }
+  ],
+  "skipped": [],
+  "merged_by_status": {
+    "matched": 169,
+    "matched_approx": 7,
+    "matched_no_birth": 12
+  },
+  "coverage_combined": {
+    "total_unique": 9060,
+    "matched_exact_unique": 3401,
+    "matched_exact_pct": 37.5,
+    "matched_incl_approx_unique": 3503,
+    "total_occurrences": 18797,
+    "matched_exact_occurrences": 10018,
+    "matched_exact_occ_pct": 53.3,
+    "total_osm_km": 3699.4,
+    "matched_osm_km": 2601.6,
+    "matched_osm_km_pct": 70.3,
+    "median_birth_year": 1896.0,
+    "mean_birth_year": 1686.6,
+    "q25_birth_year": 1848.0,
+    "q75_birth_year": 1918.0
+  }
+}
