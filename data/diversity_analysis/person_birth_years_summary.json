@@ -1,0 +1,4173 @@
+{
+  "generated_at": "2026-12-23 09:03:47 UTC",
+  "n_total_candidates": 9060,
+  "status_counts": {
+    "pending": 4826,
+    "matched": 3232,
+    "rejected_non_human": 412,
+    "matched_no_birth": 187,
+    "rejected_living_homonym": 123,
+    "non_person": 121,
+    "matched_approx": 95,
+    "ambiguous_single_word": 62,
+    "rejected_false_match": 2
+  },
+  "match_stage_counts": {
+    "unmatched": 5077,
+    "stage1_hewiki_title": 3254,
+    "stage4_hewiki_search": 282,
+    "stage2_mazal_cache": 144,
+    "stage0_prefilter": 121,
+    "curated_hewiki": 72,
+    "stage0_ambiguous": 62,
+    "stage3_wikidata_sparql": 43,
+    "curated_wikidata_qid": 5
+  },
+  "coverage": {
+    "combined": {
+      "total_unique": 9060,
+      "matched_exact_unique": 3232,
+      "matched_exact_pct": 35.7,
+      "matched_incl_approx_unique": 3327,
+      "total_occurrences": 18797,
+      "matched_exact_occurrences": 9730,
+      "matched_exact_occ_pct": 51.8,
+      "total_osm_km": 3699.4,
+      "matched_osm_km": 2600.1,
+      "matched_osm_km_pct": 70.3,
+      "median_birth_year": 1898.0,
+      "mean_birth_year": 1721.2,
+      "q25_birth_year": 1860.0,
+      "q75_birth_year": 1919.0
+    },
+    "persons": {
+      "total_unique": 6015,
+      "matched_exact_unique": 2574,
+      "matched_exact_pct": 42.8,
+      "matched_incl_approx_unique": 2601,
+      "total_occurrences": 11574,
+      "matched_exact_occurrences": 7286,
+      "matched_exact_occ_pct": 63.0,
+      "total_osm_km": 2443.7,
+      "matched_osm_km": 2032.6,
+      "matched_osm_km_pct": 83.2,
+      "median_birth_year": 1902.0,
+      "mean_birth_year": 1825.2,
+      "q25_birth_year": 1876.0,
+      "q75_birth_year": 1921.0
+    },
+    "tradition": {
+      "total_unique": 3045,
+      "matched_exact_unique": 658,
+      "matched_exact_pct": 21.6,
+      "matched_incl_approx_unique": 726,
+      "total_occurrences": 7223,
+      "matched_exact_occurrences": 2444,
+      "matched_exact_occ_pct": 33.8,
+      "total_osm_km": 1255.6,
+      "matched_osm_km": 567.4,
+      "matched_osm_km_pct": 45.2,
+      "median_birth_year": 1839.0,
+      "mean_birth_year": 1314.6,
+      "q25_birth_year": 1094.0,
+      "q75_birth_year": 1903.8
+    }
+  },
+  "source_counts": {
+    "wikidata+hewiki": 2680,
+    "wikidata": 162,
+    "nli_mazal_sru": 142,
+    "nli_openlibrary_api": 119,
+    "hewiki_category": 41,
+    "wikidata (hewiki_diff)": 40,
+    "hewiki_extract": 24,
+    "nli_mazal_authority": 22,
+    "nli_mazal_marc": 2
+  },
+  "wikidata_hewiki_agreement": {
+    "both_present": 2737,
+    "agree_exact": 2604,
+    "agree_exact_pct": 95.1,
+    "agree_within_3y": 2697,
+    "agree_within_3y_pct": 98.5,
+    "differ_gt_3y": 40
+  },
+  "mazal_enrichment": {
+    "newly_matched_unique": 283,
+    "newly_matched_persons": 199,
+    "newly_matched_tradition": 84,
+    "newly_matched_occurrences": 350,
+    "by_channel": {
+      "nli_mazal_authority": 22,
+      "nli_mazal_authority_local": 20,
+      "nli_mazal_authority_iiif": 2,
+      "nli_mazal_sru": 142,
+      "nli_mazal_sru_phrase": 141,
+      "nli_mazal_sru_all": 1,
+      "nli_openlibrary_api": 119
+    },
+    "nli_openlib_by_kind": {
+      "ara_epithet": 13,
+      "heb_rabbinic": 4,
+      "lat": 22,
+      "ara": 33,
+      "heb": 41,
+      "lat_rabbinic": 1,
+      "heb_compound": 5
+    },
+    "nli_openlib_skipped": false,
+    "nli_openlib_cached_total": 3843,
+    "nli_openlib_remaining_uncached": 0,
+    "nli_openlib_rate_limited": false,
+    "by_previous_status": {
+      "pending": 251,
+      "rejected_living_homonym": 19,
+      "rejected_non_human": 6,
+      "matched_no_birth": 3,
+      "matched_approx": 4
+    },
+    "mazal_ambiguous_count": 12,
+    "mazal_living_skipped_count": 144,
+    "top_newly_matched": [
+      {
+        "norm_name": "אל בוח׳ארי",
+        "category": "tradition",
+        "n_places": 10,
+        "prev_status": "rejected_non_human",
+        "birth_year": 810,
+        "death_year": 870,
+        "birth_source": "nli_openlibrary_api",
+        "match_kind": "ara_epithet",
+        "mazal_heading": "البخاري، محمد بن اسماعيل",
+        "mazal_j9u": ""
+      },
+      {
+        "norm_name": "א שאפיעי",
+        "category": "tradition",
+        "n_places": 7,
+        "prev_status": "pending",
+        "birth_year": 767,
+        "death_year": 819,
+        "birth_source": "nli_openlibrary_api",
+        "match_kind": "ara_epithet",
+        "mazal_heading": "الشافعي، محمد بن ادريس",
+        "mazal_j9u": ""
+      },
+      {
+        "norm_name": "הרב אונטרמן",
+        "category": "tradition",
+        "n_places": 5,
+        "prev_status": "pending",
+        "birth_year": 1886,
+        "death_year": 1976,
+        "birth_source": "nli_openlibrary_api",
+        "match_kind": "heb_rabbinic",
+        "mazal_heading": "אונטרמן, איסר יהודה",
+        "mazal_j9u": ""
+      },
+      {
+        "norm_name": "יוסף הנשיא",
+        "category": "persons",
+        "n_places": 5,
+        "prev_status": "pending",
+        "birth_year": 1520,
+        "death_year": 1579,
+        "birth_source": "nli_openlibrary_api",
+        "match_kind": "lat",
+        "mazal_heading": "Nasi, Joseph",
+        "mazal_j9u": ""
+      },
+      {
+        "norm_name": "אבן אלנפיס",
+        "category": "persons",
+        "n_places": 4,
+        "prev_status": "pending",
+        "birth_year": 1210,
+        "death_year": 1288,
+        "birth_source": "nli_openlibrary_api",
+        "match_kind": "ara",
+        "mazal_heading": "ابن النفيس، علي بن ابي الحزم",
+        "mazal_j9u": ""
+      },
+      {
+        "norm_name": "אחמד בן חנבל",
+        "category": "tradition",
+        "n_places": 4,
+        "prev_status": "rejected_non_human",
+        "birth_year": 780,
+        "death_year": 855,
+        "birth_source": "nli_openlibrary_api",
+        "match_kind": "ara",
+        "mazal_heading": "ابن حنبل، أحمد بن محمد",
+        "mazal_j9u": ""
+      },
+      {
+        "norm_name": "אל פראבי",
+        "category": "persons",
+        "n_places": 4,
+        "prev_status": "pending",
+        "birth_year": 874,
+        "death_year": 950,
+        "birth_source": "nli_openlibrary_api",
+        "match_kind": "ara_epithet",
+        "mazal_heading": "الفارابي",
+        "mazal_j9u": ""
+      },
+      {
+        "norm_name": "דון יוסף הנשיא",
+        "category": "persons",
+        "n_places": 4,
+        "prev_status": "pending",
+        "birth_year": 1520,
+        "death_year": 1579,
+        "birth_source": "nli_openlibrary_api",
+        "match_kind": "lat",
+        "mazal_heading": "Nasi, Joseph",
+        "mazal_j9u": ""
+      },
+      {
+        "norm_name": "ח׳ליל אלסכאכיני",
+        "category": "persons",
+        "n_places": 4,
+        "prev_status": "pending",
+        "birth_year": 1878,
+        "death_year": 1953,
+        "birth_source": "nli_openlibrary_api",
+        "match_kind": "ara",
+        "mazal_heading": "السكاكينى، خليل",
+        "mazal_j9u": ""
+      },
+      {
+        "norm_name": "אבן סירין",
+        "category": "tradition",
+        "n_places": 3,
+        "prev_status": "pending",
+        "birth_year": 653,
+        "death_year": 729,
+        "birth_source": "nli_openlibrary_api",
+        "match_kind": "ara",
+        "mazal_heading": "ابن سيرين، محمد",
+        "mazal_j9u": ""
+      },
+      {
+        "norm_name": "אל ח׳טיב",
+        "category": "persons",
+        "n_places": 3,
+        "prev_status": "pending",
+        "birth_year": 1914,
+        "death_year": 1994,
+        "birth_source": "nli_openlibrary_api",
+        "match_kind": "ara_epithet",
+        "mazal_heading": "الخطيب، روحي",
+        "mazal_j9u": ""
+      },
+      {
+        "norm_name": "כהן דוד",
+        "category": "persons",
+        "n_places": 3,
+        "prev_status": "pending",
+        "birth_year": 1887,
+        "death_year": 1972,
+        "birth_source": "nli_mazal_authority",
+        "mazal_heading": "כהן, דוד בן יוסף יוזפא,",
+        "mazal_j9u": "987007259973605171"
+      },
+      {
+        "norm_name": "אבן אלהית׳ם",
+        "category": "persons",
+        "n_places": 2,
+        "prev_status": "pending",
+        "birth_year": 965,
+        "death_year": 1039,
+        "birth_source": "nli_openlibrary_api",
+        "match_kind": "ara",
+        "mazal_heading": "ابن الهيثم، الحسن بن الحسن",
+        "mazal_j9u": ""
+      },
+      {
+        "norm_name": "אבן אלערבי",
+        "category": "tradition",
+        "n_places": 2,
+        "prev_status": "pending",
+        "birth_year": 1165,
+        "death_year": 1240,
+        "birth_source": "nli_openlibrary_api",
+        "match_kind": "ara",
+        "mazal_heading": "ابن العربي، محمد بن علي",
+        "mazal_j9u": ""
+      },
+      {
+        "norm_name": "אבן אלקיים",
+        "category": "persons",
+        "n_places": 2,
+        "prev_status": "pending",
+        "birth_year": 1292,
+        "death_year": 1350,
+        "birth_source": "nli_openlibrary_api",
+        "match_kind": "ara",
+        "mazal_heading": "ابن قيم الجوزية، محمد بن ابي بكر",
+        "mazal_j9u": ""
+      },
+      {
+        "norm_name": "אברהם דנינו",
+        "category": "persons",
+        "n_places": 2,
+        "prev_status": "pending",
+        "birth_year": 1931,
+        "death_year": 1994,
+        "birth_source": "nli_mazal_sru",
+        "mazal_heading": "דנינו, אברהם,",
+        "mazal_j9u": ""
+      },
+      {
+        "norm_name": "אוריאל פרץ",
+        "category": "persons",
+        "n_places": 2,
+        "prev_status": "rejected_non_human",
+        "birth_year": 2001,
+        "death_year": 2024,
+        "birth_source": "nli_mazal_sru",
+        "mazal_heading": "פרץ, אוריאל,",
+        "mazal_j9u": ""
+      },
+      {
+        "norm_name": "אל שאפעי",
+        "category": "tradition",
+        "n_places": 2,
+        "prev_status": "pending",
+        "birth_year": 767,
+        "death_year": 819,
+        "birth_source": "nli_openlibrary_api",
+        "match_kind": "ara_epithet",
+        "mazal_heading": "الشافعي، محمد بن ادريس",
+        "mazal_j9u": ""
+      },
+      {
+        "norm_name": "אלירז פרץ",
+        "category": "persons",
+        "n_places": 2,
+        "prev_status": "pending",
+        "birth_year": 1978,
+        "death_year": 2010,
+        "birth_source": "nli_mazal_sru",
+        "mazal_heading": "פרץ, אלירז,",
+        "mazal_j9u": ""
+      },
+      {
+        "norm_name": "אמיל גרינצוויג",
+        "category": "persons",
+        "n_places": 2,
+        "prev_status": "matched_no_birth",
+        "birth_year": 1948,
+        "death_year": 1983,
+        "birth_source": "nli_openlibrary_api",
+        "match_kind": "heb",
+        "mazal_heading": "גרינצויג, אמיל",
+        "mazal_j9u": ""
+      },
+      {
+        "norm_name": "בלוך ארנסט",
+        "category": "persons",
+        "n_places": 2,
+        "prev_status": "pending",
+        "birth_year": 1885,
+        "death_year": 1977,
+        "birth_source": "nli_openlibrary_api",
+        "match_kind": "lat",
+        "mazal_heading": "Bloch, Ernst",
+        "mazal_j9u": ""
+      },
+      {
+        "norm_name": "הרב דסלר",
+        "category": "tradition",
+        "n_places": 2,
+        "prev_status": "pending",
+        "birth_year": 1892,
+        "death_year": 1953,
+        "birth_source": "nli_openlibrary_api",
+        "match_kind": "heb_rabbinic",
+        "mazal_heading": "דסלר, אליהו אליעזר",
+        "mazal_j9u": ""
+      },
+      {
+        "norm_name": "הרב חיים פינטו",
+        "category": "tradition",
+        "n_places": 2,
+        "prev_status": "matched_approx",
+        "birth_year": 1743,
+        "death_year": 1845,
+        "birth_source": "nli_mazal_sru",
+        "mazal_heading": "פינטו, חיים בן שלמה,",
+        "mazal_j9u": ""
+      },
+      {
+        "norm_name": "הרב יוסף גבאי",
+        "category": "tradition",
+        "n_places": 2,
+        "prev_status": "rejected_non_human",
+        "birth_year": 1940,
+        "death_year": 2015,
+        "birth_source": "nli_openlibrary_api",
+        "match_kind": "heb",
+        "mazal_heading": "גבאי, יוסף",
+        "mazal_j9u": ""
+      },
+      {
+        "norm_name": "הרב פרנק",
+        "category": "tradition",
+        "n_places": 2,
+        "prev_status": "pending",
+        "birth_year": 1873,
+        "death_year": 1960,
+        "birth_source": "nli_openlibrary_api",
+        "match_kind": "heb_rabbinic",
+        "mazal_heading": "פרנק, צבי פסח בן יהודה ליב",
+        "mazal_j9u": ""
+      },
+      {
+        "norm_name": "הרב פרנקל",
+        "category": "tradition",
+        "n_places": 2,
+        "prev_status": "pending",
+        "birth_year": 1913,
+        "death_year": 1986,
+        "birth_source": "nli_openlibrary_api",
+        "match_kind": "lat_rabbinic",
+        "mazal_heading": "Frenḳel, Yitsḥaḳ Yedidy",
+        "mazal_j9u": ""
+      },
+      {
+        "norm_name": "הרב צירלסון",
+        "category": "tradition",
+        "n_places": 2,
+        "prev_status": "pending",
+        "birth_year": 1860,
+        "death_year": 1941,
+        "birth_source": "nli_openlibrary_api",
+        "match_kind": "heb_rabbinic",
+        "mazal_heading": "צירלסון, יהודה ליב",
+        "mazal_j9u": ""
+      },
+      {
+        "norm_name": "חאפז איבראהים",
+        "category": "persons",
+        "n_places": 2,
+        "prev_status": "pending",
+        "birth_year": 1871,
+        "death_year": 1932,
+        "birth_source": "nli_openlibrary_api",
+        "match_kind": "ara",
+        "mazal_heading": "حافظ ابراهيم، محمد",
+        "mazal_j9u": ""
+      },
+      {
+        "norm_name": "יחזקאל לוין",
+        "category": "persons",
+        "n_places": 2,
+        "prev_status": "pending",
+        "birth_year": 1919,
+        "death_year": 1940,
+        "birth_source": "nli_mazal_sru",
+        "mazal_heading": "לוין, יחזקאל,",
+        "mazal_j9u": ""
+      },
+      {
+        "norm_name": "כהן מיכאל",
+        "category": "persons",
+        "n_places": 2,
+        "prev_status": "rejected_living_homonym",
+        "birth_year": 1922,
+        "death_year": 2000,
+        "birth_source": "nli_mazal_sru",
+        "mazal_heading": "כהן, מיכאל,",
+        "mazal_j9u": ""
+      }
+    ]
+  },
+  "decade_histogram_1800_1999": [
+    {
+      "decade": 1800,
+      "label": "1800–1809",
+      "unique_total": 23,
+      "unique_persons": 14,
+      "unique_tradition": 9,
+      "occ_total": 61,
+      "occ_persons": 40,
+      "occ_tradition": 21,
+      "examples": [
+        {
+          "name": "אברהם מאפו",
+          "year": 1808,
+          "n_places": 14,
+          "category": "persons"
+        },
+        {
+          "name": "יעקב אביחצירא",
+          "year": 1806,
+          "n_places": 10,
+          "category": "tradition"
+        },
+        {
+          "name": "שד״ל",
+          "year": 1800,
+          "n_places": 7,
+          "category": "persons"
+        }
+      ]
+    },
+    {
+      "decade": 1810,
+      "label": "1810–1819",
+      "unique_total": 28,
+      "unique_persons": 17,
+      "unique_tradition": 11,
+      "occ_total": 73,
+      "occ_persons": 48,
+      "occ_tradition": 25,
+      "examples": [
+        {
+          "name": "משה הס",
+          "year": 1812,
+          "n_places": 12,
+          "category": "persons"
+        },
+        {
+          "name": "גרץ",
+          "year": 1817,
+          "n_places": 9,
+          "category": "persons"
+        },
+        {
+          "name": "הס",
+          "year": 1812,
+          "n_places": 9,
+          "category": "persons"
+        }
+      ]
+    },
+    {
+      "decade": 1820,
+      "label": "1820–1829",
+      "unique_total": 25,
+      "unique_persons": 18,
+      "unique_tradition": 7,
+      "occ_total": 70,
+      "occ_persons": 43,
+      "occ_tradition": 27,
+      "examples": [
+        {
+          "name": "שמואל מוהליבר",
+          "year": 1824,
+          "n_places": 20,
+          "category": "tradition"
+        },
+        {
+          "name": "יהודה לייב פינסקר",
+          "year": 1821,
+          "n_places": 19,
+          "category": "persons"
+        },
+        {
+          "name": "קרל נטר",
+          "year": 1826,
+          "n_places": 5,
+          "category": "persons"
+        }
+      ]
+    },
+    {
+      "decade": 1830,
+      "label": "1830–1839",
+      "unique_total": 42,
+      "unique_persons": 28,
+      "unique_tradition": 14,
+      "occ_total": 122,
+      "occ_persons": 64,
+      "occ_tradition": 58,
+      "examples": [
+        {
+          "name": "ישראל מאיר הכהן",
+          "year": 1838,
+          "n_places": 21,
+          "category": "tradition"
+        },
+        {
+          "name": "מנדלי מוכר ספרים",
+          "year": 1835,
+          "n_places": 14,
+          "category": "persons"
+        },
+        {
+          "name": "יהודה לייב גורדון",
+          "year": 1830,
+          "n_places": 12,
+          "category": "persons"
+        }
+      ]
+    },
+    {
+      "decade": 1840,
+      "label": "1840–1849",
+      "unique_total": 58,
+      "unique_persons": 47,
+      "unique_tradition": 11,
+      "occ_total": 200,
+      "occ_persons": 178,
+      "occ_tradition": 22,
+      "examples": [
+        {
+          "name": "מקס נורדאו",
+          "year": 1849,
+          "n_places": 30,
+          "category": "persons"
+        },
+        {
+          "name": "הברון רוטשילד",
+          "year": 1845,
+          "n_places": 23,
+          "category": "persons"
+        },
+        {
+          "name": "ארתור ג׳יימס בלפור",
+          "year": 1848,
+          "n_places": 20,
+          "category": "persons"
+        }
+      ]
+    },
+    {
+      "decade": 1850,
+      "label": "1850–1859",
+      "unique_total": 82,
+      "unique_persons": 70,
+      "unique_tradition": 12,
+      "occ_total": 285,
+      "occ_persons": 271,
+      "occ_tradition": 14,
+      "examples": [
+        {
+          "name": "אחד העם",
+          "year": 1856,
+          "n_places": 36,
+          "category": "persons"
+        },
+        {
+          "name": "סוקולוב",
+          "year": 1859,
+          "n_places": 27,
+          "category": "persons"
+        },
+        {
+          "name": "שלום עליכם",
+          "year": 1859,
+          "n_places": 26,
+          "category": "persons"
+        }
+      ]
+    },
+    {
+      "decade": 1860,
+      "label": "1860–1869",
+      "unique_total": 102,
+      "unique_persons": 91,
+      "unique_tradition": 11,
+      "occ_total": 383,
+      "occ_persons": 321,
+      "occ_tradition": 62,
+      "examples": [
+        {
+          "name": "בנימין זאב הרצל",
+          "year": 1860,
+          "n_places": 58,
+          "category": "persons"
+        },
+        {
+          "name": "אברהם יצחק הכהן קוק",
+          "year": 1865,
+          "n_places": 45,
+          "category": "tradition"
+        },
+        {
+          "name": "מנחם אוסישקין",
+          "year": 1863,
+          "n_places": 22,
+          "category": "persons"
+        }
+      ]
+    },
+    {
+      "decade": 1870,
+      "label": "1870–1879",
+      "unique_total": 161,
+      "unique_persons": 140,
+      "unique_tradition": 21,
+      "occ_total": 528,
+      "occ_persons": 461,
+      "occ_tradition": 67,
+      "examples": [
+        {
+          "name": "חיים ויצמן",
+          "year": 1874,
+          "n_places": 49,
+          "category": "persons"
+        },
+        {
+          "name": "חיים נחמן ביאליק",
+          "year": 1873,
+          "n_places": 44,
+          "category": "persons"
+        },
+        {
+          "name": "שאול טשרניחובסקי",
+          "year": 1875,
+          "n_places": 25,
+          "category": "persons"
+        }
+      ]
+    },
+    {
+      "decade": 1880,
+      "label": "1880–1889",
+      "unique_total": 282,
+      "unique_persons": 236,
+      "unique_tradition": 46,
+      "occ_total": 1044,
+      "occ_persons": 890,
+      "occ_tradition": 154,
+      "examples": [
+        {
+          "name": "דוד בן גוריון",
+          "year": 1886,
+          "n_places": 62,
+          "category": "persons"
+        },
+        {
+          "name": "זאב ז׳בוטינסקי",
+          "year": 1880,
+          "n_places": 58,
+          "category": "persons"
+        },
+        {
+          "name": "יוסף טרומפלדור",
+          "year": 1880,
+          "n_places": 39,
+          "category": "persons"
+        }
+      ]
+    },
+    {
+      "decade": 1890,
+      "label": "1890–1899",
+      "unique_total": 318,
+      "unique_persons": 278,
+      "unique_tradition": 40,
+      "occ_total": 924,
+      "occ_persons": 822,
+      "occ_tradition": 102,
+      "examples": [
+        {
+          "name": "יצחק שדה",
+          "year": 1890,
+          "n_places": 41,
+          "category": "persons"
+        },
+        {
+          "name": "משה שרת",
+          "year": 1894,
+          "n_places": 32,
+          "category": "persons"
+        },
+        {
+          "name": "ארלוזורוב",
+          "year": 1899,
+          "n_places": 31,
+          "category": "persons"
+        }
+      ]
+    },
+    {
+      "decade": 1900,
+      "label": "1900–1909",
+      "unique_total": 362,
+      "unique_persons": 334,
+      "unique_tradition": 28,
+      "occ_total": 638,
+      "occ_persons": 586,
+      "occ_tradition": 52,
+      "examples": [
+        {
+          "name": "משה סנה",
+          "year": 1909,
+          "n_places": 18,
+          "category": "persons"
+        },
+        {
+          "name": "וינגייט",
+          "year": 1903,
+          "n_places": 13,
+          "category": "persons"
+        },
+        {
+          "name": "אברהם שלונסקי",
+          "year": 1900,
+          "n_places": 10,
+          "category": "persons"
+        }
+      ]
+    },
+    {
+      "decade": 1910,
+      "label": "1910–1919",
+      "unique_total": 414,
+      "unique_persons": 350,
+      "unique_tradition": 64,
+      "occ_total": 1028,
+      "occ_persons": 931,
+      "occ_tradition": 97,
+      "examples": [
+        {
+          "name": "מנחם בגין",
+          "year": 1913,
+          "n_places": 54,
+          "category": "persons"
+        },
+        {
+          "name": "יגאל אלון",
+          "year": 1918,
+          "n_places": 35,
+          "category": "persons"
+        },
+        {
+          "name": "לאה גולדברג",
+          "year": 1911,
+          "n_places": 31,
+          "category": "persons"
+        }
+      ]
+    },
+    {
+      "decade": 1920,
+      "label": "1920–1929",
+      "unique_total": 379,
+      "unique_persons": 335,
+      "unique_tradition": 44,
+      "occ_total": 1041,
+      "occ_persons": 956,
+      "occ_tradition": 85,
+      "examples": [
+        {
+          "name": "יצחק רבין",
+          "year": 1922,
+          "n_places": 43,
+          "category": "persons"
+        },
+        {
+          "name": "אלי כהן",
+          "year": 1924,
+          "n_places": 42,
+          "category": "persons"
+        },
+        {
+          "name": "חנה סנש",
+          "year": 1921,
+          "n_places": 39,
+          "category": "persons"
+        }
+      ]
+    },
+    {
+      "decade": 1930,
+      "label": "1930–1939",
+      "unique_total": 233,
+      "unique_persons": 208,
+      "unique_tradition": 25,
+      "occ_total": 448,
+      "occ_persons": 419,
+      "occ_tradition": 29,
+      "examples": [
+        {
+          "name": "נעמי שמר",
+          "year": 1930,
+          "n_places": 36,
+          "category": "persons"
+        },
+        {
+          "name": "מרדכי גור",
+          "year": 1930,
+          "n_places": 27,
+          "category": "persons"
+        },
+        {
+          "name": "דבורה עומר",
+          "year": 1932,
+          "n_places": 13,
+          "category": "persons"
+        }
+      ]
+    },
+    {
+      "decade": 1940,
+      "label": "1940–1949",
+      "unique_total": 100,
+      "unique_persons": 85,
+      "unique_tradition": 15,
+      "occ_total": 214,
+      "occ_persons": 194,
+      "occ_tradition": 20,
+      "examples": [
+        {
+          "name": "אהוד מנור",
+          "year": 1941,
+          "n_places": 22,
+          "category": "persons"
+        },
+        {
+          "name": "יונתן נתניהו",
+          "year": 1946,
+          "n_places": 14,
+          "category": "persons"
+        },
+        {
+          "name": "אמנון ליפקין שחק",
+          "year": 1944,
+          "n_places": 9,
+          "category": "persons"
+        }
+      ]
+    },
+    {
+      "decade": 1950,
+      "label": "1950–1959",
+      "unique_total": 37,
+      "unique_persons": 29,
+      "unique_tradition": 8,
+      "occ_total": 97,
+      "occ_persons": 82,
+      "occ_tradition": 15,
+      "examples": [
+        {
+          "name": "עוזי חיטמן",
+          "year": 1952,
+          "n_places": 23,
+          "category": "persons"
+        },
+        {
+          "name": "עפרה חזה",
+          "year": 1957,
+          "n_places": 22,
+          "category": "persons"
+        },
+        {
+          "name": "יגאל בשן",
+          "year": 1950,
+          "n_places": 5,
+          "category": "persons"
+        }
+      ]
+    },
+    {
+      "decade": 1960,
+      "label": "1960–1969",
+      "unique_total": 12,
+      "unique_persons": 10,
+      "unique_tradition": 2,
+      "occ_total": 18,
+      "occ_persons": 15,
+      "occ_tradition": 3,
+      "examples": [
+        {
+          "name": "רונית אלקבץ",
+          "year": 1964,
+          "n_places": 5,
+          "category": "persons"
+        },
+        {
+          "name": "אורי אורבך",
+          "year": 1960,
+          "n_places": 2,
+          "category": "persons"
+        },
+        {
+          "name": "ישעיהו הבר",
+          "year": 1965,
+          "n_places": 2,
+          "category": "tradition"
+        }
+      ]
+    },
+    {
+      "decade": 1970,
+      "label": "1970–1979",
+      "unique_total": 10,
+      "unique_persons": 9,
+      "unique_tradition": 1,
+      "occ_total": 19,
+      "occ_persons": 18,
+      "occ_tradition": 1,
+      "examples": [
+        {
+          "name": "רועי קליין",
+          "year": 1975,
+          "n_places": 5,
+          "category": "persons"
+        },
+        {
+          "name": "עמנואל מורנו",
+          "year": 1971,
+          "n_places": 4,
+          "category": "persons"
+        },
+        {
+          "name": "אלירז פרץ",
+          "year": 1978,
+          "n_places": 2,
+          "category": "persons"
+        }
+      ]
+    },
+    {
+      "decade": 1980,
+      "label": "1980–1989",
+      "unique_total": 2,
+      "unique_persons": 2,
+      "unique_tradition": 0,
+      "occ_total": 2,
+      "occ_persons": 2,
+      "occ_tradition": 0,
+      "examples": [
+        {
+          "name": "יוסי קירמה",
+          "year": 1987,
+          "n_places": 1,
+          "category": "persons"
+        },
+        {
+          "name": "סהר ציון מחלוף",
+          "year": 1986,
+          "n_places": 1,
+          "category": "persons"
+        }
+      ]
+    },
+    {
+      "decade": 1990,
+      "label": "1990–1999",
+      "unique_total": 5,
+      "unique_persons": 5,
+      "unique_tradition": 0,
+      "occ_total": 6,
+      "occ_persons": 6,
+      "occ_tradition": 0,
+      "examples": [
+        {
+          "name": "הדס מלכא",
+          "year": 1994,
+          "n_places": 2,
+          "category": "persons"
+        },
+        {
+          "name": "אדיר עבודי",
+          "year": 1999,
+          "n_places": 1,
+          "category": "persons"
+        },
+        {
+          "name": "אריאל דרסינובר",
+          "year": 1997,
+          "n_places": 1,
+          "category": "persons"
+        }
+      ]
+    }
+  ],
+  "era_breakdown": [
+    {
+      "era": "biblical_ancient",
+      "unique_total": 124,
+      "unique_persons": 23,
+      "unique_tradition": 101,
+      "occ_total": 786,
+      "occ_persons": 77,
+      "occ_tradition": 709
+    },
+    {
+      "era": "0_999",
+      "unique_total": 209,
+      "unique_persons": 93,
+      "unique_tradition": 116,
+      "occ_total": 892,
+      "occ_persons": 404,
+      "occ_tradition": 488
+    },
+    {
+      "era": "1000_1499",
+      "unique_total": 133,
+      "unique_persons": 82,
+      "unique_tradition": 51,
+      "occ_total": 619,
+      "occ_persons": 316,
+      "occ_tradition": 303
+    },
+    {
+      "era": "1500_1799",
+      "unique_total": 169,
+      "unique_persons": 82,
+      "unique_tradition": 87,
+      "occ_total": 547,
+      "occ_persons": 201,
+      "occ_tradition": 346
+    },
+    {
+      "era": "1800_1849",
+      "unique_total": 176,
+      "unique_persons": 124,
+      "unique_tradition": 52,
+      "occ_total": 526,
+      "occ_persons": 373,
+      "occ_tradition": 153
+    },
+    {
+      "era": "1850_1899",
+      "unique_total": 947,
+      "unique_persons": 816,
+      "unique_tradition": 131,
+      "occ_total": 3166,
+      "occ_persons": 2766,
+      "occ_tradition": 400
+    },
+    {
+      "era": "1900_1949",
+      "unique_total": 1490,
+      "unique_persons": 1313,
+      "unique_tradition": 177,
+      "occ_total": 3372,
+      "occ_persons": 3088,
+      "occ_tradition": 284
+    },
+    {
+      "era": "1950_plus",
+      "unique_total": 79,
+      "unique_persons": 68,
+      "unique_tradition": 11,
+      "occ_total": 156,
+      "occ_persons": 137,
+      "occ_tradition": 19
+    }
+  ],
+  "gender_comparison": {
+    "female": {
+      "unique": 328,
+      "occ": 1019,
+      "median_birth_year": 1910.0,
+      "q25": 1890.0,
+      "q75": 1927.0,
+      "pct_1900_plus": 65.2,
+      "pct_pre_1800": 7.6
+    },
+    "male": {
+      "unique": 2627,
+      "occ": 8369,
+      "median_birth_year": 1895.0,
+      "q25": 1850.0,
+      "q75": 1916.0,
+      "pct_1900_plus": 45.3,
+      "pct_pre_1800": 18.7
+    },
+    "unknown": {
+      "unique": 277,
+      "occ": 342,
+      "median_birth_year": 1907.0,
+      "q25": 1882.0,
+      "q75": 1925.0,
+      "pct_1900_plus": 57.4,
+      "pct_pre_1800": 11.9
+    }
+  },
+  "sector_comparison": {
+    "יהודי": {
+      "occ_matched": 6230,
+      "occ_persons": 4618,
+      "occ_tradition": 1612,
+      "median_birth_year": 1888.0,
+      "mean_birth_year": 1594.0,
+      "q25": 1845.0,
+      "q75": 1916.0,
+      "pct_pre_1500": 15.1,
+      "pct_1500_1799": 5.9,
+      "pct_1800_1899": 39.6,
+      "pct_1900_plus": 39.4
+    },
+    "מעורב": {
+      "occ_matched": 2411,
+      "occ_persons": 1932,
+      "occ_tradition": 479,
+      "median_birth_year": 1888.0,
+      "mean_birth_year": 1658.3,
+      "q25": 1840.0,
+      "q75": 1912.0,
+      "pct_pre_1500": 13.9,
+      "pct_1500_1799": 6.3,
+      "pct_1800_1899": 42.0,
+      "pct_1900_plus": 37.8
+    },
+    "ערבי": {
+      "occ_matched": 905,
+      "occ_persons": 659,
+      "occ_tradition": 246,
+      "median_birth_year": 980.0,
+      "mean_birth_year": 1174.1,
+      "q25": 740.0,
+      "q75": 1877.0,
+      "pct_pre_1500": 69.8,
+      "pct_1500_1799": 1.2,
+      "pct_1800_1899": 16.0,
+      "pct_1900_plus": 12.9
+    }
+  },
+  "oldest_cities_min20": [
+    {
+      "code": 638,
+      "name": "קלנסווה",
+      "sector": "ערבי",
+      "district": "המרכז",
+      "founded": null,
+      "population": 24728,
+      "n_person_streets": 46,
+      "n_matched_birth": 25,
+      "match_rate_pct": 54.3,
+      "median_birth_year": 780.0,
+      "mean_birth_year": 952.4,
+      "q25_birth_year": 599.0,
+      "q75_birth_year": 1078.0,
+      "median_persons_only": 921.5,
+      "median_tradition_only": 699.0,
+      "pct_pre_1800": 84.0,
+      "pct_1800_1899": 12.0,
+      "pct_1900_plus": 4.0,
+      "pct_female": 0.0
+    },
+    {
+      "code": 1286,
+      "name": "שגב-שלום",
+      "sector": "ערבי",
+      "district": "הדרום",
+      "founded": null,
+      "population": 15406,
+      "n_person_streets": 50,
+      "n_matched_birth": 20,
+      "match_rate_pct": 40.0,
+      "median_birth_year": 915.5,
+      "mean_birth_year": 1075.7,
+      "q25_birth_year": 652.2,
+      "q75_birth_year": 1324.2,
+      "median_persons_only": 1014.0,
+      "median_tradition_only": 597.0,
+      "pct_pre_1800": 75.0,
+      "pct_1800_1899": 10.0,
+      "pct_1900_plus": 15.0,
+      "pct_female": 0.0
+    },
+    {
+      "code": 628,
+      "name": "ג'ת",
+      "sector": "ערבי",
+      "district": "חיפה",
+      "founded": null,
+      "population": 12554,
+      "n_person_streets": 124,
+      "n_matched_birth": 26,
+      "match_rate_pct": 21.0,
+      "median_birth_year": 919.5,
+      "mean_birth_year": 959.1,
+      "q25_birth_year": 646.0,
+      "q75_birth_year": 1135.0,
+      "median_persons_only": 980.0,
+      "median_tradition_only": 602.0,
+      "pct_pre_1800": 96.2,
+      "pct_1800_1899": 3.8,
+      "pct_1900_plus": 0.0,
+      "pct_female": 8.7
+    },
+    {
+      "code": 1161,
+      "name": "רהט",
+      "sector": "ערבי",
+      "district": "הדרום",
+      "founded": null,
+      "population": 75684,
+      "n_person_streets": 102,
+      "n_matched_birth": 28,
+      "match_rate_pct": 27.5,
+      "median_birth_year": 919.5,
+      "mean_birth_year": 1111.6,
+      "q25_birth_year": 608.8,
+      "q75_birth_year": 1884.5,
+      "median_persons_only": 1304.0,
+      "median_tradition_only": 599.0,
+      "pct_pre_1800": 71.4,
+      "pct_1800_1899": 17.9,
+      "pct_1900_plus": 10.7,
+      "pct_female": 0.0
+    },
+    {
+      "code": 654,
+      "name": "כפר קרע",
+      "sector": "ערבי",
+      "district": "חיפה",
+      "founded": null,
+      "population": 20580,
+      "n_person_streets": 109,
+      "n_matched_birth": 31,
+      "match_rate_pct": 28.4,
+      "median_birth_year": 920.0,
+      "mean_birth_year": 1127.5,
+      "q25_birth_year": 655.5,
+      "q75_birth_year": 1650.0,
+      "median_persons_only": 1138.0,
+      "median_tradition_only": 602.5,
+      "pct_pre_1800": 74.2,
+      "pct_1800_1899": 19.4,
+      "pct_1900_plus": 6.5,
+      "pct_female": 0.0
+    },
+    {
+      "code": 637,
+      "name": "ערערה",
+      "sector": "ערבי",
+      "district": "חיפה",
+      "founded": null,
+      "population": 20443,
+      "n_person_streets": 56,
+      "n_matched_birth": 25,
+      "match_rate_pct": 44.6,
+      "median_birth_year": 920.0,
+      "mean_birth_year": 1169.1,
+      "q25_birth_year": 767.0,
+      "q75_birth_year": 1878.0,
+      "median_persons_only": 1126.0,
+      "median_tradition_only": 612.0,
+      "pct_pre_1800": 72.0,
+      "pct_1800_1899": 16.0,
+      "pct_1900_plus": 12.0,
+      "pct_female": 4.3
+    },
+    {
+      "code": 532,
+      "name": "עין מאהל",
+      "sector": "ערבי",
+      "district": "הצפון",
+      "founded": null,
+      "population": 13834,
+      "n_person_streets": 65,
+      "n_matched_birth": 29,
+      "match_rate_pct": 44.6,
+      "median_birth_year": 920.0,
+      "mean_birth_year": 1085.7,
+      "q25_birth_year": 659.0,
+      "q75_birth_year": 1332.0,
+      "median_persons_only": 994.0,
+      "median_tradition_only": 739.0,
+      "pct_pre_1800": 75.9,
+      "pct_1800_1899": 13.8,
+      "pct_1900_plus": 10.3,
+      "pct_female": 4.0
+    },
+    {
+      "code": 2720,
+      "name": "טירה",
+      "sector": "ערבי",
+      "district": "המרכז",
+      "founded": null,
+      "population": 27228,
+      "n_person_streets": 120,
+      "n_matched_birth": 48,
+      "match_rate_pct": 40.0,
+      "median_birth_year": 969.0,
+      "mean_birth_year": 1075.9,
+      "q25_birth_year": 667.8,
+      "q75_birth_year": 1311.0,
+      "median_persons_only": 1110.0,
+      "median_tradition_only": 602.0,
+      "pct_pre_1800": 81.2,
+      "pct_1800_1899": 10.4,
+      "pct_1900_plus": 8.3,
+      "pct_female": 4.3
+    },
+    {
+      "code": 8900,
+      "name": "טמרה",
+      "sector": "ערבי",
+      "district": "הצפון",
+      "founded": null,
+      "population": 36251,
+      "n_person_streets": 111,
+      "n_matched_birth": 36,
+      "match_rate_pct": 32.4,
+      "median_birth_year": 969.0,
+      "mean_birth_year": 1137.3,
+      "q25_birth_year": 726.8,
+      "q75_birth_year": 1808.5,
+      "median_persons_only": 1126.0,
+      "median_tradition_only": 744.0,
+      "pct_pre_1800": 75.0,
+      "pct_1800_1899": 19.4,
+      "pct_1900_plus": 5.6,
+      "pct_female": 5.7
+    },
+    {
+      "code": 542,
+      "name": "ריינה",
+      "sector": "ערבי",
+      "district": "הצפון",
+      "founded": null,
+      "population": 17513,
+      "n_person_streets": 95,
+      "n_matched_birth": 34,
+      "match_rate_pct": 35.8,
+      "median_birth_year": 969.0,
+      "mean_birth_year": 1188.3,
+      "q25_birth_year": 781.8,
+      "q75_birth_year": 1879.2,
+      "median_persons_only": 976.5,
+      "median_tradition_only": 777.0,
+      "pct_pre_1800": 67.6,
+      "pct_1800_1899": 20.6,
+      "pct_1900_plus": 11.8,
+      "pct_female": 9.7
+    },
+    {
+      "code": 1060,
+      "name": "לקיה",
+      "sector": "ערבי",
+      "district": "הדרום",
+      "founded": null,
+      "population": 18323,
+      "n_person_streets": 67,
+      "n_matched_birth": 34,
+      "match_rate_pct": 50.7,
+      "median_birth_year": 972.5,
+      "mean_birth_year": 1051.4,
+      "q25_birth_year": 770.2,
+      "q75_birth_year": 1214.8,
+      "median_persons_only": 972.5,
+      "median_tradition_only": 1036.5,
+      "pct_pre_1800": 91.2,
+      "pct_1800_1899": 5.9,
+      "pct_1900_plus": 2.9,
+      "pct_female": 0.0
+    },
+    {
+      "code": 2710,
+      "name": "אום אל-פחם",
+      "sector": "ערבי",
+      "district": "חיפה",
+      "founded": null,
+      "population": 59319,
+      "n_person_streets": 192,
+      "n_matched_birth": 73,
+      "match_rate_pct": 38.0,
+      "median_birth_year": 973.0,
+      "mean_birth_year": 1115.2,
+      "q25_birth_year": 670.0,
+      "q75_birth_year": 1494.0,
+      "median_persons_only": 1126.0,
+      "median_tradition_only": 647.5,
+      "pct_pre_1800": 76.7,
+      "pct_1800_1899": 11.0,
+      "pct_1900_plus": 12.3,
+      "pct_female": 9.5
+    },
+    {
+      "code": 1309,
+      "name": "אלעד",
+      "sector": "יהודי",
+      "district": "המרכז",
+      "founded": 1998.0,
+      "population": 49766,
+      "n_person_streets": 58,
+      "n_matched_birth": 36,
+      "match_rate_pct": 62.1,
+      "median_birth_year": 1057.5,
+      "mean_birth_year": 811.6,
+      "q25_birth_year": 253.5,
+      "q75_birth_year": 1207.8,
+      "median_persons_only": 1048.0,
+      "median_tradition_only": 1060.0,
+      "pct_pre_1800": 100.0,
+      "pct_1800_1899": 0.0,
+      "pct_1900_plus": 0.0,
+      "pct_female": 0.0
+    },
+    {
+      "code": 520,
+      "name": "משהד",
+      "sector": "ערבי",
+      "district": "הצפון",
+      "founded": null,
+      "population": 8695,
+      "n_person_streets": 46,
+      "n_matched_birth": 21,
+      "match_rate_pct": 45.7,
+      "median_birth_year": 1126.0,
+      "mean_birth_year": 1262.6,
+      "q25_birth_year": 810.0,
+      "q75_birth_year": 1886.0,
+      "median_persons_only": 1235.0,
+      "median_tradition_only": 767.0,
+      "pct_pre_1800": 66.7,
+      "pct_1800_1899": 14.3,
+      "pct_1900_plus": 19.0,
+      "pct_female": 17.6
+    },
+    {
+      "code": 531,
+      "name": "עראבה",
+      "sector": "ערבי",
+      "district": "הצפון",
+      "founded": null,
+      "population": 26810,
+      "n_person_streets": 101,
+      "n_matched_birth": 36,
+      "match_rate_pct": 35.6,
+      "median_birth_year": 1151.5,
+      "mean_birth_year": 1260.4,
+      "q25_birth_year": 737.5,
+      "q75_birth_year": 1889.0,
+      "median_persons_only": 1332.0,
+      "median_tradition_only": 595.0,
+      "pct_pre_1800": 61.1,
+      "pct_1800_1899": 25.0,
+      "pct_1900_plus": 13.9,
+      "pct_female": 3.1
+    }
+  ],
+  "youngest_cities_min20": [
+    {
+      "code": 874,
+      "name": "מגדל העמק",
+      "sector": "יהודי",
+      "district": "הצפון",
+      "founded": 1952.0,
+      "population": 28545,
+      "n_person_streets": 44,
+      "n_matched_birth": 30,
+      "match_rate_pct": 68.2,
+      "median_birth_year": 1920.0,
+      "mean_birth_year": 1902.0,
+      "q25_birth_year": 1882.5,
+      "q75_birth_year": 1924.8,
+      "median_persons_only": 1920.5,
+      "median_tradition_only": 1808.0,
+      "pct_pre_1800": 3.3,
+      "pct_1800_1899": 30.0,
+      "pct_1900_plus": 66.7,
+      "pct_female": 0.0
+    },
+    {
+      "code": 1200,
+      "name": "מודיעין-מכבים-רעות",
+      "sector": "יהודי",
+      "district": "המרכז",
+      "founded": 1986.0,
+      "population": 97566,
+      "n_person_streets": 140,
+      "n_matched_birth": 58,
+      "match_rate_pct": 41.4,
+      "median_birth_year": 1915.0,
+      "mean_birth_year": 1116.3,
+      "q25_birth_year": -118.2,
+      "q75_birth_year": 1924.8,
+      "median_persons_only": 1919.5,
+      "median_tradition_only": -1003.0,
+      "pct_pre_1800": 27.6,
+      "pct_1800_1899": 17.2,
+      "pct_1900_plus": 55.2,
+      "pct_female": 26.0
+    },
+    {
+      "code": 9500,
+      "name": "קרית ביאליק",
+      "sector": "יהודי",
+      "district": "חיפה",
+      "founded": 1934.0,
+      "population": 46417,
+      "n_person_streets": 63,
+      "n_matched_birth": 43,
+      "match_rate_pct": 68.3,
+      "median_birth_year": 1914.0,
+      "mean_birth_year": 1838.6,
+      "q25_birth_year": 1879.0,
+      "q75_birth_year": 1931.0,
+      "median_persons_only": 1915.0,
+      "median_tradition_only": 406.5,
+      "pct_pre_1800": 2.3,
+      "pct_1800_1899": 39.5,
+      "pct_1900_plus": 58.1,
+      "pct_female": 23.3
+    },
+    {
+      "code": 9200,
+      "name": "בית שאן",
+      "sector": "יהודי",
+      "district": "הצפון",
+      "founded": 1948.0,
+      "population": 20249,
+      "n_person_streets": 117,
+      "n_matched_birth": 84,
+      "match_rate_pct": 71.8,
+      "median_birth_year": 1912.0,
+      "mean_birth_year": 1755.1,
+      "q25_birth_year": 1881.0,
+      "q75_birth_year": 1926.0,
+      "median_persons_only": 1915.0,
+      "median_tradition_only": 1888.0,
+      "pct_pre_1800": 9.5,
+      "pct_1800_1899": 34.5,
+      "pct_1900_plus": 56.0,
+      "pct_female": 14.8
+    },
+    {
+      "code": 2200,
+      "name": "דימונה",
+      "sector": "יהודי",
+      "district": "הדרום",
+      "founded": 1955.0,
+      "population": 39230,
+      "n_person_streets": 113,
+      "n_matched_birth": 76,
+      "match_rate_pct": 67.3,
+      "median_birth_year": 1911.0,
+      "mean_birth_year": 1567.9,
+      "q25_birth_year": 1825.2,
+      "q75_birth_year": 1930.5,
+      "median_persons_only": 1922.0,
+      "median_tradition_only": 1488.0,
+      "pct_pre_1800": 25.0,
+      "pct_1800_1899": 21.1,
+      "pct_1900_plus": 53.9,
+      "pct_female": 15.1
+    },
+    {
+      "code": 1063,
+      "name": "מעלות-תרשיחא",
+      "sector": "מעורב",
+      "district": "הצפון",
+      "founded": 1957.0,
+      "population": 23133,
+      "n_person_streets": 62,
+      "n_matched_birth": 43,
+      "match_rate_pct": 69.4,
+      "median_birth_year": 1911.0,
+      "mean_birth_year": 1617.8,
+      "q25_birth_year": 1874.0,
+      "q75_birth_year": 1925.0,
+      "median_persons_only": 1916.5,
+      "median_tradition_only": 990.0,
+      "pct_pre_1800": 16.3,
+      "pct_1800_1899": 32.6,
+      "pct_1900_plus": 51.2,
+      "pct_female": 29.3
+    },
+    {
+      "code": 2530,
+      "name": "באר יעקב",
+      "sector": "יהודי",
+      "district": "המרכז",
+      "founded": 1907.0,
+      "population": 34601,
+      "n_person_streets": 36,
+      "n_matched_birth": 22,
+      "match_rate_pct": 61.1,
+      "median_birth_year": 1910.5,
+      "mean_birth_year": 1869.9,
+      "q25_birth_year": 1880.0,
+      "q75_birth_year": 1923.5,
+      "median_persons_only": 1913.0,
+      "median_tradition_only": 1878.0,
+      "pct_pre_1800": 4.5,
+      "pct_1800_1899": 40.9,
+      "pct_1900_plus": 54.5,
+      "pct_female": 9.1
+    },
+    {
+      "code": 2400,
+      "name": "אור יהודה",
+      "sector": "יהודי",
+      "district": "תל אביב",
+      "founded": 1950.0,
+      "population": 40143,
+      "n_person_streets": 88,
+      "n_matched_birth": 64,
+      "match_rate_pct": 72.7,
+      "median_birth_year": 1910.5,
+      "mean_birth_year": 1798.1,
+      "q25_birth_year": 1880.8,
+      "q75_birth_year": 1925.5,
+      "median_persons_only": 1918.0,
+      "median_tradition_only": 1833.0,
+      "pct_pre_1800": 12.5,
+      "pct_1800_1899": 34.4,
+      "pct_1900_plus": 53.1,
+      "pct_female": 30.6
+    },
+    {
+      "code": 1034,
+      "name": "קרית מלאכי",
+      "sector": "יהודי",
+      "district": "הדרום",
+      "founded": 1951.0,
+      "population": 27396,
+      "n_person_streets": 65,
+      "n_matched_birth": 51,
+      "match_rate_pct": 78.5,
+      "median_birth_year": 1910.0,
+      "mean_birth_year": 1860.5,
+      "q25_birth_year": 1885.0,
+      "q75_birth_year": 1920.5,
+      "median_persons_only": 1913.0,
+      "median_tradition_only": 1888.0,
+      "pct_pre_1800": 11.8,
+      "pct_1800_1899": 31.4,
+      "pct_1900_plus": 56.9,
+      "pct_female": 5.9
+    },
+    {
+      "code": 8200,
+      "name": "קרית מוצקין",
+      "sector": "יהודי",
+      "district": "חיפה",
+      "founded": 1934.0,
+      "population": 51349,
+      "n_person_streets": 72,
+      "n_matched_birth": 58,
+      "match_rate_pct": 80.6,
+      "median_birth_year": 1908.0,
+      "mean_birth_year": 1792.2,
+      "q25_birth_year": 1884.2,
+      "q75_birth_year": 1924.5,
+      "median_persons_only": 1912.0,
+      "median_tradition_only": 1619.0,
+      "pct_pre_1800": 10.3,
+      "pct_1800_1899": 37.9,
+      "pct_1900_plus": 51.7,
+      "pct_female": 10.5
+    },
+    {
+      "code": 681,
+      "name": "גבעת שמואל",
+      "sector": "יהודי",
+      "district": "המרכז",
+      "founded": 1942.0,
+      "population": 28628,
+      "n_person_streets": 66,
+      "n_matched_birth": 45,
+      "match_rate_pct": 68.2,
+      "median_birth_year": 1907.0,
+      "mean_birth_year": 1803.6,
+      "q25_birth_year": 1880.0,
+      "q75_birth_year": 1924.0,
+      "median_persons_only": 1910.0,
+      "median_tradition_only": 1872.5,
+      "pct_pre_1800": 6.7,
+      "pct_1800_1899": 40.0,
+      "pct_1900_plus": 53.3,
+      "pct_female": 11.6
+    },
+    {
+      "code": 246,
+      "name": "נתיבות",
+      "sector": "יהודי",
+      "district": "הדרום",
+      "founded": 1956.0,
+      "population": 52877,
+      "n_person_streets": 95,
+      "n_matched_birth": 62,
+      "match_rate_pct": 65.3,
+      "median_birth_year": 1905.5,
+      "mean_birth_year": 1808.0,
+      "q25_birth_year": 1873.0,
+      "q75_birth_year": 1928.0,
+      "median_persons_only": 1921.0,
+      "median_tradition_only": 1880.0,
+      "pct_pre_1800": 16.1,
+      "pct_1800_1899": 32.3,
+      "pct_1900_plus": 51.6,
+      "pct_female": 6.7
+    },
+    {
+      "code": 2550,
+      "name": "גדרה",
+      "sector": "יהודי",
+      "district": "המרכז",
+      "founded": 1884.0,
+      "population": 30685,
+      "n_person_streets": 131,
+      "n_matched_birth": 56,
+      "match_rate_pct": 42.7,
+      "median_birth_year": 1905.0,
+      "mean_birth_year": 1676.0,
+      "q25_birth_year": 1873.8,
+      "q75_birth_year": 1921.2,
+      "median_persons_only": 1909.5,
+      "median_tradition_only": 256.0,
+      "pct_pre_1800": 12.5,
+      "pct_1800_1899": 35.7,
+      "pct_1900_plus": 51.8,
+      "pct_female": 32.1
+    },
+    {
+      "code": 2300,
+      "name": "קרית טבעון",
+      "sector": "יהודי",
+      "district": "חיפה",
+      "founded": 1937.0,
+      "population": 18697,
+      "n_person_streets": 46,
+      "n_matched_birth": 38,
+      "match_rate_pct": 82.6,
+      "median_birth_year": 1905.0,
+      "mean_birth_year": 1697.0,
+      "q25_birth_year": 1884.2,
+      "q75_birth_year": 1920.2,
+      "median_persons_only": 1906.0,
+      "median_tradition_only": -1009.0,
+      "pct_pre_1800": 7.9,
+      "pct_1800_1899": 39.5,
+      "pct_1900_plus": 52.6,
+      "pct_female": 13.2
+    },
+    {
+      "code": 2640,
+      "name": "ראש העין",
+      "sector": "יהודי",
+      "district": "המרכז",
+      "founded": 1950.0,
+      "population": 77104,
+      "n_person_streets": 172,
+      "n_matched_birth": 106,
+      "match_rate_pct": 61.6,
+      "median_birth_year": 1900.5,
+      "mean_birth_year": 1401.6,
+      "q25_birth_year": 1714.8,
+      "q75_birth_year": 1923.0,
+      "median_persons_only": 1915.0,
+      "median_tradition_only": 882.0,
+      "pct_pre_1800": 28.3,
+      "pct_1800_1899": 20.8,
+      "pct_1900_plus": 50.9,
+      "pct_female": 22.9
+    }
+  ],
+  "oldest_non_biblical": [
+    {
+      "norm_name": "ברניקי",
+      "category": "persons",
+      "by": 28,
+      "death_year": 79,
+      "n_places": 1,
+      "hewiki_title": "ברניקי",
+      "birth_source": "wikidata+hewiki"
+    },
+    {
+      "norm_name": "יוסף בן מתתיהו",
+      "category": "persons",
+      "by": 37,
+      "death_year": 100,
+      "n_places": 3,
+      "hewiki_title": "יוסף בן מתתיהו",
+      "birth_source": "wikidata+hewiki"
+    },
+    {
+      "norm_name": "חנינא בן דוסא",
+      "category": "tradition",
+      "by": 40,
+      "death_year": 75,
+      "n_places": 2,
+      "hewiki_title": "רבי חנינא בן דוסא",
+      "birth_source": "wikidata"
+    },
+    {
+      "norm_name": "רבי עקיבא",
+      "category": "tradition",
+      "by": 50,
+      "death_year": 135,
+      "n_places": 29,
+      "hewiki_title": "רבי עקיבא",
+      "birth_source": "wikidata"
+    },
+    {
+      "norm_name": "רבי ישמעאל",
+      "category": "tradition",
+      "by": 70,
+      "death_year": 135,
+      "n_places": 2,
+      "hewiki_title": "רבי ישמעאל",
+      "birth_source": "wikidata"
+    },
+    {
+      "norm_name": "רבי יהודה הנשיא",
+      "category": "tradition",
+      "by": 135,
+      "death_year": 250,
+      "n_places": 22,
+      "hewiki_title": "רבי יהודה הנשיא",
+      "birth_source": "wikidata (hewiki_diff)"
+    },
+    {
+      "norm_name": "רבי חנינא בר חמא",
+      "category": "tradition",
+      "by": 145,
+      "death_year": 240,
+      "n_places": 3,
+      "hewiki_title": "רבי חנינא בר חמא",
+      "birth_source": "wikidata"
+    },
+    {
+      "norm_name": "שמואל ירחינאי",
+      "category": "persons",
+      "by": 160,
+      "death_year": 257,
+      "n_places": 1,
+      "hewiki_title": "שמואל (אמורא)",
+      "birth_source": "wikidata (hewiki_diff)"
+    },
+    {
+      "norm_name": "רבי חייא",
+      "category": "tradition",
+      "by": 180,
+      "death_year": 230,
+      "n_places": 3,
+      "hewiki_title": "רבי חייא",
+      "birth_source": "wikidata"
+    },
+    {
+      "norm_name": "רבי יוחנן",
+      "category": "tradition",
+      "by": 180,
+      "death_year": 279,
+      "n_places": 1,
+      "hewiki_title": "רבי יוחנן",
+      "birth_source": "wikidata+hewiki"
+    },
+    {
+      "norm_name": "ריש לקיש",
+      "category": "tradition",
+      "by": 200,
+      "death_year": 275,
+      "n_places": 3,
+      "hewiki_title": "ריש לקיש",
+      "birth_source": "wikidata"
+    },
+    {
+      "norm_name": "רב חסדא",
+      "category": "tradition",
+      "by": 217,
+      "death_year": 309,
+      "n_places": 2,
+      "hewiki_title": "רב חסדא",
+      "birth_source": "wikidata+hewiki"
+    },
+    {
+      "norm_name": "חסדא",
+      "category": "tradition",
+      "by": 217,
+      "death_year": 309,
+      "n_places": 1,
+      "hewiki_title": "רב חסדא",
+      "birth_source": "wikidata+hewiki"
+    },
+    {
+      "norm_name": "זנוביה",
+      "category": "persons",
+      "by": 240,
+      "death_year": 274,
+      "n_places": 1,
+      "hewiki_title": "זנוביה",
+      "birth_source": "wikidata+hewiki"
+    },
+    {
+      "norm_name": "אביי",
+      "category": "tradition",
+      "by": 278,
+      "death_year": 338,
+      "n_places": 3,
+      "hewiki_title": "אביי",
+      "birth_source": "wikidata+hewiki"
+    }
+  ],
+  "youngest_matched": [
+    {
+      "norm_name": "נועה מרציאנו",
+      "category": "persons",
+      "by": 2004,
+      "death_year": 2023,
+      "n_places": 1,
+      "hewiki_title": "נועה מרציאנו",
+      "desc_he": "חיילת בצה\"ל בדרגת רב-טוראי, ששירתה כתצפיתנית בגדוד 414 של חיל הגנת הגבולות",
+      "birth_source": "wikidata+hewiki"
+    },
+    {
+      "norm_name": "שירה שוחט",
+      "category": "persons",
+      "by": 2004,
+      "death_year": 2023,
+      "n_places": 1,
+      "hewiki_title": "",
+      "desc_he": "",
+      "birth_source": "nli_mazal_sru"
+    },
+    {
+      "norm_name": "לביא ליפשיץ",
+      "category": "persons",
+      "by": 2003,
+      "death_year": 2023,
+      "n_places": 1,
+      "hewiki_title": "",
+      "desc_he": "",
+      "birth_source": "nli_mazal_sru"
+    },
+    {
+      "norm_name": "עמית מוסט",
+      "category": "persons",
+      "by": 2003,
+      "death_year": 2023,
+      "n_places": 1,
+      "hewiki_title": "",
+      "desc_he": "",
+      "birth_source": "nli_mazal_sru"
+    },
+    {
+      "norm_name": "גל מישאלוף",
+      "category": "persons",
+      "by": 2002,
+      "death_year": 2023,
+      "n_places": 1,
+      "hewiki_title": "",
+      "desc_he": "",
+      "birth_source": "nli_mazal_sru"
+    },
+    {
+      "norm_name": "יונתן סביצקי",
+      "category": "persons",
+      "by": 2002,
+      "death_year": 2023,
+      "n_places": 1,
+      "hewiki_title": "",
+      "desc_he": "",
+      "birth_source": "nli_mazal_sru"
+    },
+    {
+      "norm_name": "שגב שוורץ",
+      "category": "persons",
+      "by": 2002,
+      "death_year": 2023,
+      "n_places": 1,
+      "hewiki_title": "",
+      "desc_he": "",
+      "birth_source": "nli_mazal_sru"
+    },
+    {
+      "norm_name": "אוריאל פרץ",
+      "category": "persons",
+      "by": 2001,
+      "death_year": 2024,
+      "n_places": 2,
+      "hewiki_title": "מצפור אוריאל פרץ",
+      "desc_he": "אנדרטה",
+      "birth_source": "nli_mazal_sru"
+    },
+    {
+      "norm_name": "אדיר עבודי",
+      "category": "persons",
+      "by": 1999,
+      "death_year": 2023,
+      "n_places": 1,
+      "hewiki_title": "",
+      "desc_he": "",
+      "birth_source": "nli_mazal_sru"
+    },
+    {
+      "norm_name": "אריאל דרסינובר",
+      "category": "persons",
+      "by": 1997,
+      "death_year": 2018,
+      "n_places": 1,
+      "hewiki_title": "",
+      "desc_he": "",
+      "birth_source": "nli_mazal_sru"
+    },
+    {
+      "norm_name": "הדר כהן",
+      "category": "persons",
+      "by": 1997,
+      "death_year": 2016,
+      "n_places": 1,
+      "hewiki_title": "הדר כהן",
+      "desc_he": "לוחמת משמר הגבול, מעוטרת עיטור המופת לאחר נפילתה באירוע הפיגוע המשולב בשער שכם (2016)",
+      "birth_source": "wikidata+hewiki"
+    },
+    {
+      "norm_name": "הדס מלכא",
+      "category": "persons",
+      "by": 1994,
+      "death_year": 2017,
+      "n_places": 2,
+      "hewiki_title": "הדס מלכא",
+      "desc_he": "לוחמת מג\"ב",
+      "birth_source": "wikidata+hewiki"
+    },
+    {
+      "norm_name": "צ׳ארלי קירק",
+      "category": "persons",
+      "by": 1993,
+      "death_year": 2025,
+      "n_places": 1,
+      "hewiki_title": "צ'ארלי קירק",
+      "desc_he": "פעיל פוליטי אמריקאי",
+      "birth_source": "wikidata+hewiki"
+    },
+    {
+      "norm_name": "יוסי קירמה",
+      "category": "persons",
+      "by": 1987,
+      "death_year": 2016,
+      "n_places": 1,
+      "hewiki_title": "",
+      "desc_he": "",
+      "birth_source": "nli_mazal_sru"
+    },
+    {
+      "norm_name": "סהר ציון מחלוף",
+      "category": "persons",
+      "by": 1986,
+      "death_year": 2023,
+      "n_places": 1,
+      "hewiki_title": "",
+      "desc_he": "",
+      "birth_source": "nli_mazal_sru"
+    },
+    {
+      "norm_name": "אלירז פרץ",
+      "category": "persons",
+      "by": 1978,
+      "death_year": 2010,
+      "n_places": 2,
+      "hewiki_title": "",
+      "desc_he": "",
+      "birth_source": "nli_mazal_sru"
+    },
+    {
+      "norm_name": "חנית קיקוס",
+      "category": "persons",
+      "by": 1976,
+      "death_year": 1993,
+      "n_places": 1,
+      "hewiki_title": "רצח חנית קיקוס",
+      "desc_he": "פרשת אונס ורצח של נערה מאופקים בשנת 1993",
+      "birth_source": "nli_mazal_authority"
+    },
+    {
+      "norm_name": "רומן גנדל",
+      "category": "persons",
+      "by": 1976,
+      "death_year": 2023,
+      "n_places": 1,
+      "hewiki_title": "",
+      "desc_he": "",
+      "birth_source": "nli_mazal_sru"
+    },
+    {
+      "norm_name": "רועי קליין",
+      "category": "persons",
+      "by": 1975,
+      "death_year": 2006,
+      "n_places": 5,
+      "hewiki_title": "רועי קליין",
+      "desc_he": "לוחם קצין וחלל צה\"ל, בעל עיטור העוז",
+      "birth_source": "wikidata+hewiki"
+    },
+    {
+      "norm_name": "אריק אלפסי",
+      "category": "persons",
+      "by": 1972,
+      "death_year": 2021,
+      "n_places": 1,
+      "hewiki_title": "אריק אלפסי",
+      "desc_he": "מאמן כדורסל ישראלי",
+      "birth_source": "wikidata+hewiki"
+    }
+  ],
+  "rejected_living_homonyms": [
+    {
+      "norm_name": "לוי יוסף",
+      "category": "persons",
+      "n_places": 5,
+      "birth_year": 1944,
+      "qid": "Q5209968",
+      "hewiki_title": "דקלון",
+      "desc_he": "זמר ישראלי",
+      "raw_variants": [
+        "לוי יוסף"
+      ]
+    },
+    {
+      "norm_name": "בני דן",
+      "category": "tradition",
+      "n_places": 3,
+      "birth_year": 1947,
+      "qid": "Q6609840",
+      "hewiki_title": "בני דון-יחייא",
+      "desc_he": "משפטן ישראלי (1947-)",
+      "raw_variants": [
+        "בני דן"
+      ]
+    },
+    {
+      "norm_name": "דוד מגן",
+      "category": "tradition",
+      "n_places": 2,
+      "birth_year": 1945,
+      "qid": "Q2907544",
+      "hewiki_title": "דוד מגן",
+      "desc_he": "פוליטיקאי ישראלי",
+      "raw_variants": [
+        "ככר מגן דוד",
+        "מגן דוד"
+      ]
+    },
+    {
+      "norm_name": "כהן מיכאל",
+      "category": "persons",
+      "n_places": 2,
+      "birth_year": 1940,
+      "qid": "Q6824303",
+      "hewiki_title": "מיכאל כהן",
+      "desc_he": "היסטוריון ישראלי",
+      "raw_variants": [
+        "כהן מיכאל"
+      ]
+    },
+    {
+      "norm_name": "מזרחי דוד",
+      "category": "persons",
+      "n_places": 2,
+      "birth_year": 1970,
+      "qid": "Q134895074",
+      "hewiki_title": "דוד (דודו) מזרחי",
+      "desc_he": "מנהל ישראלי",
+      "raw_variants": [
+        "מזרחי דוד"
+      ]
+    },
+    {
+      "norm_name": "מכנס גד",
+      "category": "persons",
+      "n_places": 2,
+      "birth_year": 1956,
+      "qid": "Q5516261",
+      "hewiki_title": "גד מכנס",
+      "desc_he": "כדורגלן ישראלי",
+      "raw_variants": [
+        "מכנס גד"
+      ]
+    },
+    {
+      "norm_name": "נתניהו",
+      "category": "persons",
+      "n_places": 2,
+      "birth_year": 1949,
+      "qid": "Q43723",
+      "hewiki_title": "בנימין נתניהו",
+      "desc_he": "יו\"ר הליכוד וראש האופוזיציה",
+      "raw_variants": [
+        "משעול נתניהו",
+        "שכ מעלה נתניהו"
+      ]
+    },
+    {
+      "norm_name": "אבו חאמד",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1972,
+      "qid": "Q136999621",
+      "hewiki_title": "טארק אבו חאמד",
+      "desc_he": "",
+      "raw_variants": [
+        "אבו חאמד",
+        "אבו חאמד סמ1"
+      ]
+    },
+    {
+      "norm_name": "אבו כף",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1976,
+      "qid": "Q24818258",
+      "hewiki_title": "סארה אבו כף",
+      "desc_he": "מרצה בכירה במחלקה לניהול ויישוב סכסוכים באוניברסיטת בן-גוריון בנגב, וחוקרת בתחום הפסיכולוגיה הבין-תרבותית והקלינית",
+      "raw_variants": [
+        "אבו כף"
+      ]
+    },
+    {
+      "norm_name": "אבו סלאח",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1955,
+      "qid": "Q101112388",
+      "hewiki_title": "עבד אל-כרים אבו סלאח",
+      "desc_he": "פוליטקאי פלסטיני",
+      "raw_variants": [
+        "אבו סלאח"
+      ]
+    },
+    {
+      "norm_name": "אבו ראס",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1996,
+      "qid": "Q105809181",
+      "hewiki_title": "מוחמד אבו ראס",
+      "desc_he": "כדורגלן ערבי ישראלי",
+      "raw_variants": [
+        "אבו ראס"
+      ]
+    },
+    {
+      "norm_name": "אביב משה",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1974,
+      "qid": "Q7058723",
+      "hewiki_title": "אביב משה",
+      "desc_he": "שף ישראלי",
+      "raw_variants": [
+        "אביב משה"
+      ]
+    },
+    {
+      "norm_name": "אבנר שאקי",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1986,
+      "qid": "Q135479304",
+      "hewiki_title": "אבנר שאקי",
+      "desc_he": "יוצר תוכן ועיתונאי ישראלי",
+      "raw_variants": [
+        "כיכר אבנר שאקי"
+      ]
+    },
+    {
+      "norm_name": "אברהם בן שושן",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1940,
+      "qid": "Q259172",
+      "hewiki_title": "אברהם בן-שושן",
+      "desc_he": "אלוף בצה\"ל, מפקד חיל הים בשנים 1985–1989",
+      "raw_variants": [
+        "אברהם בן-שושן"
+      ]
+    },
+    {
+      "norm_name": "אור אברהם",
+      "category": "tradition",
+      "n_places": 1,
+      "birth_year": 2008,
+      "qid": "Q131303017",
+      "hewiki_title": "אור אברהם",
+      "desc_he": "מתעמל אקרובטי ישראלי",
+      "raw_variants": [
+        "אור אברהם"
+      ]
+    },
+    {
+      "norm_name": "אזולאי",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 2001,
+      "qid": "Q105735087",
+      "hewiki_title": "אודיה",
+      "desc_he": "זמרת-יוצרת ישראלית",
+      "raw_variants": [
+        "אזולאי"
+      ]
+    },
+    {
+      "norm_name": "אחמד עלי",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1972,
+      "qid": "Q14927260",
+      "hewiki_title": "אחמד עלי",
+      "desc_he": "דובר צבא מצרים",
+      "raw_variants": [
+        "אחמד עלי",
+        "אחמד עלי סמ1",
+        "אחמד עלי סמ2"
+      ]
+    },
+    {
+      "norm_name": "איפרגן שלום",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1966,
+      "qid": "Q12408155",
+      "hewiki_title": "יעקב ישראל איפרגן",
+      "desc_he": "רב ישראלי מרוקאי",
+      "raw_variants": [
+        "איפרגן שלום"
+      ]
+    },
+    {
+      "norm_name": "איציק כהן",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1983,
+      "qid": "Q2894844",
+      "hewiki_title": "איציק כהן (בלם)",
+      "desc_he": "כדורגלן ישראלי",
+      "raw_variants": [
+        "כהן איציק"
+      ]
+    },
+    {
+      "norm_name": "אל בוסטמי",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1993,
+      "qid": "Q16154073",
+      "hewiki_title": "יסמין אל-בוסטמי",
+      "desc_he": "שחקנית מאיחוד האמירויות הערביות",
+      "raw_variants": [
+        "אל בוסטמי"
+      ]
+    },
+    {
+      "norm_name": "אל בוריני",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1979,
+      "qid": "Q131279792",
+      "hewiki_title": "נסר אל-בוריני",
+      "desc_he": "קצין פלסטיני",
+      "raw_variants": [
+        "אל-בוריני"
+      ]
+    },
+    {
+      "norm_name": "אל וליד",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1955,
+      "qid": "Q293679",
+      "hewiki_title": "אל-וליד בן טלאל",
+      "desc_he": "מיליארדר סעודי, יזם ופילנטרופ",
+      "raw_variants": [
+        "אל-וליד"
+      ]
+    },
+    {
+      "norm_name": "אל עזאם",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1948,
+      "qid": "Q739001",
+      "hewiki_title": "עזאם אל-אחמד",
+      "desc_he": "מדינאי פלסטינאי",
+      "raw_variants": [
+        "אל-עזאם"
+      ]
+    },
+    {
+      "norm_name": "אל עקאד",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1982,
+      "qid": "Q29453380",
+      "hewiki_title": "עומר אל-עקאד",
+      "desc_he": "סופר ועיתונאי מצרי-אמריקאי",
+      "raw_variants": [
+        "אל עקאד"
+      ]
+    },
+    {
+      "norm_name": "אל פיאד",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1956,
+      "qid": "Q45197794",
+      "hewiki_title": "פאלח אל-פיאד",
+      "desc_he": "",
+      "raw_variants": [
+        "אל-פיאד"
+      ]
+    },
+    {
+      "norm_name": "אל קנדי",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1982,
+      "qid": "Q5364664",
+      "hewiki_title": null,
+      "desc_he": "סופרת קנדית",
+      "raw_variants": [
+        "אל-קנדי"
+      ]
+    },
+    {
+      "norm_name": "אלי ביטון",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1982,
+      "qid": "Q6773195",
+      "hewiki_title": "אלי ביטון",
+      "desc_he": "כדורגלן ישראלי",
+      "raw_variants": [
+        "דרך אלי ביטון"
+      ]
+    },
+    {
+      "norm_name": "אליהו כהן",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1986,
+      "qid": "Q59401520",
+      "hewiki_title": null,
+      "desc_he": "",
+      "raw_variants": [
+        "ד\"ר כהן אליהו"
+      ]
+    },
+    {
+      "norm_name": "אליוט",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1966,
+      "qid": "Q12403947",
+      "hewiki_title": "אליוט (זמרת)",
+      "desc_he": "מוזיקאית ישראלית, שם הבמה של שרון בן-עזר",
+      "raw_variants": [
+        "אליוט"
+      ]
+    },
+    {
+      "norm_name": "אלשיח׳ חסין",
+      "category": "tradition",
+      "n_places": 1,
+      "birth_year": 1960,
+      "qid": "Q63121563",
+      "hewiki_title": "חוסיין א-שייח'",
+      "desc_he": "פוליטיקאי פלסטיני וסגן יו\"ר הרש\"פ",
+      "raw_variants": [
+        "אלשיח' חסין"
+      ]
+    },
+    {
+      "norm_name": "אמינה",
+      "category": "tradition",
+      "n_places": 1,
+      "birth_year": 1994,
+      "qid": "Q27830860",
+      "hewiki_title": "אמינה",
+      "desc_he": "ראפר אמריקאי",
+      "raw_variants": [
+        "אמינה"
+      ]
+    },
+    {
+      "norm_name": "אמרי קלמן",
+      "category": "tradition",
+      "n_places": 1,
+      "birth_year": 1986,
+      "qid": "Q47525580",
+      "hewiki_title": "אמרי קלמן",
+      "desc_he": "פעיל חברתי להט\"בי",
+      "raw_variants": [
+        "אמרי קלמן"
+      ]
+    },
+    {
+      "norm_name": "אסתר רוט שחמורוב",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1952,
+      "qid": "Q434481",
+      "hewiki_title": "אסתר רוט-שחמורוב",
+      "desc_he": "אתלטית ישראלית, כלת פרס ישראל",
+      "raw_variants": [
+        "אסתר רוט שחמורוב"
+      ]
+    },
+    {
+      "norm_name": "ארז ביטון",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1942,
+      "qid": "Q5385743",
+      "hewiki_title": "ארז ביטון",
+      "desc_he": "משורר ישראלי",
+      "raw_variants": [
+        "ארז ביטון"
+      ]
+    },
+    {
+      "norm_name": "אריה רייך",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1959,
+      "qid": "Q12404263",
+      "hewiki_title": "אריה רייך",
+      "desc_he": "משפטן ישראלי",
+      "raw_variants": [
+        "רייך אריה"
+      ]
+    },
+    {
+      "norm_name": "ביל גייטס",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1955,
+      "qid": "Q5284",
+      "hewiki_title": "ביל גייטס",
+      "desc_he": "מייסד מיקרוסופט",
+      "raw_variants": [
+        "ביל גייטס"
+      ]
+    },
+    {
+      "norm_name": "בלשן",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1967,
+      "qid": "Q116450455",
+      "hewiki_title": null,
+      "desc_he": "תחבירן ישראלי",
+      "raw_variants": [
+        "בלשן"
+      ]
+    },
+    {
+      "norm_name": "בן ארצי",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1977,
+      "qid": "Q4025833",
+      "hewiki_title": "בן ארצי",
+      "desc_he": "מוזיקאי ישראלי",
+      "raw_variants": [
+        "בן ארצי"
+      ]
+    },
+    {
+      "norm_name": "בן חמו שמעון",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1961,
+      "qid": "Q6556784",
+      "hewiki_title": "שמעון בן חמו",
+      "desc_he": "כיהן משנת 2011 ועד ינואר 2017 כמנהלה הכללי של חברת \"מקורות\"",
+      "raw_variants": [
+        "בן חמו שמעון"
+      ]
+    },
+    {
+      "norm_name": "בן יוסף",
+      "category": "tradition",
+      "n_places": 1,
+      "birth_year": 1961,
+      "qid": "Q26257528",
+      "hewiki_title": null,
+      "desc_he": "רב ירושלמי",
+      "raw_variants": [
+        "בן יוסף"
+      ]
+    },
+    {
+      "norm_name": "בראון אורי",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1957,
+      "qid": "Q18228353",
+      "hewiki_title": "אורי בראון",
+      "desc_he": "אתלט ישראלי בעבר",
+      "raw_variants": [
+        "בראון אורי"
+      ]
+    },
+    {
+      "norm_name": "גינזבורג יוסף",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1951,
+      "qid": "Q55109173",
+      "hewiki_title": "יוסף שמחה גינזבורג",
+      "desc_he": "רב ישראלי",
+      "raw_variants": [
+        "משעול גינזבורג יוסף"
+      ]
+    },
+    {
+      "norm_name": "גלעד הראל",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1974,
+      "qid": "Q139827398",
+      "hewiki_title": "גלעד הראל",
+      "desc_he": "קלרניתן ישראלי",
+      "raw_variants": [
+        "משעול גלעד הראל"
+      ]
+    },
+    {
+      "norm_name": "ג׳אבר סולטאן",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1973,
+      "qid": "Q17148626",
+      "hewiki_title": "סולטאן אל-ג'אבר",
+      "desc_he": "פוליטיקאי אמירתי",
+      "raw_variants": [
+        "ג'אבר סולטאן"
+      ]
+    },
+    {
+      "norm_name": "דה בוטון",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1969,
+      "qid": "Q123273",
+      "hewiki_title": "אלן דה בוטון",
+      "desc_he": "סופר שווייצרי",
+      "raw_variants": [
+        "דה-בוטון"
+      ]
+    },
+    {
+      "norm_name": "דוד הלוי",
+      "category": "tradition",
+      "n_places": 1,
+      "birth_year": 1941,
+      "qid": "Q108101280",
+      "hewiki_title": "דוד הלוי",
+      "desc_he": "קצין ועיתונאי, שירת במלחמת ההתשה כ\"נמר\", נפצע קשה במלחמת יום הכיפורים וחזר להילחם מעבר לתעלה כמפקד גדוד הסיור האוגדתי באוגדת הגיס של האלוף אברהם אדן",
+      "raw_variants": [
+        "הלוי דוד"
+      ]
+    },
+    {
+      "norm_name": "דוד מילשטיין",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1947,
+      "qid": "Q5237599",
+      "hewiki_title": "דוד מילשטיין",
+      "desc_he": "כימאי ישראלי",
+      "raw_variants": [
+        "פרופ' מילשטיין דוד"
+      ]
+    },
+    {
+      "norm_name": "דוד נבון",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1943,
+      "qid": "Q12405723",
+      "hewiki_title": "דוד נבון",
+      "desc_he": "פרופסור לפסיכולוגיה באוניברסיטת חיפה חתן פרס ישראל לפסיכולוגיה",
+      "raw_variants": [
+        "נבון דוד"
+      ]
+    },
+    {
+      "norm_name": "דוד צדוק",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1961,
+      "qid": "Q55650481",
+      "hewiki_title": "דוד צדוק",
+      "desc_he": "פרופסור ורופא ישראלי",
+      "raw_variants": [
+        "צדוק דוד"
+      ]
+    },
+    {
+      "norm_name": "דייוויד גרוס",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1941,
+      "qid": "Q40262",
+      "hewiki_title": "דייוויד גרוס",
+      "desc_he": "פיזיקאי יהודי אמריקאי, חתן פרס נובל לפיזיקה לשנת 2004",
+      "raw_variants": [
+        "פרופ' דוד גרוס"
+      ]
+    },
+    {
+      "norm_name": "דיכטר",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1952,
+      "qid": "Q790699",
+      "hewiki_title": "אבי דיכטר",
+      "desc_he": "איש ביטחון וצבא, שר ופוליטיקאי ישראלי, לשעבר ראש שב\"כ",
+      "raw_variants": [
+        "דיכטר"
+      ]
+    },
+    {
+      "norm_name": "ד׳י יזן",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1990,
+      "qid": "Q104828519",
+      "hewiki_title": "ד'י יזן בן היית'ם אאל סעיד",
+      "desc_he": "דיפלומט עומאני",
+      "raw_variants": [
+        "ד'י יזן"
+      ]
+    },
+    {
+      "norm_name": "ד״ר פלד רות",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1942,
+      "qid": "Q27840827",
+      "hewiki_title": "רות אבלס",
+      "desc_he": "מתעמלת מכשירים ישראלית",
+      "raw_variants": [
+        "ד\"ר פלד רות"
+      ]
+    },
+    {
+      "norm_name": "האדמו״ר איפרגן שלום",
+      "category": "tradition",
+      "n_places": 1,
+      "birth_year": 1966,
+      "qid": "Q12408155",
+      "hewiki_title": "יעקב ישראל איפרגן",
+      "desc_he": "רב ישראלי מרוקאי",
+      "raw_variants": [
+        "האדמו\"ר איפרגן שלום"
+      ]
+    },
+    {
+      "norm_name": "הלל יעקב",
+      "category": "tradition",
+      "n_places": 1,
+      "birth_year": 1966,
+      "qid": "Q7033356",
+      "hewiki_title": "יעקב הלל",
+      "desc_he": "כדורגלן ישראלי",
+      "raw_variants": [
+        "הלל יעקב"
+      ]
+    },
+    {
+      "norm_name": "הרב איפרגן שלום",
+      "category": "tradition",
+      "n_places": 1,
+      "birth_year": 1966,
+      "qid": "Q12408155",
+      "hewiki_title": "יעקב ישראל איפרגן",
+      "desc_he": "רב ישראלי מרוקאי",
+      "raw_variants": [
+        "הרב איפרגן שלום"
+      ]
+    },
+    {
+      "norm_name": "הרב גולדקנופף",
+      "category": "tradition",
+      "n_places": 1,
+      "birth_year": 1950,
+      "qid": "Q113045208",
+      "hewiki_title": "יצחק גולדקנופף",
+      "desc_he": "פוליטיקאי ישראלי-חרדי מחסידות גור",
+      "raw_variants": [
+        "הרב גולדקנופף"
+      ]
+    },
+    {
+      "norm_name": "הרב דוד ישראל",
+      "category": "tradition",
+      "n_places": 1,
+      "birth_year": 1955,
+      "qid": "Q130241309",
+      "hewiki_title": "ישראל דוד",
+      "desc_he": "מהנדס אזרחי בתחום תכנון קונסטרוקציה",
+      "raw_variants": [
+        "הרב דוד ישראל"
+      ]
+    },
+    {
+      "norm_name": "הרב הלפרין מרדכי",
+      "category": "tradition",
+      "n_places": 1,
+      "birth_year": 1946,
+      "qid": "Q6909659",
+      "hewiki_title": "מרדכי הלפרין",
+      "desc_he": "רב ורופא ישראלי",
+      "raw_variants": [
+        "הרב הלפרין מרדכי"
+      ]
+    },
+    {
+      "norm_name": "הרב יצחק הרצוג",
+      "category": "tradition",
+      "n_places": 1,
+      "birth_year": 1960,
+      "qid": "Q983258",
+      "hewiki_title": "יצחק הרצוג",
+      "desc_he": "הנשיא ה-11 של מדינת ישראל (מכהן)",
+      "raw_variants": [
+        "הרב יצחק הרצוג"
+      ]
+    },
+    {
+      "norm_name": "הרב לוי יוסף",
+      "category": "tradition",
+      "n_places": 1,
+      "birth_year": 1944,
+      "qid": "Q5209968",
+      "hewiki_title": "דקלון",
+      "desc_he": "זמר ישראלי",
+      "raw_variants": [
+        "הרב לוי יוסף"
+      ]
+    },
+    {
+      "norm_name": "הרב מדר זכריה",
+      "category": "tradition",
+      "n_places": 1,
+      "birth_year": 1943,
+      "qid": "Q6628783",
+      "hewiki_title": "זכריה מדר",
+      "desc_he": "מבכירי החוקרים בישראל בתחום הביוכימיה, פרופסור אמריטוס בפקולטה לחקלאות, מזון וסביבה ע\"ש רוברט ה",
+      "raw_variants": [
+        "הרב מדר זכריה"
+      ]
+    },
+    {
+      "norm_name": "הרב סויסה דוד",
+      "category": "tradition",
+      "n_places": 1,
+      "birth_year": 1966,
+      "qid": "Q17520855",
+      "hewiki_title": "דוד סויסה",
+      "desc_he": "קצין צה\"ל",
+      "raw_variants": [
+        "הרב סויסה דוד"
+      ]
+    },
+    {
+      "norm_name": "הרב רוזנטל דוד",
+      "category": "tradition",
+      "n_places": 1,
+      "birth_year": 1941,
+      "qid": "Q44841961",
+      "hewiki_title": "דוד רוזנטל",
+      "desc_he": "פרופסור אמריטוס בחוג לתלמוד באוניברסיטה העברית בירושלים",
+      "raw_variants": [
+        "הרב רוזנטל דוד"
+      ]
+    },
+    {
+      "norm_name": "הרב רייפמן",
+      "category": "tradition",
+      "n_places": 1,
+      "birth_year": 1970,
+      "qid": "Q12403922",
+      "hewiki_title": "אלי רייפמן",
+      "desc_he": "איש עסקים ישראלי",
+      "raw_variants": [
+        "הרב רייפמן"
+      ]
+    },
+    {
+      "norm_name": "הרב שלום איפרגן",
+      "category": "tradition",
+      "n_places": 1,
+      "birth_year": 1966,
+      "qid": "Q12408155",
+      "hewiki_title": "יעקב ישראל איפרגן",
+      "desc_he": "רב ישראלי מרוקאי",
+      "raw_variants": [
+        "דרך הרב שלום איפרגן"
+      ]
+    },
+    {
+      "norm_name": "הרב שלום נגר",
+      "category": "tradition",
+      "n_places": 1,
+      "birth_year": 1947,
+      "qid": "Q7020081",
+      "hewiki_title": "שלום נגר",
+      "desc_he": "פוסק ומחבר חרדי ישראלי",
+      "raw_variants": [
+        "הרב שלום נגר"
+      ]
+    },
+    {
+      "norm_name": "הרב שפרבר דוד",
+      "category": "tradition",
+      "n_places": 1,
+      "birth_year": 1974,
+      "qid": "Q16130233",
+      "hewiki_title": "דוד שפרבר (מבקר אמנות)",
+      "desc_he": "אוצר, חוקר ומבקר אמנות ישראלי",
+      "raw_variants": [
+        "הרב שפרבר דוד"
+      ]
+    },
+    {
+      "norm_name": "וולמן יהודה",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1950,
+      "qid": "Q119458439",
+      "hewiki_title": "יהודה וולמן",
+      "desc_he": "פעיל התיישבות, פעיל חברתי ופוליטיקאי ישראלי",
+      "raw_variants": [
+        "וולמן יהודה"
+      ]
+    },
+    {
+      "norm_name": "חוסיין בן טלאל",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1947,
+      "qid": "Q689964",
+      "hewiki_title": "חסן בן טלאל, נסיך ירדן",
+      "desc_he": "נסיך ירדני",
+      "raw_variants": [
+        "חוסיין בן טלאל"
+      ]
+    },
+    {
+      "norm_name": "חיים טל",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1950,
+      "qid": "Q6906173",
+      "hewiki_title": "חיים טל",
+      "desc_he": "פרופסור לפריודונטיה, מומחה למחלות חניכיים ורפואת הפה",
+      "raw_variants": [
+        "טל חיים"
+      ]
+    },
+    {
+      "norm_name": "חיים מאור",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1951,
+      "qid": "Q6963014",
+      "hewiki_title": "חיים מאור",
+      "desc_he": "אמן ישראלי",
+      "raw_variants": [
+        "מאור חיים"
+      ]
+    },
+    {
+      "norm_name": "חיים שפירא (מתמטיקאי)",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1962,
+      "qid": "Q7060763",
+      "hewiki_title": "חיים שפירא (מתמטיקאי)",
+      "desc_he": "מרצה וחוקר ישראלי רב-תחומי",
+      "raw_variants": [
+        "שפירא חיים"
+      ]
+    },
+    {
+      "norm_name": "טאלב אבו עראר",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1967,
+      "qid": "Q4705173",
+      "hewiki_title": "טלב אבו עראר",
+      "desc_he": "מורה ואיש ציבור בדואי-ישראלי",
+      "raw_variants": [
+        "טאלב אבו עראר"
+      ]
+    },
+    {
+      "norm_name": "טל ברודי",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1943,
+      "qid": "Q2062129",
+      "hewiki_title": "טל ברודי",
+      "desc_he": "כדורסלן ישראלי",
+      "raw_variants": [
+        "טל ברודי"
+      ]
+    },
+    {
+      "norm_name": "טלר",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1948,
+      "qid": "Q2919575",
+      "hewiki_title": null,
+      "desc_he": "קוסם אמריקאי ממוצא יהודי",
+      "raw_variants": [
+        "טלר"
+      ]
+    },
+    {
+      "norm_name": "יגאל צור",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1955,
+      "qid": "Q7004222",
+      "hewiki_title": "יגאל צור",
+      "desc_he": "סופר ועיתונאי ישראלי",
+      "raw_variants": [
+        "צור יגאל"
+      ]
+    },
+    {
+      "norm_name": "יהודה סילמן",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1944,
+      "qid": "Q20992649",
+      "hewiki_title": "יהודה סילמן",
+      "desc_he": "ראב\"ד בד\"ץ בני ברק ורב ליטאי",
+      "raw_variants": [
+        "סילמן יהודה"
+      ]
+    },
+    {
+      "norm_name": "יהודה קורן",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1941,
+      "qid": "Q17582945",
+      "hewiki_title": "יהודה קורן",
+      "desc_he": "קצין צה\"ל",
+      "raw_variants": [
+        "משעול יהודה קורן"
+      ]
+    },
+    {
+      "norm_name": "יהודית ריכטר",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1947,
+      "qid": "Q16129605",
+      "hewiki_title": "יהודית ריכטר",
+      "desc_he": "תעשיינית ישראלית, ממיסדיי חברת מדינול לייצור תומכנים ובעבר מנכ\"לית החברה",
+      "raw_variants": [
+        "יהודית ריכטר"
+      ]
+    },
+    {
+      "norm_name": "יובל נריה",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1952,
+      "qid": "Q8062155",
+      "hewiki_title": "יובל נריה",
+      "desc_he": "פרופ' לפסיכולוגיה קלינית",
+      "raw_variants": [
+        "סרן יובל נריה"
+      ]
+    },
+    {
+      "norm_name": "יונתן פולארד",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1954,
+      "qid": "Q264700",
+      "hewiki_title": "יונתן פולארד",
+      "desc_he": "מרגל ישראלי",
+      "raw_variants": [
+        "יונתן פולארד"
+      ]
+    },
+    {
+      "norm_name": "יוסף קפלן",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1944,
+      "qid": "Q2361095",
+      "hewiki_title": "יוסף קפלן",
+      "desc_he": "היסטוריון ישראלי ממוצא ארגנטינאי-יהודי",
+      "raw_variants": [
+        "שביל יוסף קפלן"
+      ]
+    },
+    {
+      "norm_name": "יעל ארד",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1967,
+      "qid": "Q289453",
+      "hewiki_title": "יעל ארד",
+      "desc_he": "ג'ודוקא ישראלית, יו\"ר הוועד האולימפי בישראל",
+      "raw_variants": [
+        "יעל ארד"
+      ]
+    },
+    {
+      "norm_name": "יעל נעים",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1978,
+      "qid": "Q464138",
+      "hewiki_title": "יעל נעים",
+      "desc_he": "זמרת ישראלית",
+      "raw_variants": [
+        "יעל נעים (דאוקר)"
+      ]
+    },
+    {
+      "norm_name": "יעקב אלעזר",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1950,
+      "qid": "Q6670069",
+      "hewiki_title": "יעקב אלעזר כהנא שפירא",
+      "desc_he": "ראש ישיבת מרכז הרב וחבר מועצת הרבנות הראשית, מבכירי רבני הציונות הדתית",
+      "raw_variants": [
+        "יעקב אלעזר"
+      ]
+    },
+    {
+      "norm_name": "יעקב נוי",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1947,
+      "qid": "Q130583170",
+      "hewiki_title": "יעקב נוי",
+      "desc_he": "שחקן, פנטומימאי, וסופר ישראלי",
+      "raw_variants": [
+        "יעקב נוי"
+      ]
+    },
+    {
+      "norm_name": "יעקב רז",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1944,
+      "qid": "Q7013106",
+      "hewiki_title": "יעקב רז",
+      "desc_he": "חוקר ומתרגם של תרבות יפן, פרופסור אמריטוס, סופר ומשורר, כותב שירת הייקו בעברית, פעיל חברתי",
+      "raw_variants": [
+        "רז יעקב"
+      ]
+    },
+    {
+      "norm_name": "יעקב שחר",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1941,
+      "qid": "Q8046213",
+      "hewiki_title": "יעקב שחר",
+      "desc_he": "איש עסקים ישראלי ונשיא מועדון הכדורגל מכבי חיפה",
+      "raw_variants": [
+        "יעקב שחר"
+      ]
+    },
+    {
+      "norm_name": "יצחק אמיתי",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1951,
+      "qid": "Q6676480",
+      "hewiki_title": "יצחק אמיתי",
+      "desc_he": "איש עסקים ישראלי",
+      "raw_variants": [
+        "יצחק אמיתי"
+      ]
+    },
+    {
+      "norm_name": "יצחק ברקוביץ",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1953,
+      "qid": "Q8053890",
+      "hewiki_title": "יצחק ברקוביץ",
+      "desc_he": "רב יהודי אורתודוקסי ישראלי",
+      "raw_variants": [
+        "ברקוביץ יצחק"
+      ]
+    },
+    {
+      "norm_name": "ירדנה ארזי",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1951,
+      "qid": "Q266563",
+      "hewiki_title": "ירדנה ארזי",
+      "desc_he": "זמרת ישראלית",
+      "raw_variants": [
+        "ירדנה ארזי"
+      ]
+    },
+    {
+      "norm_name": "לב שטרן",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1945,
+      "qid": "Q11755343",
+      "hewiki_title": null,
+      "desc_he": "אדריכל פולני",
+      "raw_variants": [
+        "לב שטרן"
+      ]
+    },
+    {
+      "norm_name": "לוי יחזקאל",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1955,
+      "qid": "Q6872669",
+      "hewiki_title": "חזי לוי",
+      "desc_he": "רופא ומנהל ישראלי",
+      "raw_variants": [
+        "לוי יחזקאל"
+      ]
+    },
+    {
+      "norm_name": "לוי יפה",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1956,
+      "qid": "Q30329453",
+      "hewiki_title": "יפה לוי",
+      "desc_he": "שחקנית טלוויזיה, תיאטרון וקולנוע ישראלית",
+      "raw_variants": [
+        "לוי יפה"
+      ]
+    },
+    {
+      "norm_name": "מילצ׳ן",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1944,
+      "qid": "Q697131",
+      "hewiki_title": "ארנון מילצ'ן",
+      "desc_he": "מפיק קולנוע ואיש עסקים ישראלי",
+      "raw_variants": [
+        "ש מילצ'ן"
+      ]
+    },
+    {
+      "norm_name": "מירו",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1975,
+      "qid": "Q6633449",
+      "hewiki_title": "מירו (זמר)",
+      "desc_he": "זמר ישראלי",
+      "raw_variants": [
+        "מירו"
+      ]
+    },
+    {
+      "norm_name": "מלכה שפיגל",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1954,
+      "qid": "Q6743859",
+      "hewiki_title": "מלכה שפיגל",
+      "desc_he": "זמרת ישראלית",
+      "raw_variants": [
+        "ד\"ר מלכה שפיגל"
+      ]
+    },
+    {
+      "norm_name": "מקלב אורי",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1957,
+      "qid": "Q2330547",
+      "hewiki_title": "אורי מקלב",
+      "desc_he": "פוליטיקאי ישראלי",
+      "raw_variants": [
+        "מקלב אורי"
+      ]
+    },
+    {
+      "norm_name": "מרדכי גרוס",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1950,
+      "qid": "Q6964250",
+      "hewiki_title": "מרדכי גרוס",
+      "desc_he": "פוסק הלכה חרדי ליטאי",
+      "raw_variants": [
+        "כיכר גרוס מרדכי"
+      ]
+    },
+    {
+      "norm_name": "מרק אברהם",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1949,
+      "qid": "Q2446795",
+      "hewiki_title": null,
+      "desc_he": "",
+      "raw_variants": [
+        "מרק אברהם"
+      ]
+    },
+    {
+      "norm_name": "משה יוסף",
+      "category": "tradition",
+      "n_places": 1,
+      "birth_year": 1966,
+      "qid": "Q6607430",
+      "hewiki_title": "משה יוסף",
+      "desc_he": "רב ישראלי",
+      "raw_variants": [
+        "סמ משה יוסף"
+      ]
+    },
+    {
+      "norm_name": "משה כחלון",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1960,
+      "qid": "Q265006",
+      "hewiki_title": "משה כחלון",
+      "desc_he": "פוליטיקאי ישראלי, שר האוצר לשעבר",
+      "raw_variants": [
+        "דרך משה כחלון"
+      ]
+    },
+    {
+      "norm_name": "משה מאור",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1962,
+      "qid": "Q7045782",
+      "hewiki_title": "משה מאור",
+      "desc_he": "פרופסור למדע המדינה",
+      "raw_variants": [
+        "מאור משה"
+      ]
+    },
+    {
+      "norm_name": "משה מלר",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1944,
+      "qid": "Q19798463",
+      "hewiki_title": "משה מלר",
+      "desc_he": "",
+      "raw_variants": [
+        "משה מלר"
+      ]
+    },
+    {
+      "norm_name": "משה מרכוס",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1961,
+      "qid": "Q93760163",
+      "hewiki_title": "משה מרכוס",
+      "desc_he": "כדורגלן עבר ומאמן כדורגל ישראלי",
+      "raw_variants": [
+        "מרכוס משה"
+      ]
+    },
+    {
+      "norm_name": "משה קוטלר",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1949,
+      "qid": "Q6747661",
+      "hewiki_title": "משה קוטלר",
+      "desc_he": "פסיכיאטר ישראלי, פרופסור אמריטוס לפסיכיאטריה בבית הספר לרפואה של אוניברסיטת תל אביב, שכיהן כמשנה לדקאן בפקולטה לרפואה",
+      "raw_variants": [
+        "משה קוטלר"
+      ]
+    },
+    {
+      "norm_name": "משה קפלינסקי",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1957,
+      "qid": "Q714697",
+      "hewiki_title": "משה קפלינסקי",
+      "desc_he": "איש צבא ישראלי, קצין בדרגת אלוף",
+      "raw_variants": [
+        "קפלינסקי משה"
+      ]
+    },
+    {
+      "norm_name": "נחמיאס שמואל",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1954,
+      "qid": "Q57392259",
+      "hewiki_title": "שמואל נחמיאס",
+      "desc_he": "כדורסלן עבר ישראלי",
+      "raw_variants": [
+        "נחמיאס שמואל"
+      ]
+    },
+    {
+      "norm_name": "סאלח מוחמד",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1985,
+      "qid": "Q133698868",
+      "hewiki_title": "מוחמד יאסין סאלח",
+      "desc_he": "פוליטיקאי סורי",
+      "raw_variants": [
+        "סאלח מוחמד"
+      ]
+    },
+    {
+      "norm_name": "סגן נתן כהן",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1956,
+      "qid": "Q130482499",
+      "hewiki_title": "נתן סגן כהן",
+      "desc_he": "שחקן ישראלי",
+      "raw_variants": [
+        "סגן נתן כהן"
+      ]
+    },
+    {
+      "norm_name": "סמדר שיר",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1957,
+      "qid": "Q12410103",
+      "hewiki_title": "סמדר שיר",
+      "desc_he": "סופרת ילדים ונוער עברית",
+      "raw_variants": [
+        "כיכר שיר סמדר"
+      ]
+    },
+    {
+      "norm_name": "עדי לאון",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1975,
+      "qid": "Q6795156",
+      "hewiki_title": "עדי לאון",
+      "desc_he": "מלחין ישראלי",
+      "raw_variants": [
+        "מעלה עדי לאון"
+      ]
+    },
+    {
+      "norm_name": "פיקסלר",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1969,
+      "qid": "Q7054417",
+      "hewiki_title": "דרור פיקסלר",
+      "desc_he": "פיזיקאי ישראלי",
+      "raw_variants": [
+        "סמ פיקסלר"
+      ]
+    },
+    {
+      "norm_name": "פסקל פרץ",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1959,
+      "qid": "Q7032650",
+      "hewiki_title": "פסקל פרץ-רובין",
+      "desc_he": "מוציאה לאור ישראלית בתחום המטבח",
+      "raw_variants": [
+        "פסקל פרץ"
+      ]
+    },
+    {
+      "norm_name": "פרופ׳ חיים הררי",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1940,
+      "qid": "Q873499",
+      "hewiki_title": "חיים הררי (פיזיקאי)",
+      "desc_he": "פיזיקאי ישראלי",
+      "raw_variants": [
+        "פרופ' חיים הררי"
+      ]
+    },
+    {
+      "norm_name": "פרופ׳ מרסל מכלוף",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1963,
+      "qid": "Q6756374",
+      "hewiki_title": "מרסל מחלוף",
+      "desc_he": "ביוטכנולוגית ישראלית",
+      "raw_variants": [
+        "פרופ' מרסל מכלוף"
+      ]
+    },
+    {
+      "norm_name": "פרץ שלום",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1945,
+      "qid": "Q118927299",
+      "hewiki_title": "יואל שלום פרץ",
+      "desc_he": "1945-",
+      "raw_variants": [
+        "פרץ שלום"
+      ]
+    },
+    {
+      "norm_name": "צבי אלימלך הלברשטאם",
+      "category": "tradition",
+      "n_places": 1,
+      "birth_year": 1952,
+      "qid": "Q2909639",
+      "hewiki_title": "צבי אלימלך הלברשטאם",
+      "desc_he": "האדמו\"ר מצאנז",
+      "raw_variants": [
+        "האדמו\"ר מצאנז"
+      ]
+    },
+    {
+      "norm_name": "צבי ישי",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1971,
+      "qid": "Q7061136",
+      "hewiki_title": "ישי רוזן-צבי",
+      "desc_he": "חוקר תרבות עברית",
+      "raw_variants": [
+        "צבי ישי"
+      ]
+    },
+    {
+      "norm_name": "צור אברהם",
+      "category": "tradition",
+      "n_places": 1,
+      "birth_year": 1943,
+      "qid": "Q30121808",
+      "hewiki_title": "אברהם צור",
+      "desc_he": "מתאגרף עבר ישראלי",
+      "raw_variants": [
+        "משעול צור אברהם"
+      ]
+    },
+    {
+      "norm_name": "קוברסקי משה",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1956,
+      "qid": "Q115251301",
+      "hewiki_title": "מושיק קוברסקי",
+      "desc_he": "יזם הייטק, זוכה פרס רוטשילד ופרס ראש אמ\"ן לחשיבה יוצרת",
+      "raw_variants": [
+        "קוברסקי משה"
+      ]
+    },
+    {
+      "norm_name": "קליין דב",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1962,
+      "qid": "Q16129587",
+      "hewiki_title": "דב קליין",
+      "desc_he": "רופא פלסטיקאי",
+      "raw_variants": [
+        "קליין דב"
+      ]
+    },
+    {
+      "norm_name": "קרן אברהם",
+      "category": "tradition",
+      "n_places": 1,
+      "birth_year": 1962,
+      "qid": "Q56704862",
+      "hewiki_title": "קרן אברהם",
+      "desc_he": "חוקרת גנומיקה של חירשות; דיקנית הפקולטה לרפואה באוניברסיטת ת\"א.",
+      "raw_variants": [
+        "קרן אברהם"
+      ]
+    },
+    {
+      "norm_name": "רבי אברהם חמו",
+      "category": "tradition",
+      "n_places": 1,
+      "birth_year": 1934,
+      "qid": "Q12403377",
+      "hewiki_title": "אברהם חמו",
+      "desc_he": "כדורסלן ישראלי",
+      "raw_variants": [
+        "רבי אברהם חמו"
+      ]
+    },
+    {
+      "norm_name": "רבי דוד דהן",
+      "category": "tradition",
+      "n_places": 1,
+      "birth_year": 1978,
+      "qid": "Q27020046",
+      "hewiki_title": "דוד דהן",
+      "desc_he": "תסריטאי ויוצר טלוויזיה ישראלי",
+      "raw_variants": [
+        "רבי דוד דהן"
+      ]
+    },
+    {
+      "norm_name": "רובין אריה",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1952,
+      "qid": "Q6861496",
+      "hewiki_title": "אריה רובין",
+      "desc_he": "ספורטאי ספורט נכים ישראלי",
+      "raw_variants": [
+        "רובין אריה"
+      ]
+    },
+    {
+      "norm_name": "רוט יעקב",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1954,
+      "qid": "Q22667416",
+      "hewiki_title": "יצחק יעקב רוט",
+      "desc_he": "עיתונאי ישראלי",
+      "raw_variants": [
+        "רוט יעקב"
+      ]
+    },
+    {
+      "norm_name": "רז אריה",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1948,
+      "qid": "Q60870360",
+      "hewiki_title": "אריק רז",
+      "desc_he": "ראש המועצה הראשון של משגב",
+      "raw_variants": [
+        "רז אריה"
+      ]
+    },
+    {
+      "norm_name": "ריבלין אליעזר",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1942,
+      "qid": "Q2906418",
+      "hewiki_title": "אליעזר ריבלין",
+      "desc_he": "שופט ישראלי",
+      "raw_variants": [
+        "ריבלין אליעזר"
+      ]
+    },
+    {
+      "norm_name": "רעיה שטראוס",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1940,
+      "qid": "Q20061753",
+      "hewiki_title": "רעיה שטראוס",
+      "desc_he": "אשת עסקים, יוזמת חברתית ופילנתרופית",
+      "raw_variants": [
+        "רעיה שטראוס"
+      ]
+    },
+    {
+      "norm_name": "שאול שי",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1955,
+      "qid": "Q18210237",
+      "hewiki_title": null,
+      "desc_he": "",
+      "raw_variants": [
+        "משעול שאול שי"
+      ]
+    },
+    {
+      "norm_name": "שוקי פורר",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1944,
+      "qid": "Q7026107",
+      "hewiki_title": "שוקי פורר",
+      "desc_he": "איש ציבור ישראלי",
+      "raw_variants": [
+        "פורר יהושע"
+      ]
+    },
+    {
+      "norm_name": "שלום בנימין",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1953,
+      "qid": "Q7061701",
+      "hewiki_title": "בנימין איש-שלום",
+      "desc_he": "פרופסור למחשבת ישראל, מייסד ונשיא בית מורשה בירושלים ויו\"ר המכון המשותף ללימודי יהדות למבקשים להתגייר",
+      "raw_variants": [
+        "מבוא שלום בנימין"
+      ]
+    },
+    {
+      "norm_name": "שלום דנינו",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1956,
+      "qid": "Q114071116",
+      "hewiki_title": "שלום דנינו",
+      "desc_he": "פוליטיקאי ישראלי",
+      "raw_variants": [
+        "שלום דנינו"
+      ]
+    },
+    {
+      "norm_name": "שמואל כ״ץ",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1955,
+      "qid": "Q110567718",
+      "hewiki_title": "שמואל כ\"ץ (רב)",
+      "desc_he": "רב וחוקר תולדות הרבנות הראשית",
+      "raw_variants": [
+        "שמואל כ\"ץ"
+      ]
+    },
+    {
+      "norm_name": "שמחי דוד",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1965,
+      "qid": "Q17520857",
+      "hewiki_title": "דדי שמחי",
+      "desc_he": "איש צבא ובטחון ישראלי",
+      "raw_variants": [
+        "שמחי דוד"
+      ]
+    },
+    {
+      "norm_name": "שמעון פרנס",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1954,
+      "qid": "Q6644305",
+      "hewiki_title": "שמעון פרנס",
+      "desc_he": "מנחה ישראלי",
+      "raw_variants": [
+        "שמעון פרנס"
+      ]
+    },
+    {
+      "norm_name": "שמעון רייך",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1948,
+      "qid": "Q93386005",
+      "hewiki_title": null,
+      "desc_he": "מתמטיקאי ישראלי",
+      "raw_variants": [
+        "רייך שמעון"
+      ]
+    },
+    {
+      "norm_name": "שפירא יצחק",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1966,
+      "qid": "Q984468",
+      "hewiki_title": "יצחק שפירא (רב)",
+      "desc_he": "רב ישראלי",
+      "raw_variants": [
+        "ככר שפירא יצחק"
+      ]
+    },
+    {
+      "norm_name": "תוסיה כהן",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1962,
+      "qid": "Q6598535",
+      "hewiki_title": "יפה תוסיה כהן",
+      "desc_he": "שחקנית תיאטרון ישראלית",
+      "raw_variants": [
+        "תוסיה כהן"
+      ]
+    },
+    {
+      "norm_name": "תמר שחר",
+      "category": "persons",
+      "n_places": 1,
+      "birth_year": 1970,
+      "qid": "Q141709619",
+      "hewiki_title": "תמר מזאל שחר",
+      "desc_he": "מנכ\"לית",
+      "raw_variants": [
+        "תמר שחר"
+      ]
+    }
+  ],
+  "anomalies": [
+    {
+      "norm_name": "אנוש",
+      "reason": "birth_out_of_bounds",
+      "birth_year": -3769,
+      "source": "wikidata"
+    },
+    {
+      "norm_name": "חוה",
+      "reason": "birth_out_of_bounds",
+      "birth_year": -3760,
+      "source": "wikidata"
+    },
+    {
+      "norm_name": "קינן",
+      "reason": "birth_out_of_bounds",
+      "birth_year": -3436,
+      "source": "wikidata"
+    }
+  ],
+  "top_unmatched": [
+    {
+      "norm_name": "גורדון",
+      "category": "persons",
+      "n_places": 32,
+      "status": "ambiguous_single_word",
+      "qid": "",
+      "hewiki_title": ""
+    },
+    {
+      "norm_name": "יהודה",
+      "category": "tradition",
+      "n_places": 31,
+      "status": "ambiguous_single_word",
+      "qid": "",
+      "hewiki_title": ""
+    },
+    {
+      "norm_name": "עמוס",
+      "category": "tradition",
+      "n_places": 27,
+      "status": "ambiguous_single_word",
+      "qid": "",
+      "hewiki_title": ""
+    },
+    {
+      "norm_name": "זבולון",
+      "category": "tradition",
+      "n_places": 24,
+      "status": "ambiguous_single_word",
+      "qid": "",
+      "hewiki_title": ""
+    },
+    {
+      "norm_name": "בנימין",
+      "category": "tradition",
+      "n_places": 21,
+      "status": "ambiguous_single_word",
+      "qid": "",
+      "hewiki_title": ""
+    },
+    {
+      "norm_name": "מלאכי",
+      "category": "tradition",
+      "n_places": 20,
+      "status": "matched_no_birth",
+      "qid": "Q5767200",
+      "hewiki_title": "מלאכי"
+    },
+    {
+      "norm_name": "נחמיה",
+      "category": "tradition",
+      "n_places": 20,
+      "status": "ambiguous_single_word",
+      "qid": "",
+      "hewiki_title": ""
+    },
+    {
+      "norm_name": "שמעון",
+      "category": "tradition",
+      "n_places": 20,
+      "status": "ambiguous_single_word",
+      "qid": "",
+      "hewiki_title": ""
+    },
+    {
+      "norm_name": "נפתלי",
+      "category": "tradition",
+      "n_places": 19,
+      "status": "ambiguous_single_word",
+      "qid": "",
+      "hewiki_title": ""
+    },
+    {
+      "norm_name": "עזרא",
+      "category": "tradition",
+      "n_places": 19,
+      "status": "ambiguous_single_word",
+      "qid": "",
+      "hewiki_title": ""
+    },
+    {
+      "norm_name": "אפרים",
+      "category": "tradition",
+      "n_places": 18,
+      "status": "ambiguous_single_word",
+      "qid": "",
+      "hewiki_title": ""
+    },
+    {
+      "norm_name": "בארי",
+      "category": "persons",
+      "n_places": 18,
+      "status": "ambiguous_single_word",
+      "qid": "",
+      "hewiki_title": ""
+    },
+    {
+      "norm_name": "גד",
+      "category": "tradition",
+      "n_places": 18,
+      "status": "ambiguous_single_word",
+      "qid": "",
+      "hewiki_title": ""
+    },
+    {
+      "norm_name": "יואל",
+      "category": "tradition",
+      "n_places": 18,
+      "status": "ambiguous_single_word",
+      "qid": "",
+      "hewiki_title": ""
+    },
+    {
+      "norm_name": "לוי",
+      "category": "tradition",
+      "n_places": 18,
+      "status": "ambiguous_single_word",
+      "qid": "",
+      "hewiki_title": ""
+    },
+    {
+      "norm_name": "מיכה",
+      "category": "tradition",
+      "n_places": 18,
+      "status": "ambiguous_single_word",
+      "qid": "",
+      "hewiki_title": ""
+    },
+    {
+      "norm_name": "ראובן",
+      "category": "tradition",
+      "n_places": 18,
+      "status": "ambiguous_single_word",
+      "qid": "",
+      "hewiki_title": ""
+    },
+    {
+      "norm_name": "הלולב",
+      "category": "tradition",
+      "n_places": 17,
+      "status": "pending",
+      "qid": "",
+      "hewiki_title": ""
+    },
+    {
+      "norm_name": "נחום",
+      "category": "tradition",
+      "n_places": 17,
+      "status": "ambiguous_single_word",
+      "qid": "",
+      "hewiki_title": ""
+    },
+    {
+      "norm_name": "צפניה",
+      "category": "tradition",
+      "n_places": 17,
+      "status": "rejected_non_human",
+      "qid": "Q188563",
+      "hewiki_title": "ספר צפניה"
+    },
+    {
+      "norm_name": "אשר",
+      "category": "tradition",
+      "n_places": 16,
+      "status": "ambiguous_single_word",
+      "qid": "",
+      "hewiki_title": ""
+    },
+    {
+      "norm_name": "דניאל",
+      "category": "tradition",
+      "n_places": 16,
+      "status": "ambiguous_single_word",
+      "qid": "",
+      "hewiki_title": ""
+    },
+    {
+      "norm_name": "הרצוג",
+      "category": "persons",
+      "n_places": 16,
+      "status": "ambiguous_single_word",
+      "qid": "",
+      "hewiki_title": ""
+    },
+    {
+      "norm_name": "זכריה",
+      "category": "tradition",
+      "n_places": 16,
+      "status": "ambiguous_single_word",
+      "qid": "",
+      "hewiki_title": ""
+    },
+    {
+      "norm_name": "יאיר",
+      "category": "persons",
+      "n_places": 16,
+      "status": "ambiguous_single_word",
+      "qid": "",
+      "hewiki_title": ""
+    },
+    {
+      "norm_name": "פרץ",
+      "category": "persons",
+      "n_places": 16,
+      "status": "ambiguous_single_word",
+      "qid": "",
+      "hewiki_title": ""
+    },
+    {
+      "norm_name": "יששכר",
+      "category": "tradition",
+      "n_places": 15,
+      "status": "ambiguous_single_word",
+      "qid": "",
+      "hewiki_title": ""
+    },
+    {
+      "norm_name": "כנפי נשרים",
+      "category": "tradition",
+      "n_places": 15,
+      "status": "rejected_non_human",
+      "qid": "Q113016",
+      "hewiki_title": "מבצע על כנפי נשרים"
+    },
+    {
+      "norm_name": "עובדיה",
+      "category": "tradition",
+      "n_places": 15,
+      "status": "rejected_non_human",
+      "qid": "Q174753",
+      "hewiki_title": "עובדיה"
+    },
+    {
+      "norm_name": "רחל",
+      "category": "tradition",
+      "n_places": 15,
+      "status": "ambiguous_single_word",
+      "qid": "",
+      "hewiki_title": ""
+    }
+  ]
+}

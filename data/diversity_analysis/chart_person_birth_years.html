@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>שנות לידה של אישים ברחובות ישראל</title>
+<style>
+
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: transparent;
+    color: var(--foreground);
+    font-family: var(--font-sans, system-ui, -apple-system, sans-serif);
+    font-size: 13px;
+    line-height: 1.45;
+  }
+  .stack {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    width: 100%;
+  }
+  .box {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius, 10px);
+    padding: 16px;
+    width: 100%;
+  }
+  .box-title {
+    font-size: 15px;
+    font-weight: 700;
+    margin: 0 0 4px 0;
+    color: var(--foreground);
+  }
+  .box-sub {
+    font-size: 12px;
+    color: var(--muted-foreground, var(--muted));
+    margin: 0 0 12px 0;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 11.5px;
+    font-variant-numeric: tabular-nums;
+  }
+  th, td {
+    padding: 6px 5px;
+    border-bottom: 1px solid var(--border);
+    text-align: right;
+    vertical-align: top;
+  }
+  th {
+    color: var(--muted-foreground, var(--muted));
+    font-weight: 600;
+    font-size: 11px;
+    white-space: nowrap;
+  }
+  td.num, th.num {
+    text-align: left;
+    direction: ltr;
+    font-family: var(--font-mono, monospace);
+    font-size: 11px;
+    white-space: nowrap;
+  }
+  tr:last-child td { border-bottom: none; }
+  .legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    font-size: 11.5px;
+    color: var(--muted-foreground, var(--muted));
+    margin-bottom: 8px;
+  }
+  .leg-item { display: inline-flex; align-items: center; gap: 5px; }
+  .swatch { width: 10px; height: 10px; border-radius: 2px; display: inline-block; }
+  .dot-swatch { width: 9px; height: 9px; border-radius: 50%; display: inline-block; }
+  .svg-wrap { width: 100%; overflow: hidden; }
+  .two-col {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+  }
+  @media (max-width: 600px) {
+    .two-col { grid-template-columns: 1fr; }
+    th, td { padding: 5px 4px; font-size: 10.5px; }
+  }
+  .pill-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 8px;
+    font-size: 11px;
+  }
+  .pill {
+    padding: 3px 8px;
+    border-radius: 999px;
+    border: 1px solid var(--border);
+    color: var(--foreground);
+    background: var(--secondary);
+  }
+
+
+  .kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+  }
+  @media (max-width: 620px) {
+    .kpi-grid { grid-template-columns: repeat(2, 1fr); }
+  }
+  .kpi {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius, 10px);
+    padding: 12px 13px;
+  }
+  .kpi-lbl {
+    font-size: 11px;
+    color: var(--muted-foreground, var(--muted));
+    margin-bottom: 4px;
+  }
+  .kpi-val {
+    font-size: 19px;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+    line-height: 1.15;
+    color: var(--foreground);
+  }
+  .kpi-sub {
+    font-size: 10.5px;
+    color: var(--muted-foreground, var(--muted));
+    margin-top: 3px;
+  }
+  .head-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 8px;
+  }
+  .seg-btn {
+    display: inline-flex;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    overflow: hidden;
+    background: var(--secondary);
+  }
+  .seg-btn button {
+    border: 0;
+    background: transparent;
+    color: var(--muted-foreground, var(--muted));
+    font-family: inherit;
+    font-size: 11.5px;
+    font-weight: 600;
+    padding: 5px 10px;
+    cursor: pointer;
+  }
+  .seg-btn button.is-active {
+    background: var(--primary);
+    color: var(--primary-foreground);
+  }
+  .dec-detail {
+    margin-top: 8px;
+    padding: 8px 11px;
+    border-radius: 8px;
+    background: var(--secondary);
+    border: 1px solid var(--border);
+    font-size: 11.5px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 14px;
+    align-items: center;
+  }
+  .era-strip {
+    margin-top: 12px;
+    padding-top: 12px;
+    border-top: 1px solid var(--border);
+  }
+  .era-title {
+    font-size: 11.5px;
+    font-weight: 600;
+    color: var(--muted-foreground, var(--muted));
+    margin-bottom: 8px;
+  }
+  .era-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+  }
+  @media (max-width: 620px) {
+    .era-grid { grid-template-columns: repeat(2, 1fr); }
+  }
+  .era-top {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 11px;
+    margin-bottom: 4px;
+    flex-wrap: wrap;
+  }
+  .era-lbl { font-weight: 600; }
+  .era-val {
+    color: var(--muted-foreground, var(--muted));
+    font-size: 10px;
+    margin-right: auto;
+  }
+  .track, .stk-track, .iqr-track {
+    position: relative;
+    height: 9px;
+    border-radius: 999px;
+    background: var(--secondary);
+    overflow: hidden;
+    display: flex;
+  }
+  .fill { height: 100%; border-radius: 999px; }
+  .g-row, .sec-row { margin-bottom: 11px; }
+  .g-row:last-child, .sec-row:last-child { margin-bottom: 0; }
+  .g-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 12px;
+    margin-bottom: 5px;
+    gap: 8px;
+  }
+  .g-meta {
+    display: flex;
+    justify-content: space-between;
+    font-size: 10.5px;
+    color: var(--muted-foreground, var(--muted));
+    margin-top: 3px;
+  }
+  .iqr-band {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    border-radius: 999px;
+    opacity: 0.78;
+  }
+  .iqr-med {
+    position: absolute;
+    top: -1px;
+    bottom: -1px;
+    width: 2.5px;
+    background: var(--foreground);
+    transform: translateX(50%);
+  }
+  .axis-1800 {
+    display: flex;
+    justify-content: space-between;
+    font-family: var(--font-mono, monospace);
+    font-size: 10px;
+    color: var(--muted-foreground, var(--muted));
+    margin-top: 4px;
+    margin-bottom: 8px;
+  }
+  .mono {
+    font-family: var(--font-mono, monospace);
+    font-size: 11px;
+    direction: ltr;
+    unicode-bidi: isolate;
+  }
+  .tbl-title { font-size: 13px; font-weight: 700; margin-bottom: 2px; }
+  .tbl-sub { font-size: 11px; color: var(--muted-foreground, var(--muted)); margin-bottom: 8px; }
+  .tbl-scroll { overflow-x: auto; }
+  .sec-badge {
+    display: inline-block;
+    padding: 1px 6px;
+    border-radius: 999px;
+    font-size: 10px;
+    background: var(--secondary);
+    border: 1px solid var(--border);
+    white-space: nowrap;
+  }
+  .dec-bar.is-selected .seg-p,
+  .dec-bar.is-selected .seg-t {
+    stroke: var(--foreground);
+    stroke-width: 1.2;
+  }
+  .foot-note {
+    font-size: 11px;
+    color: var(--muted-foreground, var(--muted));
+    margin-top: 10px;
+    padding-top: 8px;
+    border-top: 1px solid var(--border);
+  }
+
+</style>
+</head>
+<body>
+<div class="stack">
+  <div class="kpi-grid">
+    <div class="kpi">
+      <div class="kpi-lbl">רחובות שאומתו (שנת לידה מדויקת)</div>
+      <div class="kpi-val">3,232</div>
+      <div class="kpi-sub">אישים: 63.0% · מסורת: 33.8% (כולל +283 ממז״ל)</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-lbl">חציון שנת לידה (אישים / מסורת)</div>
+      <div class="kpi-val">1902 / 1839</div>
+      <div class="kpi-sub">סה״כ 9,730 מופעים (70.3% מאורך הכבישים)</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-lbl">הסכמה ויקיפדיה ↔ ויקידאטא</div>
+      <div class="kpi-val">95.1%</div>
+      <div class="kpi-sub">98.5% בפער ≤3 שנים (n=2,737)</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-lbl">פער מגזרי (חציון שנת לידה)</div>
+      <div class="kpi-val">980 ↔ 1888</div>
+      <div class="kpi-sub">יישובים ערביים (70% לפני 1500) מול יהודיים</div>
+    </div>
+  </div>
+
+  <div class="box">
+    <div class="head-row">
+      <div>
+        <div class="box-title">התפלגות שנות לידה של אישים ברחובות ישראל (1800–1999)</div>
+        <div class="box-sub">לחצו או רחפו מעל עשור כדי לראות את האישים הנפוצים ביותר שנולדו בו · נתונים מוויקידאטא, מוויקיפדיה העברית וממז״ל הספרייה הלאומית</div>
+      </div>
+      <div class="seg-btn" role="tablist" aria-label="מצב ספירה">
+        <button id="btn-uniq" class="is-active" type="button" data-mode="unique">שמות ייחודיים</button>
+        <button id="btn-occ" type="button" data-mode="occ">מופעים בארץ</button>
+      </div>
+    </div>
+    <div class="legend">
+      <span class="leg-item"><span class="swatch" style="background:var(--chart-1)"></span>אישים כלליים (2,574 שמות · 7,286 מופעים)</span>
+      <span class="leg-item"><span class="swatch" style="background:var(--chart-4)"></span>רבנים ומסורת (658 שמות · 2,444 מופעים)</span>
+    </div>
+    <div class="svg-wrap"><svg id="dec-svg" viewBox="0 0 684 246" width="100%" height="246" style="display:block;max-width:100%" direction="ltr" aria-label="היסטוגרמת שנות לידה לפי עשור"><line x1="40.0" y1="204.0" x2="670.0" y2="204.0" stroke="var(--border)" stroke-width="1" stroke-dasharray="" /><text class="y-tick" data-idx="0" x="34.0" y="207.5" text-anchor="end" font-size="10" fill="var(--muted-foreground)" font-family="var(--font-mono, monospace)">0</text><line x1="40.0" y1="157.5" x2="670.0" y2="157.5" stroke="var(--border)" stroke-width="1" stroke-dasharray="3,3" /><text class="y-tick" data-idx="1" x="34.0" y="161.0" text-anchor="end" font-size="10" fill="var(--muted-foreground)" font-family="var(--font-mono, monospace)">100</text><line x1="40.0" y1="111.0" x2="670.0" y2="111.0" stroke="var(--border)" stroke-width="1" stroke-dasharray="3,3" /><text class="y-tick" data-idx="2" x="34.0" y="114.5" text-anchor="end" font-size="10" fill="var(--muted-foreground)" font-family="var(--font-mono, monospace)">200</text><line x1="40.0" y1="64.5" x2="670.0" y2="64.5" stroke="var(--border)" stroke-width="1" stroke-dasharray="3,3" /><text class="y-tick" data-idx="3" x="34.0" y="68.0" text-anchor="end" font-size="10" fill="var(--muted-foreground)" font-family="var(--font-mono, monospace)">300</text><line x1="40.0" y1="18.0" x2="670.0" y2="18.0" stroke="var(--border)" stroke-width="1" stroke-dasharray="3,3" /><text class="y-tick" data-idx="4" x="34.0" y="21.5" text-anchor="end" font-size="10" fill="var(--muted-foreground)" font-family="var(--font-mono, monospace)">400</text><g class="dec-bar" data-idx="0" role="button" tabindex="0" style="cursor:pointer"><rect class="hit" x="40.0" y="18.0" width="31.5" height="186.0" fill="transparent" /><rect class="seg-p" x="44.4" y="197.5" width="22.7" height="6.5" rx="2" fill="var(--chart-1)" /><rect class="seg-t" x="44.4" y="193.3" width="22.7" height="4.2" rx="2" fill="var(--chart-4)" /></g><text x="55.8" y="220.0" text-anchor="middle" font-size="9.5" fill="var(--muted-foreground)" font-family="var(--font-mono, monospace)">1800</text><g class="dec-bar" data-idx="1" role="button" tabindex="0" style="cursor:pointer"><rect class="hit" x="71.5" y="18.0" width="31.5" height="186.0" fill="transparent" /><rect class="seg-p" x="75.9" y="196.1" width="22.7" height="7.9" rx="2" fill="var(--chart-1)" /><rect class="seg-t" x="75.9" y="191.0" width="22.7" height="5.1" rx="2" fill="var(--chart-4)" /></g><g class="dec-bar" data-idx="2" role="button" tabindex="0" style="cursor:pointer"><rect class="hit" x="103.0" y="18.0" width="31.5" height="186.0" fill="transparent" /><rect class="seg-p" x="107.4" y="195.6" width="22.7" height="8.4" rx="2" fill="var(--chart-1)" /><rect class="seg-t" x="107.4" y="192.4" width="22.7" height="3.3" rx="2" fill="var(--chart-4)" /></g><text x="118.8" y="220.0" text-anchor="middle" font-size="9.5" fill="var(--muted-foreground)" font-family="var(--font-mono, monospace)">1820</text><g class="dec-bar" data-idx="3" role="button" tabindex="0" style="cursor:pointer"><rect class="hit" x="134.5" y="18.0" width="31.5" height="186.0" fill="transparent" /><rect class="seg-p" x="138.9" y="191.0" width="22.7" height="13.0" rx="2" fill="var(--chart-1)" /><rect class="seg-t" x="138.9" y="184.5" width="22.7" height="6.5" rx="2" fill="var(--chart-4)" /></g><g class="dec-bar" data-idx="4" role="button" tabindex="0" style="cursor:pointer"><rect class="hit" x="166.0" y="18.0" width="31.5" height="186.0" fill="transparent" /><rect class="seg-p" x="170.4" y="182.1" width="22.7" height="21.9" rx="2" fill="var(--chart-1)" /><rect class="seg-t" x="170.4" y="177.0" width="22.7" height="5.1" rx="2" fill="var(--chart-4)" /></g><text x="181.8" y="220.0" text-anchor="middle" font-size="9.5" fill="var(--muted-foreground)" font-family="var(--font-mono, monospace)">1840</text><g class="dec-bar" data-idx="5" role="button" tabindex="0" style="cursor:pointer"><rect class="hit" x="197.5" y="18.0" width="31.5" height="186.0" fill="transparent" /><rect class="seg-p" x="201.9" y="171.4" width="22.7" height="32.5" rx="2" fill="var(--chart-1)" /><rect class="seg-t" x="201.9" y="165.9" width="22.7" height="5.6" rx="2" fill="var(--chart-4)" /></g><g class="dec-bar" data-idx="6" role="button" tabindex="0" style="cursor:pointer"><rect class="hit" x="229.0" y="18.0" width="31.5" height="186.0" fill="transparent" /><rect class="seg-p" x="233.4" y="161.7" width="22.7" height="42.3" rx="2" fill="var(--chart-1)" /><rect class="seg-t" x="233.4" y="156.6" width="22.7" height="5.1" rx="2" fill="var(--chart-4)" /></g><text x="244.8" y="220.0" text-anchor="middle" font-size="9.5" fill="var(--muted-foreground)" font-family="var(--font-mono, monospace)">1860</text><g class="dec-bar" data-idx="7" role="button" tabindex="0" style="cursor:pointer"><rect class="hit" x="260.5" y="18.0" width="31.5" height="186.0" fill="transparent" /><rect class="seg-p" x="264.9" y="138.9" width="22.7" height="65.1" rx="2" fill="var(--chart-1)" /><rect class="seg-t" x="264.9" y="129.1" width="22.7" height="9.8" rx="2" fill="var(--chart-4)" /></g><g class="dec-bar" data-idx="8" role="button" tabindex="0" style="cursor:pointer"><rect class="hit" x="292.0" y="18.0" width="31.5" height="186.0" fill="transparent" /><rect class="seg-p" x="296.4" y="94.3" width="22.7" height="109.7" rx="2" fill="var(--chart-1)" /><rect class="seg-t" x="296.4" y="72.9" width="22.7" height="21.4" rx="2" fill="var(--chart-4)" /></g><text x="307.8" y="220.0" text-anchor="middle" font-size="9.5" fill="var(--muted-foreground)" font-family="var(--font-mono, monospace)">1880</text><g class="dec-bar" data-idx="9" role="button" tabindex="0" style="cursor:pointer"><rect class="hit" x="323.5" y="18.0" width="31.5" height="186.0" fill="transparent" /><rect class="seg-p" x="327.9" y="74.7" width="22.7" height="129.3" rx="2" fill="var(--chart-1)" /><rect class="seg-t" x="327.9" y="56.1" width="22.7" height="18.6" rx="2" fill="var(--chart-4)" /></g><g class="dec-bar" data-idx="10" role="button" tabindex="0" style="cursor:pointer"><rect class="hit" x="355.0" y="18.0" width="31.5" height="186.0" fill="transparent" /><rect class="seg-p" x="359.4" y="48.7" width="22.7" height="155.3" rx="2" fill="var(--chart-1)" /><rect class="seg-t" x="359.4" y="35.7" width="22.7" height="13.0" rx="2" fill="var(--chart-4)" /></g><text x="370.8" y="220.0" text-anchor="middle" font-size="9.5" fill="var(--muted-foreground)" font-family="var(--font-mono, monospace)">1900</text><g class="dec-bar" data-idx="11" role="button" tabindex="0" style="cursor:pointer"><rect class="hit" x="386.5" y="18.0" width="31.5" height="186.0" fill="transparent" /><rect class="seg-p" x="390.9" y="41.2" width="22.7" height="162.8" rx="2" fill="var(--chart-1)" /><rect class="seg-t" x="390.9" y="11.5" width="22.7" height="29.8" rx="2" fill="var(--chart-4)" /></g><g class="dec-bar" data-idx="12" role="button" tabindex="0" style="cursor:pointer"><rect class="hit" x="418.0" y="18.0" width="31.5" height="186.0" fill="transparent" /><rect class="seg-p" x="422.4" y="48.2" width="22.7" height="155.8" rx="2" fill="var(--chart-1)" /><rect class="seg-t" x="422.4" y="27.8" width="22.7" height="20.5" rx="2" fill="var(--chart-4)" /></g><text x="433.8" y="220.0" text-anchor="middle" font-size="9.5" fill="var(--muted-foreground)" font-family="var(--font-mono, monospace)">1920</text><g class="dec-bar" data-idx="13" role="button" tabindex="0" style="cursor:pointer"><rect class="hit" x="449.5" y="18.0" width="31.5" height="186.0" fill="transparent" /><rect class="seg-p" x="453.9" y="107.3" width="22.7" height="96.7" rx="2" fill="var(--chart-1)" /><rect class="seg-t" x="453.9" y="95.7" width="22.7" height="11.6" rx="2" fill="var(--chart-4)" /></g><g class="dec-bar" data-idx="14" role="button" tabindex="0" style="cursor:pointer"><rect class="hit" x="481.0" y="18.0" width="31.5" height="186.0" fill="transparent" /><rect class="seg-p" x="485.4" y="164.5" width="22.7" height="39.5" rx="2" fill="var(--chart-1)" /><rect class="seg-t" x="485.4" y="157.5" width="22.7" height="7.0" rx="2" fill="var(--chart-4)" /></g><text x="496.8" y="220.0" text-anchor="middle" font-size="9.5" fill="var(--muted-foreground)" font-family="var(--font-mono, monospace)">1940</text><g class="dec-bar" data-idx="15" role="button" tabindex="0" style="cursor:pointer"><rect class="hit" x="512.5" y="18.0" width="31.5" height="186.0" fill="transparent" /><rect class="seg-p" x="516.9" y="190.5" width="22.7" height="13.5" rx="2" fill="var(--chart-1)" /><rect class="seg-t" x="516.9" y="186.8" width="22.7" height="3.7" rx="2" fill="var(--chart-4)" /></g><g class="dec-bar" data-idx="16" role="button" tabindex="0" style="cursor:pointer"><rect class="hit" x="544.0" y="18.0" width="31.5" height="186.0" fill="transparent" /><rect class="seg-p" x="548.4" y="199.3" width="22.7" height="4.7" rx="2" fill="var(--chart-1)" /><rect class="seg-t" x="548.4" y="198.4" width="22.7" height="0.9" rx="2" fill="var(--chart-4)" /></g><text x="559.8" y="220.0" text-anchor="middle" font-size="9.5" fill="var(--muted-foreground)" font-family="var(--font-mono, monospace)">1960</text><g class="dec-bar" data-idx="17" role="button" tabindex="0" style="cursor:pointer"><rect class="hit" x="575.5" y="18.0" width="31.5" height="186.0" fill="transparent" /><rect class="seg-p" x="579.9" y="199.8" width="22.7" height="4.2" rx="2" fill="var(--chart-1)" /><rect class="seg-t" x="579.9" y="199.3" width="22.7" height="0.5" rx="2" fill="var(--chart-4)" /></g><g class="dec-bar" data-idx="18" role="button" tabindex="0" style="cursor:pointer"><rect class="hit" x="607.0" y="18.0" width="31.5" height="186.0" fill="transparent" /><rect class="seg-p" x="611.4" y="203.1" width="22.7" height="0.9" rx="2" fill="var(--chart-1)" /><rect class="seg-t" x="611.4" y="203.1" width="22.7" height="0.0" rx="2" fill="var(--chart-4)" /></g><text x="622.8" y="220.0" text-anchor="middle" font-size="9.5" fill="var(--muted-foreground)" font-family="var(--font-mono, monospace)">1980</text><g class="dec-bar" data-idx="19" role="button" tabindex="0" style="cursor:pointer"><rect class="hit" x="638.5" y="18.0" width="31.5" height="186.0" fill="transparent" /><rect class="seg-p" x="642.9" y="201.7" width="22.7" height="2.3" rx="2" fill="var(--chart-1)" /><rect class="seg-t" x="642.9" y="201.7" width="22.7" height="0.0" rx="2" fill="var(--chart-4)" /></g><text x="654.2" y="220.0" text-anchor="middle" font-size="9.5" fill="var(--muted-foreground)" font-family="var(--font-mono, monospace)">1990</text><text x="355.0" y="240.0" text-anchor="middle" font-size="10.5" fill="var(--muted-foreground)">⁧עשור לידה (1800–1999)⁩</text></svg></div>
+    <div id="dec-detail" class="dec-detail">
+      <strong>עשור 1910–1919:</strong>
+      <span>414 שמות (350 אישים, 64 מסורת)</span>
+      <span style="color:var(--muted-foreground)">·</span>
+      <span>דוגמאות: מנחם בגין (1913, 54 יישובים) · יגאל אלון (1918, 35 יישובים) · לאה גולדברג (1911, 31 יישובים)</span>
+    </div>
+    <div class="era-strip">
+      <div class="era-title">לפני 1800 (סה״כ 635 דמויות מדויקות/משוערות · 2,844 מופעים)</div>
+      <div class="era-grid"><div class="era-item" data-era="biblical_ancient"><div class="era-top"><span class="dot-swatch" style="background:var(--chart-5)"></span><span class="era-lbl">מקראי / לפנה״ס</span><span class="era-val">124 שמות (786 מופעים)</span></div><div class="track"><div class="fill" style="width:19.5%;background:var(--chart-5)"></div></div></div><div class="era-item" data-era="0_999"><div class="era-top"><span class="dot-swatch" style="background:var(--chart-3)"></span><span class="era-lbl">0–999</span><span class="era-val">209 שמות (892 מופעים)</span></div><div class="track"><div class="fill" style="width:32.9%;background:var(--chart-3)"></div></div></div><div class="era-item" data-era="1000_1499"><div class="era-top"><span class="dot-swatch" style="background:var(--chart-2)"></span><span class="era-lbl">1000–1499</span><span class="era-val">133 שמות (619 מופעים)</span></div><div class="track"><div class="fill" style="width:20.9%;background:var(--chart-2)"></div></div></div><div class="era-item" data-era="1500_1799"><div class="era-top"><span class="dot-swatch" style="background:var(--chart-4)"></span><span class="era-lbl">1500–1799</span><span class="era-val">169 שמות (547 מופעים)</span></div><div class="track"><div class="fill" style="width:26.6%;background:var(--chart-4)"></div></div></div></div>
+    </div>
+  </div>
+
+  <div class="two-col">
+    
+      <div class="box">
+        <div class="box-title">נשים מול גברים</div>
+        <div class="box-sub">חציון וטווח בין־רבעוני (IQR) של שנת לידה; הנשים נולדו בממוצע חציוני 14.5 שנים מאוחר יותר</div>
+        <div class="g-row">
+          <div class="g-head">
+            <span><span class="dot-swatch" style="background:var(--chart-6)"></span> <strong>נשים</strong></span>
+            <span class="mono">328 (11.1%) · 1,019 מופעים</span>
+          </div>
+          <div class="iqr-track">
+            <div class="iqr-band" style="right:15.3%;width:24.7%;background:var(--chart-6)"></div>
+            <div class="iqr-med" style="right:26.7%" title="חציון 1910"></div>
+          </div>
+          <div class="g-meta">
+            <span>חציון: <strong>1910</strong> (1890–1927)</span>
+            <span>נולדו 1900+: <strong>65.2%</strong></span>
+          </div>
+        </div>
+        <div class="g-row">
+          <div class="g-head">
+            <span><span class="dot-swatch" style="background:var(--chart-1)"></span> <strong>גברים</strong></span>
+            <span class="mono">2,627 (88.9%) · 8,369 מופעים</span>
+          </div>
+          <div class="iqr-track">
+            <div class="iqr-band" style="right:22.7%;width:44.0%;background:var(--chart-1)"></div>
+            <div class="iqr-med" style="right:36.7%" title="חציון 1895"></div>
+          </div>
+          <div class="g-meta">
+            <span>חציון: <strong>1895</strong> (1850–1916)</span>
+            <span>נולדו 1900+: <strong>45.3%</strong></span>
+          </div>
+        </div>
+        <div class="axis-1800"><span>1950</span><span>1900</span><span>1850</span><span>1800</span></div>
+        <div class="pill-row">
+          <span class="pill">נשים שנולדו לפני 1800: 7.6%</span>
+          <span class="pill">גברים לפני 1800: 18.7%</span>
+        </div>
+      </div>
+    
+    
+      <div class="box">
+        <div class="box-title">התפלגות תקופות לפי מגזר יישוב</div>
+        <div class="box-sub">המופעים המותאמים ביישובים המדורגים (9,546 מופעים)</div>
+        <div class="legend" style="margin-bottom:10px">
+          <span class="leg-item"><span class="swatch" style="background:var(--chart-5)"></span>לפני 1500</span>
+          <span class="leg-item"><span class="swatch" style="background:var(--chart-4)"></span>1500–1799</span>
+          <span class="leg-item"><span class="swatch" style="background:var(--chart-2)"></span>1800–1899</span>
+          <span class="leg-item"><span class="swatch" style="background:var(--chart-1)"></span>1900+</span>
+        </div>
+        <div class="sec-row"><div class="g-head"><strong>יהודי</strong><span class="mono">חציון 1888 · 6,230 מופעים</span></div><div class="stk-track"><div style="width:15.1%;background:var(--chart-5)" title="לפני 1500: 15.1%"></div><div style="width:5.9%;background:var(--chart-4)" title="1500–1799: 5.9%"></div><div style="width:39.6%;background:var(--chart-2)" title="1800–1899: 39.6%"></div><div style="width:39.4%;background:var(--chart-1)" title="1900+: 39.4%"></div></div><div class="g-meta"><span>לפני 1500: <strong>15.1%</strong></span><span>1800+: <strong>79.0%</strong></span></div></div><div class="sec-row"><div class="g-head"><strong>מעורב</strong><span class="mono">חציון 1888 · 2,411 מופעים</span></div><div class="stk-track"><div style="width:13.9%;background:var(--chart-5)" title="לפני 1500: 13.9%"></div><div style="width:6.3%;background:var(--chart-4)" title="1500–1799: 6.3%"></div><div style="width:42.0%;background:var(--chart-2)" title="1800–1899: 42.0%"></div><div style="width:37.8%;background:var(--chart-1)" title="1900+: 37.8%"></div></div><div class="g-meta"><span>לפני 1500: <strong>13.9%</strong></span><span>1800+: <strong>79.8%</strong></span></div></div><div class="sec-row"><div class="g-head"><strong>ערבי</strong><span class="mono">חציון 980 · 905 מופעים</span></div><div class="stk-track"><div style="width:69.8%;background:var(--chart-5)" title="לפני 1500: 69.8%"></div><div style="width:1.2%;background:var(--chart-4)" title="1500–1799: 1.2%"></div><div style="width:16.0%;background:var(--chart-2)" title="1800–1899: 16.0%"></div><div style="width:12.9%;background:var(--chart-1)" title="1900+: 12.9%"></div></div><div class="g-meta"><span>לפני 1500: <strong>69.8%</strong></span><span>1800+: <strong>28.9%</strong></span></div></div>
+      </div>
+    
+  </div>
+
+  <div class="box">
+    <div class="box-title">היישובים עם חציון שנות הלידה הקדום והמאוחר ביותר</div>
+    <div class="box-sub">מתוך היישובים המדורגים עם לפחות 20 רחובות על שם אישים שאומתה להם שנת לידה מדויקת</div>
+    <div class="two-col">
+      <div class="tbl-col"><div class="tbl-title">10 הקדומים ביותר</div><div class="tbl-sub">ממוצע חציוני של שנת הלידה המוקדמת ביותר</div><div class="tbl-scroll"><table><thead><tr><th class="num">#</th><th>יישוב</th><th>מגזר</th><th class="num">נמצאו</th><th class="num">חציון</th><th class="num">לפני 1800</th></tr></thead><tbody><tr><td class="num">1</td><td>קלנסווה</td><td><span class="sec-badge">ערבי</span></td><td class="num">25</td><td class="num"><strong>780</strong></td><td class="num">84%</td></tr><tr><td class="num">2</td><td>שגב-שלום</td><td><span class="sec-badge">ערבי</span></td><td class="num">20</td><td class="num"><strong>915.5</strong></td><td class="num">75%</td></tr><tr><td class="num">3</td><td>ג&#x27;ת</td><td><span class="sec-badge">ערבי</span></td><td class="num">26</td><td class="num"><strong>919.5</strong></td><td class="num">96%</td></tr><tr><td class="num">4</td><td>רהט</td><td><span class="sec-badge">ערבי</span></td><td class="num">28</td><td class="num"><strong>919.5</strong></td><td class="num">71%</td></tr><tr><td class="num">5</td><td>כפר קרע</td><td><span class="sec-badge">ערבי</span></td><td class="num">31</td><td class="num"><strong>920</strong></td><td class="num">74%</td></tr><tr><td class="num">6</td><td>ערערה</td><td><span class="sec-badge">ערבי</span></td><td class="num">25</td><td class="num"><strong>920</strong></td><td class="num">72%</td></tr><tr><td class="num">7</td><td>עין מאהל</td><td><span class="sec-badge">ערבי</span></td><td class="num">29</td><td class="num"><strong>920</strong></td><td class="num">76%</td></tr><tr><td class="num">8</td><td>טירה</td><td><span class="sec-badge">ערבי</span></td><td class="num">48</td><td class="num"><strong>969</strong></td><td class="num">81%</td></tr><tr><td class="num">9</td><td>טמרה</td><td><span class="sec-badge">ערבי</span></td><td class="num">36</td><td class="num"><strong>969</strong></td><td class="num">75%</td></tr><tr><td class="num">10</td><td>ריינה</td><td><span class="sec-badge">ערבי</span></td><td class="num">34</td><td class="num"><strong>969</strong></td><td class="num">68%</td></tr></tbody></table></div></div>
+      <div class="tbl-col"><div class="tbl-title">10 המאוחרים ביותר</div><div class="tbl-sub">ממוצע חציוני של שנת הלידה העדכנית ביותר</div><div class="tbl-scroll"><table><thead><tr><th class="num">#</th><th>יישוב</th><th>מגזר</th><th class="num">נמצאו</th><th class="num">חציון</th><th class="num">לפני 1800</th></tr></thead><tbody><tr><td class="num">1</td><td>מגדל העמק</td><td><span class="sec-badge">יהודי</span></td><td class="num">30</td><td class="num"><strong>1920</strong></td><td class="num">3%</td></tr><tr><td class="num">2</td><td>מודיעין-מכבים-רעות</td><td><span class="sec-badge">יהודי</span></td><td class="num">58</td><td class="num"><strong>1915</strong></td><td class="num">28%</td></tr><tr><td class="num">3</td><td>קרית ביאליק</td><td><span class="sec-badge">יהודי</span></td><td class="num">43</td><td class="num"><strong>1914</strong></td><td class="num">2%</td></tr><tr><td class="num">4</td><td>בית שאן</td><td><span class="sec-badge">יהודי</span></td><td class="num">84</td><td class="num"><strong>1912</strong></td><td class="num">10%</td></tr><tr><td class="num">5</td><td>דימונה</td><td><span class="sec-badge">יהודי</span></td><td class="num">76</td><td class="num"><strong>1911</strong></td><td class="num">25%</td></tr><tr><td class="num">6</td><td>מעלות-תרשיחא</td><td><span class="sec-badge">מעורב</span></td><td class="num">43</td><td class="num"><strong>1911</strong></td><td class="num">16%</td></tr><tr><td class="num">7</td><td>באר יעקב</td><td><span class="sec-badge">יהודי</span></td><td class="num">22</td><td class="num"><strong>1910.5</strong></td><td class="num">4%</td></tr><tr><td class="num">8</td><td>אור יהודה</td><td><span class="sec-badge">יהודי</span></td><td class="num">64</td><td class="num"><strong>1910.5</strong></td><td class="num">12%</td></tr><tr><td class="num">9</td><td>קרית מלאכי</td><td><span class="sec-badge">יהודי</span></td><td class="num">51</td><td class="num"><strong>1910</strong></td><td class="num">12%</td></tr><tr><td class="num">10</td><td>קרית מוצקין</td><td><span class="sec-badge">יהודי</span></td><td class="num">58</td><td class="num"><strong>1908</strong></td><td class="num">10%</td></tr></tbody></table></div></div>
+    </div>
+    <div class="foot-note">
+      <div style="margin-bottom:6px"><strong>הצעירים ביותר שמאומתים ברחובות ישראל:</strong></div>
+      <div class="pill-row"><span class="pill">נועה מרציאנו <span class="mono">(2004–2023)</span></span><span class="pill">שירה שוחט <span class="mono">(2004–2023)</span></span><span class="pill">לביא ליפשיץ <span class="mono">(2003–2023)</span></span><span class="pill">עמית מוסט <span class="mono">(2003–2023)</span></span><span class="pill">גל מישאלוף <span class="mono">(2002–2023)</span></span><span class="pill">יונתן סביצקי <span class="mono">(2002–2023)</span></span><span class="pill">שגב שוורץ <span class="mono">(2002–2023)</span></span><span class="pill">אוריאל פרץ <span class="mono">(2001–2024)</span></span></div>
+    </div>
+  </div>
+</div>
+
+<script>
+(function() {
+  const DATA = {"decades": [{"decade": 1800, "label": "1800–1809", "unique_total": 23, "unique_persons": 14, "unique_tradition": 9, "occ_total": 61, "occ_persons": 40, "occ_tradition": 21, "examples": [{"name": "אברהם מאפו", "year": 1808, "n_places": 14, "category": "persons"}, {"name": "יעקב אביחצירא", "year": 1806, "n_places": 10, "category": "tradition"}, {"name": "שד״ל", "year": 1800, "n_places": 7, "category": "persons"}]}, {"decade": 1810, "label": "1810–1819", "unique_total": 28, "unique_persons": 17, "unique_tradition": 11, "occ_total": 73, "occ_persons": 48, "occ_tradition": 25, "examples": [{"name": "משה הס", "year": 1812, "n_places": 12, "category": "persons"}, {"name": "גרץ", "year": 1817, "n_places": 9, "category": "persons"}, {"name": "הס", "year": 1812, "n_places": 9, "category": "persons"}]}, {"decade": 1820, "label": "1820–1829", "unique_total": 25, "unique_persons": 18, "unique_tradition": 7, "occ_total": 70, "occ_persons": 43, "occ_tradition": 27, "examples": [{"name": "שמואל מוהליבר", "year": 1824, "n_places": 20, "category": "tradition"}, {"name": "יהודה לייב פינסקר", "year": 1821, "n_places": 19, "category": "persons"}, {"name": "קרל נטר", "year": 1826, "n_places": 5, "category": "persons"}]}, {"decade": 1830, "label": "1830–1839", "unique_total": 42, "unique_persons": 28, "unique_tradition": 14, "occ_total": 122, "occ_persons": 64, "occ_tradition": 58, "examples": [{"name": "ישראל מאיר הכהן", "year": 1838, "n_places": 21, "category": "tradition"}, {"name": "מנדלי מוכר ספרים", "year": 1835, "n_places": 14, "category": "persons"}, {"name": "יהודה לייב גורדון", "year": 1830, "n_places": 12, "category": "persons"}]}, {"decade": 1840, "label": "1840–1849", "unique_total": 58, "unique_persons": 47, "unique_tradition": 11, "occ_total": 200, "occ_persons": 178, "occ_tradition": 22, "examples": [{"name": "מקס נורדאו", "year": 1849, "n_places": 30, "category": "persons"}, {"name": "הברון רוטשילד", "year": 1845, "n_places": 23, "category": "persons"}, {"name": "ארתור ג׳יימס בלפור", "year": 1848, "n_places": 20, "category": "persons"}]}, {"decade": 1850, "label": "1850–1859", "unique_total": 82, "unique_persons": 70, "unique_tradition": 12, "occ_total": 285, "occ_persons": 271, "occ_tradition": 14, "examples": [{"name": "אחד העם", "year": 1856, "n_places": 36, "category": "persons"}, {"name": "סוקולוב", "year": 1859, "n_places": 27, "category": "persons"}, {"name": "שלום עליכם", "year": 1859, "n_places": 26, "category": "persons"}]}, {"decade": 1860, "label": "1860–1869", "unique_total": 102, "unique_persons": 91, "unique_tradition": 11, "occ_total": 383, "occ_persons": 321, "occ_tradition": 62, "examples": [{"name": "בנימין זאב הרצל", "year": 1860, "n_places": 58, "category": "persons"}, {"name": "אברהם יצחק הכהן קוק", "year": 1865, "n_places": 45, "category": "tradition"}, {"name": "מנחם אוסישקין", "year": 1863, "n_places": 22, "category": "persons"}]}, {"decade": 1870, "label": "1870–1879", "unique_total": 161, "unique_persons": 140, "unique_tradition": 21, "occ_total": 528, "occ_persons": 461, "occ_tradition": 67, "examples": [{"name": "חיים ויצמן", "year": 1874, "n_places": 49, "category": "persons"}, {"name": "חיים נחמן ביאליק", "year": 1873, "n_places": 44, "category": "persons"}, {"name": "שאול טשרניחובסקי", "year": 1875, "n_places": 25, "category": "persons"}]}, {"decade": 1880, "label": "1880–1889", "unique_total": 282, "unique_persons": 236, "unique_tradition": 46, "occ_total": 1044, "occ_persons": 890, "occ_tradition": 154, "examples": [{"name": "דוד בן גוריון", "year": 1886, "n_places": 62, "category": "persons"}, {"name": "זאב ז׳בוטינסקי", "year": 1880, "n_places": 58, "category": "persons"}, {"name": "יוסף טרומפלדור", "year": 1880, "n_places": 39, "category": "persons"}]}, {"decade": 1890, "label": "1890–1899", "unique_total": 318, "unique_persons": 278, "unique_tradition": 40, "occ_total": 924, "occ_persons": 822, "occ_tradition": 102, "examples": [{"name": "יצחק שדה", "year": 1890, "n_places": 41, "category": "persons"}, {"name": "משה שרת", "year": 1894, "n_places": 32, "category": "persons"}, {"name": "ארלוזורוב", "year": 1899, "n_places": 31, "category": "persons"}]}, {"decade": 1900, "label": "1900–1909", "unique_total": 362, "unique_persons": 334, "unique_tradition": 28, "occ_total": 638, "occ_persons": 586, "occ_tradition": 52, "examples": [{"name": "משה סנה", "year": 1909, "n_places": 18, "category": "persons"}, {"name": "וינגייט", "year": 1903, "n_places": 13, "category": "persons"}, {"name": "אברהם שלונסקי", "year": 1900, "n_places": 10, "category": "persons"}]}, {"decade": 1910, "label": "1910–1919", "unique_total": 414, "unique_persons": 350, "unique_tradition": 64, "occ_total": 1028, "occ_persons": 931, "occ_tradition": 97, "examples": [{"name": "מנחם בגין", "year": 1913, "n_places": 54, "category": "persons"}, {"name": "יגאל אלון", "year": 1918, "n_places": 35, "category": "persons"}, {"name": "לאה גולדברג", "year": 1911, "n_places": 31, "category": "persons"}]}, {"decade": 1920, "label": "1920–1929", "unique_total": 379, "unique_persons": 335, "unique_tradition": 44, "occ_total": 1041, "occ_persons": 956, "occ_tradition": 85, "examples": [{"name": "יצחק רבין", "year": 1922, "n_places": 43, "category": "persons"}, {"name": "אלי כהן", "year": 1924, "n_places": 42, "category": "persons"}, {"name": "חנה סנש", "year": 1921, "n_places": 39, "category": "persons"}]}, {"decade": 1930, "label": "1930–1939", "unique_total": 233, "unique_persons": 208, "unique_tradition": 25, "occ_total": 448, "occ_persons": 419, "occ_tradition": 29, "examples": [{"name": "נעמי שמר", "year": 1930, "n_places": 36, "category": "persons"}, {"name": "מרדכי גור", "year": 1930, "n_places": 27, "category": "persons"}, {"name": "דבורה עומר", "year": 1932, "n_places": 13, "category": "persons"}]}, {"decade": 1940, "label": "1940–1949", "unique_total": 100, "unique_persons": 85, "unique_tradition": 15, "occ_total": 214, "occ_persons": 194, "occ_tradition": 20, "examples": [{"name": "אהוד מנור", "year": 1941, "n_places": 22, "category": "persons"}, {"name": "יונתן נתניהו", "year": 1946, "n_places": 14, "category": "persons"}, {"name": "אמנון ליפקין שחק", "year": 1944, "n_places": 9, "category": "persons"}]}, {"decade": 1950, "label": "1950–1959", "unique_total": 37, "unique_persons": 29, "unique_tradition": 8, "occ_total": 97, "occ_persons": 82, "occ_tradition": 15, "examples": [{"name": "עוזי חיטמן", "year": 1952, "n_places": 23, "category": "persons"}, {"name": "עפרה חזה", "year": 1957, "n_places": 22, "category": "persons"}, {"name": "יגאל בשן", "year": 1950, "n_places": 5, "category": "persons"}]}, {"decade": 1960, "label": "1960–1969", "unique_total": 12, "unique_persons": 10, "unique_tradition": 2, "occ_total": 18, "occ_persons": 15, "occ_tradition": 3, "examples": [{"name": "רונית אלקבץ", "year": 1964, "n_places": 5, "category": "persons"}, {"name": "אורי אורבך", "year": 1960, "n_places": 2, "category": "persons"}, {"name": "ישעיהו הבר", "year": 1965, "n_places": 2, "category": "tradition"}]}, {"decade": 1970, "label": "1970–1979", "unique_total": 10, "unique_persons": 9, "unique_tradition": 1, "occ_total": 19, "occ_persons": 18, "occ_tradition": 1, "examples": [{"name": "רועי קליין", "year": 1975, "n_places": 5, "category": "persons"}, {"name": "עמנואל מורנו", "year": 1971, "n_places": 4, "category": "persons"}, {"name": "אלירז פרץ", "year": 1978, "n_places": 2, "category": "persons"}]}, {"decade": 1980, "label": "1980–1989", "unique_total": 2, "unique_persons": 2, "unique_tradition": 0, "occ_total": 2, "occ_persons": 2, "occ_tradition": 0, "examples": [{"name": "יוסי קירמה", "year": 1987, "n_places": 1, "category": "persons"}, {"name": "סהר ציון מחלוף", "year": 1986, "n_places": 1, "category": "persons"}]}, {"decade": 1990, "label": "1990–1999", "unique_total": 5, "unique_persons": 5, "unique_tradition": 0, "occ_total": 6, "occ_persons": 6, "occ_tradition": 0, "examples": [{"name": "הדס מלכא", "year": 1994, "n_places": 2, "category": "persons"}, {"name": "אדיר עבודי", "year": 1999, "n_places": 1, "category": "persons"}, {"name": "אריאל דרסינובר", "year": 1997, "n_places": 1, "category": "persons"}]}], "yMaxU": 400.0, "yMaxO": 1100.0, "padT": 18.0, "ph": 186.0, "maxU": 414, "maxO": 1044};
+  let mode = "unique";
+  let selectedIdx = 11; // 1910s default
+
+  const svg = document.getElementById("dec-svg");
+  const detail = document.getElementById("dec-detail");
+  const btnU = document.getElementById("btn-uniq");
+  const btnO = document.getElementById("btn-occ");
+  const bars = Array.from(svg.querySelectorAll(".dec-bar"));
+  const yTicks = Array.from(svg.querySelectorAll(".y-tick"));
+
+  function updateDetail(idx) {
+    selectedIdx = idx;
+    const d = DATA.decades[idx];
+    bars.forEach((b, i) => b.classList.toggle("is-selected", i === idx));
+    const tot = mode === "unique" ? d.unique_total : d.occ_total;
+    const p = mode === "unique" ? d.unique_persons : d.occ_persons;
+    const t = mode === "unique" ? d.unique_tradition : d.occ_tradition;
+    const unit = mode === "unique" ? "שמות" : "מופעים";
+    const exText = d.examples && d.examples.length
+      ? d.examples.map(e => `${e.name} (${e.year}, ${e.n_places} יישובים)`).join(" · ")
+      : "אין דוגמאות";
+    detail.innerHTML =
+      `<strong>עשור ${d.label}:</strong> ` +
+      `<span>${tot.toLocaleString("en-US")} ${unit} (${p.toLocaleString("en-US")} אישים, ${t.toLocaleString("en-US")} מסורת)</span>` +
+      `<span style="color:var(--muted-foreground)">·</span>` +
+      `<span>דוגמאות: ${exText}</span>`;
+  }
+
+  function renderMode(nextMode) {
+    mode = nextMode;
+    btnU.classList.toggle("is-active", mode === "unique");
+    btnO.classList.toggle("is-active", mode === "occ");
+    const yMax = mode === "unique" ? DATA.yMaxU : DATA.yMaxO;
+    const ticks = mode === "unique" ? [0, 100, 200, 300, 400] : [0, 275, 550, 825, 1100];
+    yTicks.forEach((el, i) => { el.textContent = String(ticks[i]); });
+    bars.forEach((g, i) => {
+      const d = DATA.decades[i];
+      const vp = mode === "unique" ? d.unique_persons : d.occ_persons;
+      const vt = mode === "unique" ? d.unique_tradition : d.occ_tradition;
+      const hp = (vp / yMax) * DATA.ph;
+      const ht = (vt / yMax) * DATA.ph;
+      const yp = DATA.padT + DATA.ph - hp;
+      const yt = yp - ht;
+      const sp = g.querySelector(".seg-p");
+      const st = g.querySelector(".seg-t");
+      sp.setAttribute("y", yp.toFixed(1));
+      sp.setAttribute("height", Math.max(hp, 0).toFixed(1));
+      st.setAttribute("y", yt.toFixed(1));
+      st.setAttribute("height", Math.max(ht, 0).toFixed(1));
+    });
+    updateDetail(selectedIdx);
+  }
+
+  bars.forEach((g, i) => {
+    g.addEventListener("mouseenter", () => updateDetail(i));
+    g.addEventListener("click", () => updateDetail(i));
+    g.addEventListener("keydown", (ev) => {
+      if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); updateDetail(i); }
+    });
+  });
+  btnU.addEventListener("click", () => renderMode("unique"));
+  btnO.addEventListener("click", () => renderMode("occ"));
+  updateDetail(selectedIdx);
+})();
+</script>
+</body>
+</html>
